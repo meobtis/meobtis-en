@@ -1,0 +1,11 @@
+# Local agent and session files (Claude & Gemini / Antigravity)
+CLAUDE.md
+INTRO.md
+README-HANDOFF.md
+.claude/
+GEMINI.md
+AGENTS.md
+.agents/
+.gemini/
+*.sentinel
+.DS_Store

@@ -24,25 +24,25 @@ technical_details:
   Parallel Devanāgarī version: प्रज्ञापारमिताहृदयसूत्रम् [संक्षिप्तमातृका]
 ---
 
-# Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā]
+# Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā] (The Discourse of the Heart of the Perfection of Wisdom the concise text)
 
-The Heart Sutra of the Perfection of Wisdom.  
-The concise summary.
+The Discourse of the Heart of the Perfection of Wisdom  
+the concise text
 
 Homage to the `sarvajña` (All Knowing).
 
-The liberated bodhisattva Avalokiteśvara, while practicing the deep `prajñāpāramitā` (perfection of wisdom), looked down. He saw the five collections as empty of intrinsic nature.
+The bodhisattva ārya Avalokiteśvara, while carrying out the practice in the profound `prajñāpāramitā` (perfection of wisdom), looked closely. There are five `skandha` (collections), and he saw them as `śūnya` (empty) of `svabhāva` (intrinsic nature).
 
-Here, Śāriputra, `rūpa` (form) is śūnyatā; emptiness itself is rūpa. śūnyatā is not separate from rūpa, and rūpa is not separate from śūnyatā. Whatever is form, that is śūnyatā; whatever is śūnyatā, that is form.
+Here, Śāriputra, `rūpa` (form) is `śūnyatā` (emptiness); emptiness indeed is rūpa. śūnyatā is not separate from rūpa; rūpa is not separate from śūnyatā. Whatever is rūpa, that is śūnyatā; whatever is śūnyatā, that is rūpa.
 
-Just so are feeling, apperception, mental constructions, and consciousness.
+So indeed are `vedanā` (feeling), `saṃjñā` (apperception), `saṃskāra` (mental construction), and `vijñāna` (consciousness).
 
-Here, Śāriputra, sarvadharmāḥ dharmas are characterized by emptiness; they are unborn, unobstructed, spotless, not amalā, not ūnā, and not full. Therefore, Śāriputra, in śūnyatās there is no rūpa, no vedanā, no apperception, no mental constructions, and no consciousnesses. There is no eye, ear, nose, tongue, body, or mind; there are no forms, sounds, smells, tastes, touches, or mental objects. There is no eye-component, and so on, up to no mind-component.
+Here, Śāriputra, all phenomena have the `lakṣaṇa` (characteristic) of emptiness; they are `anutpanna` (unarisen), `aniruddha` (unceased), `amala` (unstained), not `vimala` (pure), not `ūna` (deficient), not `paripūrṇa` (complete). Therefore, Śāriputra, in śūnyatā there is no rūpa, no vedanā, no saṃjñā, no mental constructions, no vijñāna. There is no eye, ear, nose, tongue, body, or mind; no form, sound, smell, taste, tangible, or phenomenon. There is no `dhātu` (component) of the eye, and so forth up to no component of the mind.
 
-There is no `jñāna` (knowledge), no avidyā, no exhaustion of knowledge, no exhaustion of ignorance, and so on up to no `jarāmaraṇa` (ageing and death), no exhaustion of ageing and death, no suffering, origin, cessation, or path, no knowledge, and no attainment.
+There is no knowledge, no `avidyā` (ignorance), no exhaustion of knowledge, no exhaustion of ignorance, and so forth up to no `jarāmaraṇa` (ageing and death), no exhaustion of ageing and death; no `duḥkha` (dissatisfaction), `samudaya` (origin), `nirodha` (cessation), or `mārga` (path); no knowledge, no attainment.
 
-And of the `bodhisattva` (bodhisattva). Relying on the prajñāpāramitā, he dwells with a mind free from hindrances. Because of the non-existence of mental hindrances, he is not afraid, having transcended all distortions, and has reached the `niṣṭhanirvāṇa` (ultimate extinguishment (of suffering)). All the Buddhas who abide in the three times, having relied upon the prajñāpāramitā, are fully awakened to unsurpassed `samyaksaṃbodhi` (perfect awakening).
+And a bodhisattva, relying on the prajñāpāramitā, dwells without obstruction of the `citta` (mind). Because there is no obstruction of the mind, he is unafraid, has passed beyond `viparyāsa` (distortion), and has `niṣṭhanirvāṇa` (final extinguishment). All the Buddhas who abide in the three times, relying on the prajñāpāramitā, have fully awakened to unsurpassed `samyaksaṃbodhi` (perfect awakening).
 
-Therefore, the `mantra` (incantation) of the prajñāpāramitā should be known as the great incantation of knowledge, the unsurpassed incantation, the unequalled incantation, the pacifier of all suffering, and the truth because of its non-falsity; this incantation is spoken in the prajñāpāramitā. as follows: gate gate pāragate pārasaṃgate bodhi svāhā (gone, gone, gone to the other shore, gone completely to the other shore, awakening, svāhā).
+Therefore the great `mantra` (incantation) of the prajñāpāramitā should be known: the incantation of great `vidyā` (knowledge), the unsurpassed incantation, the incantation equal to the unequalled, the allayer of all dissatisfaction, the `satya` (truth) because it is not false, the incantation spoken in the prajñāpāramitā. It is as follows: `gate` (gone one), `gate` (gone one), `pāragate` (one gone beyond), `pārasaṃgate` (one gone completely beyond), `bodhi` (awakening), hail!
 
-Thus ends the Heart Sutra of the Perfection of Wisdom.
+Thus the Discourse of the Heart of the Perfection of Wisdom is completed.

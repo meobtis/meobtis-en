@@ -1,480 +1,501 @@
 ---
-title: Ajitasenavyākaraṇam
-script: romanized
-category: sūtrapiṭaka/mahāyānasūtra
-category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
-book_id: 23
-source_url: https://www.dsbcproject.org/canon-text/book/23
-chapters_count: 1
-bibliography:
-  Title: Gilgit Manuscripts
-  Editor: Dutt, Nalinaksa
-  Publisher: Sri Satguru Publications
-  Place of Publication: Delhi
-  Year: '1984'
-  Book in Other version: N/A
-technical_details:
-  Text Version: Romanized
-  Input Personnel: DSBC Staff
-  Input Date: '2004'
-  Proof Reader: Milan Shakya
-  Supplier: Nagarjuna Institute of Exact Methods
-  Sponsor: University of the West
-  Parallel Devanāgarī version: अजितसेनव्याकरणम्
+title: Ajitasenavyākaraṇa
+category: Buddhist Religious Literature
+section: Religious Literature / Buddhist
+buddhist: true
+language: sa
+gretil_id: sa_ajitasenavyAkaraNa
+source_url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_ajitasenavyAkaraNa.xml
+source_edition: 'N. Dutt in: Gilgit Manuscripts, vol. I, Srinagar 1939, pp. 103-136.
+  2nd ed. Delhi 1984'
+contributors:
+- 'data entry: Klaus Wille'
+- 'contribution to GRETIL: Klaus Wille'
+- 'initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl'
+- 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
+licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
+  4.0 International License.
+keywords:
+- Sanskrit -- Religious Literature -- Buddhist
 ---
 
-# Ajitasenavyākaraṇam
+# Ajitasenavyākaraṇa (The Prediction of Ajitasena)
 
-Ajitasena's prediction
+Oṃ, homage to the `sarvajña` (All Knowing).
 
-Om, salutation to the `sarvajña` (All Knowing).
+Thus heard by me. At one time Bhagavān was dwelling at Śrāvastī in the Jetavana, in the park of Anāthapiṇḍada, together with a great saṃgha of bhikṣus, with twelve thousand five hundred bhikṣus, namely, āyuṣmān Ājñātakauṇḍinya, āyuṣmān Mahānāman, āyuṣmān Revata, āyuṣmān Vakkula, āyuṣmān Śāriputra, and āyuṣmān Pūrṇa Maitrāyaṇīputra, along with niyutas of śrāvakas. All of them approached where Bhagavān was and where the Jetavana monastery was; having bowed with their heads at the feet of Bhagavān, they stood before Bhagavān together with thirty-two thousand bodhisattvas, namely, the bodhisattva mahāsattva Sahacittotpādadharmacakrapravartana, the bodhisattva mahāsattva Anikṣiptadhura, the bodhisattva mahāsattva Maitreya, the bodhisattva mahāsattva Avalokiteśvara, and the bodhisattva mahāsattva Mahāsthāmaprāpta. With thirty-two thousand bodhisattvas headed by these, all of them approached where Bhagavān was and where the Jetavana monastery was.
 
-Thus have I heard: at one time the `Bhagavān` (the Blessed One) was dwelling in Śrāvastī, in the Jeta Grove, in Anāthapiṇḍada's park, together with a great community of monks, twelve thousand five hundred strong. namely, with the `āyuṣmān` (venerable) Ājñātakauṇḍinya, and the venerable Mahānāman, and the venerable Revata, and the venerable Vakkula, and the venerable Śāriputra, and the venerable Pūrṇa, and Maitrāyaṇīputra, and with millions of disciples. They all went to where the Bhagavān was, to the Jetavana monastery, and having bowed their heads at the feet of the Bhagavān, they stood before him along with thirty-two thousand bodhisattvas. namely, by the `bodhisattva` (awakening-being) `mahāsattva` (great being) who turns the wheel of dharma as soon as he generates the thought of awakening, and by the bodhisattva mahāsattva who does not lay down his burden, and by the bodhisattva mahāsattva Maitreya, and by the bodhisattva mahāsattva Avalokiteśvara, and by the bodhisattva mahāsattva Mahāsthāmaprāpta. by thirty-two thousand bodhisattvas headed by such as these. They all went to where the Bhagavān was and where the Jetavana monastery was, and having bowed their heads at the feet of the Bhagavān, they stood before him. Then indeed the Bhagavān, having dressed in the morning time and taking only his bowl and robe, entered the great city of Śrāvastī for alms. Then the Blessed One addressed the venerable Ānanda. Go, Ānanda, and bring the bowl, the wheel, and the carrying-swing. Then the venerable Ānanda, as soon as he heard from the Bhagavān, presented the bowl, the wheel, and the carrying-swing to the Bhagavān. Then the āyuṣmān Ānanda, with joined palms to the Bhagavān, addressed the Bhagavān in verses. When you enter, alms-food eater,
+Having bowed with their heads at the feet of Bhagavān, they stood before Bhagavān. Then indeed Bhagavān, having dressed in the forenoon time, taking only his bowl and robe, entered the great city of Śrāvastī for alms. Then Bhagavān addressed āyuṣmān Ānanda: "Go, Ānanda, bring the bowl, the ring, and the `śikya` (carrying sling)." Then āyuṣmān Ānanda, as soon as he heard from Bhagavān, presented the bowl, the ring, and the śikya to Bhagavān. Then āyuṣmān Ānanda, with palms joined before Bhagavān, addressed Bhagavān in `gāthā` (verses).
 
-You liberate many living beings.  
-You indeed carry out many `sattva` (being).
+When you enter, `piṇḍapātika` (alms-food collector).
 
-from the great fear of birth and narakabhayājjātijarāmahābhayā and from the fear of hell
+Indeed you release many breathing beings. May I ferry across.
 
-you who are mired in the suffering of the cycle of rebirth and great fears,
+You carry across many beings.
 
-leader of the worlds, you gather the two men.  
-`mahānubhāva` (of great might) one, you who are most worthy of offerings,
+From the fear of hell, from the great fear of `jāti` (birth) and old age.
 
-Having released the man, he will just come.
+From the great fear of the tangle of the `duḥkha` (dissatisfaction) of the `saṃsāra` (cycle of rebirth).
 
-Then the āyuṣmān Ānanda, having spoken these verses to the Bhagavān, remained silent. Then the Bhagavān was standing not very far from the great city of Śrāvastī. Then all those windows, arches, and turrets appeared, made of gold, crystal, and silver. Thus, in the great city of Śrāvastī, a great multitude of people were standing. Then that multitude of people became filled with doubt: what is the `hetu` (primary cause), what is the primary `pratyaya` (cause), that this auspicious sign has appeared for the city? lest this city should be reduced to ashes. Then, in that crowd of people, there appeared an old and decrepit man who was many hundreds of thousands of millions of years old. Then that man, comforting that crowd of people, spoke in this way: Do not be afraid, `kulaputrāḥ` (noble sons); in this very spot of earth is the monastery named Jetavana. There, the thus-gone one named Śākyamuni, the liberated one, the perfectly `Buddha` (the Awakened One), perfect in knowledge and conduct, the `Sugata` (well-gone one), the world-knowing one, the unsurpassed charioteer of those to be tamed, the `Śāstṛ` (teacher) of gods and humans, the Buddha, the Bhagavān, He entered the great city of Śrāvastī for alms. At the time of his arrival, this auspicious sign occurred. Then that crowd of people, with joined palms, said this to the old man: At the time of the proclamation of the virtues and praise of that Bhagavān, the Thus-gone One, the Worthy One, the Perfectly Awakened One, this auspicious sign occurred. Of what kind will the meritorious mental construction of that thus-gone one, worthy one, and perfectly awakened one be, who has just been seen? Then that old man addressed the multitude of people with verses, by proclaiming the praise of the virtues of the Bhagavān. Who indeed hears the name of the `lokanātha` (protector of the world).
+{vimocayeyaṃ tava lokanāyakāḥ}  
+The mahānubhāva, supreme worthy of offerings.
 
-That man is liberated from the sufferings of the cycle of rebirth.  
-He will never go to the states of woe.
+Having released indeed many beings.  
+From the great fear of the tangle of the dissatisfaction of the cycle of rebirth.
 
-And he will quickly go to heaven in this way.
+Having released them, he will indeed return again.
 
-Who indeed hears the name of the lokanātha.
+Then āyuṣmān Ānanda, having spoken these gāthās to Bhagavān, stood silent. Then Bhagavān stood not far from the great city of Śrāvastī. Then all those round windows, archways, and pinnacles appeared made of gold, made of crystal, and made of silver. Likewise, in the great city of Śrāvastī, a great crowd of people gathered. Then that crowd of people became filled with doubt: "What is the `hetu` (primary cause), what is the primary `pratyaya` (cause) that this `śubhanimitta` (auspicious sign) of the city has appeared? May this city not be dissolved into ashes!" Then in that crowd of people stood a decrepit, aged, elderly man of many hundreds of thousands of years. Then that man, reassuring that crowd of people, spoke thus: "Do not fear, bhoḥ kulaputras! In this very region of the earth there is a monastery named Jetavana. There dwells Śākyamuni by name, Tathāgata, arhan, Samyaksaṃbuddha, accomplished in `vidyā` (knowledge) and conduct, Sugata, lokavid, unsurpassed puruṣadamyasārathi, Śāstṛ of devas and humans.
 
-Firm in his promise, through many millions of aeons,  
-The mahānubhāva Sugata [is] of the highly gifted.
+And Buddha, Bhagavān. This very one has entered the great city of Śrāvastī for alms. At the `kāla` (time) of his arrival this śubhanimitta occurred." Then that crowd of people, with palms joined before that decrepit man, spoke thus: "Since this śubhanimitta occurred at the time of proclaiming the praise of the qualities of that Bhagavān, Tathāgata, arhataḥ, Samyaksaṃbuddha, what sort of `puṇyābhisaṃskāra` (meritorious mental construction) will there be merely upon seeing that Tathāgata, arhataḥ, Samyaksaṃbuddha?" Then that decrepit man addressed that crowd of people in gāthās, proclaiming the praise of the qualities of Bhagavān.
 
-for inconceivable millions of billions of aeons.
+Whoever indeed hears the name of the lokanātha.
 
-That bodhisattva stands for Ganges sands.
+That person is released from the dissatisfaction of the cycle of rebirth;  
+never will he be one who goes to a bad destination.
 
-At some time he goes to the fear of evil destinies.  
-Who indeed hears the name of the lokanātha.
+And swiftly indeed he will go to heaven.  
+Whoever indeed hears the name of the lokanātha.
 
-He will never go to the states of woe.
+Firm in his vow through many tens of millions of aeons,  
+the mahānubhāva, the Sugata, of great self.
 
-For inconceivable millions and billions of aeons,
+For inconceivable niyutas of tens of millions of aeons.
 
-He becomes a king, a universal monarch, always.  
-Who indeed should bear the name of the lokanātha.
+(Asv 106)
 
-Whatever evil was done before, always.
+That bodhisattva has stood firm, like the sands of the Gaṅgā.
 
-All this will quickly go to decay.  
-Even Śakra, the high-minded lord of the gods,
+Does he ever go to the fear of a bad destination,  
+whoever indeed hears the name of the lokanātha?
 
-for inconceivable millions of billions of aeons.
+Never will he be one who goes to a bad destination.
 
-He goes to the Buddha-field Sukhāvatī.
+For inconceivable niyutas of tens of millions of aeons,  
+he always becomes a `cakravartin` (universal monarch) king,  
+whoever indeed bears in mind the name of the lokanātha.
 
-And that bodhisattva, sitting cross-legged,  
-Brahmasvara, of beautiful voice, sweet-sounding one,
+Whatever bad deed was ever done before,  
+all of this will swiftly go to exhaustion;  
+he becomes even Śakra, lord of devas, mahānubhāva.  
+For inconceivable niyutas of tens of millions of aeons.
 
-They exist for many millions of years.
+He goes to Sukhāvatī, the Buddha `kṣetra` (field),  
+and that bodhisattva sits cross-legged,  
+Brahmasvara, sweet-voiced, gentle-toned;  
+they endure for tens of millions of thousands of years.
 
-He will never go to the states of woe.
+Never will he be one who goes to a bad destination.
 
-Who indeed should bear the name of the lokanātha. Then that old man, having praised the virtues of the Bhagavān to the crowd of people, remained silent. Then the Bhagavān entered the great city of Śrāvastī through the eastern city-gate. And there at the city-gate, twelve crores of lotuses manifested. And in those lotuses, twelve crores of bodhisattva appeared, seated cross-legged with palms joined. Then, as soon as the Bhagavān entered, ninety-nine hundred thousand million billion sattvas were established in the `lokadhātu` (world system) system of Sukhāvatī, and eighty-four hundred thousand million billion sattvas were established in the Buddha-field of the Tathāgata Akṣobhya in the world system system of Abhirati. Then the Bhagavān, together with Nanda, arrived at the house of the girl Valambikā. Then the Bhagavān caused a juggler to make a clattering sound in the house of the girl Nagaravalambikā. Then that girl, having heard the sound of the wheel, became doubtful. What is the primary hetu and what is the hetu? In my house, an alms-collector never came. Then that city-dwelling beggar-woman, seated in an empty house with a tearful throat, weeping and lamenting, remained there searching for a sharp-edged sword, lamenting and weeping as she stood. Then that girl, seated in an empty house, lamenting with a tearful throat and weeping, spoke with verses. Alas, oh, what `duḥkha` (suffering) in the poor house!
+Whoever indeed bears in mind the name of the lokanātha.
 
-Better is my death than even life.  
-And what is the use of my life in these works?
+Then that decrepit man, having proclaimed to the crowd of people the praise of the qualities of Bhagavān, stood silent. Then Bhagavān entered the great city of Śrāvastī by the eastern city gate. And at that city gate one hundred and twenty million lotuses appeared. And on those lotuses one hundred and twenty million bodhisattvas appeared seated cross-legged with palms joined. Then, as soon as Bhagavān had entered the great city of Śrāvastī, ninety-nine hundred thousand niyutas of tens of millions of `sattva` (beings) were established in the `lokadhātu` (world system) system of Sukhāvatī, and eighty-four hundred thousand niyutas of tens of millions of beings were established in the Buddha field of Tathāgata Akṣobhya in the world system system of Abhirati. Then Bhagavān, together with Ānanda, arrived at the house of the city-beggar girl. Then Bhagavān rattled the ring at the house of the city-beggar girl. Then that girl, having heard that sound of the ring, became filled with doubt: "What is the hetu, what is the hetu? Never before has a piṇḍapātika come to my house." Then that city-beggar girl, seated in an empty-looking house, with throat choked with tears, weeping and lamenting, stayed there searching for a sharp-edged sword, lamenting and weeping. Then that girl, seated in the empty-looking house, lamenting, with throat choked with tears, weeping, spoke in gāthās.
 
-If indeed I am duḥkha and my body is afflicted,
+Oh, alas, the duḥkha in a poor house!
 
-little one, indeed, the defenseless becomes your final resort.  
-I am defenseless now, if indeed I was born in a poor house.
+Better for me is death, and not even life;  
+and what use even is life to me.
 
-Then that city-dwelling girl, having spoken these verses while seated in an empty house, became silent. Then a son of the gods belonging to the Pure Abode, standing in the sky, thought: If the Bhagavān should see this. That Śākyamuni, the thus-gone one who has practiced many hundreds of thousands of millions of difficult deeds, was staying in the house of the city-dwelling girl. Then a son of the gods belonging to the Pure Abodes, having taken a pearl necklace worth a hundred thousand, having taken a basket of food with a hundred flavors, and having taken Benares cloth, approached the house of the city-dwelling girl. Then a son of the gods belonging to the Pure Abodes said this to the city-dwelling girl: excellent girl, these are Benares cloth garments and these ornaments worth many hundreds of thousands. Having put on this pearl necklace worth a hundred thousand, and having taken this box of food with a hundred flavors, present it to the Bhagavān. Then that girl, having put on those Benares cloth garments and having taken the pearl necklace worth a hundred thousand and that box of food with a hundred flavors, approached the Bhagavān. Having approached, she presented it to the Bhagavān. Then the Bhagavān spoke thus to that Nagaravalambika. Girl, transform it just as it was transformed by the true Thus-gone ones, the Worthy ones, and the Perfectly Awakened ones, such as Vipaśyin, Śikhin, Viśvabhū, Kakutstha, Sundara, Kanakamuni, and Kāśyapa. The end will come from the state of a woman, and the end will come from a poor house. Then that girl, having transformed the alms-food, presented it to the Bhagavān. By this root of merit from the alms-food, may I not be reborn in any poor house. Then that city-dwelling girl, having transformed the alms-food and given it to the Bhagavān, began to go to her own home. Then the Bhagavān spoke thus to that city-dwelling girl: Turn back, girl. I remember the cause of former births. I will proclaim that. Then that girl, having returned, fell down before the Bhagavān with all her limbs prostrate. Then that city-dwelling girl addressed the Bhagavān with these verses. Necessarily, by me, through an `karman` (action) performed in a previous life,
+Since my body is oppressed by duḥkha?  
+... indeed there is no protection, no ultimate recourse;  
+I am indeed without a nātha today, since I was born in a poor house.
 
-By which I was born in a poor house.  
-Show compassion to me, who am indeed suffering.
+(Asv 108)
 
-Turn away from the hells, for the guardians are there.
+Then that city-beggar girl, seated in the empty-looking house, having spoken these gāthās, remained silent. Then a deva-son of the Pure Abodes class, standing in the sky, reflected: "If only Bhagavān would look upon her! That Śākyamuni, the Tathāgata, who has practised a course of many hundreds of thousands of niyutas of tens of millions of difficult deeds, has stood at the house of the city-beggar girl." Then the deva-son of the Pure Abodes class, taking a pearl necklace worth a hundred thousand, taking a basket of food of a hundred flavours, and taking garments from Kāśī, approached where the house of the city-beggar girl was. Then the deva-son of the Pure Abodes class spoke thus to the city-beggar girl: "Put on, `dārike` (girl), these garments from Kāśī and these ornaments worth many hundreds of thousands. Having put them on, taking this pearl necklace worth a hundred thousand and taking this basket of food of a hundred flavours, present them to Bhagavān." Then that girl, having put on those garments from Kāśī, taking the pearl necklace worth a hundred thousand and taking that basket of food of a hundred flavours, approached where Bhagavān was. Having approached.
 
-Show compassion to me, who am suffering.
+She presented them to Bhagavān. Then Bhagavān spoke thus to that city-beggar girl: "Dedicate it, `dārike` (girl), just as it has been dedicated by the true Tathāgatas, arhats, Samyaksaṃbuddhas beginning with Vipaśyin, Śikhin, Viśvabhū, Kakutsunda, Kanakamuni, and Kāśyapa. There will be an end to female `bhāva` (existent); there will be an end to a poor house." Then that girl, having dedicated that `piṇḍapāta` (alms-food)-food, presented it to Bhagavān: "By this root of wholesome merit of alms-food, may I not be reborn in any poor house." Then that city-beggar girl, having dedicated that piṇḍapāta-food and given it to Bhagavān, set out to return to her own house. Then Bhagavān spoke thus to that city-beggar girl: "Turn back, `dārike` (girl). I recollect the origin of your former birth; I shall proclaim that." Then that girl, having turned back, prostrated herself with all her limbs before Bhagavān. Then that city-beggar girl addressed Bhagavān in verses.
 
-`nāyaka` (guide), you have approached the state of a woman.  
-You, lokanātha, [are free from] jaravyādhiśoka, disease, and sorrow.
+Inevitably, through `karman` (action) done by me before,  
+by which I was born in a poor house;  
+have compassion indeed on me, who am afflicted with dissatisfaction,  
+turn back indeed the guardians of hell.
 
-I liberate me, who am suffering.
+Have compassion on me, afflicted with dissatisfaction,  
+reborn in the female state, nāyaka;  
+you, lokanātha, from old age, illness, and sorrow,  
+release me, afflicted with dissatisfaction.
 
-You are the protection, the refuge, and the final resort from the states of existence.
+Be a protection, a refuge, an ultimate recourse;  
+release me, afflicted with dissatisfaction.  
+for a vow was made by you, nātha:  
+"Whatever beings there are here in Jambudvīpa.
 
-Liberate me, who am suffering.  
-`nātha` (protector), you have indeed made the vow.
+(Asv 110)
 
-Whatever sattvas are here in Jambudvīpa,
+And who indeed abide in the ten directions.
 
-Those who indeed stand in the ten directions,
+Indeed I shall make all beings happy,  
+and I shall release all from the ocean of dissatisfaction."
 
-I shall indeed make all sattvas happy.  
-And I shall liberate all from the ocean of suffering.
+Be a protection, a refuge, an ultimate recourse.
 
-you who are the supreme protection from the states of existence and passion, refuge.
+But indeed you, nātha, release the world and me.  
+Inevitably, through karman done by me before,  
+by which I was born in a poor house,  
+be a protection for me, afflicted with dissatisfaction.
 
-But indeed, nātha, you liberate this world in me.
+Be, nātha, a releaser from old age and illness,  
+be a protection, foremost in accumulated qualities;  
+and I shall never again do a bad deed,  
+by which I experience these feelings.
 
-necessarily by me through previously performed karman.  
-by which I was ever in a poor house
+Generate compassion... foremost of beings.  
+Be a protection, a refuge, an ultimate recourse.  
+Whatever beings here in Jambudvīpa  
+indeed bear the name in mind in the later kāla.
 
-protection from the states of existence for me, who am suffering and gone.
+In that later time after your final extinguishment,  
+when the ruin of the teaching will occur,  
+whatever bad deed was done before,  
+all of this will swiftly go to exhaustion.
 
-But, nātha, [you are] the liberator from old age and disease.
+Then that city-beggar girl, having spoken gāthās to Bhagavān, once again set out for her house. Then Bhagavān spoke thus to that city-beggar girl with a resonant voice like the cry of a kalaviṅka bird: "Turn back, `dārike` (girl); I recollect the origin of your former birth and I shall proclaim it." Then that girl, having turned back, spoke thus.
 
-virtuous one, you who have accumulated the foremost virtues, be my protection from the states of existence.  
-And I shall never again commit any evil.
+Proclaim today, guide of the `loka` (world),  
+whatever very dreadful bad deed was always done;  
+inevitably a very dreadful bad deed was done by me,  
+by which I was born in a poor house.
 
-I make known these feelings.
+You are the caravan leader here in the entire world;  
+release me here from the female state;  
+Be a protection, a refuge, an ultimate recourse;  
+I am permanently grateful to the nāyake.
 
-foremost woman, pity the beings.
+Cause me to hear this Dharma guide;  
+he never enters a bad destination;  
+purify the karman just as it was done by me;  
+Be a protection, a refuge, an ultimate recourse.
 
-existences, you are the protection, the refuge, and the final resort.  
-Whoever sattvas are here in Jambudvīpa
+One of unobstructed knowledge, supreme world-nāyaka.
 
-And indeed, bear the name at the later `kāla` (time).
+I bow to you, nātha, my refuge, with palms joined.
 
-Then, in the later time, of the one who has completely entered nirvāṇa
+Then Bhagavān spoke thus to that girl: "Formerly, `dārike` (girl), in past time, innumerable aeons ago, there was a Tathāgata named Ratnaśikhin, arhan, Samyaksaṃbuddha, endowed with knowledge and conduct, Sugata, lokavid, unsurpassed puruṣadamyasārathi, Śāstṛ of devas and humans, Buddha, Bhagavān. Indeed at that very time there was a royal capital named Padmāvatī. Indeed at that very time in the royal capital of Padmāvatī there was a householder named Padmaprabhu. You were the daughter of that householder Padmaprabhu. Indeed at that very time a piṇḍapāta-food collector bhikṣu was going round the villages, towns, market-towns, and districts for piṇḍapāta. When he came to your house, then you, `dārike` (girl), having taken piṇḍapāta and stepped out of the house, went straight back inside again, saying, 'And I will not give piṇḍapāta to an unlucky shaven-head.' Through that accumulation of action, `dārike` (girl), for twelve thousand aeons you have experienced duḥkhas again and again in a poor house. Through this one.
 
-There will be the destruction of the teaching.  
-Whatever evil has been done that is unprecedented,
+`dārike` (girl), root of wholesome merit, you will obtain a prediction of `bodhi` (awakening). Because the `rūpa` (form), marks, and bearing of that bhikṣo were seen by you, you will become, `dārike` (girl), in future time, after inconceivable, immeasurable aeons, a Tathāgata named Nagaradhvaja in the loka, arhan, Samyaksaṃbuddha, endowed with knowledge and conduct, Sugata, lokavid, unsurpassed puruṣadamyasārathi, Śāstṛ of devas and humans, Buddha, Bhagavān." Then that girl, having circumambulated Bhagavān three times to the right, spoke thus: "Of what sort, Bhagavan, will my Buddha field be, where indeed I shall become a Buddha?" Bhagavān said: "That Buddha field will be named Aparimitaguṇasaṃcaya. And just as that lokadhātu system of Sukhāvatī is, such will that Buddha field be. There will be spontaneously born ārya bodhisattvas seated cross-legged. Of such a sort will that Buddha field be." (Asv 113)
 
-All this will quickly go to decay.
+And then that girl, satisfied, elated, delighted, overjoyed, filled with joy and gladness, set out for her own house. Then Bhagavān spoke thus to that girl: "You, `dārike` (girl), will pass away on the seventh day. Having passed away— in the eastern direction, in the country of Magadha, there is a king named Ajitasena. There are a thousand women in the inner quarters of that King Ajitasena. Indeed you will be born as the son of that very King Ajitasena. This very one will be your last dwelling in a womb." Then Bhagavān departed from the great city of Śrāvastī by the western city gate and approached where the Jetavana monastery was. Then āyuṣmān Ānanda, seeing Bhagavān coming from afar, having bowed with his head at his feet and circumambulated him three times to the right, addressed Bhagavān in gāthās.
 
-Then that city-dwelling girl, having spoken a verse to the Bhagavān, again began to go home. Then the Bhagavān spoke thus to that city-dwelling girl with a voice like the sound of a kalaviṅka bird. Turn back, girl; I remember the cause of former births, and I will proclaim it. Then that girl, having turned back, spoke in this way: Proclaim, leaders of the world and others, now.
+Golden-coloured, adorned with supreme `lakṣaṇa` (characteristics),  
+bearing a form with twenty-two characteristics,  
+when you have come back as a piṇḍapātika,  
+having released all beings here.
 
-Whatever very dreadful sin has always been committed,  
-Certainly, a very dreadful sin was committed by me.
+You have established all beings in happiness;  
+the power of `maitrī` (goodwill) has been extended by you to the entire world.  
+That supreme piṇḍapāta, nāyaka of the sphere,  
+and the world has been released by you from fear.
 
-By which I was ever in a poor house.
+Whatever bodhisattvas are here in Jambudvīpa.
 
-You are a caravan leader here in the entire world.
+All of them point out your `mārga` (path).  
+(Asv 114)
 
-I liberate me here from the state of being a woman.  
-You are the protection, the refuge, and the final resort from the states of existence.
+Always in the later time after your final extinguishment.
 
-I am grateful water, `nitya` (permanent) in the nāyaka.
+May one bear in mind this `sūtra` (discourse) praised by the Buddha.
 
-I cause this guide of the dharma to be heard by me.
+In the later time after your final extinguishment,  
+there will be the ruin of the teaching;  
+one should bear in mind this method, this jewel of a sūtra.
 
-He never goes to an evil state.  
-I purify the karman as it was performed by me.
+Then āyuṣmān Ānanda, having spoken these gāthās and circumambulated Bhagavān three times to the right, stood before Bhagavān. Then Bhagavān addressed āyuṣmān Ānanda: "Go, Ānanda, strike the gong; those śrāvakas will partake of the piṇḍapāta-food." Then āyuṣmān Ānanda addressed Bhagavān: "Of what sort, Bhagavan, will the `kuśalamūla` (root of wholesome merit) of the sound of the gong be?" Bhagavān said: "Listen, Ānanda, I proclaim the kuśalamūla of the sound of the gong. Whoever, Ānanda, shall hear the sound of the gong, their five deeds of immediate retribution will go to complete exhaustion; they will become non-returning, and quickly they will fully awaken to unsurpassed `samyaksaṃbodhi` (perfect awakening)." Ānanda said: "What sort of kuśalamūla, bhagavan, has been planted by those sattvas?" Bhagavān said: "Listen, Ānanda. Those sattvas who in the last kāla, in the last age, after my final extinguishment, when the ruin of the `saddharma` (True Dharma) is underway, at the kāla of the disappearance of the True Dharma, in villages, towns, market-towns, districts, kingdoms, and royal capitals.
 
-You are the protection, the refuge, and the final resort from the states of existence.
+Or those beings who in a forest abode shall hear the sound of the striking of the gong and say 'Homage to the Buddha', their five karmans of immediate retribution will go to complete exhaustion. Of such a sort, Ānanda, are the roots of wholesome merit of the sound of the gong." Then āyuṣmān Ānanda calmly and serenely struck the gong. Then by that sound of the gong all those mahāśrāvakas assembled. Seated each on his respective seat, they partook of the piṇḍapāta-food. Then right there in the midst of the śrāvakas a mahāśrāvaka named Nandimitra had assembled and sat down. Then Bhagavān addressed āyuṣmān Nandimitra the mahāśrāvaka: "Go, Nandimitra, mahāśrāvaka, to the country of Magadha in the eastern direction, and perform the service of a `kalyāṇamitra` (spiritual friend) to King Ajitasena." Then Nandimitra the mahāśrāvaka spoke thus to Bhagavān: "I shall not be able, Bhagavan, to go to that region of the earth. Those sattvas are difficult to approach; they will deprive me of life." Then Bhagavān spoke to āyuṣmān.
 
-supreme leader of the world, you who possess unattached knowledge.
+That Nandimitra the mahāśrāvaka thus: "Those sattvas will not be able to shake even the tip of a hair of yours, much less deprive you of life." Then Nandimitra the mahāśrāvaka, at dawn time, having put on a golden-coloured garment, went along toward where the royal capital of King Ajitasena was, in the country of Magadha in the eastern direction. Then King Ajitasena, upon seeing that Nandimitra the mahāśrāvaka, became satisfied, elated, delighted, overjoyed, and filled with joy and gladness. Then a minister was sent by King Ajitasena: "Go, bring this bhikṣu." Then that minister approached where Nandimitra the mahāśrāvaka was. Then that minister spoke thus to Nandimitra the mahāśrāvaka: "Come, mahāśrāvaka, bhikṣo, the king commands you." Then Nandimitra the mahāśrāvaka spoke thus to the minister: "What business have I with the king? What will the king do for me?" Then the minister approached where King Ajitasena was, and spoke thus to that King Ajitasena: "And that bhikṣu does not come to your side."
 
-I bow to the nātha, the refuge, with joined palms.
+Then five hundred ministers were sent by King Ajitasena, and that bhikṣū did not come to the side of King Ajitasena. Then that king in his own very bodily form approached where that Nandimitra the mahāśrāvaka was. Having approached, with palms joined, he spoke thus: "Come, bho bhikṣo, enter my royal capital." Then King Ajitasena, taking that bhikṣu by the right hand, entered his own royal capital. Then a lion throne was given by King Ajitasena to the bhikṣu Nandimitra. Then King Ajitasena, having sat down on a fine seat, spoke thus to that Nandimitra the mahāśrāvaka: "Where are you going, bhikṣo? What is the hetu, what is the hetu?" Then Nandimitra the mahāśrāvaka spoke thus to King Ajitasena: "Whoever have gone forth as bhikṣus, all of them live on piṇḍapāta and partake of piṇḍapāta as they go their rounds." Then King Ajitasena spoke thus to that Nandimitra the mahāśrāvaka: "Partake of piṇḍapāta in my house. As long as I live I shall give you piṇḍapāta. If, bhikṣo, you have need of my.
 
-Then the Bhagavān spoke to that girl in this way: Girl, in the past, innumerable aeons ago, there was a `Tathāgata` (thus-gone one) named Ratnaśikhin, an Arhat, a completely Buddha, perfect in knowledge and conduct, a Sugata, a knower of the world, a supreme charioteer of those to be tamed, a Śāstṛ of gods and humans, a Buddha, a Bhagavān. At that time, there was a royal capital named Padmāvatī. At that time, in the royal capital of Padmāvatī, there was a householder named Padmaprabha. You were the daughter of that householder Padmaprabha. At that time, indeed, in the villages, cities, towns, and districts, an alms-collecting monk entered for the sake of alms. When you had arrived at your house, then you, girl, having taken alms-food, went out from the house and entered again. And I will not give alms-food to this shaven-headed, unfortunate man. By that accumulation of karma, girl, you have experienced duḥkhas again and again in a poor house for twelve thousand eons. By this single root of merit, girl, you will receive the prediction of awakening. Because you did not see the form, signs, and appearance of that `bhikṣo` (monks), girl, in a future time, after inconceivable and immeasurable eons, you will become the Tathāgata named Nagaradhvaja, an Arhat, a perfectly Buddha, perfected in knowledge and conduct, a Sugata, a `loka` (world)-knower, an unsurpassed charioteer of those to be tamed, a Śāstṛ of gods and humans, a Buddha, a Bhagavān in the world. Then that girl, having circumambulated the Bhagavān three times, spoke thus: Of what kind, Bhagavān, will my Buddha-field be where I shall become a Buddha? The Bhagavān said: That Buddha-field will be named Aparimitaguṇasaṃcayā. And of what kind that lokadhātu system Sukhāvatī is, of that kind will that Buddha-field be. The bodhisattva will be liberated beings born spontaneously, seated cross-legged. Such is that Buddha-field. Then that girl, satisfied, joyful, glad at heart, delighted, and born of joy and happiness, began to go to her own home. Then the Bhagavān spoke to that girl in this way: You, girl, will die on the seventh day. Having made the kāla. In the eastern direction, in the Magadha country, there is a king named Ajitasena. That king Ajitasena has a thousand inner cities. Indeed, you will be born as the son of that king Ajitasena. This will be your final residence in a womb. Then the Bhagavān departed from the great city of Śrāvastī through the western city-gate and approached the Jetavana monastery. Then the āyuṣmān Ānanda, seeing the Bhagavān approaching from afar, saluted his feet with his head, circumambulated him three times, and addressed the Bhagavān in verses. golden-colored and adorned with excellent characteristics
+Own flesh, I shall give my own flesh." Then Nandimitra the mahāśrāvaka addressed King Ajitasena in gāthās. (Asv 117)
 
-the bearer of the form of the twenty-two characteristics, two  
-When you came, the alms-food eaters
+I eat that food which you give,  
+savoury food and drink, supreme flavourful drink;  
+indeed you will become free from `kleśa` (defilements),  
+having gained the very rare attainment of human birth.
 
-having liberated sarvasattvā beings here
+Very rare is the teaching of the nāyaka;  
+supreme serenity of `śraddhā` (confidence) is very rare;  
+and those bhikṣus who have gone forth in the teaching—  
+very rare is the teaching of the nāyakas.
 
-May all beings be established in `sukha` (happiness).
+Very rare is the sight of the supreme Sugata;  
+homage be to you, Buddha, mahānubhāva;  
+homage be to you, consisting of Dharma, `mahāmune` (great sage);  
+homage be to you, ārya discerning of defilements.
 
-The strength of goodwill has been made by you for the entire world.  
-He [took] the alms-food, supreme leader.
+Homage be to you for releasing from all old age.
 
-You have liberated the world from fear.
+Homage be to you, ārya pointing out the path.
 
-The bodhisattva who are here in Jambudvīpa
+Homage be to you, pointer of the way of the path.
 
-And all show you the `mārga` (path).  
-Always in the future time of the completely emancipated one
+Homage be to you, pointer of the path of awakening.
 
-May he hold this `sūtra` (discourse) praised by the Buddha.
+Then Nandimitra the mahāśrāvaka, having proclaimed to King Ajitasena the praise of the qualities of Bhagavān, stood silent. Then Nandimitra the mahāśrāvaka addressed that King Ajitasena in gāthās.
 
-In the future time of you who are completely emancipated
+Very rare indeed likewise is the sight of a bhikṣu.
 
-There will be the destruction of the teaching.  
-Maintain this method, the jewel of the sūtra.
+Very rare would be the sight of him.  
+(Asv 118)
 
-Then the venerable Ānanda, having spoken these verses and having circumambulated the Bhagavān three times, stood in front of the Bhagavān. Then the Bhagavān addressed the āyuṣmān Ānanda. Go, Ānanda, beat the gong. Those disciples will eat the alms-food. Then the venerable Ānanda addressed the Bhagavān. Of what kind, Bhagavān, will the root of merit of the sound of the gong be? The Bhagavān said: Listen, Ānanda, I shall proclaim the root of merit of the sound of the gong. Ānanda, whoever shall hear the sound of the gong, their five immediate sins will go to complete destruction. They will be irreversible and will quickly fully awaken to unsurpassed perfect awakening. Ānanda said: Of what kind, Blessed One, were the roots of merit planted by those sattvas? The Bhagavān said: Listen, Ānanda, those sattvas who in the last time, in the last period, when I have passed into nirvāṇa and the true dharma is sattva destroyed, at the time of the disappearance of the true dharma, in villages, cities, towns, districts, kingdoms, and royal capitals, or in a forest hermitage, will hear the sound of the drum sattva beaten and will say 'Homage to the Buddha,' their five immediate karmas will go to complete destruction. Such, Ānanda, are the roots of merit of the sound of the gong. Then the venerable Ānanda, with a calm and tranquil mind, beat the gong. Then, by that sound of the gong, all those great disciples assembled. In whatever way they were seated in the sitting posture, they ate the alms-food. Then, in that very place among the disciples, the great disciple named Nandimitra was present and seated. Then the Bhagavān addressed the āyuṣmān great disciple Nandimitra. Go, Nandimitra, great disciple, to the eastern direction in the Magadha region and perform service to the spiritual friend of King Ajitasena. Then the great disciple Nandimitra spoke to the Bhagavān in this way: Bhagavān, we will not be able to go to that region of the earth. Those sattvas are difficult to approach. They will deprive me of life-force. Then the Bhagavān said thus to the āyuṣmān Nandimitra, the great disciple. Those sattvas will not be able to shake even the tip of a hair, let alone deprive them of life-force. Then the great disciple Nandimitra, at the time of dawn, having put on a golden-colored garment, set out toward the capital of King Ajitasena in the eastern direction of the Magadha region. Then King Ajitasena, having seen that great disciple Nandimitra, became satisfied, joyful, glad at heart, delighted, and born of joy and happiness. Then the minister was sent by King Ajitasena. Go and bring this bhikṣu. Then that minister went to where the great disciple Nandimitra was. Then that minister spoke thus to the great disciple Nandimitra: Come, great disciple bhikṣo, the king commands you. Then the great disciple Nandimitra spoke thus to the minister: What is to be done by me for the king, and what will the king do for me? Then the minister went to where King Ajitasena was. He spoke thus to King Ajitasena. And that bhikṣu does not come to your side. Then King Ajitasena sent five hundred ministers. And he does not come to the side of King Ajitasena. Then that king, by his own ātmabhāva, approached where Nandimitra the great disciple was. Having approached, he spoke thus with joined palms. Come, bhikṣo, enter my royal capital. Then King Ajitasena, having taken that monk by the right hand, entered his own royal capital. Then the lion-throne was given to the bhikṣu Nandimitra by King Ajitasena. Then King Ajitasena, having sat down on a fine seat, said this to that great disciple Nandimitra: Where are you going, bhikṣo? What is the primary hetu and what is the hetu? Then the great disciple Nandimitra spoke thus to King Ajitasena: All those monks who have gone forth, living on alms and practicing the practice of alms-food, enjoy it. Then King Ajitasena spoke thus to the great disciple Nandimitra: Enjoy the alms-food in my house. I will give alms-food for life. If you, bhikṣo, have a need for my own flesh, I will give you my own flesh. Then the great disciple Nandamitra addressed King Ajitasena with verses. I eat that food which you give.
+Whoever gives a gift to the saṃgha of bhikṣus.
 
-Delicious food and drink, the best of juice-drinks.  
-For you will indeed be freed from the moisture.
+For him neither yakṣas nor rākṣasas.
 
-Having obtained the very difficult to attain human birth,
+(And not {pretakumbhāṇḍamahoragāś}?)  
+never do they make an obstacle for them.  
+Those who give a gift to the saṃgha of bhikṣus,  
+for them is the very rare attainment of human birth.
 
-The very difficult to attain teaching of the nāyaka.
+Whoever sees the rare state of a bhikṣu,  
+very rare through inconceivable hundreds of aeons,  
+whoever indeed bears in mind the name of the lokanātha.  
+For inconceivable niyutas of tens of millions of aeons.
 
-Faith and confidence are supreme and very difficult to attain.  
-Those monks who have gone forth in the teaching,
+Never would he go to downfall and a bad destination,  
+whoever sees such a king of bhikṣus;  
+for him there is no downfall and bad destination,  
+whoever sees such a king of bhikṣus.
 
-The teaching of the nāyaka is very difficult to attain.
+My kalyāṇamitra, pointer of the path,  
+who has come to me as a piṇḍapātika—  
+whoever indeed shall give piṇḍapāta to him,  
+released, they will not be afflicted by old age and illness.
 
-The sight of the excellent Sugata is very difficult to attain.
+Rather, they will always be free from kleśas.
 
-Reverential salutation be to you, mahānubhāva Buddha.  
-Reverential salutation be to you, great sage, who consists of dharma.
+They shall give piṇḍapāta to him here.
 
-Reverential salutation be to you, the liberated one who is skilled in defilements.  
-Reverential salutation be to you, because of the release from all old age.
+Then that King Ajitasena, having proclaimed the praise of the qualities of Nandimitra the mahāśrāvaka, stood silent. Then Nandimitra the mahāśrāvaka spoke thus to King Ajitasena: "So be it, mahārāja; I shall eat piṇḍapāta in your house." Then King Ajitasena satisfied that Nandimitra the mahāśrāvaka with hard and soft food. Then Nandimitra the mahāśrāvaka spoke thus to King Ajitasena: "Do you have, mahārāja, a park ground in this region of the earth?" The king said: "I have, mahāśrāvaka, a delightful, very beautiful park ground." Nandimitra said: "I am going, mahārāja; I shall look at that park ground." The king said: "Go, Nandimitra; look at the park ground." Then Nandimitra the mahāśrāvaka approached where the park ground of King Ajitasena was. Now in that park ground all the qualities of a park were present: the summer lotus ponds were completely filled with cool water, and the rainy-season ponds were completely filled with water neither too hot nor too cold. And those lotus ponds were covered with golden steps, heavenly and delightful. And all the qualities of enjoyment in Jambudvīpa were present: there were adhimuktaka, campaka, aśoka, mucilinda, pāṭala, sumanā, and saugandhika flowers. The birds of the animal realm—parrots, mynahs, ruddy geese, peacocks, cuckoos, and the like—made various cries. Then right there in the park ground.
 
-Reverential salutation be to you, the liberated one who shows the path.
+Golden-coloured birds with golden beaks, golden wings, and golden feet appeared. All of them uttered the sound "Buddha". Then Nandimitra the mahāśrāvaka approached where the royal capital of King Ajitasena was. Then King Ajitasena spoke thus to that Nandimitra the mahāśrāvaka: "You have returned, mahāśrāvaka. Have you seen the park ground?" Nandimitra said: "I have seen the delightful, very beautiful park ground." Then King Ajitasena addressed Nandimitra the mahāśrāvaka in gāthās.
 
-Reverential salutation be to you, the seer of the path.
+Whatever enjoyments there are in Jambudvīpa—  
+adhimuktaka, campaka, dhānuṣkārikā,  
+aśoka, mucilinda, and likewise pāṭalā flowers,  
+and saugandhikā lotuses, jasmine, and vārṣikā flowers—.
 
-Reverential salutation be to you, the seer of the path of awakening. Then the great disciple Nandimitra, having proclaimed the praise of the virtues of King Ajitasena to the Bhagavān, remained silent. Then the great disciple Nandimitra addressed King Ajitasena with verses. The sight of a bhikṣu is very rare, and so it is.
+Then pāriyātra trees trees formed on the river banks.
 
-May there be a very rare sight of him.
+There were always golden-coloured birds,  
+and they pointed out the mārga to supreme awakening.
 
-Whoever should give a dāna to the community of bhikṣu,
+Heavenly, charming, and sweet-voiced.
 
-Neither the Yakṣas nor the Rākṣasas [can harm] him.
+And they will proclaim it at all times.
 
-Neither the departed spirits, the Kuṣmāṇḍa demons, nor the great serpents [can harm him].
+Then Nandimitra the mahāśrāvaka, having spoken gāthās to King Ajitasena, stood silent. Then King Ajitasena had the drum beaten. Then, having assembled at that sound of the drum, the host of ministers spoke thus to that King Ajitasena: "For what purpose, mahārāja, has the drum been beaten?" Then that king said: "Let the elephant-chariot and horse-chariot be made ready. I shall go to the park ground for amusement." Then those tens of millions of ministers, having heard his word, very swiftly made ready that elephant-chariot and horse-chariot. Then in just a moment, a trice, an instant, King Ajitasena approached where that park ground was. And that Nandimitra the mahāśrāvaka also approached right there and spoke thus to King Ajitasena: "In this region of the earth, mahārāja, a hut should be built for me, where, seated, I shall partake of piṇḍapāta from your house." Then King Ajitasena spoke thus to Nandimitra the mahāśrāvaka: "Of what sort should a hut be built for you?" Nandimitra said: "Such as, mahārāja, are your.
 
-They never create an obstacle for them.  
-Those who give a dāna to the community of monks
+Great `utpāda` (arising) of `citta` (mind), confidence, and serenity, have a hut of such a sort built." Then King Ajitasena spoke thus to the chief minister: "In this very region of the earth have a hut built." Then the chief minister spoke thus to the king: "Of what sort, mahārāja, shall I have the hut built?" King Ajitasena spoke thus: "Have a hut built thirty yojanas in length and six yojanas in height, made of the seven jewels and covered with gems and pearls." Then that minister had the hut built. Having had it built of the seven jewels and covered with gems and pearls, he approached where King Ajitasena was and spoke thus to King Ajitasena: "The hut has been built by me, mahārāja, just as was commanded." The king said: "In that very region of the earth a walkway should be built, four yojanas in length and two yojanas in width." Then that minister, having had that walkway built, approached where King Ajitasena was and addressed the king in gāthās.
 
-The attainment of human birth is very rare for him.
+A very beautiful walkway has been made by me,  
+and just as the command was indeed given by you before;  
+he releases beings from auspicious and inauspicious nature,  
+may he release all these breathing beings.
 
-Who [attains] the rare sight of monkhood
+Oh, well-gained is the vow made by you!  
+He releases the entire world together with its devas;  
+may such a vow made by you come to be;  
+the `dharmabhāṇaka` (Dharma reciter) illuminates the Dharma for me.
 
-very rare by hundreds of eons by the unthinkable  
-Who indeed bears the name of the lokanātha
+Seated and standing in the hut and on the walkway,  
+just such as the command was given by you,  
+that very beautiful walkway indeed has been made,  
+and that ground is covered with gems and jewels.
 
-of inconceivable millions of billions of eons
+Then King Ajitasena approached where his own royal capital was. Then Nandimitra the mahāśrāvaka, having turned back and sat down in that very hut, entered into the bodhisattva `samādhi` (focus) named Dispersion. He entered it with his hair in one place, his eyes in another, his teeth in another, his neck in another, his arms in another, his heart in another, his belly in another, his thighs in another, his calves in another, and his feet in another. Then after the passing of seven days, that King Ajitasena did not see that bhikṣu. Then the king spoke thus to his eldest son: "Come, kulaputra, I shall go to that hut; I shall approach where that bhikṣu is." Then that king, together with his son, approached where that hut was. Then that King Ajitasena, seeing that bhikṣu's `ātmabhāva` (bodily form) cut into piece after piece, became filled with doubt. With hair standing on end in terror, tearing his garments, lamenting, weeping, his throat choked with tears, he spoke thus to his son: "Bring, putra (etym. doubtful, perhaps fr. √ 2. puṣ, a sharp-edged sword; I shall deprive myself of life." Then that prince, having joined his palms, addressed the king in gāthās.
 
-He never goes to the evil destiny of downfall.
+Do not become sorrowful of mind, Nṛpendra;  
+do not experience such feelings.  
+For having killed yourself, you will go to hell;  
+and even to the very dreadful Raurava hell you will go.
 
-Whoever sees such a king of bhikṣu,  
-For him there is no falling into the evil destiny of downfall.
+... This one is worthy of offerings in the loka, a releaser from old age and illness;  
+and he has not been slain by yakṣas, nor by ghosts, nor by rākṣasas;  
+this one is indeed a bodhisattva in the loka, a releaser from old age and illness.
 
-Whoever sees such a king of bhikṣu,
+This one is worthy of offerings in the loka, a releaser from old age and illness;  
+rare is the sight of him, the pointer of the path of awakening.
 
-My good friend is the guide of the path.
+This one was your kalyāṇamitra, who came on your account;  
+this one is worthy of offerings in the loka, bringing `sukha` (happiness) to all beings.
 
-He is the one who has come to me, the alms-collectors.  
-Who will give him alms-food?
+Sent by the sarvajña lokanātha who has reached perfection,  
+by Dṛḍhavīrya, of firm strength, the lokanātha, the great sage.
 
-The loose ones will not fear old age, pain, and disease.
+Whoever bears in mind his name does not go to a bad destination;  
+they will not go to a bad destination, being bound for rebirth in the heavenly world.
 
-But he will always be liberated from the `kleśa` (defilement).
+Then that prince, having spoken gāthās to his father, stood silent. Then King Ajitasena spoke thus to his own son: "How do you know, kumāra as, (fr. 1. ku + māra, √ mṛ? ‘easily dying’, that this bhikṣu has entered into samādhi?" Then that prince spoke thus: "Look, mahārāja, this bhikṣu has entered into a bodhisattva focus; completely free from all defilements, a Bhavasāgarapāraṃgata, for the benefit of all existences he points out the auspicious mārga." Then that prince spoke thus to the king: "Come, tāta, let us go to the walkway." Then that king and that prince, together with many hundreds of youths, approached where that walkway was. Then that bhikṣu, having risen from that samādhi, spoke thus to King Ajitasena: "Come, mahārāja, what are you doing in this place?" (Asv 125)
 
-Those who will give him alms-food here,
+Then the king, upon seeing that bhikṣu, gave the royal diadem to the prince: "Let the kingdom be yours; rule by Dharma, not by non-Dharma." The prince said: "Many innumerable royal duties have been performed by me, and never was there satisfaction. Let the kingdom be yours, tāta; I have no need of a kingdom, no need of enjoyment, no need of sovereignty and dominion. Let the kingdom be yours, tāta; rule by Dharma, not by non-Dharma." Then the king approached where that bhikṣu was and, with palms joined, spoke thus: "Very rare is the sight of you, sage.
 
-Then that King Ajitasena, having praised the great disciple Nandimitra for his virtues, remained silent. Then the great disciple Nandimitra spoke thus to King Ajitasena: So be it, `mahārāja` (great king); I shall eat your alms-food in your house. Then the king satisfied that great disciple Nandimitra with hard and soft food. Then the great disciple Nandimitra spoke thus to King Ajitasena: Is there a parkland in this region of the earth, mahārāja? The king said. There is a delightful and very beautiful parkland of mine, great disciple. Nandimitra said. I go, mahārāja. I look at that garden ground. The king said. Go, Nandimitra. Look at the garden ground. Then the great disciple Nandimitra approached the garden grounds of King Ajitasena. Then, in that garden ground, all those qualities of a garden are present. The lotus-pools that are for the summer are filled with cool water, and those that are for the rainy season are neither very hot nor filled with very cool water. And those lotus-pools are covered with golden stairs, divine, and delightful. And all those qualities of the enjoyment of the rose-apple tree are present. There are adhimuktaka, campaka, aśoka, mucilinda, pāṭala, sumanā, and saugandhika flowers. Those birds who have entered the animal realm, such as parrots, mynas, ruddy geese, peacocks, and cuckoos, were making various cries. Then, right there in the garden grounds, birds with golden color, golden beaks, golden wings, and golden feet appeared. They all utter the word 'Buddha'. Then the great disciple Nandimitra approached the capital city of King Ajitasena. Then King Ajitasena spoke thus to the great disciple Nandimitra: You have arrived, great disciple. Having seen the park grounds. Nandimitra said. The delightful and very beautiful park grounds were seen by me. Then King Ajitasena addressed the great disciple Nandimitra with verses. Which were the enjoyments in Jambudvīpa.
+With palms joined facing the nāyakas;  
+the sight of you, sage, brings about `mokṣa` (release).
 
-The one who is a bowman of the campaka flowers.  
-Aśoka, Mucilinda, and likewise the Pāṭalā.
+Very rare through inconceivable hundreds of actions.
 
-The sweet-scented water-lilies, the spotted cow, and the rainy-season flowers.
+Whoever you grant a sight of yourself to, sage,  
+he will be released for tens of millions of aeons;  
+Never would he go to downfall and a bad destination,  
+whoever hears the name even for an instant."
 
-Then, here, the surrounding [area] was constructed on the riverbank.
+The king said.
 
-The golden-colored birds always became.  
-And he showed you the mārga to supreme awakening.
+Seated in a beautiful jewelled carriage.
 
-supernatural, pleasing, and sweet-voiced
-
-And they will cause to hear it at all times.
-
-Then the great disciple Nandimitra, having spoken verses to King Ajitasena, remained silent. Then King Ajitasena beat the kettle-drum. Then, having come together because of that sound of the kettle-drum, the group of ministers spoke thus to King Ajitasena. For whose sake, mahārāja, has the kettle-drum been beaten? Then that king said: The elephant-chariot and the horse-chariot should be made ready. I will go to the park grounds for the purpose of playing. Then those millions of ministers, having heard the speech, quickly made that elephant-chariot and horse-chariot ready. Then, in that very moment, instant, or hour, King Ajitasena went to where the park grounds were. And he, Nandimitra the great disciple, having approached him in that very way, spoke thus to King Ajitasena: mahārāja, in this region of the earth a hut should be caused to be built for me, where I, being seated, will eat the alms-food in your house. Then King Ajitasena spoke thus to the great disciple Nandimitra: Of what kind should your hut be caused to be built? Nandimitra said. mahārāja, cause a hut to be built of the same sort as your great arising of the mind, confidence, and faith. Then the Rāhas, Ajitasena, said thus to the chief minister: 'In this very spot of earth, cause a hut to be built.' Then the chief minister spoke thus to the king: Of what kind, mahārāja, shall I have the hut constructed? King Ajitasena spoke in this way: Have a hut constructed that is thirty yojanas in length, six yojanas in height, made of the seven precious gems, and covered with jewels and pearls. Then that minister causes a hut to be built. Having caused a hut made of the seven precious gems and covered with jewels and pearls to be built, he approached King Ajitasena where he was and spoke thus to him. mahārāja, the hut has been built by me exactly as it was ordered. The king said: In that very place on the ground, a walkway should be constructed, four yojanas in length and two yojanas in width. Then that minister, having caused that walkway to be made, approached the place where King Ajitasena was and addressed the king with verses. A beautiful walkway has been well made by me.
-
-Perfect knowledge is that which was done formerly by you.  
-He liberates sattvas from their nature of good and evil.
-
-I liberate all these living beings.
-
-Alas, well-obtained is the vow made by you.
-
-I liberated the entire universe, including the gods.  
-This vow which you made in such a way in `bhava` (existence),
-
-The preacher of the dharma reveals the dharma to me.  
-Having stood seated in the hut and in the walking path,
-
-The perfect knowledge that was done by you, of such a kind it was made.  
-And he made the walking path very beautiful.
-
-and that ground covered with jewels and gems.
-
-Then King Ajitasena went to his own royal capital. Then the great disciple Nandimitra, having returned and seated himself right there in the hut, attained the bodhisattva focus named 'destruction'. He became possessed of another [part] of the hair, another [part] of the eyes, another [part] of the teeth, another [part] of the neck, another [part] of the two arms, another [part] of the heart, another [part] of the belly, another [part] of the two thighs, another [part] of the two shanks, and another [part] of the two feet. Then that King Ajitasena, after the passing of seven days, did not see that monk.
-
-Then the king spoke thus to the eldest prince. Come, kulaputra, I will go to that hut. Where that bhikṣu is, there I will go. Then that king, together with his son, went to where that hut was. Then that King Ajitasena, having seen that bhikṣu's ātmabhāva cut into pieces, became filled with doubt. With his hair standing on end from fear, tearing his clothes, lamenting, and weeping with a tearful throat, he spoke thus to his son. Bring, my son, the sharp-edged sword. I will deprive myself of life. Then that prince, having joined his palms in reverence, addressed the king with verses. Do not, king of men, [be] in the bhava of a sorrowful mind.
-
-Do not make known such feelings.  
-Having committed suicide, you will indeed go to hell.  
-You will also go to the very dreadful Raurava hell.  
-This one is worthy of veneration in the loka, the liberator from old age and disease.  
-And this one was not killed by the Yakṣas, nor by the Bhūtas, nor by the Rākṣasas.  
-This bodhisattva also is the liberator from old age and disease in the loka.
-
-This one is worthy of offerings in the loka, the liberator from old age and disease.  
-The sight of this revealer of the path of awakening is rare.
-
-This virtuous friend was the cause of your arrival.  
-This one is worthy of veneration in the loka, bringing happiness to all beings.
-
-The sarvajña one, who has reached the perfection, was sent by the lokanātha.  
-Dṛḍhavīrya, Dṛḍhasthāma, Lokanātha, and Maharṣi.
-
-He who bears his name does not go to a bad destiny.  
-They will not go to an evil state for the sake of rebirth in the heavenly world.
-
-Then that prince, having spoken a verse to his father, remained silent. Then King Ajitasena spoke to his own son in this way: How, prince, do you know that this bhikṣu had attained `samādhi` (focus)? Then that prince spoke in this way: Look, mahārāja, this bhikṣu has attained the focus of a bodhisattva; he is completely free from all defilements, has gone to the other shore of the ocean of existence, and shows the auspicious mārga for the benefit of all existences. Then that prince spoke to the king in this way: Come, father, we will go to the walking path. Then that king and that prince, together with many hundreds of boys, approached the place where the walking path was. Then that bhikṣu, having arisen from that samādhi, said this to King Ajitasena: Come, mahārāja, what are you doing in this place? Then the king, having seen those two bhikṣu, gives the crown and the cloth to the prince. Let your kingdom be. I protect by righteousness, not by unrighteousness. The rājakumāra said: Many innumerable king's duties have been performed by me. And there was never any satisfaction. father, let the kingdom be yours. I have no need for the kingdom, nor for enjoyment, nor for sovereignty and lordship. father, let the kingdom be yours. I should protect by righteousness, not by unrighteousness. Then the king approached where that bhikṣu was, and with joined palms he spoke thus: sages, the sight of you is very rare.
-
-With joined palms and facing the leaders.  
-sages, the arrival of release is the sight of you.
-
-very rare by hundreds of actions, by the unthinkable.
-
-which sages will give you the sight.
-
-And he will be liberated for millions of eons.  
-He never goes to the evil destiny of downfall.
-
-Whoever hears the name for even a moment.
-
-The king said.  
-Having sat down in the beautiful, jewel-made yoked vehicle,
-
-I go to that royal capital.  
+I go toward that royal capital;  
 I give abundant food.
 
-I give this fine cotton garment from Kāśī.  
-and fine nets are joined together.
+I give this garment from Kāśī.  
+(Asv 126)
 
-which robe I give to you today.
+And fine, closely woven nets.
 
-Then he, having taken the two bhikṣu in a jeweled carriage, approached the capital city. He was satisfied by the meal. Then the great disciple Nandimitra addressed King Ajitasena with verses. He was satisfied by the abundant meal.
+The robe which I give to you today.
 
-The auspicious and most excellent essence of pure food and drink.  
-Those who give a dāna to the community of monks
+Then that bhikṣū, having mounted the jewelled carriage, approached where the royal capital was, and was satisfied with food. Then Nandimitra the mahāśrāvaka addressed King Ajitasena in gāthās.
 
-They go to the seat of awakening after a long time.
+Satisfied with abundant food,  
+with supreme, auspicious, savoury food, drink, and flavours—  
+Those who give a gift to the saṃgha of bhikṣus,  
+before long they go to the seat of awakening.
 
-The sight of the nāyaka is very rare, not [otherwise]
+Very rare is the sight of the nāyaka; not  
+long does he take to go to the Buddha field;  
+to the supreme Buddha field of Amitāyus,  
+swiftly he goes to this Sukhāvatī.
 
-After a long time, he goes to the Buddha-field.  
-In the excellent Buddha-field of Amitāyus
+Then Nandimitra the mahāśrāvaka, having spoken gāthās to King Ajitasena, stood silent. Then King Ajitasena had the drum beaten. Then at that sound of the drum all those tens of millions of ministers spoke thus to the king: "For what purpose, mahārāja, has the drum been beaten?" The king said: "On the seventh day let the elephant-chariot and horse-chariot be made ready. On the seventh day I shall go to the monastery named Jetavana to see, pay homage to, attend upon, and hear the Dharma from Śākyamuni, the Tathāgata, arhataḥ, Samyaksaṃbuddha." Then the tens of millions of ministers spoke thus to that King Ajitasena: "We have made ready, mahārāja, the elephant-chariot and horse-chariot." Then King Ajitasena, having mounted an elephant-chariot and having seated that Nandimitra the mahāśrāvaka in a jewelled chariot, approached where the Jetavana monastery was. Then Bhagavān, seeing King Ajitasena coming from afar, addressed all those śrāvakas: "Various displays of psychic power should be shown by all." Then all those mahāśrāvakas.
 
-He goes to Sukhāvatī quickly.
+Entered into the bodhisattva focus named Garland of Flames. Then the king, seeing that Garland of Flames from afar, spoke thus to Nandimitra the mahāśrāvaka: "For what reason do I see this mountain become wreathed in flames?" Nandimitra said: "Here Śākyamuni, the Tathāgata, arhan, Samyaksaṃbuddha, endures, abides, maintains himself, and teaches the Dharma; and those bodhisattvas have entered into the bodhisatvā focus named Garland of Flames." Then King Ajitasena, having dismounted from the elephant-chariot, approached on foot together with his thousand sons where Bhagavān was. Now Bhagavān was walking up and down with his golden-coloured body and a fathom-wide halo. Then King Ajitasena, seeing the form, complexion, marks, and bearing of Bhagavān, fainted and fell down on the surface of the earth. Then Bhagavān, stretching out his golden-coloured arm, raised that king up: "Rise, mahārāja; for what reason have you fallen?" The king said. (Asv 128)
 
-Then the great disciple Nandimitra, having spoken a verse to King Ajitasena, remained silent. Then King Ajitasena struck the kettle-drum. Then, by that sound of the kettle-drum, all those tens of millions of ministers spoke thus to the king. For whose sake, mahārāja, has the kettle-drum been beaten? The king said. On the seventh day, the elephant-chariot and horse-chariot were made ready with speed. I will go on the seventh day to the monastery named Jetavana in order to see, worship, attend upon, and hear the Dharma from the thus-gone one, the worthy one, the perfectly awakened Śākyamuni. Then the millions of ministers said this to King Ajitasena: mahārāja, we have prepared the elephant-chariots and horse-chariots. Then King Ajitasena, having descended from the elephant-chariot and having caused the great disciple Nandimitra to descend from the jeweled chariot, approached the Jetavana monastery. Then the Bhagavān, having seen King Ajitasena approaching from afar, addressed all those disciples. All should display various magical transformations. Then all those great disciples attained the bodhisattva focus named Jvālāmāla. Then the king, having seen him from afar as a flame-garlanded figure, spoke thus to the great disciple Nandimitra. For whose sake do I see this mountain, which has become garlanded with flames? Nandimitra said. Here, the thus-gone one, the liberated one, the perfectly awakened Buddha Śākyamuni remains, maintains his endurance, and teaches the Dharma. And those bodhisattva attained the bodhisattva focus named the garland of flames. Then King Ajitasena, having descended from his elephant-chariot, approached the Bhagavān on foot together with a thousand sons. Then the Bhagavān walked with a golden-colored body and a fathom-wide halo. Then King Ajitasena, having seen the form, color, marks, and shape of the Bhagavān, fainted and fell to the ground. Then the Bhagavān, having extended his golden-colored arm, raised that king up. Arise, mahārāja; for what purpose have you fallen? The king said. many inconceivable aeons
+For many inconceivable aeons,  
+inconceivable hundreds of tens of millions of births,  
+never before have I seen such a form here:  
+you are the lokanātha, supreme worthy of offerings.
 
-Hundreds of millions of births are inconceivable.  
-Never have I seen such a form here.
+You are the caravan leader, releaser from old age and illness.
 
-You are the lokanātha, most worthy of offerings.
+Golden-coloured, with limbs of supreme characteristics,  
+bearing the thirty-two characteristics, `mune` (sage).
 
-You, caravan leader, are the liberator from old age and disease.
+Never does he go to the realm of bad destinations,  
+whoever indeed sees the rūpa of the lokanātha.
 
-You are golden-colored, with excellent characteristics and limbs.  
-By thirty-two bearers of marks, Sage,
+To you, lokanāthā, I bow with my head.
 
-He never goes to the plane of misery.  
-Who indeed sees the `rūpa` (form) of the lokanātha,
+Then King Ajitasena, with palms joined, spoke thus to Bhagavān: "I, Bhagavan, shall go forth in your teaching." Then Bhagavān became satisfied, elated, delighted, overjoyed, and filled with joy and gladness: "They gain what has not been gained, where my teaching becomes widespread." He spoke thus to that King Ajitasena: "Go, mahārāja, to your own house; on the seventh day I shall come." Then King Ajitasena, satisfied, elated, delighted, overjoyed, and filled with joy and gladness, placing that kalyāṇamitra bhikṣu in front and going to his own house, addressed all the ministers: "By all the villages, towns, market-towns, and districts the road should be cleared; at house after house banners should be raised; at house after house jewelled pitchers should be filled completely." Then it was commanded by all those ministers. By all the villages, towns, market-towns, and districts the road was cleared, banners were raised, and jewelled pitchers were filled completely. Where King Ajitasena resided, there one hundred and twenty million banners were raised and one hundred and twenty million jewelled pitchers were filled completely. In due course, on the seventh day, the Tathāgata, arhan, Samyaksaṃbuddha, surrounded and attended by saṃghas of mahāśrāvakas headed by Śāriputra, Maudgalyāyana, Ānanda, and Pūrṇa Maitrāyaṇīputra, arrived at the royal capital of King Ajitasena. Then King Ajitasena, taking a basket of flowers and placing his kalyāṇamitra in front.
 
-protectors of the world, I bow down to you with my head.
+Strewing Bhagavān with flowers, spoke thus to Bhagavān: "By this root of wholesome merit may all beings attain unsurpassed samyaksaṃbodhi." Then seats were arranged by King Ajitasena, and a lion throne was given to that Bhagavān. Then Bhagavān, seated on the lion throne, taught the Dharmas to King Ajitasena. Then he was satisfied by King Ajitasena with abundant nourishment, with hard and soft food. Then King Ajitasena gave his eldest prince: "Ordain this prince; then I shall go forth afterwards." Then Bhagavān addressed āyuṣmān Ānanda: "Go, Ānanda, ordain this prince." Then that prince was ordained by āyuṣmān Ānanda. Immediately upon going forth, the `phala` (fruit) of an arhat was attained by him, and he saw all the Buddha fields. Then that prince, rising into the sky, addressed his father in gāthās.
 
-Then King Ajitasena, with joined palms, spoke thus to the Bhagavān: Bhagavān, I will go forth in your teaching. Then the Bhagavān, satisfied, joyful, glad at heart, delighted, and born of joy and happiness, Those who have not obtained gain there, my teaching becomes extensive. He spoke thus to that King Ajitasena. Go, mahārāja; I will return to your own home on the seventh day. Then King Ajitasena, satisfied, exalted, glad at heart, delighted, and born of joy and happiness, having placed that good friend bhikṣu in front, went to his own home and addressed all the ministers. All the villages, cities, towns, and districts must clean the road; flags must be raised in every house; and jars made of jewels must be filled in every house. Then all those ministers were informed. The road was cleaned by all the villages, cities, towns, and districts; flags were raised; and jars made of jewels were filled. Where King Ajitasena dwells, there twelve crores of flags were raised and twelve crores of jewel-made jars were filled. Until the seventh day, the Thus-gone One, the liberated one, the perfectly awakened Buddha, surrounded and honored by the great community of disciples headed by Śāriputra, Maudgalyāyana, Ānanda, and Pūrṇamaitrāyaṇīputra, arrived at the capital city of King Ajitasena. Then King Ajitasena, having taken a flower-basket and having placed his good friend in front, scattering flowers over the Bhagavān, spoke thus to the Bhagavān: By this root of merit, may all beings attain unsurpassed `samyaksaṃbodhi` (perfect awakening). Then King Ajitasena prepared the seats. A lion-throne was given to that Bhagavān. Then the Bhagavān, seated on the lion-throne, taught the dharmas to King Ajitasena. Then King Ajitasena satisfied him with abundant hard and soft food. Then King Ajitasena gives the eldest prince. Cause this prince to go forth. Therefore I shall go forth later. Then the Bhagavān addressed the āyuṣmān Ānanda. Go, Ānanda, cause this prince to go forth. Then the venerable Ānanda caused that prince to go forth. Immediately upon going forth, the fruit of a liberated one was attained. He saw all the Buddha-fields. Then that prince, having gone into the sky, addressed his father with verses. Do not delay, father.
+Do not delay, tāta;  
+do not feel any weariness.  
+Oh, well-gained is the sight of the Sugatas!  
+Oh, well-gained is the attainment of the Sugatas!
 
-Do not experience any sorrow.  
-the sight of the Sugatas is well-obtained.
+Oh, well-gained indeed is the supreme attainment,  
+the attainment of going forth, praised by the Sugata!  
+Release from the cycle of rebirth has been praised by the Sugata;  
+go forth swiftly, do not delay, tāta.
 
-the gain of the Sugatas is well-obtained.
+Do not weary Lokavināyakendra.
 
-the supreme gain is indeed well-obtained.
+The very rare attainment of human birth has been gained.
 
-The gain of going forth was praised by the Sugata.  
-release from the cycle of rebirth was praised by the Sugata.
+... Very rare is the sight of the nāyakas;  
+and having gone forth swiftly, indeed I have gained.
 
-Go forth quickly, do not delay, father.
+I have attained the highest supreme awakening.  
+Then the king, having heard his son's words.
 
-Do not distress the lord of the world's guides.
+He went forth in the teaching of the nāyaka.
 
-Having obtained the very difficult to be attained human state,
+Then the prince, standing in the sky, having spoken the gāthā, remained silent. Then King Ajitasena, having heard his son's words, satisfied, elated, delighted, overjoyed, and filled with joy and gladness, had a monastery built dedicated to Bhagavān. Tens of millions of musical instruments were offered. Of his thousand women of the inner quarters, their female `indriya` (faculty) disappeared and the male faculty appeared. Then King Ajitasena went forth in the teaching of Bhagavān. And those tens of millions of ministers went forth in the teaching of Bhagavān. And that thousand men of the inner quarters went forth. Bhagavān, having ordained King Ajitasena, set out toward where the Jetavana monastery was. Then āyuṣmān Ānanda spoke thus to Bhagavān: "This King Ajitasena, having renounced his kingdom and had a monastery built, has gone forth in the teaching of Bhagavān. What sort of kuśalamūla will he have?" Bhagavān said: "Well done, well done, Ānanda, for what you have proclaimed! This King Ajitasena, having gone forth in my teaching, will become in future time, after immeasurable, inconceivable, boundless aeons, a Tathāgata named Ajitaprabha in the loka, arhan, Samyaksaṃbuddha, endowed with knowledge and conduct, Sugata, lokavid, unsurpassed puruṣadamyasārathi, Śāstṛ of devas and humans, Buddha, Bhagavān." Ānanda said: "This Nandimitra the mahāśrāvaka was the king's kalyāṇamitra. What sort of kuśalamūla will he have?" Bhagavān said: "This Nandimitra the mahāśrāvaka, Ānanda, at that very time will become a Tathāgata named Nandiprabha in the loka, arhan, Samyaksaṃbuddha." Ānanda said: "Of what sort, Bhagavan, will the Buddha field of those Tathāgatas be?" Bhagavān.
 
-The sight of the nāyaka is very difficult to be attained.  
-And quickly having gone forth, I have indeed obtained it.
+Said: "That Buddha field where these Tathāgatas will be will be named Aparimitaguṇasaṃcaya." Ānanda said: "Whoever shall illuminate this entire, complete `dharmaparyāya` (method of teaching) in the last kāla, in the last age, what sort of `puṇyaskandha` (mass of merit) will he have?" Bhagavān said: "Just as bodhi was fully awakened to by me, Ānanda, after practising hundreds of thousands of niyutas of tens of millions of difficult deeds, so those beings will fully awaken to bodhi. Those who shall hear even a four-line gāthā from this dharmaparyāya, those beings will become non-returning in unsurpassed samyaksaṃbodhi." Ānanda said: "Those dharmabhāṇakas who shall illuminate this dharmaparyāya, what sort of kuśalamūla will they have?" Bhagavān said: "Listen, Ānanda. Such a one will become a cakravartin king, lord of the four continents. Those who shall illuminate this entire, complete dharmaparyāya will be released, and will be completely released from birth, old age, illness, lamentation, dissatisfaction, `daurmanasya` (displeasure), and `upāyāsa` (despair)." Ānanda said.
 
-I have attained the supreme and foremost awakening.  
-Having heard the son's words, the king then did not [believe them].
+"Those beings who in the last kāla, in the last age, shall reject this dharmaparyāya and not trust it, what will be their `gati` (going), what their ultimate recourse?" Bhagavān said: "Enough, enough, Ānanda! Do not ask me about that bad `karmaskandha` (mass of actions). It is not possible for me to proclaim it; apart from tens of millions of Buddhas, it is not possible to proclaim it." Ānanda said: "Proclaim it, Bhagavan, proclaim it!" The Sugata, Bhagavān, said: "Listen, Ānanda, I shall proclaim the gati of one who rejects the True Dharma. In the great hell Raurava, in the great hell Hāhaha, in the great hell Avīci, in the animal realm, in the world of Yama, and in the realm of hungry ghosts, duḥkha must be experienced for many thousands of aeons. If ever he is reborn in the human world, he will have a long, parched palate and throat; his tongue will be twelve yojanas long; twelve ploughs will plough across it, and those who speak such words will say: 'Never, bhoḥ kulaputras, bhoḥ, reject the saddharma anywhere!' Such is the gati of one who rejects the True Dharma." Ānanda said: "By what hetu, Bhagavan, is the saddharma.
 
-He went forth in the instruction of the nāyaka.
+Rejected?" Bhagavān said: "Those sattvas who in the last kāla, in the last age, shall revile, abuse, disparage, and deprecate these dharmabhāṇakas who uphold the sūtra, and shall produce a corrupted mind towards that dharmabhāṇaka, by them the saddharma will have been rejected. Even if a sattva were to gouge out the eyes of all sattvas in a three-thousandfold great-thousandfold lokadhātu, this one would have a far greater mass of demerit than that; just so, whoever looks with a corrupted mind upon these dharmabhāṇakas who bear the sūtra will generate a far greater mass of demerit than that." Then Ānanda replied to Bhagavān in gāthās.
 
-Then the prince, having gone into the sky and spoken a verse, became silent. Then King Ajitasena, having heard the words of his son, being satisfied, joyful, elated, delighted, and born of cheerfulness, caused a monastery to be built in honor of the Bhagavān. Ten million musical instruments were bestowed. The thousand women of her harem, whose male organs were hidden, appeared as female organs. Then King Ajitasena went forth into the teaching of the Bhagavān. And those millions of ministers went forth into the teaching of the Bhagavān. And that thousand of men from the harem went forth. The Bhagavān, having caused King Ajitasena to go forth, began his `gamana` (motion) toward the Jetavana monastery. Then the venerable Ānanda said this to the Bhagavān: This King Ajitasena, having abandoned his kingdom and caused a monastery to be built, became a monk in the teaching of the Bhagavān. What kind of root of merit will this one have? The Bhagavān said: Excellent, excellent, Ānanda, that which has been proclaimed by you. This King Ajitasena will go forth in my teaching. In the future, after immeasurable, inconceivable, and limitless eons, there will be a Thus-gone One, a liberated one, perfectly awakened in the loka, perfected in knowledge and conduct, a Sugata, a loka-knowing unsurpassed one, a charioteer of those to be tamed, a Śāstṛ of gods and humans, a Buddha, a Bhagavān named Ajitaprabha. Ānanda said: This great disciple Nandimitra was the virtuous friend of the king. And of what kind will his root of merit be? The Bhagavān said: Ānanda, this great disciple Nandimitra will become the Thus-gone One, the liberated one, the perfectly awakened Buddha named Nandiprabha in that very loka at that very time. Ānanda said: Bhagavan, of what kind will the Buddha-field of those Thus-gone Ones be? The Bhagavān said: That Buddha-field will be named Aparimitaguṇasaṃcayā, in which these Thus-gone Ones will exist. Ānanda said: What kind of `puṇyaskandha` (mass of merit) will belong to him who, in the last kāla and the last period, will proclaim this entire and complete `dharmaparyāya` (method of teaching)? The Bhagavān said: Ānanda, when I have practiced hundreds of thousands of millions of billions of difficult deeds and have fully awakened to `bodhi` (awakening), then those sattvas will fully awaken to bodhi. Those who hear even a single four-line verse from this dharmaparyāya will become irreversible sattvas in the supreme samyaksaṃbodhi. Ānanda said: What kind of root of merit will belong to those preachers of the doctrine who will fully reveal this dharmaparyāya? The Bhagavān said: Listen, Ānanda, he will become a universal monarch, the lord of the four continents. Those who will proclaim this entire completed Dharma discourse will be freed and will be completely liberated from birth, old age, disease, lamentation, suffering, displeasure, and despair. Ānanda said: What will be the `gati` (going) of those sattvas in the last time, in the last period, who will reject and not believe this dharmaparyāya? The Bhagavān said: Enough, enough, Ānanda, enough, enough, Ānanda, enough, enough, Ānanda. Do not ask me about the collection of evil actions. It is not possible for me to fully describe it. On the contrary, it is not possible for millions of Buddhas to fully describe it. Ānanda said: Proclaim it, Bhagavan, proclaim it. The Sugata, the Bhagavān, said: Hear, Ānanda, I will proclaim the gati of the one who rejects the true dharma. In the Raurava hell, in the great hell, in the Hāhaha hell, in the great hell, in the Avīci hell, in the animal realm, and in the world of Yama, in the realm of the departed, many thousands of eons of suffering must be experienced. If he is ever reborn in the human world, he will have a long, dry palate and throat. His tongue will be twelve yojanas long. Those who will speak words in this way will carry twelve plough-lengths. kulaputrā, do not anywhere reject the true dharma. Such is the gati of one who rejects the true dharma. Ānanda said: By what primary hetu, Bhagavan, is the true dharma rejected? The Bhagavān said: Those sattvas who, in the last kāla and in the last age, will revile, abuse, despise, and slander these sūtra-holders and dharma-preachers, and will produce an evil mind toward that dharma-preacher, from them the true dharma will be rejected. If a sattva were to pluck out the eyes of all sattvas in the triple-thousand great thousand lokadhātu system, this would be a mass of demerit greater than that. In the same way, whoever casts an evil-minded glance at these holders of the discourses and dharma-preachers will produce a mass of demerit even greater than that. Then Ānanda repeated the verses of the Bhagavān. I have heard many thousands of discourses from the presence of the Teacher. And never before have I heard such a sūtra.
+Many thousands of sūtras have been heard by me face to face with the teacher.
 
-In the very fearful subsequent time of the completely emancipated Teacher,  
-I shall reveal this sūtra and I shall uphold this method.
+And never before has such a sūtra been heard by me.
 
-Where in this jewel of a discourse, in the future time, it will be.  
-I shall provide protection for them in the future time, which will be very fearful.
+In the very terrifying later time after the teacher's final extinguishment.
 
-I shall reject this deep teaching spoken by the Buddha.
+I shall illuminate this sūtra and bear in mind this method.
 
-Then the āyuṣmān Ānanda, having spoken verses of the Bhagavān, remained silent. Then the great disciple Kāśyapa addressed the Bhagavān with verses.  
-golden-colored, with excellent characteristics and limbs
+Wherever this jewel of a sūtra will be in the later time.
 
-by thirty-two characteristics bearing the `Jina` (conqueror)  
-The well-spoken discourse of great power
+I shall protect them in the very terrifying later time.
 
-deep dharma, subtle, very difficult to see.
+I shall not reject this profound utterance of the Buddha.
 
-This unsurpassed sūtra has been revealed.
+Then āyuṣmān Ānanda, having spoken gāthās to Bhagavān, stood silent. Then Kāśyapa the mahāśrāvaka addressed Bhagavān in gāthās.
 
-Do not [think] that when the Jina has passed into final nirvāṇa in the future time...  
-I shall hold this unsurpassed method of the sūtra.  
-Then the āyuṣmān Śāradvatīputra addressed the Bhagavān with verses.  
-Reverential salutation be to you, mahānubhāva Buddha.
+Golden-coloured, with limbs of supreme characteristics,  
+the Jina bearing the thirty-two characteristics,  
+well-spoken is the sūtra of great majesty,  
+the profound Dharma, subtle and very hard to see.
 
-This unsurpassed sūtra has been revealed.  
-leaders of the worlds, of you who have completely entered nirvāṇa,
+(Asv 135)
 
-He will write this unsurpassed sūtra.
+This unsurpassed sūtra has been illuminated.
 
-And he does not even go to the fear of evil destinies.
+In the later time when the Jina has passed into final extinguishment,  
+I shall bear in mind this unsurpassed sūtra method.
 
-And he goes quickly to this heaven.
+Then āyuṣmān Śāradvatīputra addressed Bhagavān in gāthās.
 
-Then the āyuṣmān Pūrṇa Maitrāyaṇīputra addressed the Bhagavān with verses.  
-He is grateful and a liberator of many beings from the fear of evil destinies.  
-The profound sūtra, the Buddha's right-hand, has been revealed by you.
+Homage be to you, Buddha, mahānubhāva;  
+This unsurpassed sūtra has been illuminated.  
+After your final extinguishment, lokanāyakā,  
+whoever shall write out this unsurpassed sūtra.
 
-For I, when you, the nāyaka, have passed away in the last time,  
-I shall reveal this sūtra for the benefit of all living beings.
+Never even does he go to the fear of a bad destination.
 
-Thus.  
-Then Brahmā, the lord of the Sahā world, addressed the Bhagavān with verses.  
-Reverential salutation be to you, mahānubhāvā Buddha.
+And swiftly he goes to this heaven.
 
-This auspicious sūtra has been revealed by you.  
-leader of the worlds, of you who have passed into final nirvāṇa
+Then āyuṣmān Pūrṇa Maitrāyaṇīputra addressed Bhagavān in gāthās.
 
-I shall indeed perform protection in this jewel of a sūtra.
+Grateful to many beings, releaser from the fear of bad destinations.
 
-Then the four great kings addressed the Bhagavān with verses.  
-how beautiful is this jewel of the excellent sūtra!
+A profound sūtra, a Buddha's gift, has been illuminated by you.
 
-Such a thing has been revealed in the future time.  
-Such a jewel of the sūtra has been revealed in the future time.
+Indeed, in the last kāla, when you, nāyake, have attained extinguishment.
 
-He sees what has been revealed in the future time.
+I shall illuminate this sūtra for the benefit of all breathing beings.
 
-Of the Sugatas, indeed, the guides of the world,
+Thus.
 
-For I shall indeed hold the jewel of the sūtra.  
-I shall perform protection for the jewel of the sūtra.
+Then Brahmā Sahāṃpati addressed Bhagavān in gāthās.
 
-imavocadbhagavānāttamanā||
+Homage be to you, Buddha, mahānubhāvā.
 
-And that entire assembly rejoiced in the speech of the Bhagavān.  
-The Mahāyāna sūtra called Ajitasena's prophecy and instruction is finished.
+This auspicious sūtra has been illuminated by you.  
+(Asv 136)
 
-This puṇya gift is made by the childish one, together with the wife-born-son, together with the parents who are supreme-`kartṛ` (agent), for the accomplishment and destruction of this entire direction-hut-born auspicious city-knower protector beautiful supreme-goer, together with all beings, wherein the merit is the unsurpassed semblance of all beings, this supreme firm friend of non-virtuous friends. This book was written by the Dharma-reciter Narendradatta.
+After your final extinguishment, lokanāyaka.
+
+I shall indeed protect this jewel of a sūtra.
+
+Then the four mahārājas addressed Bhagavān in gāthās.
+
+Oh, very delightful is the supreme jewel of a sūtra,  
+illuminated in such a way for the later time!  
+... the sūtra-gem,  
+sees it illuminated in the later time.
+
+Of the Sugatas indeed, guides of the world,  
+I indeed shall bear in mind the jewel of a sūtra;  
+I shall protect the jewel of a sūtra.  
+Bhagavān spoke this; delighted.
+
+And that entire assembly rejoiced in what was spoken by Bhagavān.  
+The Mahāyāna sūtra named the Exposition of the Prediction of Ajitasena is complete.
+
+This is the `deyadharma` (religious gift) of Bālosiṃha, together with his wife Jājatitrā, together with his mother and father who performed what is most difficult to do, together with Kṣiṇī, Akhiloṭī, Diśoṭajāja, Maṃgali... Utrayannagarvidoṭī, Vaṭrari-khuśoṭi-khuśogoṭī, together with all beings, with all..., whatever `puṇya` (merit) there is therein... unsurpassed of all beings... together with the supreme spiritual friend Sthirabandhu. This book was written by Dharmabhāṇakanarendradatta.

@@ -25,6 +25,8 @@ technical_details:
 
 # catuṣpariṣat sūtram (The Sūtra of the Four Assemblies)
 
+*Note on this translation:* it translates only the introduction to the sūtra (Varga E), which describes the process of the Buddha's awakening through the three watches of the night. The rest of the sūtra is not translated here.
+
 *Note on the Sanskrit:* the text translated here is that of the Digital Sanskrit Buddhist Canon, which is Varga E of Ernst Waldschmidt's revised edition, as given by TITUS, with the parentheses removed. Most of it is restored: about 85 per cent of its letters stand in parentheses in the [TITUS text](https://meobtis.github.io/read/titus/cps/).
 
 1.1 catuṣpariṣat sūtram  

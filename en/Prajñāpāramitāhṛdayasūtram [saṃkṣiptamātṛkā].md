@@ -25,10 +25,10 @@ technical_details:
   Parallel Devanāgarī version: प्रज्ञापारमिताहृदयसूत्रम् [संक्षिप्तमातृका]
 ---
 
-# Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā] (The Discourse of the Heart of the Perfection of Wisdom the concise text)
+# Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā] (The Discourse of the Heart of the Perfection of Wisdom the concise version)
 
-The Discourse of the Heart of the Perfection of Wisdom  
-the concise text
+*The Discourse of the Heart of the Perfection of Wisdom*  
+(the concise version)
 
 Homage to the `sarvajña` (All Knowing).
 
@@ -44,6 +44,9 @@ There is no knowledge, no `avidyā` (ignorance), no exhaustion of knowledge, no 
 
 And a bodhisattva, relying on the prajñāpāramitā, dwells without obstruction of the `citta` (mind). Because there is no obstruction of the mind, he is unafraid, has passed beyond `viparyāsa` (distortion), and has `niṣṭhanirvāṇa` (final extinguishment). All the Buddhas who abide in the three times, relying on the prajñāpāramitā, have fully awakened to unsurpassed `samyaksaṃbodhi` (perfect awakening).
 
-Therefore the great `mantra` (incantation) of the prajñāpāramitā should be known: the incantation of great `vidyā` (knowledge), the unsurpassed incantation, the incantation equal to the unequalled, the allayer of all dissatisfaction, the `satya` (truth) because it is not false, the incantation spoken in the prajñāpāramitā. It is as follows: `gate` (gone one), `gate` (gone one), `pāragate` (one gone beyond), `pārasaṃgate` (one gone completely beyond), `bodhi` (awakening), hail!
+Therefore the great `mantra` (incantation) of the prajñāpāramitā should be known: the incantation of great `vidyā` (knowledge), the unsurpassed incantation, the incantation equal to the unequalled, the allayer of all dissatisfaction, the `satya` (truth) because it is not false, the incantation spoken in the prajñāpāramitā. It is as follows:
+
+> `gate gate pāragate pārasaṃgate bodhi svāhā` 
+> Gone, gone, gone beyond, gone completely beyond, awakening, `svāhā`
 
 Thus the Discourse of the Heart of the Perfection of Wisdom is completed.

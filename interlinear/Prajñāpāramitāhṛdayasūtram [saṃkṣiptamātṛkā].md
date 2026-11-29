@@ -120,7 +120,9 @@ Therefore the great `mantra` (incantation) of the prajñāpāramitā should be k
 9.2 tadyathā- gate gate pāragate pārasaṃgate bodhi svāhā||  
 ⏏️🆎(tad+yathā) 🚺⨀⓪🔽(ta)(gata) 🚺⨀⓪🔽(ta)(gata) 🚺⨀⓪🆎(pāra+gata) 🚺⨀⓪🔽(ta)🆎(pāra+saṃgata) 🚺⨀⓪(bodhi) ⏏️(svāhā)  
 namely | gone one | gone one | one gone to the far shore | one gone completely to the far shore | awakening | hail  
-It is as follows: `gate` (gone one), `gate` (gone one), `pāragate` (one gone beyond), `pārasaṃgate` (one gone completely beyond), `bodhi` (awakening), hail!
+It is as follows:  
+`gate gate pāragate pārasaṃgate bodhi svāhā`  
+Gone, gone, gone beyond, gone completely beyond, awakening, `svāhā`
 
 10.1 iti prajñāpāramitāhṛdayasūtraṃ samāptam||  
 ⏏️(iti) 🚻⨀①🆎(prajñā+pāramitā+hṛdaya+sūtra) 🚻⨀①🔽(ta)(samāpta)  

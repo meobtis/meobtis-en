@@ -54,8 +54,8 @@ whatever | phenomena | arising from a primary cause | primary cause | of those |
 *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚹⨀①(yad) 🚹⨀①(nirodha) ⏏️(evam) 🚹⨀①(vādin) 🚹⨀①🆎(mahā+śramaṇa)  
 of those | and | which | cessation | thus | proclaimer | great śramaṇa
 
-Whatever phenomena arise from a `hetu` (primary cause), the Tathāgata indeed has declared their hetu,  
-and whatever is their `nirodha` (cessation); thus speaks the great śramaṇa.
+"Whatever phenomena arise from a `hetu` (primary cause), the Tathāgata indeed has declared their hetu,  
+and thus their `nirodha` (cessation) too"; speaks the great śramaṇa.
 
 3.1 yadidamavalokiteśvara ayaṃ pratītyasamutpādastathāgatānāṃ dharmakāyaḥ |  
 *️⃣🤟🚻⨀①(yad) *️⃣🤟🚻⨀①(idam) 🚹⨀⓪(avalokiteśvara) *️⃣🤟🚹⨀①(idam) 🚹⨀①🆎(pratītya+samutpāda) 🚹⨂⑥(tathāgata) 🚹⨀①🆎(dharma+kāya)  

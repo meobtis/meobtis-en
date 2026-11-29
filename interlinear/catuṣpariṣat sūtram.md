@@ -25,6 +25,8 @@ technical_details:
 
 # catuṣpariṣat sūtram (The Sūtra of the Four Assemblies)
 
+*Note on the Sanskrit:* the text translated here is that of the Digital Sanskrit Buddhist Canon, which is Varga E of Ernst Waldschmidt's revised edition, as given by TITUS, with the parentheses removed. Most of it is restored: about 85 per cent of its letters stand in parentheses in the [TITUS text](https://meobtis.github.io/read/titus/cps/).
+
 1.1 catuṣpariṣat sūtram  
 ⏏️(catus) 🚺⨀①(pariṣad) 🚻⨀①(sūtra)  
 four | assembly | discourse  
@@ -208,7 +210,7 @@ In him who is liberated, there is the knowledge and vision: 'I am liberated.'
 3.11 kṣīṇā me jātiruṣitaṃ brahmacaryaṃ kṛtaṃ karaṇīyaṃ nāparam asmād bhavaṃ prajānāmīti|  
 🚺⨀①🔽(ta)(kṣīṇa) *️⃣👆⚧⨀⑥(asmad) 🚺⨀①(jāti) 🚻⨀①🔽(ta)(uṣita) 🚻⨀①🆎(brahma+carya) 🚻⨀①🔽(ta)(kṛta) 🚻⨀①🔽(anīya)(karaṇīya) ⏏️(na) *️⃣🤟🚹⨀②🆎(na+para) *️⃣🤟🚹⨀⑤(idam) 🚹⨀②(bhava) 🟢⨀👆▶️(prajānāti) ⏏️(iti)  
 exhausted | my | birth | lived | the optimal life | done | what is to be done | not | further | beyond this | existence | I understand | thus  
-'Jāti is destroyed for me, `brahmacarya` (the optimal life) has been lived, what had to be done has been done, and I understand there is no further bhava beyond this.'
+'`Jāti` (birth of dissatisfaction) is destroyed for me, `brahmacarya` (the optimal life) has been lived, what had to be done has been done, and I understand there is no further `bhava` (existence of dissatisfaction) beyond this.'
 
 3.12 25|iti bhagavān urubilvayāṃ viharaṃ nadyā nairaṃjanāyāstīre bodhimūle kṛtakṛtyaḥ kṛtakaraṇīyaḥ saṃbuddhabodhis tejodhātuṃ samapannaḥ|  
 ⏏️(iti) 🚹⨀①(bhagavat) 🚻⨀⑦🆎(uru+bilvā) 🚹⨀②(vihara) 🚺⨀⑥(nadī) 🚺⨀⑥(nairañjanā) 🚻⨀⑦(tīra) 🚻⨀⑦🆎(bodhi+mūla) 🚹⨀①🆎(kṛta+kṛtya) 🚹⨀①🔽(anīya)🆎(kṛta+karaṇīya) 🚺⨀①🆎(sambuddha+bodhi) 🚹⨀②🆎(tejas+dhātu) 🚹⨀①🔽(ta)🆎(sama+panna)  

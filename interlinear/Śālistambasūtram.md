@@ -38,13 +38,13 @@ Thus have I heard.
 
 1.3 ekasmin samaye bhagavān rājagṛhe viharati sma gṛdhrakūṭe parvate mahatā bhikṣusaṃghena sārdhamardhatrayodaśabhirbhikṣusahasraiḥ saṃbahulaiśca bodhisattvamahāsattvaiḥ |  
 *️⃣🤟🚹⨀⑦(eka) 🚹⨀⑦(samaya) 🚹⨀①(bhagavat) 🚹⨀⑦🆎(rājan+gṛha) 🟢⨀🤟▶️(viharati) ⏏️(sma) 🚻⨀⑦🆎(gṛdhra+kūṭa) 🚹⨀⑦(parvata) 🚹⨀③🔽(at)(mahat) 🚹⨀③🆎(bhikṣu+saṃgha) ⏏️(sārdham) 🚹⨂③🆎(ardha+trayodaśan) 🚻⨂③🆎(bhikṣu+sa+hasra) 🚹⨂③(saṃbahula) ⏏️(ca) 🚹⨂③🆎(bodhisattva+mahāsattva)  
-one | time | Bhagavān | Rājagṛha | dwells | (past) | Gṛdhrakūṭa | mountain | great | community of monks | together | twelve thousand five hundred | thousand monks | many | and | bodhisattva mahāsattvas  
-At one time the `Bhagavān` (the Blessed One) was dwelling in Rājagṛha on Vulture Peak Mountain, together with a great community of monks consisting of twelve thousand five hundred monks and many bodhisattva mahāsattvas.
+one | time | Bhagavān | Rājagṛha | dwells | (past) | Gṛdhrakūṭa | mountain | great | community of bhikṣus | together | twelve thousand five hundred | thousand bhikṣus | many | and | bodhisattva mahāsattvas  
+At one time the Bhagavān was dwelling in Rājagṛha on Vulture Peak Mountain, together with a great community of bhikṣus consisting of twelve thousand five hundred bhikṣus and many bodhisattva mahāsattvas.
 
 1.4 athāyuṣmān śāriputro yena maitreyasya bodhisattvasya mahāsattvasya caṃkramaḥ, tenopasamakramīt |  
 ⏏️(atha) 🚹⨀①(āyuṣmat) 🚹⨀①(śāriputra) *️⃣🤟🚹⨀③(yad) 🚹⨀⑥(maitreya) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) 🚹⨀①(caṃkrama) , *️⃣🤟🚹⨀③(tad) 🟢⨀🤟⏮(upasaṃkrāmati)  
 then | the āyuṣmān | Śāriputra | where | of Maitreya | of the bodhisattva | of the mahāsattva | the walking path | , | there | approached  
-Then the `āyuṣmān` (venerable) Śāriputra approached the place where the walking path of the `bodhisattva` (awakening-being) `mahāsattva` (great being) Maitreya was.
+Then the āyuṣmān Śāriputra approached the place where the walking path of the bodhisattva mahāsattva Maitreya was.
 
 1.5 upasaṃkramya anyonyaṃ saṃmodanīyāṃ kathāṃ bahuvidhāṃ vyatisārayitvā ubhau śilātale upāviśatām ||  
 🔽(ya)(upasaṃkrāmati) ⏏️(anyonyam) 🚺⨀②🔽(anīya)(saṃmodanīya) 🚺⨀②(kathā) 🚺⨀②🆎(bahu+vidha) 🔽(tvā)(vyatisārayati) *️⃣🤟🚹⨁⓪(ubha) 🚻⨀⑦🆎(śilā+tala) 🟢⨁🤟↩️(upaviśati)  
@@ -53,13 +53,13 @@ Having approached and exchanged various kinds of pleasant talk with one another,
 
 2.1 athāyuṣmān śāriputro maitreyaṃ bodhisattvaṃ mahāsattvametadavocat-adyātra śālistambamavalokya maitreya bhagavatā bhikṣubhyaḥ sūtramidamuktam-yo bhikṣavaḥ pratītyasamutpādaṃ paśyati, sa dharmaṃ paśyati |  
 ⏏️(atha) 🚹⨀①(āyuṣmat) 🚹⨀①(śāriputra) 🚹⨀②(maitreya) 🚹⨀②(bodhisattva) 🚹⨀②(mahāsattva) *️⃣🤟🚻⨀①(etad) 🟢⨀🤟⏮(bravīti) ⏏️(adya) ⏏️(atra) 🚹⨀②🆎(śāli+stamba) 🔽(ya)(avalokate) 🚹⨀①(maitreya) 🚹⨀③(bhagavat) 🚹⨂④(bhikṣu) 🚻⨀①(sūtra) *️⃣🤟🚻⨀①(idam) 🚻⨀①🔽(ta)(ukta) *️⃣🤟🚹⨀①(yad) 🚹⨂①(bhikṣu) 🚹⨀②🆎(pratītya+samutpāda) 🟢⨀🤟▶️(paśyati) , *️⃣🤟🚹⨀①(tad) 🚹⨀②(dharma) 🟢⨀🤟▶️(paśyati)  
-then | the āyuṣmān | Śāriputra | Maitreya | bodhisattva | mahāsattva | this | said | today | here | having seen | Maitreya | by the Maitreya | to the Bhagavān | bhikṣu | sūtra | was spoken | who | monks | bhikṣavaḥ | dependent origination | he | , | sees | 2 dharma, normally as in Skt | dṛś [cf. Gk. δέρκομαι, δέδορκα, ἔδρακον  
-Then the āyuṣmān Śāriputra said this to the bodhisattva mahāsattva Maitreya: 'Today, having seen a rice stalk here, the Bhagavān spoke this `sūtra` (discourse) to the `bhikṣu` (monks): "bhikṣu, whoever sees `pratītyasamutpāda` (dependent origination) sees dharma."'
+then | the āyuṣmān | Śāriputra | Maitreya | bodhisattva | mahāsattva | this | said | today | here | having seen | Maitreya | by the Maitreya | to the Bhagavān | bhikṣu | sūtra | was spoken | who | bhikṣus | bhikṣavaḥ | contingent coarising | he | , | sees | 2 dharma, normally as in Skt | dṛś [cf. Gk. δέρκομαι, δέδορκα, ἔδρακον  
+Then the āyuṣmān Śāriputra said this to the bodhisattva mahāsattva Maitreya: 'Today, having seen a rice stalk here, the Bhagavān spoke this `sūtra` (discourse) to the bhikṣus: "Bhikṣus, whoever sees `pratītyasamutpāda` (contingent coarising) sees dharma."'
 
 2.2 yo dharmaṃ paśyati, sa buddhaṃ paśyati |  
 *️⃣🤟🚹⨀①(yad) 🚹⨀②(dharma) 🟢⨀🤟▶️(paśyati) , *️⃣🤟🚹⨀①(tad) 🚹⨀②(buddha) 🟢⨀🤟▶️(paśyati)  
 who | dharma | sees | , | he | Buddha | sees  
-Whoever sees dharma, he sees `Buddha` (the Awakened One).
+Whoever sees dharma, he sees the Buddha.
 
 2.3 ityuktvā bhagavāṃstūṣṇīṃ babhūvaṃ |  
 ⏏️(iti) 🔽(tvā)(bravīti) 🚹⨀①(bhagavat) ⏏️(tūṣṇīm) ?(babhūvaṃ)  
@@ -73,7 +73,7 @@ Then, Maitreya, what is the meaning of the Sūtra spoken by the Sugata?
 
 2.5 pratītyasamutpādaḥ katamaḥ ?  
 🚹⨀①🆎(pratītya+samutpāda) *️⃣🤟🚹⨀①(katama)  
-dependent origination | which  
+contingent coarising | which  
 What is pratītyasamutpāda?
 
 2.6 dharma katamaḥ ?  
@@ -88,7 +88,7 @@ Which is the Buddha?
 
 2.8 kathaṃ pratītyasamutpādaṃ paśyan dharmaṃ paśyati ?  
 ⏏️(katham) 🚹⨀②🆎(pratītya+samutpāda) 🚹⨀①🔽(at)(paśyat) 🚹⨀②(dharma) 🟢⨀🤟▶️(paśyati)  
-how | dependent origination | seeing | the teaching | sees  
+how | contingent coarising | seeing | the teaching | sees  
 How does one who sees pratītyasamutpāda see the teaching?
 
 2.9 kathaṃ dharmaṃ paśyan buddhaṃ paśyati ?  
@@ -98,17 +98,17 @@ How does one who sees the teaching see the Buddha?
 
 3.1 evamukte maitreyo bodhisattvo mahāsattvaḥ āyuṣmantaṃ śāradvatīputrametadavocat-atra yaduktaṃ bhadanta śāriputra bhagavatā dharmasvāminā sarvajñena-yo bhikṣavaḥ pratītyasamutpādaṃ paśyati, sa dharmaṃ paśyati |  
 ⏏️(evam) 🚻⨀⑦(ukta) 🚹⨀①(maitreya) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨀②(āyuṣmat) 🚹⨀②🆎(śāradvatī+putra) *️⃣🤟🚻⨀①(etad) 🟢⨀🤟⏮(bravīti) ⏏️(atra) *️⃣🤟🚻⨀①(yad) 🚻⨀②(ukta) 🚹⨀⓪(bhadanta) 🚹⨀⓪(śāriputra) 🚹⨀③(bhagavat) 🚹⨀③🆎(dharma+svāmin) 🚹⨀③🆎(sarva+jña) *️⃣🤟🚹⨀①(yad) 🚹⨂⓪(bhikṣu) 🚹⨀②🆎(pratītya+samutpāda) 🟢⨀🤟▶️(paśyati) , ⏏️(sa) 🚹⨀②(dharma) 🟢⨀🤟▶️(paśyati)  
-thus | spoken | Maitreya | bodhisattva | mahāsattva | the āyuṣmān | Śāradvatīputra | this | said | here | which | said | Bhadanta | Śāriputra | by the Bhagavān | the Lord of Dharma | the All Knowing | who | bhikṣavaḥ | dependent origination | sees | , | he | the Dharma | sees  
-When this was said, the bodhisattva mahāsattva Maitreya spoke thus to the āyuṣmān Śāradvatīputra: 'In this regard, `Bhadanta` (venerable sir) Śāriputra, that which was said by the Bhagavān, the Lord of Dharma, the `sarvajña` (All Knowing) One: 'bhikṣavaḥ, he who sees pratītyasamutpāda sees the Dharma.'
+thus | spoken | Maitreya | bodhisattva | mahāsattva | the āyuṣmān | Śāradvatīputra | this | said | here | which | said | Bhadanta | Śāriputra | by the Bhagavān | the Lord of Dharma | the All Knowing | who | bhikṣavaḥ | contingent coarising | sees | , | he | the Dharma | sees  
+When this was said, the bodhisattva mahāsattva Maitreya spoke thus to the āyuṣmān Śāradvatīputra: 'In this regard, Bhadanta Śāriputra, that which was said by the Bhagavān, the Lord of Dharma, the `sarvajña` (All Knowing) One: 'bhikṣavaḥ, he who sees pratītyasamutpāda sees the Dharma.'
 
 3.2 yo dharmaṃ paśyati, sa buddhaṃ paśyati iti, tatra katamaḥ pratītyasamutpādo nāma ?  
 *️⃣🤟🚹⨀①(yad) 🚹⨀②(dharma) 🟢⨀🤟▶️(paśyati) , *️⃣🤟🚹⨀①(tad) 🚹⨀②(buddha) 🟢⨀🤟▶️(paśyati) ⏏️(iti) , ⏏️(tatra) *️⃣🤟🚹⨀①(katama) 🚹⨀①🆎(pratītya+samutpāda) ⏏️(nāma)  
-who | the teaching | sees | , | he | the Buddha | sees | thus | , | in that case | which one | dependent origination | is called  
+who | the teaching | sees | , | he | the Buddha | sees | thus | , | in that case | which one | contingent coarising | is called  
 Whoever sees the teaching, he sees the Buddha; in that regard, what is this so-called pratītyasamutpāda?
 
 3.3 pratītyasamutpādo nāma yadidam-asmin sati idaṃ bhavati, asyotpādādidamutpadyate |  
 🚹⨀①🆎(pratītya+samutpāda) ⏏️(nāma) *️⃣🤟🚻⨀①(yad) *️⃣🤟🚻⨀①(idam) *️⃣🤟🚹⨀⑦(idam) 🚹⨀⑦🔽(at)(sat) *️⃣🤟🚻⨀①(idam) 🟢⨀🤟▶️(bhavati) , *️⃣🤟🚹⨀⑥(idam) 🚹⨀⑤(utpāda) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(utpadyate)  
-dependent origination | by name | which | this | in this | being | this | comes to be | , | of this | arising | this | arises  
+contingent coarising | by name | which | this | in this | being | this | comes to be | , | of this | arising | this | arises  
 pratītyasamutpāda is this: when this exists, that comes to be; from the `utpāda` (arising) of this, that arises.
 
 3.4 yaduta avidyāpratyayāḥ saṃskārāḥ |  
@@ -118,58 +118,58 @@ yaduta, `saṃskāra` (mental construction) caused by ignorance.
 
 3.5 saṃskārapratyayaṃ vijñānam |  
 🚹⨀②🆎(saṃskāra+pratyaya) 🚻⨀①(vijñāna)  
-conditioned by mental constructions | consciousness  
-`vijñāna` (consciousness) is conditioned by mental constructions.
+caused by mental constructions | consciousness  
+`vijñāna` (consciousness) is caused by mental constructions.
 
 3.6 vijñānapratyayaṃ nāmarūpam |  
 🚻⨀②🆎(vijñāna+pratyaya) 🚻⨀②🆎(nāma+rūpa)  
-conditioned by consciousness | phenomenal objects  
-`nāmarūpa` (phenomenal objects) are conditioned by consciousness.
+caused by consciousness | phenomenal objects  
+`nāmarūpa` (phenomenal objects) are caused by consciousness.
 
 3.7 nāmarūpapratyayaṃ ṣaḍāyatanam |  
 🚻⨀②🆎(nāma+rūpa+pratyaya) 🚻⨀②(ṣaḍāyatana)  
-conditioned by phenomenal objects | the six sense bases  
-The `ṣaḍāyatana` (the six sense bases) are conditioned by phenomenal objects.
+caused by phenomenal objects | the six sense bases  
+The `ṣaḍāyatana` (the six sense bases) are caused by phenomenal objects.
 
 3.8 ṣaḍāyatanapratyayaḥ sparśaḥ |  
 🚹⨀①🆎(ṣaḍāyatana+pratyaya) 🚹⨀①(sparśa)  
 the six sense bases | the contact  
-`sparśa` (contact) is conditioned by the six sense bases.
+`sparśa` (contact) is caused by the six sense bases.
 
 3.9 sparśapratyayā vedanā |  
 🚺⨀①🆎(sparśa+pratyaya) 🚺⨀①(vedanā)  
-conditioned by contact | feeling  
-`vedanā` (feeling) is conditioned by contact.
+caused by contact | feeling  
+`vedanā` (feeling) is caused by contact.
 
 3.10 vedanāpratyayā tṛṣṇā |  
 🚺⨀①🆎(vedanā+pratyaya) 🚺⨀①(tṛṣṇā)  
-conditioned by feeling | craving  
-`tṛṣṇā` (craving) is conditioned by feeling.
+caused by feeling | craving  
+`tṛṣṇā` (craving) is caused by feeling.
 
 3.11 tṛṣṇāpratyayamupādānam |  
 🚻⨀②🆎(tṛṣṇā+pratyaya) 🚻⨀①(upādāna)  
-conditioned by craving | fuel  
-`upādāna` (fuel) is conditioned by craving.
+caused by craving | fuel  
+`upādāna` (fuel) is caused by craving.
 
 3.12 upādānapratyayo bhavaḥ |  
 🚹⨀①🆎(upādāna+pratyaya) 🚹⨀①(bhava)  
-conditioned by fuel | existence  
-`bhava` (existence) is conditioned by fuel.
+caused by fuel | existence  
+`bhava` (existence) is caused by fuel.
 
 3.13 bhavapratyayā jāti |  
 🚺⨀①🆎(bhava+pratyaya) 🚺⨀⓪(jāti)  
-existence-conditioned | jāti  
-Birth is conditioned by existence.
+caused by existence | jāti  
+Birth is caused by existence.
 
 3.14 jātipratyayā jarāmaraṇaśokaparidevaduḥkhadaurmanasyopāyāsāḥ saṃbhavanti |  
 🚺⨂①🆎(jāti+pratyaya) 🚺⨂①🆎(jarā+maraṇa+śoka+parideva+duḥkha+daurmanasya+upāyāsa) 🟢⨂🤟▶️(saṃbhavati)  
-with birth as cause | ageing and death, sorrow, lamentation, suffering, displeasure, and despair | come to be  
-With birth as cause, ageing and death, sorrow, lamentation, suffering, displeasure, and despair come to be.
+with birth as cause | ageing and death, sorrow, lamentation, dissatisfaction, displeasure, and despair | come to be  
+With birth as cause, ageing and death, sorrow, lamentation, dissatisfaction, displeasure, and despair come to be.
 
 3.15 evamasya kevalasya mahato duḥkhaskandhasya samudayo bhavati |  
 ⏏️(evam) *️⃣🤟🚻⨀⑥(idam) 🚹⨀⑥(kevala) 🚻⨀⑥(mahat) 🚹⨀⑥🆎(duḥkha+skandha) 🚹⨀①(samudaya) 🟢⨀🤟▶️(bhavati)  
-thus | of this | entire | great | mass of suffering | origin | comes to be  
-In this way, the `samudaya` (origin) of this entire great `duḥkhaskandha` (mass of suffering) comes to be.
+thus | of this | entire | great | collection of dissatisfaction | origin | comes to be  
+In this way, the `samudaya` (origin) of this entire great `duḥkhaskandha` (collection of dissatisfaction) comes to be.
 
 3.16 tatra avidyānirodhāt saṃskāranirodhaḥ |  
 ⏏️(tatra) 🚹⨀⑤🆎(avidyā+nirodha) 🚹⨀①🆎(saṃskāra+nirodha)  
@@ -189,7 +189,7 @@ From the cessation of consciousness, there is the cessation of phenomenal object
 3.19 nāmarūpanirodhāt ṣaḍāyatananirodhaḥ |  
 🚻⨀⑤🆎(nāma+rūpa+nirodha) 🚹⨀①🆎(ṣaḍāyatana+nirodha)  
 from the cessation of phenomenal objects and form | the cessation of the six sense bases  
-From the cessation of phenomenal objects and form, there is the cessation of the six sense bases.
+From the cessation of phenomenal objects, there is the cessation of the six sense bases.
 
 3.20 ṣaḍāyatananirodhāt sparśanirodhaḥ |  
 🚹⨀⑤🆎(ṣaḍāyatana+nirodha) 🚹⨀①🆎(sparśa+nirodha)  
@@ -223,17 +223,17 @@ From the cessation of existence, there is the cessation of birth.
 
 3.26 jātinirodhājjarāmaraṇaśokaparidevaduḥkhadaurmanasyopāyāsā nirudhyante |  
 🚹⨀⑤🆎(jāti+nirodha) 🚹⨂①🆎(jarā+maraṇa+śoka+parideva+duḥkha+daurmanasya+upāyāsa) 🔵⨂🤟▶️(nirudhyate)  
-from the cessation of birth | ageing and death, sorrow, lamentation, suffering, displeasure, and despair | cease  
-From the cessation of birth, ageing and death, sorrow, lamentation, suffering, displeasure, and despair cease.
+from the cessation of birth | ageing and death, sorrow, lamentation, dissatisfaction, displeasure, and despair | cease  
+From the cessation of birth, ageing and death, sorrow, lamentation, dissatisfaction, displeasure, and despair cease.
 
 3.27 evamasya kevalasya mahato duḥkhaskandhasya nirodho bhavati |  
 ⏏️(evam) *️⃣🤟🚻⨀⑥(idam) 🚹⨀⑥(kevala) 🚻⨀⑥(mahat) 🚹⨀⑥🆎(duḥkha+skandha) 🚹⨀①(nirodha) 🟢⨀🤟▶️(bhavati)  
-thus | of this | entire | great | mass of suffering | cessation | comes to be  
+thus | of this | entire | great | collection of dissatisfaction | cessation | comes to be  
 In this way, there is the `nirodha` (cessation) of this entire great duḥkhaskandha.
 
 3.28 ayamucyate pratītyasamutpādo bhagavatā ||  
 *️⃣🤟🚹⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚹⨀①🆎(pratītya+samutpāda) 🚹⨀③(bhagavat)  
-this | is called | dependent origination | by the Bhagavān  
+this | is called | contingent coarising | by the Bhagavān  
 This is called pratītyasamutpāda by the Bhagavān.
 
 4.1 katamo dharmaḥ ?  
@@ -268,18 +268,18 @@ He who is called a Buddha because of the awakening to all dharmas, he, having th
 
 6.1 tatra kathaṃ pratītyasamutpādaṃ paśyati ?  
 ⏏️(tatra) ⏏️(katham) 🚹⨀②🆎(pratītya+samutpāda) 🟢⨀🤟▶️(paśyati)  
-there | how | dependent origination | sees  
+there | how | contingent coarising | sees  
 In that regard, how does he see pratītyasamutpāda?
 
 6.2 ihoktaṃ bhagavatā-ya imaṃ pratītyasamutpādaṃ satatasamitam, ajīvaṃ nirjīvaṃ yathāvadaviparītamajātamabhūtamakṛtamasaṃskṛtamapratighamanālambanaṃ śivamabhayamanāhāryamavyayamavyupaśamasvabhāvaṃ paśyati, (sa dharmaṃ paśyati) |  
 ⏏️(iha) 🚻⨀①(ukta) 🚹⨀③(bhagavat) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀②(idam) 🚹⨀②🆎(pratītya+samutpāda) 🚻⨀①🆎(satata+samita) , 🟢⨀👆↩️(jīvati) 🚻⨀①(nirjīva) ⏏️(yathāvat) 🚻⨀①🔽(ta)🆎(na+viparīta) 🚻⨀①🔽(ta)🆎(na+jāta) 🚻⨀①🔽(ta)🆎(na+bhūta) 🚻⨀①🔽(ta)🆎(na+kṛta) 🚻⨀①🔽(ta)🆎(na+saṃskṛta) 🚻⨀①🆎(na+pratigha) 🚻⨀①🆎(na+ālambana) 🚻⨀①(śiva) 🚻⨀①🆎(na+bhaya) 🚻⨀①🔽(ya)🆎(na+āhārya) 🚹⨀②🆎(avya+yama+vyupaśama+sva+bhāva) 🟢⨀🤟▶️(paśyati) , *️⃣🤟🚹⨀①(tad) 🚹⨀②(dharma) 🟢⨀🤟▶️(paśyati)  
-here | spoken | by the Bhagavān | who | this | dependent origination | constantly and continuously | , | lifeless | as it is, not inverted, unborn, unbecome, unmade, unconstructed, non-obstructive, and without objective support | as, like (= yathā), MārkP | not to go | not jai jāyati, to wane, perish, Dhātup. xxii, 17 | a-bhūta, adj. (neg. of bhūta, q.v | a-kṛta undone, not committed | unconstructed | a-pratigha (√ han), not to be kept off, not to be vanquished, Mn. xii, 28, &c | an-ālambana unsupported | auspicious, fearless, unseizable, undecaying, and of a nature that is not the cessation of suffering | a-bhaya unfearful, not dangerous, secure | an-āhārya not to be seized or taken, not producible, Mn. viii, 202 | avya (said of the woollen Soma strainer) coming from sh | sees | , | he | the dharma | sees  
-Here it was said by the Bhagavān: 'He who sees this pratītyasamutpāda as it is, without inversion, unborn, unbecome, unmade, `asaṃskṛta` (unconstructed), non-obstructive, without objective support, auspicious, fearless, unseizable, undecaying, and of a nature that is not the cessation of suffering, sees the dharma.'
+here | spoken | by the Bhagavān | who | this | contingent coarising | constantly and continuously | , | lifeless | as it is, not inverted, unborn, unbecome, unmade, unconstructed, non-obstructive, and without objective support | as, like (= yathā), MārkP | not to go | not jai jāyati, to wane, perish, Dhātup. xxii, 17 | a-bhūta, adj. (neg. of bhūta, q.v | a-kṛta undone, not committed | unconstructed | a-pratigha (√ han), not to be kept off, not to be vanquished, Mn. xii, 28, &c | an-ālambana unsupported | auspicious, fearless, unseizable, undecaying, and of a nature that is not the cessation of dissatisfaction | a-bhaya unfearful, not dangerous, secure | an-āhārya not to be seized or taken, not producible, Mn. viii, 202 | avya (said of the woollen Soma strainer) coming from sh | sees | , | he | the dharma | sees  
+Here it was said by the Bhagavān: 'He who sees this pratītyasamutpāda as it is, without inversion, unborn, unbecome, unmade, `asaṃskṛta` (unconstructed), non-obstructive, without objective support, auspicious, fearless, unseizable, undecaying, and of a nature that is not the cessation of dissatisfaction, sees the dharma.'
 
 6.3 yastu evaṃ dharmaṃ satatasamitamajīvaṃ nirjīvaṃ yathāvadaviparītamajātamabhūtamakṛtamasaṃskṛtamapratighamanālambanaṃ śivamanāhāryamavyayamavyupaśamasvabhāvaṃ paśyati, so'nuttaradharmaśarīraṃ buddhaṃ paśyati |  
 *️⃣🤟🚹⨀①(yad) ⏏️(tu) ⏏️(evam) 🚹⨀②(dharma) 🚻⨀①🆎(sa+tata+sa+mita+na+jīva) 🚻⨀①(nirjīva) ⏏️(yathāvat) 🚻⨀①🔽(ta)🆎(na+viparīta) 🚻⨀①🔽(ta)🆎(na+jāta) 🚻⨀①🔽(ta)🆎(na+bhūta) 🚻⨀①🔽(ta)🆎(na+kṛta) 🚻⨀①🔽(ta)🆎(na+saṃskṛta) 🚻⨀①🆎(na+pratigha) 🚻⨀①🆎(na+ālambana) 🚻⨀①(śiva) 🚻⨀①🔽(ya)🆎(na+āhārya) 🚹⨀②🆎(avya+yama+vyupaśama+sva+bhāva) 🟢⨀🤟▶️(paśyati) , *️⃣🤟🚹⨀①(tad) 🚻⨀①🆎(na+uttara+dharma+śarīra) 🚹⨀②(buddha) 🟢⨀🤟▶️(paśyati)  
-who | but | thus | the dharma | constantly and continuously lifeless | without life-force | as it is, without inversion, unborn, unbecome, unmade, unconstructed, non-obstructive, and without objective support | not to go | not jai jāyati, to wane, perish, Dhātup. xxii, 17 | a-bhūta, adj. (neg. of bhūta, q.v | a-kṛta undone, not committed | unconstructed | a-pratigha (√ han), not to be kept off, not to be vanquished, Mn. xii, 28, &c | an-ālambana unsupported | auspicious, unseizable, undecaying, and of a nature that is not the cessation of suffering | an-āhārya not to be seized or taken, not producible, Mn. viii, 202 | avya (said of the woollen Soma strainer) coming from sh | sees | , | he | the unsurpassed dharma-body | the Buddha | sees  
-He who sees the dharma in this way—constantly and continuously lifeless, without life-force, as it is, without inversion, unborn, unbecome, unmade, asaṃskṛta, non-obstructive, without objective support, auspicious, unseizable, undecaying, and of a nature that is not the cessation of suffering—he sees the Buddha as the unsurpassed dharma-body.
+who | but | thus | the dharma | constantly and continuously lifeless | without life-force | as it is, without inversion, unborn, unbecome, unmade, unconstructed, non-obstructive, and without objective support | not to go | not jai jāyati, to wane, perish, Dhātup. xxii, 17 | a-bhūta, adj. (neg. of bhūta, q.v | a-kṛta undone, not committed | unconstructed | a-pratigha (√ han), not to be kept off, not to be vanquished, Mn. xii, 28, &c | an-ālambana unsupported | auspicious, unseizable, undecaying, and of a nature that is not the cessation of dissatisfaction | an-āhārya not to be seized or taken, not producible, Mn. viii, 202 | avya (said of the woollen Soma strainer) coming from sh | sees | , | he | the unsurpassed dharma-body | the Buddha | sees  
+He who sees the dharma in this way—constantly and continuously lifeless, without life-force, as it is, without inversion, unborn, unbecome, unmade, asaṃskṛta, non-obstructive, without objective support, auspicious, unseizable, undecaying, and of a nature that is not the cessation of dissatisfaction—he sees the Buddha as the unsurpassed dharma-body.
 
 6.4 āryadharmābhisamaye samyagjñānopanayenaiva ||  
 🚹⨀⑦🆎(ārya+dharma+abhisamaya) 🚹⨀③🆎(samyagjñāna+upanaya) ⏏️(eva)  
@@ -288,27 +288,27 @@ In the realization of the liberated Dharma, only by means of the application of 
 
 7.1 pratītyasamutpāda iti kasmāducyate ?  
 🚹⨀①🆎(pratītya+samutpāda) ⏏️(iti) ⏏️(kasmāt) 🔵⨀🤟▶️(ucyate)  
-dependent origination | thus | why | is it said  
+contingent coarising | thus | why | is it said  
 Why is it called pratītyasamutpāda?
 
 7.2 sahetukaḥ sapratyayo nāhetuko nāpratyayaḥ, tasmāt pratītyasamutpāda ityucyate |  
 🚹⨀①🆎(sa+hetuka) 🚹⨀①🆎(sa+pratyaya) ⏏️(na) 🚹⨀①🆎(na+hetuka) ⏏️(na) 🚹⨀①🆎(na+pratyaya) , ⏏️(tasmāt) 🚹⨀①🆎(pratītya+samutpāda) ⏏️(iti) 🔵⨀🤟▶️(ucyate)  
-with a primary cause | with a cause | not | without a primary cause | not | without a cause | , | therefore | dependent origination | thus | is called  
+with a primary cause | with a cause | not | without a primary cause | not | without a cause | , | therefore | contingent coarising | thus | is called  
 It is with a cause and with a cause, not without a cause and not without a cause; therefore it is called pratītyasamutpāda.
 
 7.3 tatra bhagavatā pratītyasamutpādalakṣaṇaṃ saṃkṣepeṇoktamidaṃpratyayatāphalam |  
 ⏏️(tatra) 🚹⨀③(bhagavat) 🚻⨀②🆎(pratītya+samutpāda+lakṣaṇa) 🚹⨀③(saṃkṣepa) 🚻⨀①(ukta) 🚺⨀①🔽(tā)🆎(idam+pratyaya) 🚻⨀①🆎(na+phala)  
-there | by the Bhagavān | the characteristic of dependent arising | in brief | was said | the state of having this as a cause | without fruit  
-There, the Bhagavān briefly stated the characteristic of dependent origination as the fruit of this conditionality.
+there | by the Bhagavān | the characteristic of contingent coarising | in brief | was said | the state of having this as a cause | without fruit  
+There, the Bhagavān briefly stated the characteristic of contingent coarising as the fruit of this specific causality.
 
 7.4 utpādādvā tathāgatānāmanutpādādvā sthitaiveṣā dharmāṇāṃ dharmatā yāvadyaiṣā dharmatā dharmasthititā dharmaniyāmatā pratītyasamutpādasamatā tathatā aviparītatathatā ananyatathatā bhūtatā satyatā aviparītatā aviparyayatā iti ||  
 🚹⨀⑤(utpāda) ⏏️(vā) 🚹⨂⑥(tathāgata) 🚹⨀⑤🆎(na+utpāda) ⏏️(vā) 🚺⨀①🔽(ta)(sthita) ⏏️(eva) *️⃣🤟🚺⨀①(etad) 🚹⨂⑥(dharma) 🚺⨀①🔽(tā)(dharmatā) ⏏️(yāvat) *️⃣🤟🚺⨀①(yad) *️⃣🤟🚺⨀①(etad) 🚺⨀①🔽(tā)(dharmatā) 🚺⨀①🆎(dharma+sthititā) 🚺⨀①🔽(tā)🆎(dharma+niyāma) 🚺⨀①🔽(tā)🆎(pratītya+samutpāda+sama) 🚺⨀①(tathatā) 🚺⨀①🆎(na+viparīta+tathatā) 🚺⨀①🆎(na+anya+tathatā) 🚺⨀①🔽(tā)(bhūtatā) 🚺⨀①🔽(tā)(satyatā) 🚺⨀①🔽(tā)🆎(na+viparīta) 🚺⨀①🔽(tā)🆎(na+viparyaya) ⏏️(iti)  
-from arising | or | of the Tathāgata | from non-arising | or | enduring | indeed | this | of the dharmas | natural condition | as far as | which | this | natural condition | the constant nature of the dharma | the fixed order of the dharma | the sameness of dependent arising | suchness | unmistaken suchness | unaltered suchness | reality | truth | unmistakenness | non-perverseness | thus  
-Whether there is an utpāda of the thus-gone ones or no utpāda, this natural condition of the dharmas remains; and that which is this natural condition, the constant nature of the dharma, the fixed order of the dharma, the sameness of dependent utpāda, `tathatā` (suchness), unmistaken suchness, unaltered suchness, reality, truth, unmistakenness, and non-perverseness.
+from arising | or | of the Tathāgata | from non-arising | or | enduring | indeed | this | of the dharmas | natural condition | as far as | which | this | natural condition | the constant nature of the dharma | the fixed order of the dharma | the sameness of contingent coarising | suchness | unmistaken suchness | unaltered suchness | reality | truth | unmistakenness | non-perverseness | thus  
+Whether there is an utpāda of Tathāgatas or no utpāda, this natural condition of the dharmas remains; and that which is this natural condition, the constant nature of the dharma, the fixed order of the dharma, the sameness of contingent coarising, `tathatā` (suchness), unmistaken suchness, unaltered suchness, reality, truth, unmistakenness, and non-perverseness.
 
 8.1 atha ca punarayaṃ pratītyasamutpādo dvābhyāṃ kāraṇābhyāmutpadyate |  
 ⏏️(atha) ⏏️(ca) ⏏️(punar) *️⃣🤟🚹⨀①(idam) 🚹⨀①🆎(pratītya+samutpāda) 🚹⨁③(dvi) 🚻⨁③(kāraṇa) 🔵⨀🤟▶️(utpadyate)  
-then | and | again | this | dependent origination | by two | causes | arises  
+then | and | again | this | contingent coarising | by two | causes | arises  
 And yet again, this pratītyasamutpāda arises from two causes.
 
 8.2 katamābhyāṃ dvābhyām ?  
@@ -328,7 +328,7 @@ That also should be seen as twofold: external and internal.
 
 8.5 tatra bāhyasya pratītyasamutpādasya hetūpanibandhaḥ katamāḥ ?  
 ⏏️(tatra) 🚹⨀⑥(bāhya) 🚹⨀⑥🆎(pratītya+samutpāda) 🚹⨀①🆎(hetu+upanibandha) *️⃣🤟🚺⨂①(katama)  
-there | of the external | dependent origination | connection of primary primary cause | which ones  
+there | of the external | contingent coarising | connection of primary primary cause | which ones  
 In that regard, what are the connections of primary primary causes for external pratītyasamutpāda?
 
 8.6 yadidaṃ bījādaṅkuraḥ |  
@@ -418,18 +418,18 @@ In this way, as long as the flower is present, the production and appearance of 
 
 8.23 evaṃ bāhyasya pratītyasamutpādasya hetūpanibandho draṣṭavyaḥ ||  
 ⏏️(evam) 🚹⨀⑥(bāhya) 🚹⨀⑥🆎(pratītya+samutpāda) 🚹⨀①🆎(hetu+upanibandha) 🚹⨀①🔽(tavya)(draṣṭavya)  
-thus | of the external | dependent origination | connection of primary cause | should be seen  
+thus | of the external | contingent coarising | connection of primary cause | should be seen  
 In this way, the connection of primary causes for external pratītyasamutpāda should be observed.
 
 9.1 kathaṃ bāhyasya pratītyasamutpādasya pratyayopanibandho draṣṭavyaḥ ?  
 ⏏️(katham) 🚻⨀⑥🔽(ya)(bāhya) 🚹⨀⑥🆎(pratītya+samutpāda) 🚹⨀①🆎(pratyaya+upanibandha) 🚹⨀①🔽(tavya)(draṣṭavya)  
-how | of the external | dependent origination | connection of causes | should be seen  
+how | of the external | contingent coarising | connection of causes | should be seen  
 How should the connection of causes for external pratītyasamutpāda be viewed?
 
 9.2 ṣaṇṇāṃ dhātūnā samudāyāt |  
 🚹⨂⑥(ṣaṣ) 🚹⨀①(dha) ⏏️(atas) 🚺⨀①(ūna) 🚹⨀⑤(samudāya)  
-of the six | elements | from the collection | of the six | elements  
-From the collection of the six elements.
+of the six | components | from the collection | of the six | components  
+From the collection of the six components.
 
 9.3 katameṣāṃ ṣaṇṇāṃ samavāyāt ?  
 *️⃣🤟🚹⨂⑥(katama) 🚻⨂⑥(ṣaṣ) 🚹⨀⑤(samavāya)  
@@ -438,8 +438,8 @@ From the combination of which six?
 
 9.4 yadidaṃ pṛthivyaptejovāyvākāśaṛtudhātusamavāyādbāhyasya pratītyasamutpādasya pratyayopanibandho draṣṭavyaḥ |  
 *️⃣🤟🚻⨀①(yad) *️⃣🤟🚻⨀①(idam) ?(pṛthivyaptejovāyvākāśaṛtudhātusamavāyādbāhyasya) 🚹⨀⑥🆎(pratītya+samutpāda) 🚹⨀①🆎(pratyaya+upanibandha) 🚹⨀①🔽(tavya)(draṣṭavya)  
-which | this | of the external dependent origination arising from the combination of the component of earth, water, fire, air, and space | of dependent origination | the connection of causes | is to be seen  
-This external pratītyasamutpāda, which arises from the combination of the elements of earth, water, fire, air, and space, should be understood as a connection of causes.
+which | this | of the external contingent coarising arising from the combination of the component of earth, water, fire, air, and space | of contingent coarising | the connection of causes | is to be seen  
+This external pratītyasamutpāda, which arises from the combination of the components of earth, water, fire, air, and space, should be understood as a connection of causes.
 
 9.5 tatra pṛthivīdhāturbījasya saṃdhāraṇakṛtyaṃ karoti |  
 ⏏️(tatra) 🚹⨀①🆎(pṛthivī+dhātu) 🚻⨀⑥(bīja) 🚻⨀①🔽(ya)🆎(saṃdhāraṇa+kṛtya) 🟢⨀🤟▶️(karoti)  
@@ -479,7 +479,7 @@ When these pratyayas are absent, the production of a sprout from a seed does not
 9.12 yadā bāhyaśca pṛthivīdhāturavikalo bhavati, evamaptejovāyvākāśaṛtudhātavaścāvikalā bhavanti, tataḥ savaṣāṃ samavāyādbīje nirudhyamāne aṅkurasyābhinirvṛttirbhavati |  
 ⏏️(yadā) 🚹⨀①🔽(ya)(bāhya) ⏏️(ca) 🚹⨀①🆎(pṛthivī+dhātu+ravi+kala) 🟢⨀🤟▶️(bhavati) , ?(evamaptejovāyvākāśaṛtudhātavaścāvikalā) 🟢⨂🤟▶️(bhavati) , ⏏️(tatas) 🚺⨀②🆎(sava+ṣa) 🟢⨀🤟↩️(samavāyāti) 🚻⨀⑦(bīja) 🚹⨀⑦🔽(māna)(nirundhāna) 🚹⨀⑥(aṅkura) 🚹⨀①(abhinirvṛti) 🟢⨀🤟▶️(bhavati)  
 when | external | and | the earth component is complete | is | , | water and fire | air and space | , | are complete | are | then | of all | from the combination | in the seed | being checked | of the sprout  
-When the external earth element is complete, and likewise the water, fire, air, space, and season components are complete, then from the combination of all these, when the seed is being checked, the production of the sprout occurs.
+When the external earth component is complete, and likewise the water, fire, air, space, and season components are complete, then from the combination of all these, when the seed is being checked, the production of the sprout occurs.
 
 9.13 tatra pṛthivīdhātornaivaṃ bhavati-ahaṃ bījasya saṃdhāraṇakṛtyaṃ karomīti |  
 ⏏️(tatra) 🚹⨀⑥🆎(pṛthivī+dhātu) ⏏️(na) ⏏️(evam) 🟢⨀🤟▶️(bhavati) *️⃣👆⚧⨀①(asmad) 🚻⨀⑥(bīja) 🚻⨀②🔽(ya)🆎(saṃdhāraṇa+kṛtya) 🟢⨀👆▶️(karoti) ⏏️(iti)  
@@ -548,12 +548,12 @@ Then again, when the seed is being checked due to the combination of the compone
 
 9.26 evaṃ bāhyasya pratītyasamutpādasya pratyayopanibandho draṣṭavyaḥ ||  
 ⏏️(evam) 🚻⨀⑥(bāhya) 🚹⨀⑥🆎(pratītya+samutpāda) 🚹⨀①🆎(pratyaya+upanibandha) 🚹⨀①🔽(tavya)(draṣṭavya)  
-thus | of the external | dependent origination | connection of causes | should be seen  
+thus | of the external | contingent coarising | connection of causes | should be seen  
 In this way, the connection of causes for external pratītyasamutpāda should be seen.
 
 10.1 tatra bāhyaḥ pratītyasamutpādaḥ pañcabhirākārairdraṣṭavyaḥ |  
 ⏏️(tatra) 🚹⨀①(bāhya) 🚹⨀①🆎(pratītya+samutpāda) 🚹⨂③(pañcan) 🚹⨂③(ākāra) 🚹⨀①🔽(tavya)(draṣṭavya)  
-there | external | dependent origination | by five | aspects | should be seen  
+there | external | contingent coarising | by five | aspects | should be seen  
 In that regard, external pratītyasamutpāda should be viewed through five aspects.
 
 10.2 katamaiḥ pañcabhiḥ ?  
@@ -668,12 +668,12 @@ Therefore, it is by a continuous succession of things similar to that.
 
 10.24 evaṃ bāhyaḥ pratītyasamutpādaḥ pañcabhirākārairdraṣṭavyaḥ ||  
 ⏏️(evam) 🚹⨀①🔽(ya)(bāhya) 🚹⨀①🆎(pratītya+samutpāda) 🚹⨂③(pañcan) 🚹⨂③(ākāra) 🚹⨀①🔽(tavya)(draṣṭavya)  
-thus | external | dependent origination | by five | aspects | to be seen  
+thus | external | contingent coarising | by five | aspects | to be seen  
 In this way, external pratītyasamutpāda is to be viewed through five aspects.
 
 11.1 evamādhyātmiko'pi pratītyasamutpādo dvābhyāṃ kāraṇābhyāmutpadyate |  
 ⏏️(evam) 🚹⨀①(ādhyātmika) ⏏️(api) 🚹⨀①🆎(pratītya+samutpāda) 🚹⨁③(dvi) 🚻⨁③(kāraṇa) 🔵⨀🤟▶️(utpadyate)  
-thus | internal | also | dependent origination | by two | causes | arises  
+thus | internal | also | contingent coarising | by two | causes | arises  
 In this way, internal pratītyasamutpāda also arises from two causes.
 
 11.2 katamābhyāṃ dvābhyām ?  
@@ -688,7 +688,7 @@ This is the connection of primary pratyayas and the connection of primary pratya
 
 11.4 tatrādhyātmikasya pratītyasamutpādasya hetūpanibandhaḥ katamaḥ ?  
 ⏏️(tatra) 🚻⨀⑥(ādhyātmika) 🚹⨀⑥🆎(pratītya+samutpāda) 🚹⨀①🆎(hetu+upanibandha) *️⃣🤟🚹⨀①(katama)  
-there | of the internal | dependent origination | connection of primary primary cause | which one  
+there | of the internal | contingent coarising | connection of primary primary cause | which one  
 In that regard, what is the connection of primary primary causes for internal pratītyasamutpāda?
 
 11.5 yadidamavidyāpratyayāḥ saṃskārāḥ, yāvajjātipratyayaṃ jarāmaraṇamiti |  
@@ -748,12 +748,12 @@ In this way, as long as jāti is present, the arising and appearance of jarāmar
 
 11.16 evamādhyātmikasya pratītyasamutpādasya hetūpanibandho draṣṭavyaḥ ||  
 ⏏️(evam) 🚹⨀⑥(ādhyātmika) 🚹⨀⑥🆎(pratītya+samutpāda) 🚹⨀①🆎(hetu+upanibandha) 🚹⨀①🔽(tavya)(draṣṭavya)  
-thus | of the internal | dependent origination | the causal connection | should be seen  
+thus | of the internal | contingent coarising | the causal connection | should be seen  
 In this way, the causal connection of internal pratītyasamutpāda should be observed.
 
 12.1 kathamādhyātmikasya pratītyasamutpādasya pratyayopanibandho draṣṭavyaḥ ?  
 ⏏️(katham) 🚹⨀⑥(ādhyātmika) 🚹⨀⑥🆎(pratītya+samutpāda) 🚹⨀①🆎(pratyaya+upanibandha) 🚹⨀①🔽(tavya)(draṣṭavya)  
-how | of the internal | dependent origination | connection of causes | should be observed  
+how | of the internal | contingent coarising | connection of causes | should be observed  
 How should the connection of causes for internal pratītyasamutpāda be observed?
 
 12.2 ṣaṇṇāṃ dhātūnāṃ samavāyāt |  
@@ -768,12 +768,12 @@ From the coming together of which six dhātus?
 
 12.4 yadidaṃ pṛthivyaptejovāyvākāśavijñānadhātūnāṃ samavāyādādhyātmikasya pratītyasamutpādasya pratyayopanibandho draṣṭavyaḥ |  
 *️⃣🤟🚻⨀①(yad) *️⃣🤟🚻⨀①(idam) 🚹⨂⑥🆎(pṛthivī+ap+tejas+vāyu+ākāśa+vijñāna+dhātu) 🚹⨂①(samavāya) *️⃣🤟🚻⨀①(adas) 🚹⨀⑥(ādhyātmika) 🚹⨀⑥🆎(pratītya+samutpāda) 🚹⨀①🆎(pratyaya+upanibandha) 🚹⨀①🔽(tavya)(draṣṭavya)  
-which | this | of the earth, water, fire, air, space, and consciousness components | from the combination | adas (adas) thus, so, there | of the internal | the dependent origination | pratyaya, (once praccaya, q.v | is to be seen  
+which | this | of the earth, water, fire, air, space, and consciousness components | from the combination | adas (adas) thus, so, there | of the internal | the contingent coarising | pratyaya, (once praccaya, q.v | is to be seen  
 This is to be understood as the connection of causes for internal pratītyasamutpāda, which arises from the combination of the earth, water, fire, air, space, and consciousness components.
 
 12.5 tatra ādhyātmikasya pratītyasamutpādasya pṛthivīdhātuḥ katamaḥ ?  
 ⏏️(tatra) 🚻⨀⑥(ādhyātmika) 🚹⨀⑥🆎(pratītya+samutpāda) 🚹⨀①🆎(pṛthivī+dhātu) *️⃣🤟🚹⨀①(katama)  
-there | of the internal | dependent origination | earth component | which one  
+there | of the internal | contingent coarising | earth component | which one  
 In that regard, what is the earth component of the internal pratītyasamutpāda?
 
 12.6 yo'yaṃ kāyasya saṃśleṣataḥ kaṭhinabhāvamabhinirvartayati, ayamucyate pṛthivīdhātuḥ |  
@@ -909,12 +909,12 @@ form | four | great elements | they | and | derived from | form
 14.9 tacca nāma tacca rūpamaikadhyamabhisaṃkṣipya tannāmarūpam |  
 *️⃣🤟🚻⨀①(tad) ⏏️(ca) ⏏️(nāma) *️⃣🤟🚻⨀①(tad) ⏏️(ca) 🚹⨀②(rūpa) 🚻⨀①(aikadhya) 🔽(ya)(abhisaṃkṣipati) *️⃣🤟🚻⨀①(tad) 🚻⨀①🆎(nāma+rūpa)  
 that and | (ca, as in normal Skt. (BR | that and | tad (tad) this world, R. vi, 102, 25 | (ca, as in normal Skt. (BR | form | together | having condensed | that | phenomenal objects  
-That name and that rūpa, having condensed them into a single unity, are called nāmarūpas.
+That nāma and that rūpa, having condensed them into a single unity, are called nāmarūpas.
 
 14.10 nāmarūpasaṃniśritāni indriyāṇi ṣaḍāyatanam |  
 🚻⨂①🔽(ta)🆎(nāma+rūpa+saṃniśrita) 🚻⨂①(indriya) 🚻⨀①(ṣaḍāyatana)  
 dependent on phenomenal objects | the faculty | the six sense bases  
-The `indriya` (faculty) dependent on name and form are the ṣaḍāyatanas.
+The `indriya` (faculty) dependent on phenomenal objects are the ṣaḍāyatanas.
 
 14.11 trayāṇāṃ dharmāṇāṃ saṃnipātaḥ sparśaḥ |  
 🚹⨂⑥(tri) 🚹⨂⑥(dharma) 🚹⨀①(saṃnipāta) 🚹⨀①(sparśa)  
@@ -944,12 +944,12 @@ arisen from fuel | again | generating existence | action | existence
 14.16 bhavahetukaḥ skandhaprādurbhāvo jātiḥ |  
 🚹⨀①🆎(bhava+hetuka) 🚹⨀①🆎(skandha+prādur+bhāva) 🚺⨀①(jāti)  
 caused by existence | the appearance of the collections | birth  
-jāti is the manifestation of the collections which has existent as its cause.
+jāti is the manifestation of the collections which has existence as its primary cause.
 
 14.17 jātasya skandhaparipāko jarā |  
 🚹⨀⑥(jāta) 🚹⨀①🆎(skandha+paripāka) 🚺⨀①(jarā)  
-of the born | the ripening of the collections | old age  
-The ripening of the collections of one who is born is old age.
+of the born | the ripening of the collections | ageing  
+The ripening of the collections of one who is born is ageing.
 
 14.18 jīrṇasya skandhasya vināśo maraṇam |  
 🚹⨀⑥(jīrṇa) 🚹⨀⑥(skandha) ⏏️(vinā) 🚹⨀⓪(āśu) 🚻⨀①(maraṇa)  
@@ -968,12 +968,12 @@ Lamentation is the utterance of words arising from sorrow.
 
 14.21 pañcavijñānakāyasaṃyuktamasātamanubhavanaṃ duḥkham |  
 🚻⨀①🆎(pañca+vijñānakāya+saṃyukta+na+sāta+manu+bhavana) 🚻⨀①(duḥkha)  
-the experience of the unpleasant associated with the five groups of consciousness | suffering  
-Suffering is the experience of the `duḥkha` (suffering) associated with the five groups of consciousness.
+the experience of the unpleasant associated with the five groups of consciousness | dissatisfaction  
+Dissatisfaction is the experience of the `duḥkha` (dissatisfaction) associated with the five groups of consciousness.
 
 14.22 manasikārasaṃyuktaṃ mānasaṃ duḥkhaṃ daurmanasyam |  
 🚻⨀①🔽(ta)🆎(manasi+kāra+saṃyukta) 🚻⨀①(mānasa) 🚻⨀①(duḥkha) 🚻⨀①(daurmanasya)  
-associated with mental attention | mental | suffering | displeasure  
+associated with mental attention | mental | dissatisfaction | displeasure  
 Mental duḥkha is `daurmanasya` (displeasure) associated with mental attention.
 
 14.23 ye cāpi anye evamādayaḥ kleśāḥ, te upāyāsā iti ||  
@@ -1038,8 +1038,8 @@ jāti is so called by the meaning of the manifestation of the collections.
 
 15.12 skandhaparipākārthena jarā |  
 🚻⨀③🆎(skandha+paripāka+artha) 🚺⨀①(jarā)  
-by the meaning of the ripening of the collections | old age  
-Old age is so called by the meaning of the ripening of the collections.
+by the meaning of the ripening of the collections | ageing  
+Ageing is so called by the meaning of the ripening of the collections.
 
 15.13 vināśārthena maraṇam |  
 ⏏️(vinā) 🚺⨀③(āśā) 🚻⨀③(artha) 🚻⨀①(maraṇa)  
@@ -1058,7 +1058,7 @@ Lamentation is by the meaning of speech and non-lamentation.
 
 15.16 kāyasaṃpīḍanārthena duḥkham |  
 🚻⨀③🆎(kāya+sampīḍana+artha) 🚻⨀①(duḥkha)  
-by the meaning of bodily compression | suffering  
+by the meaning of bodily compression | dissatisfaction  
 duḥkha is so called by the meaning of bodily compression.
 
 15.17 cittasaṃpīḍanārthena daurmanasyam |  
@@ -1098,8 +1098,8 @@ For the immovable-approaching saṃskāras, vijñāna becomes only that which is
 
 16.6 idamucyate saṃskārapratyayaṃ vijñānamiti |  
 *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚹⨀②🆎(saṃskāra+pratyaya) 🚻⨀①(vijñāna) ⏏️(iti)  
-this | is said | conditioned by mental constructions | consciousness | thus  
-This is called vijñāna conditioned by mental constructions.
+this | is said | caused by mental constructions | consciousness | thus  
+This is called vijñāna caused by mental constructions.
 
 16.7 vijñānasahabhuvaścatvāro'rūpiṇaḥ skandhā nāmarūpam |  
 🚹⨂①🆎(vijñāna+saha+bhuva+catur) 🚻⨀⑤🆎(na+rūpin) 🚹⨂①(skandha) 🚻⨀①🆎(nāma+rūpa)  
@@ -1108,8 +1108,8 @@ The four formless skandhas that arise together with consciousness are nāmarūpa
 
 16.8 tadvijñānapratyayaṃ nāmarūpamucyate |  
 *️⃣🤟🚻⨀①(tad) 🚻⨀①🆎(vijñāna+pratyaya) 🚻⨀①🆎(nāma+rūpa) 🔵⨀🤟▶️(ucyate)  
-this | conditioned by consciousness | phenomenal objects | is called  
-This is called nāmarūpas conditioned by consciousness.
+this | caused by consciousness | phenomenal objects | is called  
+This is called nāmarūpas caused by consciousness.
 
 16.9 nāmarūpavivṛddhyā ṣaḍbhirāyatanadvāraiḥ kṛtyakriyāḥ pravartante |  
 🚺⨀③🆎(nāma+rūpa+vivṛddhi) 🚻⨂③(ṣaṣ) 🚻⨂③🆎(āyatana+dvāra) 🚹⨂①🆎(kṛti+na+kriya) 🔵⨂🤟▶️(pravartate)  
@@ -1118,8 +1118,8 @@ By the growth of phenomenal objects, activities proceed through the six doors of
 
 16.10 tannāmarūpapratyayaṃ ṣaḍāyatanamityucyate |  
 *️⃣🤟🚻⨀①(tad) 🚹⨀②🆎(nāma+rūpa+pratyaya) 🚻⨀①(ṣaḍāyatana) ⏏️(iti) 🔵⨀🤟▶️(ucyate)  
-this | conditioned by phenomenal objects | the six sense bases | thus | is called  
-This is called the ṣaḍāyatanas conditioned by phenomenal objects.
+this | caused by phenomenal objects | the six sense bases | thus | is called  
+This is called the ṣaḍāyatanas caused by phenomenal objects.
 
 16.11 ṣaḍbhyaścāyatanebhyaḥ ṣaṭ sparśakāyāḥ pravartante |  
 🚹⨂⑤(ṣaṣ) ⏏️(ca) 🚻⨂⑤(āyatana) ⏏️(ṣaṭ) 🚹⨂①🆎(sparśa+kāya) 🔵⨂🤟▶️(pravartate)  
@@ -1128,8 +1128,8 @@ And from the six `āyatana` (sense base), the six contact groups proceed.
 
 16.12 ayaṃ ṣaḍāyatanapratyayaḥ sparśa ityucyate |  
 *️⃣🤟🚹⨀①(idam) 🚹⨀①🆎(ṣaḍāyatana+pratyaya) 🚹⨀①(sparśa) ⏏️(iti) 🔵⨀🤟▶️(ucyate)  
-this | conditioned by the six sense bases | contact | thus | is called  
-This is called sparśa conditioned by the six sense bases.
+this | caused by the six sense bases | contact | thus | is called  
+This is called sparśa caused by the six sense bases.
 
 16.13 yajjātīyaḥ sparśo bhavati, tajjātīyā vedanā pravartate |  
 *️⃣🤟🚻⨀①(yad) 🚹⨀①(jātīya) 🚹⨀①(sparśa) 🟢⨀🤟▶️(bhavati) , *️⃣🤟🚻⨀①(tad) 🚹⨂①(jātīya) 🚺⨀①(vedanā) 🔵⨀🤟▶️(pravartate)  
@@ -1138,38 +1138,38 @@ Whatever kind of sparśa occurs, a vedanā of that same kind proceeds.
 
 16.14 iyamucyate sparśapratyayā vedaneti |  
 🚺⨀①(iyam) 🔵⨀🤟▶️(ucyate) 🚺⨀①🆎(sparśa+pratyaya) 🚺⨀①(vedanā) ⏏️(iti)  
-this | is called | conditioned by contact | feeling | thus  
-This is called vedanā conditioned by contact.
+this | is called | caused by contact | feeling | thus  
+This is called vedanā caused by contact.
 
 16.15 yastāṃ vedanāṃ viśeṣeṇāsvādayati abhinandati adhyavasyati adhyavasāya tiṣṭhati, sā vedanāpratyayā tṛṣṇetyucyate |  
 🚺⨀②🔽(ta)(yasta) 🚺⨀②(vedanā) 🚹⨀③(viśeṣa) 🟢⨀🤟▶️(āsvadati) 🟢⨀🤟▶️(abhinandati) 🟢⨀🤟▶️(adhyavasyati) 🚹⨀①(adhyavasāya) 🟢⨀🤟▶️(tiṣṭhati) , *️⃣🤟🚺⨀①(tad) 🚹⨂①🆎(vedanā+pratyaya) 🚺⨀①(tṛṣṇā) ⏏️(iti) 🔵⨀🤟▶️(ucyate)  
-who that | feeling | especially | tastes | rejoices | clings to | having clung | remains | , | that | feeling-conditioned | craving | thus | is called  
-Whoever tastes that vedanā especially, rejoices in it, clings to it, and remains clinging to it, that is called tṛṣṇā conditioned by vedanā.
+who that | feeling | especially | tastes | rejoices | clings to | having clung | remains | , | that | caused by feeling | craving | thus | is called  
+Whoever tastes that vedanā especially, rejoices in it, clings to it, and remains clinging to it, that is called tṛṣṇā caused by vedanā.
 
 16.16 āsvādanābhinandanādhyavasānādhyavasāyasthānādātmapriyarūpasātarūpairviyogo mā bhūditi nityamaparityāgāya yaivaṃ prārthanā, idamucyate tṛṣṇāpratyayamupādānam |  
 🚹⨀⑤(āsū) 🚻⨀⓪🆎(adana+abhinandana+adhyavasāna) 🚻⨀⑤🆎(adhyavasāya+sthāna) 🚻⨂③🆎(ātman+priya+rūpa+sāta+rūpa) 🚹⨀①(viyoga) 🚺⨀①(mā) 🚻⨀①🆎(bhū+diti) 🚹⨀④🆎(nitya+na+parityāga) *️⃣🤟🚺⨀①(yad) ⏏️(evam) 🚺⨀①(prārthanā) , *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚹⨀②🆎(tṛṣṇā+pratyaya) 🚻⨀①(upādāna)  
-from the state of tasting, rejoicing in, and clinging to | adanābhinandanādhyavasāna | adhyavasāya, or nt. = ˚sāna, grasping, clinging, devotion | with forms that are dear and pleasant to the self | separation | may not | be thus | for the sake of not abandoning permanently | which | thus | prayer | , | this | is called | conditioned by craving | fuel  
-The prayer that there may be no separation from forms that are dear and pleasant to the self, for the sake of not abandoning them permanently, is called upādāna conditioned by craving.
+from the state of tasting, rejoicing in, and clinging to | adanābhinandanādhyavasāna | adhyavasāya, or nt. = ˚sāna, grasping, clinging, devotion | with forms that are dear and pleasant to the self | separation | may not | be thus | for the sake of not abandoning permanently | which | thus | prayer | , | this | is called | caused by craving | fuel  
+The prayer that there may be no separation from forms that are dear and pleasant to the self, for the sake of not abandoning them permanently, is called upādāna caused by craving.
 
 16.17 evaṃ prārthayamānaḥ punarbhavajanakaṃ karma samutthāpayati kāyena vācā manasā ca, sa upādānapratyayo bhava ityucyate |  
 ⏏️(evam) 🚹⨀①🔽(māna)(prārthayamāna) ⏏️(punar) 🚹⨀②🆎(bhava+janaka) 🚻⨀②(karman) 🟢⨀🤟▶️(samutthāpayati) 🚹⨀③(kāya) 🚺⨀①(vācā) 🚺⨀①(manasā) ⏏️(ca) , *️⃣🤟🚹⨀①(tad) 🚹⨀①🆎(upādāna+pratyaya) 🚹⨀①(bhava) ⏏️(iti) 🔵⨀🤟▶️(ucyate)  
-thus | praying | generating rebirth | bhava, (1) (threefold) state(s) of existence, see tribhava | action | arouses | by the body | by speech | and by the mind | and | , | that | conditioned by fuel | existence | thus | is called  
-Praying in this way, he arouses karman that generates rebirth by means of body, speech, and mind; that is called bhava conditioned by fuel.
+thus | praying | generating appearing again | bhava, (1) (threefold) state(s) of existence, see tribhava | action | arouses | by the body | by speech | and by the mind | and | , | that | caused by fuel | existence | thus | is called  
+Praying in this way, he arouses karman that generates appearing again by means of body, speech, and mind; that is called bhava caused by fuel.
 
 16.18 tatkarmanirjātānāṃ pañcaskandhānāmabhinirvṛttiryā, sā bhavapratyayā jātirityucyate |  
 🚹⨂⑥🆎(tad+karman+nirjāta) 🚹⨂⑥🆎(pañca+skandha) 🚹⨀①(abhinirvṛti) *️⃣🤟🚺⨀①(yad) , *️⃣🤟🚺⨀①(tad) 🚹⨂①🆎(bhava+pratyaya) 🚺⨀①(jāti) ⏏️(iti) 🔵⨀🤟▶️(ucyate)  
-of those produced by that action | of the five collections | the arising | which | , | that | conditioned by existence | birth | thus | is called  
-The arising of the five collections produced by that action is called jāti conditioned by existence.
+of those produced by that action | of the five collections | the arising | which | , | that | caused by existence | birth | thus | is called  
+The arising of the five collections produced by that action is called jāti caused by existence.
 
 16.19 jātyābhinirvṛttānāṃ skandhānāmupacayanaparipākādvināśo bhavati, tadidaṃ jātipratyayaṃ jarāmaraṇamityucyate ||  
 🚹⨂⑥🔽(ta)🆎(jātya+abhinirvṛtta) 🚹⨂⑥(skandha) 🚹⨀①🔽(at)(upacayat) 🚹⨀⑤🆎(na+paripāka) ⏏️(vinā) 🚹⨀⓪(āśu) 🟢⨀🤟▶️(bhavati) , *️⃣🤟🚻⨀①(tad) *️⃣🤟🚻⨀①(idam) 🚹⨀②🆎(jāti+pratyaya) 🚻⨀①🆎(jarā+maraṇa) ⏏️(iti) 🔵⨀🤟▶️(ucyate)  
 of those produced by birth | of the collections | from the accumulation and ripening | not pari-pāka being completely cooked or dressed, Bhpr | destruction | āśo | this | , | tad (tad) this world, R. vi, 102, 25 | known, present | jāti, (1) as in Skt., kind, sort, but with forms of nt. gend | ageing and death | thus | is called  
-The destruction of the skandhas produced by birth, which occurs through their accumulation and ripening, is called jarāmaraṇa conditioned by birth.
+The destruction of the skandhas produced by birth, which occurs through their accumulation and ripening, is called jarāmaraṇa caused by birth.
 
 17.1 evamayaṃ dvādaśāṅgaḥ pratītyasamutpādaḥ anyonyahetukaḥ anyonyapratyayaḥ |  
 ⏏️(evam) *️⃣🤟🚹⨀①(idam) 🚹⨀①🆎(dvādaśa+aṅga) 🚹⨀①🆎(pratītya+samutpāda) *️⃣🤟🚹⨀①(anya) 🚹⨀①🆎(anya+hetuka) 🚹⨀①🆎(anyonya+pratyaya)  
-thus | this | twelve links | dependent origination | mutually caused | anya [cf. Zend anya | mutually conditioned  
-In this way, this twelve-linked pratītyasamutpāda is mutually caused and mutually conditioned.
+thus | this | twelve links | contingent coarising | mutually caused | anya [cf. Zend anya | one another's cause  
+In this way, this twelve-linked pratītyasamutpāda has links that are one another's primary cause and one another's cause.
 
 17.2 na nityo nānityo na saṃskṛto nāsaṃskṛto nāhetuko nāpratyayo na vedayitā na kṣayadharmo na vināśadharmo na nirodhadharmo'nādikālapravṛtto'nucchinno'pravartate nadīsrotavat ||  
 ⏏️(na) 🚹⨀①(nitya) ⏏️(na) 🚹⨀①(anitya) ⏏️(na) 🚹⨀①🔽(ta)(saṃskṛta) ⏏️(na) 🚹⨀①🔽(ta)🆎(na+saṃskṛta) ⏏️(na) 🚹⨀①🆎(na+hetuka) ⏏️(na) 🚹⨀①🆎(na+pratyaya) ⏏️(na) 🟢⨀🤟⏩(vedayati) ⏏️(na) 🚹⨀①🆎(kṣaya+dharma) ⏏️(na) ⏏️(vinā) 🚹⨀①🆎(aśan+dharma) ⏏️(na) 🚹⨀①🆎(nirodha+dharma) 🚹⨀①🔽(ta)🆎(na+ādi+kāla+pravṛtta) 🚹⨀①🔽(ta)🆎(na+ucchinna) 🚺⨀⓪🔽(tā)🆎(na+pravarta) 🚻⨀①🔽(ta)🆎(nadī+srota+vas+vas)  
@@ -1178,7 +1178,7 @@ It is not `nitya` (permanent), not `anitya` (impermanent), not `saṃskṛta` (c
 
 18.1 yadyayaṃ dvādaśāṅgaḥ pratītyasamutpādo'nyonyahetuko'nyonyapratyayaḥ, na nityo nānityo na saṃskṛto nāsaṃskṛto nāhetuko nāpratyayo na vedayitā na kṣayadharmo na vināśadharmo na nirodhadharmo'nādikālapravṛtto'nucchinno'nupravartate nadīsrotavat, atha ca imānyasya dvādaśāṅgasya pratītyasamutpādasya catvāri aṅgāni saṃghātakriyāyai hetutvena pravartante |  
 ⏏️(yadi) *️⃣🤟🚹⨀①(idam) 🚹⨀①🆎(dvādaśa+aṅga) 🚹⨀①🆎(pratītya+samutpāda) *️⃣🤟🚹⨀①(anya) 🚹⨀①🆎(anya+hetuka) 🚹⨀①🆎(anyonya+pratyaya) , ⏏️(na) 🚹⨀①(nitya) ⏏️(na) 🚹⨀①(anitya) ⏏️(na) 🚹⨀①🔽(ta)(saṃskṛta) ⏏️(na) 🚹⨀①🔽(ta)🆎(na+saṃskṛta) ⏏️(na) 🚹⨀①🆎(na+hetuka) ⏏️(na) 🚹⨀①🆎(na+pratyaya) ⏏️(na) 🟢⨀🤟⏩(vedayati) ⏏️(na) 🚹⨀①🆎(kṣaya+dharma) ⏏️(na) ⏏️(vinā) 🚹⨀①🆎(aśan+dharma) ⏏️(na) 🚹⨀①🆎(nirodha+dharma) 🚹⨀①🔽(ta)🆎(na+ādi+kāla+pravṛtta) 🚹⨀①🔽(ta)🆎(na+ucchinna) 🔵⨀🤟▶️(anupravartate) 🚻⨀①🔽(ta)🆎(nadī+srota+vas+vas) , ⏏️(atha) ⏏️(ca) *️⃣🤟🚺⨂①(idam) *️⃣🤟🚹⨀⑥(anya) 🚻⨀⑥🆎(dvādaśa+aṅga) 🚹⨀⑥🆎(pratītya+samutpāda) 🚻⨂①(catur) 🚻⨂①(aṅga) 🚺⨀④🆎(saṃghāta+kriyā) 🚻⨀③🔽(tva)(hetutva) 🔵⨂🤟▶️(pravartate)  
-if | this | twelve links | dependent origination | mutually caused | anya [cf. Zend anya | mutually conditioned | , | not | permanent | not | impermanent | not | constructed | not | unconstructed | not | without a primary primary cause | not | without a cause | not | a perceiver | not | subject to exhaustion | not | subject to destruction | aśan (connected with √ aś) [only aśnā (instr.) and aśnas | not | subject to cessation | proceeding from beginningless time | uninterrupted | proceeds | like the current of a river | , | then | and | these | anya [cf. Zend anya | twelve links | dependent origination | four | links | for the purpose of aggregation | as a primary cause | proceed  
+if | this | twelve links | contingent coarising | mutually caused | anya [cf. Zend anya | one another's cause | , | not | permanent | not | impermanent | not | constructed | not | unconstructed | not | without a primary primary cause | not | without a cause | not | a perceiver | not | subject to exhaustion | not | subject to destruction | aśan (connected with √ aś) [only aśnā (instr.) and aśnas | not | subject to cessation | proceeding from beginningless time | uninterrupted | proceeds | like the current of a river | , | then | and | these | anya [cf. Zend anya | twelve links | contingent coarising | four | links | for the purpose of aggregation | as a primary cause | proceed  
 If this twelve-linked pratītyasamutpāda is mutually caused and mutually saṃskṛta, it is not nitya, not anitya, not saṃskṛta, not asaṃskṛta, not without a primary cause, not without a cause, not a perceiver, not subject to exhaustion, not subject to destruction, and not subject to cessation; it proceeds uninterruptedly from beginningless time like the current of a river, and yet these four links of this twelve-linked pratītyasamutpāda proceed as primary causes for the act of aggregation.
 
 18.2 katamāni catvāri ?  
@@ -1258,18 +1258,18 @@ And then the seed of consciousness, established in the field of action, moistene
 
 18.17 tatratatra upapattyāyatanapratisaṃdhau mātuḥkukṣau nāmarūpāṅkuramabhinirvartayati |  
 🚹⨀①🆎(tad+rata+tra) 🚹⨀⑦🆎(upapatti+āyatana+pratisaṃdhi) 🚺⨀⑤(mātṛ) 🚹⨀⑦(kukṣi) 🚹⨀②🆎(nāma+rūpa+aṅkura) 🟢⨀🤟▶️(abhinirvartayati)  
-in each case | at the point of rebirth in a new sense base | in the mother's | womb | the sprout of phenomenal objects and form | produces  
-In each case, at the point of rebirth in a new sense base, it produces the sprout of phenomenal objects and form in the mother's womb.
+in each case | at the point of appearing again in a new sense base | in the mother's | womb | the sprout of phenomenal objects and form | produces  
+In each case, at the point of appearing again in a new sense base, it produces the sprout of phenomenal objects in the mother's womb.
 
 18.18 sa ca nāmarūpāṅkuro na svayaṃkṛto na parakṛto nobhayakṛto neśvarakṛto na kālapariṇāmito na prakṛtisaṃbhūto na caikakāraṇādhīno nāpyahetusamutpannaḥ |  
 ⏏️(sa) ⏏️(ca) 🚹⨀①🆎(nāma+rūpa+aṅkura) ⏏️(na) 🚹⨀①(svayaṃkṛta) ⏏️(na) 🚹⨀①🔽(ta)🆎(para+kṛta) ⏏️(na) 🚹⨀①🔽(ta)🆎(ubhaya+kṛta) ⏏️(na) 🚹⨀①🔽(ta)🆎(īśvara+kṛta) ⏏️(na) *️⃣🤟🚺⨀①(kim) 🚻⨂⑥🆎(na+lapa) ⏏️(itas) ⏏️(na) 🚹⨀①🆎(prakṛti+sambhūta) ⏏️(na) ⏏️(ca) 🚹⨀①🆎(eka+kāraṇa+adhīna) 🚹⨀①🆎(nāpi+na+hetu+samutpanna)  
 that | and | sprout of phenomenal objects and form | not | self-made | not | made by another | not | made by both | not | made by God | not | transformed by time | not | from this point | not | arisen from primordial nature | not | and | dependent on a single cause | nor arisen without a primary cause  
-And that sprout of phenomenal objects and form is not self-made, nor made by another, nor made by both, nor made by God, nor transformed by time, nor arisen from primordial nature, nor dependent on a single primary cause, nor is it produced without a primary cause.
+And that sprout of phenomenal objects is not self-made, nor made by another, nor made by both, nor made by God, nor transformed by time, nor arisen from primordial nature, nor dependent on a single primary cause, nor is it produced without a primary cause.
 
 18.19 atha ca mātāpitṛsaṃyogadṛtusamavāyādanyeṣāṃ ca pratyayānāṃ samavāyāt tatra tatra āsvādaviddhaṃ vijñānabījamupapattyāyatanapratisaṃghau mātuḥ kukṣau nāmarūpāṅkuramabhinirvartayati, asvāmikeṣu dharmeṣu amameṣu aparigraheṣu ākāśasameṣu māyālakṣaṇasvabhāveṣu hetupratyayānāmavaikalyāt |  
 ⏏️(atha) ⏏️(ca) ?(mātāpitṛsaṃyogadṛtusamavāyādanyeṣāṃ) ⏏️(ca) 🚹⨂⑥(pratyaya) 🟢⨀🤟↩️(samavāyāti) ⏏️(tatra) ⏏️(tatra) 🚻⨀①🔽(ta)🆎(āsvāda+viddha) 🚻⨀①🆎(vijñāna+bīja) 🚹⨁①🆎(upapatti+āyatana+pratisaṃgha) 🚺⨀⑥(mātṛ) 🚹⨀⑦(kukṣi) 🚹⨀②🆎(nāma+rūpa+aṅkura) 🟢⨀🤟▶️(abhinirvartayati) , 🚹⨂⑦🆎(na+svāmika) 🚹⨂⑦(dharma) 🚹⨂⑦🆎(na+mama) 🚹⨂⑦🆎(na+parigraha) *️⃣🤟🚹⨀①🆎(ākāśa+sama) *️⃣🤟🚹⨂⑦(idam) 🚹⨂⑦🆎(māyā+lakṣaṇa+sva+bhāva) 🚻⨀⑤🆎(hetu+pratyaya+na+nāman+vaikalya)  
-then | and | from the union of mother and father, the seasonal combination, and other | and | causes | from the coming together | there | there | pierced by craving | the seed of consciousness | at the junction of the sense bases of rebirth | of the mother | in the womb | the sprout of phenomenal objects | produces | , | in things that have no owner | in phenomena | in things that are not mine | in things equal to space | ākāśa (), (1) region, place: Mv 〔ii.49.3—4〕 kahiṃ … ākāśe | known, present | in existent whose intrinsic nature is the characteristic of illusion | because of the non-deficiency of primary primary cause and primary cause  
-And then, from the union of mother and father, the seasonal combination, and other primary pratyayas coming together, the seed of consciousness pierced by craving produces the sprout of name-and-form in the mother's womb at the junction of the sense bases of rebirth, because of the non-deficiency of primary primary pratyayas and primary pratyayas in existents that have no owner, are not mine, are not grasped, are equal to space, and whose intrinsic nature is the characteristic of illusion.
+then | and | from the union of mother and father, the seasonal combination, and other | and | causes | from the coming together | there | there | pierced by craving | the seed of consciousness | at the junction of the sense bases of appearing again | of the mother | in the womb | the sprout of phenomenal objects | produces | , | in things that have no owner | in phenomena | in things that are not mine | in things equal to space | ākāśa (), (1) region, place: Mv 〔ii.49.3—4〕 kahiṃ … ākāśe | known, present | in existent whose intrinsic nature is the characteristic of illusion | because of the non-deficiency of primary primary cause and primary cause  
+And then, from the union of mother and father, the seasonal combination, and other primary pratyayas coming together, the seed of consciousness pierced by craving produces the sprout of phenomenal objects in the mother's womb at the junction of the sense bases of appearing again, because of the non-deficiency of primary primary pratyayas and primary pratyayas in existents that have no owner, are not mine, are not grasped, are equal to space, and whose intrinsic nature is the characteristic of illusion.
 
 18.20 tadyathā-pañcabhiḥ kāraṇaiḥ cakṣurvijñānamutpadyate |  
 ⏏️🆎(tad+yathā) 🚹⨂③(pañcan) 🚻⨂③(kāraṇa) 🚻⨀①🆎(cakṣus+vijñāna) 🔵⨀🤟▶️(utpadyate)  
@@ -1388,8 +1388,8 @@ And there is the reflection of a face, because of the non-deficiency of primary 
 
 19.6 evamasmāllokāt na kaścit cyutaḥ, nāpyanyatropapannaḥ |  
 ⏏️(evam) *️⃣🤟🚹⨀⑤(idam) 🚹⨀⑤(loka) ⏏️(na) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①🔽(ta)(cyuta) , ⏏️(na) ⏏️(api) ⏏️(anyatra) 🚹⨀①🔽(ta)(upapanna)  
-thus | from this | world | not | anyone | fallen away | , | nor | even | elsewhere | reborn  
-In this way, no one has fallen away from this loka, nor has anyone been reborn elsewhere.
+thus | from this | world | not | anyone | fallen away | , | nor | even | elsewhere | appeared again  
+In this way, no one has fallen away from this loka, nor has anyone appeared again elsewhere.
 
 19.7 asti ca karmaphalaprativijñaptiḥ, hetupratyayānāmavaikalyāt |  
 🟢⨀🤟▶️(asti) ⏏️(ca) 🚺⨀①🆎(karmaphala+prativijñapti) , 🚻⨀⑤🆎(hetu+pratyaya+na+nāman+vaikalya)  
@@ -1418,8 +1418,8 @@ And yet there is the reflection of the lunar orb, because of the non-deficiency 
 
 19.12 evamasmāllokānna kaścit cyutaḥ, nāpyanyatropapannaḥ |  
 ⏏️(evam) *️⃣🤟🚹⨀⑤(idam) 🚹⨀⑤(loka) ⏏️(na) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①🔽(ta)(cyuta) , ⏏️(na) ⏏️(api) ⏏️(anyatra) 🚹⨀①🔽(ta)(upapanna)  
-thus | from this | world | not | anyone | fallen | , | nor | even | elsewhere | reborn  
-In this way, no one has fallen from this loka, nor has anyone been reborn elsewhere.
+thus | from this | world | not | anyone | fallen | , | nor | even | elsewhere | appeared again  
+In this way, no one has fallen from this loka, nor has anyone appeared again elsewhere.
 
 19.13 asti ca karmaphalaprativijñaptiḥ, hetupratyayānāmavaikalyāt ||  
 🟢⨀🤟▶️(asti) ⏏️(ca) 🚺⨀①🆎(karmaphala+prativijñapti) , 🚻⨀⑤🆎(hetu+pratyaya+na+nāman+vaikalya)  
@@ -1428,17 +1428,17 @@ And there is the specific recognition of the fruit of actions, because of the no
 
 20.1 tadyathā agnirupādānapratyaye sati jvalati, upādānavaikalyānna jvalati, evameva karmakleśajanitaṃ vijñānabījaṃ tatra tatra upapattyāyatanapratisaṃghau mātuḥ kukṣau nāmarūpāṅkuramabhinirvartayati, asvāmikeṣu dharmeṣu amameṣu aparigraheṣu ākāśasameṣu māyālakṣaṇasvabhāveṣu hetupratyayānāmavaikalyāt |  
 ⏏️🆎(tad+yathā) 🚹⨀⑦🆎(agni+rupa+ādāna+pratyaya) 🚹⨀⑦🔽(at)(sat) 🟢⨀🤟▶️(jvalati) , 🚻⨀⑤🆎(upādāna+vaikalya) ⏏️(na) 🟢⨀🤟▶️(jvalati) , ⏏️(evam) ⏏️(eva) 🚻⨀①🔽(ta)🆎(karman+kleśa+janita) 🚻⨀①🆎(vijñāna+bīja) ⏏️(tatra) ⏏️(tatra) 🚹⨁①🆎(upapatti+āyatana+pratisaṃgha) 🚺⨀⑤(mātṛ) 🚹⨀⑦(kukṣi) 🚹⨀②🆎(nāma+rūpa+aṅkura) 🟢⨀🤟▶️(abhinirvartayati) , 🚹⨂⑦🆎(na+svāmika) 🚹⨂⑦(dharma) 🚹⨂⑦🆎(na+mama) 🚹⨂⑦🆎(na+parigraha) *️⃣🤟🚹⨀①🆎(ākāśa+sama) *️⃣🤟🚹⨂⑦(idam) 🚹⨂⑦🆎(māyā+lakṣaṇa+sva+bhāva) 🚻⨀⑤🆎(hetu+pratyaya+na+nāman+vaikalya)  
-just as | fire when the cause of fuel is present | being | burns | , | due to the deficiency of fuel | not | burns | , | in the very same way | 1 eva (as in Pali kocid-eva, see PTSD s.v. ka, 2) after kaścid, has extreme indefinitizing force, some … or other (not only unnamed and unknown, but usually imaginary, as in a parable): kaścid eva puruṣaḥ, some man or other (any one at all), after tad yathāpi nāma, SP 〔101.11〕 | produced by action and defilement | the seed of consciousness | there | there | at the junction of the sense bases of rebirth | in the mother's | womb | the sprout of phenomenal objects | brings forth | , | in things equal to space | in phenomena | in things that are not mine | in things that are not grasped | ākāśa (), (1) region, place: Mv 〔ii.49.3—4〕 kahiṃ … ākāśe | known, present | in existent whose intrinsic nature is the characteristic of illusion | due to the non-deficiency of primary primary cause and primary cause  
-Just as fire burns when the condition of fuel is present, but does not burn due to the deficiency of fuel, in the very same way, the seed of consciousness produced by action and defilement brings forth the sprout of name-and-form in the mother's womb at the various junctions of the sense bases of rebirth, because of the non-deficiency of primary primary causes and primary causes in existents that have no owner, are not mine, are not grasped, are equal to space, and whose intrinsic nature is the characteristic of illusion.
+just as | fire when the cause of fuel is present | being | burns | , | due to the deficiency of fuel | not | burns | , | in the very same way | 1 eva (as in Pali kocid-eva, see PTSD s.v. ka, 2) after kaścid, has extreme indefinitizing force, some … or other (not only unnamed and unknown, but usually imaginary, as in a parable): kaścid eva puruṣaḥ, some man or other (any one at all), after tad yathāpi nāma, SP 〔101.11〕 | produced by action and defilement | the seed of consciousness | there | there | at the junction of the sense bases of appearing again | in the mother's | womb | the sprout of phenomenal objects | brings forth | , | in things equal to space | in phenomena | in things that are not mine | in things that are not grasped | ākāśa (), (1) region, place: Mv 〔ii.49.3—4〕 kahiṃ … ākāśe | known, present | in existent whose intrinsic nature is the characteristic of illusion | due to the non-deficiency of primary primary cause and primary cause  
+Just as fire burns when there is fuel as cause, but does not burn due to the deficiency of fuel, in the very same way, the seed of consciousness produced by action and defilement brings forth the sprout of phenomenal objects in the mother's womb at the various junctions of the sense bases of appearing again, because of the non-deficiency of primary primary causes and primary causes in existents that have no owner, are not mine, are not grasped, are equal to space, and whose intrinsic nature is the characteristic of illusion.
 
 20.2 evaṃ ādhyātmikasya pratītyasamutpādasya pratyayopanibandho draṣṭavyaḥ ||  
 ⏏️(evam) 🚹⨀⑥(ādhyātmika) 🚹⨀⑥🆎(pratītya+samutpāda) 🚹⨀①🆎(pratyaya+upanibandha) 🚹⨀①🔽(tavya)(draṣṭavya)  
-thus | of the internal | dependent origination | connection of causes | should be seen  
+thus | of the internal | contingent coarising | connection of causes | should be seen  
 In this way, the connection of causes for internal pratītyasamutpāda should be seen.
 
 21.1 tatra ādhyātmikaḥ pratītyasamutpādaḥ pañcabhirākārairdraṣṭavyaḥ |  
 ⏏️(tatra) 🚹⨀①(ādhyātmika) 🚹⨀①🆎(pratītya+samutpāda) 🚹⨂③(pañcan) 🚹⨂③(ākāra) 🚹⨀①🔽(tavya)(draṣṭavya)  
-there | internal | dependent origination | by five | aspects | should be seen  
+there | internal | contingent coarising | by five | aspects | should be seen  
 In that regard, internal pratītyasamutpāda should be viewed in five aspects.
 
 21.2 katamaiḥ pañcabhiḥ ?  
@@ -1538,13 +1538,13 @@ Hence, it is by a continuous succession of things similar to that.
 
 21.21 evamādhyātmikaḥ pratītyasamutpādaḥ pañcabhirākārairdraṣṭavyaḥ ||  
 ⏏️(evam) 🚹⨀①(ādhyātmika) 🚹⨀①🆎(pratītya+samutpāda) 🚹⨂③(pañcan) 🚹⨂③(ākāra) 🚹⨀①🔽(tavya)(draṣṭavya)  
-thus | internal | dependent origination | by five | aspects | should be seen  
+thus | internal | contingent coarising | by five | aspects | should be seen  
 In this way, internal pratītyasamutpāda should be viewed through five aspects.
 
 22.1 yaḥ kaścid bhadanta śāriputra imaṃ pratītyasamutpādaṃ bhagavatā samyakpraṇītamevaṃ yathābhūtaṃ samyakprajñayā satatasamitamajīvaṃ nirjīvaṃ yathāvadaviparītamajātamabhūtamakṛtamasaṃskṛtamapratighamanālambaṃ śivamabhayamanāhāryamavyayamavyupaśamasvabhāvaṃ paśyati, asataḥ tucchataḥ riktataḥ asārataḥ rogataḥ gaṇḍataḥ śalyataḥ aghataḥ anityataḥ duḥkhataḥ śūnyataḥ anātmataḥ samanupaśyati, na sa pūrvāntaṃ pratisarati-kiṃ nvahamabhūvamatīte'dhvani, kathaṃ nvahamabhūvamatīte'dhvani iti |  
 *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(bhadanta) 🚹⨀①(śāriputra) *️⃣🤟🚹⨀②(idam) 🚹⨀②🆎(pratītya+samutpāda) 🚹⨀③(bhagavat) 🚻⨀①🔽(ta)🆎(samyak+praṇīta) ⏏️(evam) ⏏️(yathābhūtam) 🚺⨀③🆎(samyak+prajñā) 🚻⨀①🆎(sa+tata+sa+mita+na+jīva) 🚻⨀①(nirjīva) ⏏️(yathāvat) 🚻⨀①🔽(ta)🆎(na+viparīta) 🚻⨀①🔽(ta)🆎(na+jāta) 🚻⨀①🔽(ta)🆎(na+bhūta) 🚻⨀①🔽(ta)🆎(na+kṛta) 🚻⨀①🔽(ta)🆎(na+saṃskṛta) 🚻⨀①🆎(na+pratigha) 🚻⨀①🆎(na+ālamba) 🚻⨀①(śiva) 🚻⨀①🆎(na+bhaya) 🚻⨀①🔽(ya)🆎(na+āhārya) 🚹⨀②🆎(avya+yama+vyupaśama+sva+bhāva) 🟢⨀🤟▶️(paśyati) , 🚹⨀⑤🔽(at)🆎(na+sat) ⏏️(tucchatas) ⏏️(riktatas) ⏏️(asāratas) ⏏️(rogatas) 🟢⨁🤟▶️(gaṇḍati) ⏏️(śalyatas) ⏏️(aghatas) ⏏️(anityatas) ⏏️(duḥkhatas) ⏏️(śūnyatas) 🚹⨀①(ana) ⏏️(atmatas) 🟢⨀🤟▶️(samanupaśyati) , ⏏️(na) *️⃣🤟🚹⨀①(tad) 🚹⨀②(pūrvānta) 🟢⨀🤟▶️(pratisarati) *️⃣🤟🚻⨀①(kim) ⏏️(nu) *️⃣👆⚧⨀①(asmad) 🟢⨀👆⏮(bhavati) 🚹⨀⑦🔽(ta)(atīta) 🔴⨀🤟⏮(dhvanyate) , ⏏️(katham) ⏏️(nu) *️⃣👆⚧⨀①(asmad) 🟢⨀👆⏮(bhavati) 🚹⨀⑦🔽(ta)(atīta) 🔴⨀🤟⏮(dhvanyate) ⏏️(iti)  
-whoever | anyone | Bhadanta | Śāriputra | this | dependent origination | by the Bhagavān | properly formulated thus | (it is also often used like an adjective [e.g. evaṃ te vacane rataḥ, rejoicing in such words of thine | as it really is | with right wisdom | constantly and continuously lifeless | as it is, unerring, unborn, non-existent, unmade, unconstructed, without resistance, and without support | as, like (= yathā), MārkP | not to go | not jai jāyati, to wane, perish, Dhātup. xxii, 17 | a-bhūta, adj. (neg. of bhūta, q.v | a-kṛta undone, not committed | unconstructed | a-pratigha (√ han), not to be kept off, not to be vanquished, Mn. xii, 28, &c | an-ālamba unsupported, without stay or support | auspicious, fearless, unseizable, imperishable, and of a nature that is not cessation | as a calamity | an-āhārya not to be seized or taken, not producible, Mn. viii, 202 | avya (said of the woollen Soma strainer) coming from sh | sees | , | as non-existent | as empty | as hollow | as worthless | as a disease | as a boil | as a thorn | from agha, in terms of agha | as impermanent | as suffering | as empty | an-a-, double neg. prefix, = a()-, as in Pali (CPD). In Mv 〔i.14.10〕 (gambhīro) 'nasamuttaro (see samuttara | from atma, in terms of atma | fully perceives | , | not | he | the past extreme | investigates | whether | indeed | I | was | in the past time | sound, tune, L | , | how | indeed | I | was | in the past time | sound, tune, L | thus  
-Bhadanta Śāriputra, whoever sees this pratītyasamutpāda, which was properly formulated by the Bhagavān, as it really is with right wisdom—constantly and continuously lifeless, without a life-force, as it is, unerring, unborn, non-existent, unmade, asaṃskṛta, without resistance, and without support; auspicious, fearless, unseizable, imperishable, and of a nature that is not cessation—and fully perceives it as non-existent, empty, hollow, worthless, a disease, a boil, a thorn, a calamity, impermanent, suffering, empty, and without self, he does not investigate the past extreme, thinking: 'Did I indeed exist in the past time? How did I indeed exist in the past time?'
+whoever | anyone | Bhadanta | Śāriputra | this | contingent coarising | by the Bhagavān | properly formulated thus | (it is also often used like an adjective [e.g. evaṃ te vacane rataḥ, rejoicing in such words of thine | as it really is | with right wisdom | constantly and continuously lifeless | as it is, unerring, unborn, non-existent, unmade, unconstructed, without resistance, and without support | as, like (= yathā), MārkP | not to go | not jai jāyati, to wane, perish, Dhātup. xxii, 17 | a-bhūta, adj. (neg. of bhūta, q.v | a-kṛta undone, not committed | unconstructed | a-pratigha (√ han), not to be kept off, not to be vanquished, Mn. xii, 28, &c | an-ālamba unsupported, without stay or support | auspicious, fearless, unseizable, imperishable, and of a nature that is not cessation | as a calamity | an-āhārya not to be seized or taken, not producible, Mn. viii, 202 | avya (said of the woollen Soma strainer) coming from sh | sees | , | as non-existent | as empty | as hollow | as worthless | as a disease | as a boil | as a thorn | from agha, in terms of agha | as impermanent | as dissatisfaction | as empty | an-a-, double neg. prefix, = a()-, as in Pali (CPD). In Mv 〔i.14.10〕 (gambhīro) 'nasamuttaro (see samuttara | from atma, in terms of atma | fully perceives | , | not | he | the past extreme | investigates | whether | indeed | I | was | in the past time | sound, tune, L | , | how | indeed | I | was | in the past time | sound, tune, L | thus  
+Bhadanta Śāriputra, whoever sees this pratītyasamutpāda, which was properly formulated by the Bhagavān, as it really is with right wisdom—constantly and continuously lifeless, without a life-force, as it is, unerring, unborn, non-existent, unmade, asaṃskṛta, without resistance, and without support; auspicious, fearless, unseizable, imperishable, and of a nature that is not cessation—and fully perceives it as non-existent, empty, hollow, worthless, a disease, a boil, a thorn, a calamity, impermanent, dissatisfying, empty, and not-self, he does not investigate the past extreme, thinking: 'Did I indeed exist in the past time? How did I indeed exist in the past time?'
 
 22.2 aparāntaṃ vā na punaḥ pratisarati-kiṃ nvahaṃ bhaviṣyāmyanāgate'dhvani, āhosvinna bhaviṣyāmyanāgate'dhvani, ko nu bhaviṣyāmyanāgate'dhvani, kathaṃ nu bhaviṣyāmyanāgate'dhvani iti |  
 🚻⨀②(aparānta) ⏏️(vā) ⏏️(na) ⏏️(punar) 🟢⨀🤟▶️(pratisarati) *️⃣🤟🚻⨀①(kim) ⏏️(nu) *️⃣👆⚧⨀①(asmad) 🟢⨀👆⏭(bhavati) 🚹⨀⑦🔽(ta)🆎(na+āgata) 🔴⨀🤟⏮(dhvanyate) , ⏏️(āhosvit) ⏏️(na) 🟢⨀👆⏭(bhavati) 🚹⨀⑦🔽(ta)🆎(na+āgata) 🔴⨀🤟⏮(dhvanyate) , *️⃣🤟🚹⨀①(kim) ⏏️(nu) 🟢⨀👆⏭(bhavati) 🚹⨀⑦🔽(ta)🆎(na+āgata) 🔴⨀🤟⏮(dhvanyate) , ⏏️(katham) ⏏️(nu) 🟢⨀👆⏭(bhavati) 🚹⨀⑦🔽(ta)🆎(na+āgata) 🔴⨀🤟⏮(dhvanyate) ⏏️(iti)  
@@ -1558,13 +1558,13 @@ or does he not investigate the present, thinking: 'What indeed is this? How inde
 
 22.4 yāni ekeṣāṃ śramaṇabrāhmaṇānāṃ pṛthag loke dṛṣṭigatāni bhaviṣyanti, tadyathā-ātmavādapratisaṃyuktāni sattvavādapratisaṃyuktāni jīvavādapratisaṃyuktāni pudgalavādapratisaṃyuktāni kautukamaṅgalavādapratisaṃyuktāni unmiñjitāni nimiñjitāni ca, tānyasya tasmin samaye prahīṇāni bhavanti parijñātāni samucchinnamūlāni tālamastakavadanābhāsagatāni āyatyāmanutpādānirodhadharmāṇi ||  
 *️⃣🤟🚻⨂①(yad) *️⃣🤟🚹⨂⑥(eka) 🚹⨂⑥🆎(śramaṇa+brāhmaṇa) ⏏️(pṛthak) 🚹⨀⑦(loka) 🚻⨂①🆎(dṛṣṭi+gata) 🟢⨂🤟⏭(bhavati) , ⏏️🆎(tad+yathā) 🚻⨂①🔽(ta)🆎(ātman+vāda+pratisaṃyukta) 🚻⨂①🔽(ta)🆎(sattva+vāda+pratisaṃyukta) 🚻⨂①🔽(ta)🆎(jīva+vāda+pratisaṃyukta) 🚻⨂①🔽(ta)🆎(pudgala+vāda+pratisaṃyukta) 🚻⨂①🔽(ta)🆎(kautuka+maṅgala+vāda+pratisaṃyukta) 🚻⨂①🔽(ta)(unmiñjita) 🚻⨂①🔽(ta)(nimiñjita) ⏏️(ca) , 🚹⨀⑥🔽(ya)(tānya) *️⃣🤟🚹⨀⑦(tad) 🚹⨀⑦(samaya) 🚻⨂①🔽(ta)(prahīṇa) 🟢⨂🤟▶️(bhavati) 🚻⨂①(parijñāta) 🚹⨀①🆎(sa+mud) 🚻⨂①🆎(chinna+mūla) 🚻⨂①🔽(ta)🆎(tāla+mastaka+vadana+ābhāsa+gata) 🚺⨀⑦(āyati) 🚹⨂①🆎(na+utpāda) 🚻⨂①🆎(na+nirodha+dharman)  
-which | of some | religious practitioners | separately | in the world | heretical views | will be | , | namely | connected with the doctrine of a self | connected with the doctrine of a being | connected with the doctrine of a life-force | connected with the doctrine of a person | connected with the doctrine of omens and auspicious signs | opened | closed | and | , | those of him | at that | time | given up | cut off at the root | fully understood | sam-ud accord. to some = ‘conversation’ | chinna—mūla cut up by the root, W | like the top of a palm tree | in the future | non-arising | having the nature of non-cessation  
-Whatever heretical views there may be among some `śramaṇabrāhmaṇa` (religious practitioners) in the loka, such as those connected with the doctrine of a self, a being, a life-force, or a person, or those connected with omens and auspicious signs, whether opened or closed, at that time they are `prahīṇa` (given up) by him, fully understood, cut off at the root, like the top of a palm tree, and characterized by non-arising and non-cessation in the future.
+which | of some | religious practitioners | separately | in the world | views | will be | , | namely | connected with the doctrine of a self | connected with the doctrine of a being | connected with the doctrine of a life-force | connected with the doctrine of a person | connected with the doctrine of omens and auspicious signs | opened | closed | and | , | those of him | at that | time | given up | cut off at the root | fully understood | sam-ud accord. to some = ‘conversation’ | chinna—mūla cut up by the root, W | like the top of a palm tree | in the future | non-arising | having the nature of non-cessation  
+Whatever views there may be among some `śramaṇabrāhmaṇa` (religious practitioners) in the loka, such as those connected with the doctrine of a self, a being, a life-force, or a person, or those connected with omens and auspicious signs, whether opened or closed, at that time they are `prahīṇa` (given up) by him, fully understood, cut off at the root, like the top of a palm tree, and characterized by non-arising and non-cessation in the future.
 
 23.1 yo bhadanta śāriputra evaṃvidhadharmakṣāntisamanvitaḥ pratītyasamutpādaṃ samyagavagacchati, tasya tathāgato'rhan samyaksaṃbuddho vidyācaraṇasaṃpannaḥ sugato lokavit puruṣadamyasārathiranattaraḥ śāstā devamanuṣyāṇāṃ buddho bhagavān samyaksaṃbodhiṃ vyākaroti-samyaksaṃbuddho buddho bhaviṣyasīti |  
 *️⃣🤟🚹⨀①(yad) 🚹⨀⓪(bhadanta) 🚻⨀⓪🆎(śāri+putra) 🚹⨀①🔽(ta)🆎(evaṃvidha+dharma+kṣānti+samanvita) 🚹⨀②🆎(pratītya+samutpāda) ⏏️(samyak) 🟢⨀🤟▶️(avagacchati) , *️⃣🤟🚹⨀⑥(tad) 🚹⨀①(tathāgata) 🚹⨀①(arhat) 🚹⨀①(samyaksaṃbuddha) 🚹⨀①🆎(vidyā+caraṇa+sampanna) 🚹⨀①(sugata) 🚹⨀①🆎(loka+vid) 🚹⨀①🆎(puruṣa+damya+sārathi) 🚹⨀①🔽(tara)(anattara) 🚹⨀①(śāstṛ) 🚹⨂⑥(devamanuṣya) 🚹⨀①(buddha) 🚹⨀①(bhagavat) 🚺⨀②🆎(samyak+saṃbodhi) 🟢⨀🤟▶️(vyākaroti) 🚹⨀①(samyaksaṃbuddha) 🚹⨀①(buddha) 🟢⨀🤘⏭(bhavati) ⏏️(iti)  
-who | Bhadanta | Śāriputra | endowed with such a receptivity to the dharma | dependent origination | understands correctly | ava-√ gam -gacchati (Subj. -gacchāt | , | to him | the Tathāgata | the arhan | the Samyaksaṃbuddha | perfected in knowledge and conduct | the Sugata | the unsurpassed | the charioteer of those to be tamed | ? | the Śāstṛ | of gods and men | the Buddha | the Bhagavān | perfect awakening | prophesies | the Samyaksaṃbuddha | the Buddha | you will be | thus  
-Bhadanta Śāriputra, the `Tathāgata` (thus-gone one), the Arhat, the perfectly Buddha, who is perfected in knowledge and conduct, the `Sugata` (well-gone one), the knower of the world, the charioteer of those to be tamed, the unsurpassed `Śāstṛ` (teacher) of gods and men, the Buddha, the Bhagavān, prophesies `samyaksaṃbodhi` (perfect awakening) to him who thus understands pratītyasamutpāda: 'You will become a perfectly awakened Buddha.'
+who | Bhadanta | Śāriputra | endowed with such a receptivity to the dharma | contingent coarising | understands correctly | ava-√ gam -gacchati (Subj. -gacchāt | , | to him | the Tathāgata | the arhan | the Samyaksaṃbuddha | perfected in knowledge and conduct | the Sugata | the unsurpassed | the charioteer of those to be tamed | ? | the Śāstṛ | of gods and men | the Buddha | the Bhagavān | perfect awakening | prophesies | the Samyaksaṃbuddha | the Buddha | you will be | thus  
+Bhadanta Śāriputra, the Tathāgata, the Arhat, the Samyaksaṃbuddha, who is perfected in knowledge and conduct, the Sugata, the knower of the world, the charioteer of those to be tamed, the unsurpassed Śāstṛ of gods and men, the Buddha, the Bhagavān, prophesies `samyaksaṃbodhi` (perfect awakening) to him who thus understands pratītyasamutpāda: 'You will become a perfectly awakened Buddha.'
 
 23.2 maitreyeṇa bodhisattvena mahāsattvena evamuktam ||  
 🚹⨀③(maitreya) 🚹⨀③(bodhisattva) 🚹⨀③(mahāsattva) ⏏️(evam) 🚻⨀①🔽(ta)(ukta)  
@@ -1584,4 +1584,4 @@ And those bhikṣu departed.
 25.1 āryaśālistambaṃ nāma mahāyānasūtraṃ saṃpūrṇam ||  
 🚻⨀②🆎(ārya+śāli+stamba) ⏏️(nāma) 🚻⨀①🆎(mahā+yāna+sūtra) 🚻⨀①(sampūrṇa)  
 the liberated Śālistamba | by name | Mahāyāna sūtra | is complete  
-The liberated Śālistamba Mahāyāna sūtra is complete.
+The Śālistamba Mahāyāna sūtra is complete.

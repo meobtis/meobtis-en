@@ -63,14 +63,14 @@ Of which four?
 3.2 7 duḥkham ā*rya*satyasya duḥkhasamudayasya *duḥkhanirodhasya* duḥkhanirodhagāminī pratipad *ārya*satyasya i*ti* /  
 🚻⨀①(duḥkha) 🚻⨀⑥🆎(ārya+satya) 🚹⨀⑥🆎(duḥkha+samudaya) 🚹⨀⑥🆎(duḥkha+nirodha) 🚺⨀①🆎(duḥkha+nirodha+gāmin) 🚺⨀①(pratipad) 🚻⨀⑥🆎(ārya+satya) ⏏️(iti)  
 dissatisfaction | of the realisation | of the origin of dissatisfaction | of the cessation of dissatisfaction | leading to the cessation of dissatisfaction | course of practice | of the realisation | thus  
-Of the realisation of dissatisfaction, of the origin of dissatisfaction, of the cessation of dissatisfaction, and of the realisation of the path leading to the cessation of dissatisfaction—thus.
+Of the realisation of dissatisfaction, of the origin of dissatisfaction, of the cessation of dissatisfaction, and of the realisation of the path leading to the cessation of dissatisfaction — thus.
 
 3.3 8 + + .o + .ai .r. + *sa*tyasūtraṃ samāptaḥ /  
 🚻⨀①🆎(satya+sūtra) 🚹⨀①🔽(ta)(samāpta)  
 discourse on truth | concluded  
-... The Satyasūtra is concluded.
+The Satyasūtra is concluded.
 
 3.4 9 rakṣaṃ bhavatu // + + + syasya svāhā //  
 🚻⨀①(rakṣa) 🟢⨀🤟⏹(bhavati) 🚹⨀⑥(sya) ⏏️(svāhā)  
 protection | may it be | of this | hail  
-May there be protection. ... Hail.
+May there be protection. ... `svāhā`

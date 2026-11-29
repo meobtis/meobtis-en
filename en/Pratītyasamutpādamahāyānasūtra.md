@@ -1,4 +1,5 @@
 ---
+english_title: "The Mahāyāna Sūtra on Contingent Coarising"
 title: Pratītyasamutpādamahāyānasūtra
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist

@@ -1,4 +1,5 @@
 ---
+english_title: "The Four Assemblies Sūtra"
 title: catuṣpariṣat sūtram
 script: romanized
 category: sūtrapiṭaka/mahāyānasūtra

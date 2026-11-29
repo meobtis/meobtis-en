@@ -1,4 +1,5 @@
 ---
+english_title: "Ajitasena’s Prediction"
 title: Ajitasenavyākaraṇa
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist

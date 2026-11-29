@@ -1,4 +1,5 @@
 ---
+english_title: "The Discourse on the Rice Seedling"
 title: Śālistambasūtram
 script: romanized
 category: sūtrapiṭaka/mahāyānasūtra

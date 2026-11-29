@@ -1,4 +1,5 @@
 ---
+english_title: "The Discourse on the Truths"
 title: Satyasūtra
 category: Buddhist Religious Literature
 section: Religious Literature / Buddhist

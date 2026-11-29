@@ -1,4 +1,5 @@
 ---
+english_title: "The Heart of the Perfection of Wisdom"
 title: Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā]
 script: romanized
 category: sūtrapiṭaka/prajñāpāramitā

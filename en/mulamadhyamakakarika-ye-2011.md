@@ -1,5 +1,7 @@
 ---
 title: "Mūlamadhyamakakārikā"
+english_title: "Root Verses on the Middle Way"
+edition: "nagarjuna:mulamadhyamakakarika-ye-2011"
 author: "Nāgārjuna"
 editor: "Ye Shaoyong (叶少勇)"
 script: iast
@@ -11,6 +13,24 @@ conventions: "A leading * on a chapter title marks a title reconstructed by the 
 ---
 
 # Mūlamadhyamakakārikā (Root Verses on the Middle Way)
+
+## Introduction
+
+The *Mūlamadhyamakakārikā* (Root Verses on the Middle Way) is the treatise in verse by Nāgārjuna on which the Madhyamaka tradition rests. Ye Shaoyong describes it as taking up the discourses on the `prajñāpāramitā` (perfection of wisdom) and opening the way to Madhyamaka, with the teaching that all is empty: existing things are nothing but verbal designations, with no intrinsic entity answering to them. The "middle" of the title is the middle way, free of the two extremes. Little is certain about Nāgārjuna's life; the provisional scholarly consensus that Ye reports places the author of this work in South India, active about 150–250 CE, chiefly in the Andhra region under the Sātavāhana rulers.[^ye2011]
+
+Two verses of homage are followed by twenty-seven chapters in the `śloka` metre, 445 verses in this text.[^ye2011] The chapters begin with causes and with going, pass through the sense bases, the collections and the components, action and its agent, the self and time, and come to the Thus-gone One, the realisations, extinguishment, the twelve links and views.
+
+Chapter after chapter asks whether the thing under examination can be found with a `svabhāva` (intrinsic nature). Ye identifies the chief method as non-implicative negation (`prasajya-pratiṣedha`): consequences that an opponent cannot accept are drawn from the opponent's own position, and to refute one side is not to affirm its opposite.[^ye2011] The fifteenth chapter argues that an intrinsic nature arising from causes would be something made, whereas intrinsic nature is not fabricated and does not depend on anything else. It recalls that in the Instruction to Kātyāyana the Bhagavān rejected both "it exists" and "it does not exist", the one being a grasping at the eternal and the other the view of annihilation.
+
+The twenty-fourth chapter meets the objection that if everything is empty, the four realisations cannot exist. The reply rests on two truths, the conventional and the ultimate: without relying on convention the ultimate is not taught. Its eighteenth verse reads: "That which is `pratītyasamutpāda` (contingent coarising) we declare to be `śūnyatā` (emptiness); that is `prajñapti` (designation) in dependence; that itself is the middle way." Emptiness is not itself to be held as a view: those who make a view of it are called incurable (in the thirteenth chapter). Ye reads contingent coarising here as a synonym for emptiness, and the middle way not as a compromise between existence and non-existence but as the dissolution of both.[^ye2011]
+
+Ye counts eleven Indian commentators known by name. Seven commentaries survive in Sanskrit, Tibetan or Chinese: the *Akutobhayā*, those of Piṅgala, Asaṅga (on the verses of homage), Buddhapālita, Bhāviveka and Sthiramati, and Candrakīrti's *Prasannapadā*, the only one preserved whole in Sanskrit. Kumārajīva's Chinese translation of the verses with Piṅgala's commentary, completed in 409, is the earliest translation.[^ye2011] The Sanskrit verses were long known through their quotation in the *Prasannapadā*. Examining microfilms of palm leaves from Tibet from 2003, Ye identified three folios of a separate copy of the verses, preserving 107 of them, and eleven folios of Buddhapālita's commentary. Their script dates them between the latter half of the sixth century and the first half of the seventh, and their readings generally agree with the earlier commentaries rather than with Candrakīrti.[^ye2007][^yestudy] Ye accordingly distinguishes an early line of transmission from that of the *Prasannapadā*.[^ye2011]
+
+### About this translation
+
+The translation is made from the [Sanskrit of Ye's critical text](https://meobtis.github.io/read/nagarjuna/mulamadhyamakakarika-ye-2011/). Ye takes J. W. de Jong's edition as the base, revises it from the manuscripts and from later scholarship, and aims to recover the form of the verses attested by the *Akutobhayā*, following its Tibetan translation for their order and numbering.[^ye2011] Readers who know de Jong's numbering will find the second and third verses of the first chapter in the opposite order, and will not find the verses that he numbers 12.6 and 23.20.[^comparison]
+
+Each line of English renders half a verse. Sanskrit terms kept in the text are glossed where they first occur in each chapter, and the interlinear view gives the Sanskrit with its grammar and a word-by-word gloss. The translation was produced with kavi, using Claude as the model for its three stages, then compared verse by verse with an earlier, more literal translation and corrected. The verses are not numbered here.
 
 ## The first chapter, named the Examination of Causes
 
@@ -1406,3 +1426,8 @@ which, and why will the `dṛṣṭis` of the eternal and so on come to be?
 
 He who taught the true `dharma` (teaching) for the giving up of all `dṛṣṭis`,  
 out of compassion: to him, Gautama, I bow.
+
+[^ye2011]: Ye, S. (2011). *Zhonglun song: Fan Zang Han hejiao, daodu, yizhu* [Mūlamadhyamakakārikā: Critical editions of the Sanskrit, Tibetan and Chinese versions, with reading guide and annotated translation] (Sanskrit–Tibetan–Chinese Buddhist Texts Series 1). Zhongxi Book Company.
+[^ye2007]: Ye, S. (2007). A re-examination of the *Mūlamadhyamakakārikā* on the basis of the newly identified Sanskrit manuscripts from Tibet. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 10*, 149–170.
+[^yestudy]: Ye, S. (2011). *Zhonglun song yu Fohu shi: Jiyu xin faxian Fanwen xieben de wenxianxue yanjiu* [Mūlamadhyamakakārikā and Buddhapālita's commentary: A philological study on the basis of newly identified Sanskrit manuscripts]. Zhongxi Book Company. https://fanfoyan.com/publi/diss.pdf
+[^comparison]: MEOBTIS. (n.d.). *Ye Shaoyong's critical text of the Mūlamadhyamakakārikā compared with the other Sanskrit texts*. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/nagarjuna/blob/main/comparison/mmk-ye-2011-vs-other-texts.md

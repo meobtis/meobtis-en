@@ -42,11 +42,13 @@ Here, Śāriputra, all phenomena have the `lakṣaṇa` (characteristic) of empt
 
 There is no knowledge, no `avidyā` (ignorance), no exhaustion of knowledge, no exhaustion of ignorance, and so forth up to no `jarāmaraṇa` (ageing and death), no exhaustion of ageing and death; no `duḥkha` (dissatisfaction), `samudaya` (origin), `nirodha` (cessation), or `mārga` (path); no knowledge, no attainment.
 
-And a bodhisattva, relying on the prajñāpāramitā, dwells without obstruction of the `citta` (mind). Because there is no obstruction of the mind, he is unafraid, has passed beyond `viparyāsa` (distortion), and has `niṣṭhanirvāṇa` (final extinguishment). All the Buddhas who abide in the three times, relying on the prajñāpāramitā, have fully awakened to unsurpassed `samyaksaṃbodhi` (perfect awakening).
+And a bodhisattva, relying on the prajñāpāramitā, dwells without obstruction of the `citta` (mind).[^reading] Because there is no obstruction of the mind, he is unafraid, has passed beyond `viparyāsa` (distortion), and has `niṣṭhanirvāṇa` (final extinguishment). All the Buddhas who abide in the three times, relying on the prajñāpāramitā, have fully awakened to unsurpassed `samyaksaṃbodhi` (perfect awakening).
 
 Therefore the great `mantra` (incantation) of the prajñāpāramitā should be known: the incantation of great `vidyā` (knowledge), the unsurpassed incantation, the incantation equal to the unequalled, the allayer of all dissatisfaction, the `satya` (truth) because it is not false, the incantation spoken in the prajñāpāramitā. It is as follows:
 
-> `gate gate pāragate pārasaṃgate bodhi svāhā` 
+> `gate gate pāragate pārasaṃgate bodhi svāhā`  
 > Gone, gone, gone beyond, gone completely beyond, awakening, `svāhā`
 
 Thus the Discourse of the Heart of the Perfection of Wisdom is completed.
+
+[^reading]: Emendation: the translation reads *bodhisattvaśca* and *viharaty acittāvaraṇaḥ*; the DSBC text reads *bodhisattvasya(śca ?)* … *viharati cittāvaraṇaḥ*.

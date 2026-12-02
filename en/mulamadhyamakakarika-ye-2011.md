@@ -18,7 +18,7 @@ conventions: "A leading * on a chapter title marks a title reconstructed by the 
 
 The *Mūlamadhyamakakārikā* (Root Verses on the Middle Way) is the treatise in verse by Nāgārjuna on which the Madhyamaka tradition rests. Ye Shaoyong describes it as taking up the discourses on the `prajñāpāramitā` (perfection of wisdom) and opening the way to Madhyamaka, with the teaching that all is empty: existing things are nothing but verbal designations, with no intrinsic entity answering to them. The "middle" of the title is the middle way, free of the two extremes. Little is certain about Nāgārjuna's life; the provisional scholarly consensus that Ye reports places the author of this work in South India, active about 150–250 CE, chiefly in the Andhra region under the Sātavāhana rulers.[^ye2011]
 
-Two verses of homage are followed by twenty-seven chapters in the `śloka` metre, 445 verses in this text.[^ye2011] The chapters begin with causes and with going, pass through the sense bases, the collections and the components, action and its agent, the self and time, and come to the Thus-gone One, the realisations, extinguishment, the twelve links and views.
+Two verses of homage are followed by twenty-seven chapters in the `śloka` metre, 445 verses in this text.[^ye2011] The chapters begin with causes and with going, pass through the sense bases, the collections and the components, action and its agent, the self and time, and come to the Tathāgata, the realisations, extinguishment, the twelve links and views.
 
 Chapter after chapter asks whether the thing under examination can be found with a `svabhāva` (intrinsic nature). Ye identifies the chief method as non-implicative negation (`prasajya-pratiṣedha`): consequences that an opponent cannot accept are drawn from the opponent's own position, and to refute one side is not to affirm its opposite.[^ye2011] The fifteenth chapter argues that an intrinsic nature arising from causes would be something made, whereas intrinsic nature is not fabricated and does not depend on anything else. It recalls that in the Instruction to Kātyāyana the Bhagavān rejected both "it exists" and "it does not exist", the one being a grasping at the eternal and the other the view of annihilation.
 
@@ -531,9 +531,9 @@ feeling and indeed feeler, and whatever things there are:
 It is not only of `saṃsāra` that a prior limit is not found;  
 of all existents too a prior limit is not found.
 
-## The twelfth chapter, named the Examination of Suffering
+## The twelfth chapter, named the Examination of Dissatisfaction
 
-Some maintain that `duḥkha` (suffering) is made by itself, made by another, made by both, or without a primary cause;  
+Some maintain that `duḥkha` (dissatisfaction) is made by itself, made by another, made by both, or without a primary cause;  
 and that it is something made is not fitting.
 
 If it were made by itself, then it would not come to be contingently;  
@@ -816,7 +816,7 @@ Not one thing, not diverse things, without annihilation, not eternal:
 this is that deathless teaching of the lords of the world, of the Buddhas.
 
 When the fully awakened ones do not arise and when, again, the disciples have perished,  
-the knowledge of the solitary Buddhas proceeds without association.
+the knowledge of the solitary Buddhas proceeds without conjunction.
 
 ## The nineteenth chapter, named the Examination of Time
 
@@ -977,37 +977,37 @@ then one is born in those same `skandhas` (collections) in which one dies.
 Thus the continuity of `bhava` is not fitting in any of the three times;  
 how is that which does not exist in the three times a continuity of `bhava`?
 
-## The twenty-second chapter, named the Examination of the Thus-gone One
+## The twenty-second chapter, named the Examination of the Tathāgata
 
 He is not the `skandhas` (collections), nor other than the `skandhas`; the `skandhas` are not in him, nor he in them;  
-the `tathāgata` (thus-gone one) does not possess the `skandhas`. Which, then, is the `tathāgata`?
+the Tathāgata does not possess the `skandhas`. Which, then, is the Tathāgata?
 
 If the Buddha, taking up the `skandhas`, does not exist by intrinsic nature,  
 and how can one who does not exist by intrinsic nature exist by `parabhāva` (extrinsic nature)?
 
 It is possible that one who is contingent on `parabhāva` is not a self;  
-and how will one who is not-self be a `tathāgata`?
+and how will one who is not-self be a Tathāgata?
 
 And if there is no `svabhāva` (intrinsic nature), how could there be `parabhāva`?  
-Without `svabhāva` and `parabhāva`, who is that `tathāgata`?
+Without `svabhāva` and `parabhāva`, who is that Tathāgata?
 
-If there were some `tathāgata` without taking up the `skandhas`,  
+If there were some Tathāgata without taking up the `skandhas`,  
 he would now take them up, and then he would exist by taking them up.
 
-And there is no `tathāgata` whatever without taking up the `skandhas`;  
+And there is no Tathāgata whatever without taking up the `skandhas`;  
 and how will one who does not exist without taking them up take them up?
 
 And there is no `upādāna` (fuel) whatever that has not been taken up,  
-and there is in no way a `tathāgata` without `upādāna`.
+and there is in no way a Tathāgata without `upādāna`.
 
 One who, sought in five ways, does not exist as the same or as other:  
-how could that `tathāgata` be designated by `upādāna`?
+how could that Tathāgata be designated by `upādāna`?
 
 This `upādāna` too is not found by `svabhāva`;  
 and how can what does not exist by `svabhāva` exist by `parabhāva`?
 
 Thus `upādāna` and the taker of fuel are empty in every respect;  
-and how could an empty `tathāgata` be designated by what is empty?
+and how could an empty Tathāgata be designated by what is empty?
 
 Even 'empty' is not to be said, nor would 'not empty' be,  
 nor 'both', nor 'neither'; but it is said for the purpose of `prajñapti` (designation).
@@ -1015,17 +1015,17 @@ nor 'both', nor 'neither'; but it is said for the purpose of `prajñapti` (desig
 Whence the four, the eternal, the non-eternal and so on, here in the calm one?  
 And whence the four, the finite, the infinite and so on, here in the calm one?
 
-But one who holds the dense grasp that the `tathāgata` exists,  
+But one who holds the dense grasp that the Tathāgata exists,  
 or who imagines that he does not exist, would imagine it of one who is extinguished.
 
 And when he is empty by intrinsic nature, the thought is not possible at all  
 that after cessation the Buddha exists or does not exist.
 
 Those who proliferate about the Buddha, who is beyond `prapañca` (proliferation) and imperishable,  
-all of them, struck down by `prapañca`, do not see the `tathāgata`.
+all of them, struck down by `prapañca`, do not see the Tathāgata.
 
-Whatever `svabhāva` the `tathāgata` has, that `svabhāva` this world has;  
-the `tathāgata` is without `svabhāva`; this world is without `svabhāva`.
+Whatever `svabhāva` the Tathāgata has, that `svabhāva` this world has;  
+the Tathāgata is without `svabhāva`; this world is without `svabhāva`.
 
 ## The twenty-third chapter, named the Examination of Distortion
 
@@ -1090,7 +1090,7 @@ If self, the pure, the permanent and happiness are found,
 then self, the pure, the permanent and happiness are not distortions.
 
 If self, the pure, the permanent and happiness are not found,  
-then not-self, the impure, the impermanent and `duḥkha` (suffering) are not found at all.
+then not-self, the impure, the impermanent and `duḥkha` (dissatisfaction) are not found at all.
 
 Thus `avidyā` (ignorance) ceases through the cessation of distortion;  
 when `avidyā` has ceased, `saṃskāras` (mental constructions) and the rest cease.
@@ -1163,7 +1163,7 @@ therefore no `dharma` whatever is found that is not empty either.
 If all this is not empty, there is no rising and no falling;  
 it follows for you that the four `āryasatya` are non-existent.
 
-Whence will there be `duḥkha` (suffering) that is not contingently coarisen?  
+Whence will there be `duḥkha` (dissatisfaction) that is not contingently coarisen?  
 For `duḥkha` is said to be impermanent, and that is not found where there is intrinsic nature.
 
 How will what is found by `svabhāva` originate again?  
@@ -1205,8 +1205,8 @@ what is there to be done for what is not empty? For `svabhāva` is not made.
 For according to you the fruit is found without `dharma` and `adharma`;  
 and according to you a fruit occasioned by `dharma` and `adharma` is not found.
 
-Or if, according to you, a fruit occasioned by dharma and non-dharma is found,  
-how, according to you, is a fruit arisen from dharma and non-dharma not empty?
+Or if, according to you, a fruit occasioned by `dharma` and `adharma` is found,  
+how, according to you, is a fruit arisen from `dharma` and `adharma` not empty?
 
 And you repudiate all worldly conventions,  
 since you repudiate `pratītyasamutpāda`, `śūnyatā`.
@@ -1321,10 +1321,10 @@ When there is `upādāna`, the `bhava` (existence) of the taker of fuel proceeds
 for if he were without `upādāna`, he would be released, and there would be no `bhava`.
 
 And that `bhava` is the five `skandhas` (collections); from `bhava` `jāti` (birth) proceeds;  
-there are `jarāmaraṇa` (ageing and death), `duḥkha` (suffering) and so on, and sorrows together with lamentations.
+there are `jarāmaraṇa` (ageing and death), `duḥkha` (dissatisfaction) and so on, and sorrows together with lamentations.
 
 Displeasure and despairs: all this proceeds from `jāti`;  
-thus there is the coming to be of this whole mass of suffering.
+thus there is the coming to be of this whole collection of dissatisfaction.
 
 The unknowing one constructs `saṃskāras`, the root of `saṃsāra` (cycle of rebirth); hence  
 the unknowing one is the agent; therefore the knowing one is not, because he sees `tattva` (reality).
@@ -1333,7 +1333,7 @@ When `avidyā` has ceased, there is no coming to be of `saṃskāras`;
 but the cessation of `avidyā` is through the cultivation of this very knowledge.
 
 Through the cessation of this one and that, this one and that does not proceed;  
-this whole mass of suffering thus rightly ceases.
+this whole collection of dissatisfaction thus rightly ceases.
 
 ## The twenty-seventh chapter, named the Examination of Views
 

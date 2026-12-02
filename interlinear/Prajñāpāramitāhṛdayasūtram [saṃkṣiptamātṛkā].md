@@ -24,7 +24,7 @@ technical_details:
   Parallel Devanāgarī version: प्रज्ञापारमिताहृदयसूत्रम् [संक्षिप्तमातृका]
 ---
 
-# Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā] (The Discourse of the Heart of the Perfection of Wisdom the concise text)
+# Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā] (The Discourse of the Heart of the Perfection of Wisdom the concise version)
 
 1.1 prajñāpāramitāhṛdayasūtram|  
 🚻⨀①🆎(prajñā+pāramitā+hṛdaya+sūtra)  
@@ -35,7 +35,7 @@ discourse on the heart of the perfection of wisdom
 concise matrix
 
 The Discourse of the Heart of the Perfection of Wisdom  
-the concise text
+the concise version
 
 2.1 namaḥ sarvajñāya||  
 🚻⨀①(namas) 🚹⨀④🆎(sarva+jña)  
@@ -43,9 +43,9 @@ homage | to the All Knowing
 Homage to the `sarvajña` (All Knowing).
 
 3.1 āryāvalokiteśvarabodhisattvo gambhīrāyāṃ prajñāpāramitāyāṃ caryāṃ caramāṇo vyavalokayati sma|  
-🚹⨀①(ārya) 🚹⨀①(avalokiteśvara) 🚹⨀①(bodhisattva) 🚺⨀⑦(gambhīra) 🚺⨀⑦🆎(prajñā+pāramitā) 🚺⨀②(caryā) 🚹⨀①🔽(māna)(caramāṇa) 🟢⨀🤟▶️(vyavalokayati) ⏏️(sma)  
-ārya | Avalokiteśvara | bodhisattva | in the profound | in the perfection of wisdom | practice | practising | examines closely | (past)  
-The bodhisattva ārya Avalokiteśvara, while carrying out the practice in the profound `prajñāpāramitā` (perfection of wisdom), looked closely.
+🚹⨀①🆎(ārya+avalokiteśvara+bodhisattva) 🚺⨀⑦(gambhīra) 🚺⨀⑦🆎(prajñā+pāramitā) 🚺⨀②(caryā) 🚹⨀①🔽(māna)(carati) 🟢⨀🤟▶️(vyavalokayati) ⏏️(sma)  
+the liberated bodhisattva Avalokiteśvara | in the profound | in the perfection of wisdom | practice | practising | examines closely | (past)  
+The liberated bodhisattva Avalokiteśvara, while carrying out the practice in the profound `prajñāpāramitā` (perfection of wisdom), looked closely.
 
 3.2 pañca skandhāḥ, tāṃśca svabhāvaśūnyān paśyati sma||  
 🚹⨂①(pañcan) 🚹⨂①(skandha) , *️⃣🤟🚹⨂②(tad) ⏏️(ca) 🚹⨂②🆎(sva+bhāva+śūnya) 🟢⨀🤟▶️(paśyati) ⏏️(sma)  
@@ -102,13 +102,15 @@ There is no knowledge, no `avidyā` (ignorance), no exhaustion of knowledge, no 
 bodhisattva | and | perfection of wisdom | having relied on | dwells | without obstruction of mind  
 And a bodhisattva, relying on the prajñāpāramitā, dwells without obstruction of the `citta` (mind).
 
+*(Emendation: the translation reads bodhisattvaśca and viharaty acittāvaraṇaḥ; the DSBC text reads bodhisattvasya(śca ?) … viharati cittāvaraṇaḥ.)*
+
 8.2 cittāvaraṇanāstitvādatrasto viparyāsātikrānto niṣṭhanirvāṇaḥ|  
-🚻⨀①🆎(citta+avara+nanā) 🚻⨀⑤🔽(tva)(astitva) 🚹⨀①🔽(ta)🆎(na+trasta) 🚹⨀①🔽(ta)🆎(viparyāsa+atikrānta) 🚹⨀①🆎(niṣṭha+nirvāṇa)  
-of obstruction of mind, non- | because of existence | unafraid | gone beyond distortion | having final extinguishment  
+🚻⨀⑤🔽(tva)🆎(citta+āvaraṇa+na+astitva) 🚹⨀①🔽(ta)🆎(na+trasta) 🚹⨀①🔽(ta)🆎(viparyāsa+atikrānta) 🚹⨀①🆎(niṣṭha+nirvāṇa)  
+because of the non-existence of obstruction of mind | unafraid | gone beyond distortion | having final extinguishment  
 Because there is no obstruction of the mind, he is unafraid, has passed beyond `viparyāsa` (distortion), and has `niṣṭhanirvāṇa` (final extinguishment).
 
 8.3 tryadhvavyavasthitāḥ sarvabuddhāḥ prajñāpāramitāmāśritya anuttarāṃ samyaksaṃbodhimabhisaṃbuddhāḥ||  
-🚹⨂①🔽(ta)🆎(tri+adhvan+vyavasthita) 🚹⨂①🆎(sarva+buddha) 🚺⨀②🆎(prajñā+pāramitā) 🔽(ya)(āśrayati) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🚹⨂①(abhisambuddha)  
+🚹⨂①🔽(ta)🆎(tri+adhvan+vyavasthita) 🚹⨂①🆎(sarva+buddha) 🚺⨀②🆎(prajñā+pāramitā) 🔽(ya)(āśrayati) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🚹⨂①🔽(ta)(abhisaṃbuddha)  
 abiding in the three times | all Buddhas | perfection of wisdom | having relied on | unsurpassed | perfect awakening | fully awakened  
 All the Buddhas who abide in the three times, relying on the prajñāpāramitā, have fully awakened to unsurpassed `samyaksaṃbodhi` (perfect awakening).
 

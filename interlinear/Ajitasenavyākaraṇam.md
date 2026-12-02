@@ -34,7 +34,7 @@ Thus heard by me. At one time Bhagavān was dwelling at Śrāvastī in the Jetav
 2.2 tadyathā āyuṣmatā cājñātakauṇḍinyena āyuṣmatā ca mahānāmnā āyuṣmatā ca revatena āyuṣmatā ca vakkulena āyuṣmatā ca śāripu[treṇa āyuṣmatā ca] pūrṇena maitrāyaṇī[putreṇa] ca śrāvakaniyutaiḥ |  
 ⏏️🆎(tad+yathā) 🚹⨀③(āyuṣmat) ⏏️(ca) 🚹⨀③(ājñātakauṇḍinya) 🚹⨀③(āyuṣmat) ⏏️(ca) 🚹⨀③🆎(mahā+nāman) 🚹⨀③(āyuṣmat) ⏏️(ca) 🚹⨀③(revata) 🚹⨀③(āyuṣmat) ⏏️(ca) 🚹⨀③(vakkula) 🚹⨀③(āyuṣmat) ⏏️(ca) 🚹⨀③🆎(śāri+putra) 🚹⨀③(āyuṣmat) ⏏️(ca) 🚹⨀③(pūrṇa) 🚺⨀⑥(maitrāyaṇī) 🚹⨀③(putra) ⏏️(ca) 🚻⨂③🆎(śrāvaka+niyuta)  
 namely | with āyuṣmān | and | with Ājñātakauṇḍinya | with āyuṣmān | and | with Mahānāman | with āyuṣmān | and | with Revata | with āyuṣmān | and | with Vakkula | with āyuṣmān | and | with Śāriputra | with āyuṣmān | and | with Pūrṇa | Maitrāyaṇī | with the son | and | with millions of disciples  
-namely, āyuṣmān Ājñātakauṇḍinya, āyuṣmān Mahānāman, āyuṣmān Revata, āyuṣmān Vakkula, āyuṣmān Śāriputra, and āyuṣmān Pūrṇa Maitrāyaṇīputra, along with niyutas of śrāvakas.
+namely, āyuṣmān Ājñātakauṇḍinya, āyuṣmān Mahānāman, āyuṣmān Revata, āyuṣmān Vakkula, āyuṣmān Śāriputra, and āyuṣmān Pūrṇa Maitrāyaṇīputra, along with niyutas (a great number) of śrāvakas.
 
 2.3 te sarve yena bhagavān yena ca jetavanaṃ vihāraṃ tenopasaṃkrāntā bhagavataḥ pādau śirasābhivandya bhagavataḥ puratas tasthur dvātriṃśatā bodhisatvasahasraiḥ |  
 *️⃣🤟🚹⨂①(tad) *️⃣🤟🚹⨂①(sarva) ⏏️(yena) 🚹⨀①(bhagavat) ⏏️(yena) ⏏️(ca) 🚹⨀②🆎(jeta+vana) 🚹⨀②(vihāra) ⏏️(tena) 🚹⨂①🔽(ta)(upasaṃkrānta) 🚹⨀⑥(bhagavat) 🚹⨁②(pāda) 🚻⨀③(śiras) 🔽(ya)(abhivandate) 🚹⨀⑥(bhagavat) ⏏️(puratas) 🟢⨂🤟🔄(tiṣṭhati) 🚺⨀③(dvātriṃśat) 🚻⨂③🆎(bodhi+sattva+sahasra)  
@@ -125,8 +125,8 @@ may I release | your | guides of the world
 🚹⨀①(mahānubhāva) 🚹⨀①🆎(vara+dakṣiṇīya)  
 mahānubhāva | most worthy of offerings  
 
-{May I release your lokanāyakas.}  
-The mahānubhāva, supreme worthy of offerings.
+{May the `lokanāyaka` (leader of the world) release you.}  
+The `mahānubhāva` (Magnanimous), supreme worthy of offerings.
 
 10.1 vimocayitvā {bahavaṃ hi satvā /  
 🔽(tvā)(vimocayati) 🚹⨂②(bahu) ⏏️(hi) 🚹⨂②(sattva)  
@@ -147,7 +147,7 @@ Having released them, he will indeed return again.
 12.1 athāyuṣmān ānando bhagavata imā gāthā bhāṣitvā tūṣṇīṃ sthito 'bhūt* |  
 ⏏️(atha) 🚹⨀①(āyuṣmat) 🚹⨀①(ānanda) 🚹⨀⑥(bhagavat) *️⃣🤟🚺⨂②(idam) 🚺⨂②(gāthā) 🔽(tvā)(bhāṣate) ⏏️(tūṣṇīm) 🚹⨀①🔽(ta)(sthita) 🟢⨀🤟⏮(bhavati)  
 then | āyuṣmān | Ānanda | of Bhagavān | these | verses | having spoken | silently | remaining | became  
-Then āyuṣmān Ānanda, having spoken these gāthās to Bhagavān, stood silent.
+Then āyuṣmān Ānanda, having spoken these `gāthā`s (verses) to Bhagavān, stood silent.
 
 12.2 atha bhagavān* śrāvastyāṃ mahānagaryāṃ nātidūre sthito 'bhūt* |  
 ⏏️(atha) 🚹⨀①(bhagavat) 🚺⨀⑥(śrāvastī) 🚺⨀⑥🆎(mahā+nagarī) ⏏️(na) 🚻⨀⑦🆎(ati+dūra) 🚹⨀①🔽(ta)(sthita) 🟢⨀🤟⏮(bhavati)  
@@ -177,7 +177,7 @@ May this city not be dissolved into ashes!"
 12.7 atha tatra janakāye anekavarṣaśatasahasriko (Asv 105) jīrṇo vṛddho mahallakaḥ puruṣaḥ saṃsthito 'bhūt* |  
 ⏏️(atha) ⏏️(tatra) 🚹⨀⑦🆎(jana+kāya) 🚹⨀①🆎(na+eka+varṣa+śata+sahasrika) 🚹⨀①(jīrṇa) 🚹⨀①(vṛddha) 🚹⨀①(mahallaka) 🚹⨀①(puruṣa) 🚹⨀①🔽(ta)(saṃsthita) 🟢⨀🤟⏮(bhavati)  
 then | there | in the crowd of people | of many hundreds of thousands of years | aged | elderly | advanced in years | man | standing | was  
-Then in that crowd of people stood a decrepit, aged, elderly man of many hundreds of thousands of years.
+Then in that crowd of people stood a decrepit, aged, elderly man of a great number of years.
 
 12.8 atha sa puruṣas taṃ janakāyaṃ samāśvāsayann evam āha |  
 ⏏️(atha) *️⃣🤟🚹⨀①(tad) 🚹⨀①(puruṣa) *️⃣🤟🚹⨀②(tad) 🚹⨀②🆎(jana+kāya) 🚹⨀①🔽(at)(samāśvāsayati) ⏏️(evam) 🟢⨀🤟🔄(āha)  
@@ -187,17 +187,17 @@ Then that man, reassuring that crowd of people, spoke thus:
 12.9 mā bhaiṣur bhoḥ kulaputrāḥ |  
 ⏏️(mā) 🟢⨂🤟⏮(bibheti) ⏏️(bhoḥ) 🚹⨂⓪🆎(kula+putra)  
 do not | fear | bhoḥ | kulaputrāḥ  
-"Do not fear, bhoḥ kulaputras!
+"Do not fear, `bhoḥ kulaputras` (good sons and daughters)!
 
 12.10 asminn eva pṛthivīpradeśe jetavanaṃ nāma vihāraḥ |  
 *️⃣🤟🚹⨀⑦(idam) ⏏️(eva) 🚹⨀⑦🆎(pṛthivī+pradeśa) 🚻⨀①🆎(jeta+vana) ⏏️(nāma) 🚹⨀①(vihāra)  
 in this | very | in the region of the earth | Jetavana | by name | monastery  
-In this very region of the earth there is a monastery named Jetavana.
+In this very region of the world there is a monastery named Jetavana.
 
 12.11 tatra śākyamunir nāma tathāgato 'rhan samyaksaṃbuddho vidyācaraṇasaṃpannaḥ sugato lokavid anuttaraḥ puruṣadamyasārathiḥ śāstā devānāṃ ca manuṣyāṇāṃ  
 ⏏️(tatra) 🚹⨀①🆎(śākya+muni) ⏏️(nāma) 🚹⨀①(tathāgata) 🚹⨀①(arhat) 🚹⨀①(samyaksaṃbuddha) 🚹⨀①🆎(vidyā+caraṇa+sampanna) 🚹⨀①(sugata) 🚹⨀①🆎(loka+vid) 🚹⨀①🆎(na+uttara) 🚹⨀①🆎(puruṣa+damya+sārathi) 🚹⨀①(śāstṛ) 🚹⨂⑥(deva) ⏏️(ca) 🚹⨂⑥(manuṣya)  
 there | Śākyamuni | by name | Tathāgata | arhan | Samyaksaṃbuddha | accomplished in knowledge and conduct | Sugata | lokavid | unsurpassed | puruṣadamyasārathi | Śāstṛ | of devas | and | of humans  
-There dwells Śākyamuni by name, Tathāgata, arhan, Samyaksaṃbuddha, accomplished in `vidyā` (knowledge) and conduct, Sugata, lokavid, unsurpassed puruṣadamyasārathi, Śāstṛ of devas and humans,
+There dwells Śākyamuni by name, `Tathāgata` (thus-gone one), `arhan` (liberated one), `Samyaksaṃbuddha` (perfectly understood one), accomplished in `vidyā` (knowledge) and conduct, `Sugata` (one that has attained bliss), `lokavid` (world-knowing), unsurpassed `puruṣadamyasārathi` (guide of men), `Śāstṛ` (teacher) of devas and humans,
 
 13.1 ca buddho bhagavān* |  
 ⏏️(ca) 🚹⨀①(buddha) 🚹⨀①(bhagavat)  
@@ -212,7 +212,7 @@ This very one has entered the great city of Śrāvastī for alms.
 13.3 tasyāgamanakālasamaye idaṃ śubhanimittam abhūt* |  
 *️⃣🤟🚹⨀⑥(tad) 🚹⨀⑦🆎(āgamana+kāla+samaya) *️⃣🤟🚻⨀①(idam) 🚻⨀①🆎(śubha+nimitta) 🟢⨀🤟⏮(bhavati)  
 of him | at the time and occasion of the arrival | this | auspicious sign | occurred  
-At the `kāla` (time) of his arrival this śubhanimitta occurred."
+At the time of his arrival this śubhanimitta occurred."
 
 13.4 atha sa janakāyas taṃ jīrṇakaṃ puruṣaṃ kṛtāñjalir [evam āha] |  
 ⏏️(atha) *️⃣🤟🚹⨀①(tad) 🚹⨀①🆎(jana+kāya) *️⃣🤟🚹⨀②(tad) 🚹⨀②(jīrṇaka) 🚹⨀②(puruṣa) 🚹⨀①🆎(kṛta+añjali) ⏏️(evam) 🟢⨀🤟🔄(āha)  
@@ -237,7 +237,7 @@ Then that decrepit man addressed that crowd of people in gāthās, proclaiming t
 14.1 yo lokanāthasya hi nāmu yaḥ śruṇe  
 *️⃣🤟🚹⨀①(yad) 🚹⨀⑥🆎(loka+nātha) ⏏️(hi) 🚻⨀②(nāman) *️⃣🤟🚹⨀①(yad) 🟢⨀🤟⏯(śṛṇoti)  
 whoever | of the lokanātha | indeed | name | whoever | should hear  
-Whoever indeed hears the name of the lokanātha,
+Whoever indeed hears the name of the `lokanātha` (lord of the worlds, an epithet of the Buddha),
 
 15.1 saṃsāraduḥkhā vinimuktu so naro /  
 🚻⨀⑤🆎(saṃsāra+duḥkha) 🚹⨀①🔽(ta)(vinimukta) *️⃣🤟🚹⨀①(tad) 🚹⨀①(nara)  
@@ -259,7 +259,7 @@ heaven | and | he | will go | quickly | thus
 whoever | of the lokanātha | indeed | name | whoever | should hear
 
 And swiftly indeed he will go to heaven.  
-Whoever indeed hears the name of the lokanātha.
+Whoever indeed hears the name of the lokanātha
 
 17.1 dṛḍhapratijño bahukalpakoṭibhiḥ /  
 🚹⨀①(dṛḍhapratijña) 🚹⨂③🆎(bahu+kalpa+koṭin)  
@@ -275,7 +275,7 @@ the mahānubhāva, the Sugata, of great self.
 18.1 kalpānakoṭīnayutān acintiyān* //  
 🚹⨂②🆎(kalpa+koṭi+nayuta) 🚹⨂②(acintiya)  
 tens of millions and myriads of aeons | inconceivable  
-For inconceivable niyutas of tens of millions of aeons,
+For inconceivable niyutas of tens of millions of aeons.
 
 (Asv 106)
 
@@ -458,7 +458,7 @@ become without a protector | I | today | indeed | since | indeed | I | born | in
 
 Since my body is oppressed by duḥkha?  
 ... indeed there is no protection, no ultimate recourse;  
-I am indeed without a nātha today, since I was born in a poor house.
+I am indeed without a `nātha` (protector) today, since I was born in a poor house.
 
 (Asv 108)
 
@@ -510,12 +510,12 @@ Then that girl, having put on those garments from Kāśī, taking the pearl neck
 31.10 upasaṃkramya  
 🔽(ya)(upasaṃkrāmati)  
 having approached  
-Having approached.
+Having approached,
 
 32.1 bhagavantam upanāmayati sma |  
 🚹⨀②(bhagavat) 🟢⨀🤟▶️(upanāmayati) ⏏️(sma)  
 Bhagavān | offers | (past)  
-She presented them to Bhagavān.
+she presented them to Bhagavān.
 
 32.2 atha bhagavāṃs tāṃ nagarāvalambikām evam āha |  
 ⏏️(atha) 🚹⨀①(bhagavat) *️⃣🤟🚺⨀②(tad) 🚺⨀②🆎(nagara+avalambikā) ⏏️(evam) 🟢⨀🤟🔄(āha)  
@@ -615,7 +615,7 @@ you | protector of the world | from old age, disease and sorrow
 may you free | me | of me | of the afflicted one
 
 Have compassion on me, afflicted with dissatisfaction,  
-reborn in the female state, nāyaka;  
+reborn in the female state, anāyaka (without a protector);  
 you, lokanātha, from old age, illness, and sorrow,  
 release me, afflicted with dissatisfaction.
 
@@ -637,7 +637,7 @@ who | any | beings | here | in Jambudvīpa
 
 Be a protection, a refuge, an ultimate recourse;  
 release me, afflicted with dissatisfaction.  
-for a vow was made by you, nātha:  
+for a vow was made by you, `nātha` (protector):  
 "Whatever beings there are here in Jambudvīpa,
 
 (Asv 110)
@@ -724,7 +724,7 @@ name | and | indeed | bear in mind | in the later time
 Generate compassion... foremost of beings.  
 Be a protection, a refuge, an ultimate recourse.  
 Whatever beings here in Jambudvīpa  
-indeed bear the name in mind in the later kāla.
+indeed bear the name in mind in the later time.
 
 42.1 parinirvṛtasya tata paścakāle  
 🚹⨀⑥(parinirvṛta) ⏏️(tatas) 🚹⨀⑦🆎(paśca+kāla)  
@@ -783,7 +783,7 @@ inevitably | by me | evil | done | very dreadful
 *️⃣🤟🚻⨀③(yad) *️⃣👆⚧⨀①(asmad) 🚺⨀①🔽(ta)(jāta) 🚻⨀⑦🔽(ka)🆎(daridra+ka) 🚻⨀⑦(gṛha)  
 by which | I | born | in a poor | in a house  
 
-Proclaim today, guide of the `loka` (world),  
+Proclaim today, `lokavināyaka` (guide of the world),  
 whatever very dreadful bad deed was always done;  
 inevitably a very dreadful bad deed was done by me,  
 by which I was born in a poor house.
@@ -804,7 +804,7 @@ protection | be | shelter | refuge
 🚺⨀①🆎(kṛta+jña) *️⃣👆⚧⨀①(asmad) ⏏️(nityam) 🟢⨀👆▶️(bhavati) 🚹⨀⑦(nāyaka)  
 grateful | I | permanently | I become | to the nāyaka  
 
-You are the caravan leader here in the entire world;  
+You are the `sārthavāha` (caravan leader) here in the entire world;  
 release me here from the female state;  
 Be a protection, a refuge, an ultimate recourse;  
 I am permanently grateful to the nāyaka.
@@ -833,7 +833,7 @@ Be a protection, a refuge, an ultimate recourse.
 47.1 asaṅgajñānī varalokanāyaka  
 🚹⨀⓪🆎(na+saṅga+jñānin) 🚹⨀⓪🆎(vara+loka+nāyaka)  
 possessor of unattached knowledge | best guide of the world  
-One of unobstructed knowledge, supreme world-nāyaka,
+One of unobstructed knowledge, `varalokanāyaka` (supreme world protector),
 
 48.1 vandāmi nātha śaraṇaṃ kṛtāñjalī //  
 🟢⨀👆▶️(vandati) 🚹⨀⓪(nātha) 🚻⨀②(śaraṇa) 🚺⨀①🆎(kṛta+añjali)  
@@ -1007,7 +1007,7 @@ when | by you | come | alms-food collector
 having liberated | here | all beings
 
 Golden-coloured, adorned with supreme `lakṣaṇa` (characteristics),  
-bearing a form with twenty-two characteristics,  
+bearing a form with thirty-two characteristics,[^dvātriṃśat]  
 when you have come back as a piṇḍapātika,  
 having released all beings here.
 
@@ -1142,7 +1142,7 @@ Bhagavān said:
 59.14 śṛṇu ānanda ye satvāḥ paścime kāle paścime samaye mama parinirvṛtasya saddharmavipralope vartamāne saddharmasyāntardhānakālasamaye grāmanagaranigamajanapadarāṣṭrarājadhānīṣu  
 🟢⨀🤘⏹(śṛṇoti) 🚹⨀⓪(ānanda) *️⃣🤟🚹⨂①(yad) 🚹⨂①(sattva) 🚹⨀⑦(paścima) 🚹⨀⑦(kāla) 🚹⨀⑦(paścima) 🚹⨀⑦(samaya) *️⃣👆⚧⨀⑥(asmad) 🚹⨀⑥(parinirvṛta) 🚹⨀⑦🆎(sad+dharma+vipralopa) 🚹⨀⑦🔽(māna)(vartamāna) 🚹⨀⑥🆎(sad+dharma) ⏏️(antar) 🚹⨀⑦🆎(dhāna+kāla+samaya) 🚹⨀①🆎(grāma+nagara+nigama+jana+pada+rāṣṭra+rāja+dhānī+ṣa)  
 listen | Ānanda | who | beings | in the final | in the time | in the final | in the period | of me | of the completely extinguished one | in the disappearance of the True Dharma | occurring | of the True Dharma | away | at the time of vanishing | in villages, towns, market towns, districts, kingdoms, and royal capitals  
-"Listen, Ānanda. Those sattvas who in the last kāla, in the last age, after my final extinguishment, when the ruin of the `saddharma` (True Dharma) is underway, at the kāla of the disappearance of the True Dharma, in villages, towns, market-towns, districts, kingdoms, and royal capitals,
+"Listen, Ānanda. Those sattvas who in the last epoch, in the last age, after my final extinguishment, when the ruin of the `saddharma` (True Dharma) is underway, at the time of the disappearance of the True Dharma, in villages, towns, market-towns, districts, kingdoms, and royal capitals,
 
 60.1 ye satvā [vā] araṇyāyatane gaṇḍyākoṭanaśabdaṃ śroṣyanti namo buddhāyeti kariṣyanti teṣāṃ pañcānantaryāṇi karmāṇi parikṣayaṃ (Asv 115) yāsyanti |  
 *️⃣🤟🚹⨂①(yad) 🚹⨂①(sattva) ⏏️(vā) 🚻⨀⑦🆎(araṇya+āyatana) 🚹⨀②🆎(gaṇḍī+ākoṭana+śabda) 🟢⨂🤟⏭(śṛṇoti) 🚻⨀①(namas) 🚹⨀④(buddha) ⏏️(iti) 🟢⨂🤟⏭(karoti) *️⃣🤟🚹⨂⑥(tad) 🚻⨂①🆎(pañcan+ānantarya) 🚻⨂①(karman) 🚹⨀②(parikṣaya) 🟢⨂🤟⏭(yāti)  
@@ -2924,7 +2924,7 @@ Aparimitaguṇasaṃcaya | by name | that | Buddha field | will be | where | the
 132.4 ya imaṃ dharmaparyāyaṃ sakalaṃ samāptaṃ paścime kāle paścime samaye saṃprakāśayiṣyati tasya kīdṛśaḥ puṇyaskandho bhaviṣyati |  
 *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀②(idam) 🚹⨀②🆎(dharma+paryāya) 🚹⨀②🆎(sa+kala) 🚹⨀②🔽(ta)(samāpta) 🚹⨀⑦(paścima) 🚹⨀⑦(kāla) 🚹⨀⑦(paścima) 🚹⨀⑦(samaya) 🟢⨀🤟⏭(saṃprakāśayati) *️⃣🤟🚹⨀⑥(tad) 🚹⨀①(kīdṛśa) 🚹⨀①🆎(puṇya+skandha) 🟢⨀🤟⏭(bhavati)  
 whoever | this | method of teaching | entire | complete | in the final | in time | in the final | in age | will proclaim | of that one | what kind of | mass of merit | will be  
-"Whoever shall illuminate this entire, complete `dharmaparyāya` (method of teaching) in the last kāla, in the last age, what sort of `puṇyaskandha` (mass of merit) will he have?"
+"Whoever shall illuminate this entire, complete `dharmaparyāya` (method of teaching) in the last epoch, in the last age, what sort of `puṇyaskandha` (mass of merit) will he have?"
 
 132.5 bhagavān āha |  
 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha)  
@@ -2974,7 +2974,7 @@ Those who shall illuminate this entire, complete dharmaparyāya will be released
 133.1 ye paścime kāle paścime samaye satvā imaṃ dharmaparyāyaṃ pratikṣepsyanti na pattīyiṣyanti teṣāṃ kā gatir bhaviṣyati kaḥ parāyaṇam* |  
 *️⃣🤟🚹⨂①(yad) 🚹⨀⑦(paścima) 🚹⨀⑦(kāla) 🚹⨀⑦(paścima) 🚹⨀⑦(samaya) 🚹⨀①(sattva) *️⃣🤟🚹⨀②(idam) 🚹⨀②🆎(dharma+paryāya) 🟢⨂🤟⏭(pratikṣipati) ⏏️(na) 🟢⨂🤟⏭(pattīyati) *️⃣🤟🚹⨂⑥(tad) *️⃣🤟🚺⨀①(kim) 🚺⨀①(gati) 🟢⨀🤟⏭(bhavati) *️⃣🤟🚹⨀①(kim) 🚻⨀①(parāyaṇa)  
 those who | in the final | in time | in the final | in age | beings | this | method of teaching | will reject | not | will believe | of them | what | going | will be | what | final resort  
-"Those beings who in the last kāla, in the last age, shall reject this dharmaparyāya and not trust it, what will be their `gati` (going), what their ultimate recourse?"
+"Those beings who in the last epoch, in the last age, shall reject this dharmaparyāya and not trust it, what will be their `gati` (going), what their ultimate recourse?"
 
 133.2 (Asv 133) bhagavān āha |  
 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha)  
@@ -3074,7 +3074,7 @@ Bhagavān said:
 134.3 ye satvāḥ paścime kāle paścime samaye eteṣāṃ sūtrānudhārakāṇāṃ dharmabhāṇakānām ākrośiṣyanti paribhāṣiṣyante kutsayiṣyanti paṃsayiṣyanti tasya dharmabhāṇakasya duṣṭacittam utpādayiṣyanti tebhyaḥ saddharmaḥ pratikṣipto bhaviṣyati |  
 *️⃣🤟🚹⨂①(yad) 🚹⨂①(sattva) 🚹⨀⑦(paścima) 🚹⨀⑦(kāla) 🚹⨀⑦(paścima) 🚹⨀⑦(samaya) *️⃣🤟🚹⨂⑥(etad) 🚹⨂⑥🆎(sūtra+anudhāraka) 🚹⨂⑥🆎(dharma+bhāṇaka) 🟢⨂🤟⏭(ākrośati) 🔵⨂🤟⏭(paribhāṣate) 🟢⨂🤟⏭(kutsayati) 🟢⨂🤟⏭(paṃsayati) *️⃣🤟🚹⨀⑥(tad) 🚹⨀⑥🆎(dharma+bhāṇaka) 🚻⨀②🆎(duṣṭa+citta) 🟢⨂🤟⏭(utpādayati) *️⃣🤟🚹⨂⑤(tad) 🚹⨀①🆎(sad+dharma) 🚹⨀①🔽(ta)(pratikṣipta) 🟢⨀🤟⏭(bhavati)  
 who | beings | in the last | in time | at the last | at the occasion | of these | of upholders of the sūtra | of Dharma reciters | will revile | will abuse | will despise | will disparage | of that | of the Dharma reciter | corrupted mind | will produce | by them | True Dharma | rejected | will be  
-"Those sattvas who in the last kāla, in the last age, shall revile, abuse, disparage, and deprecate these dharmabhāṇakas who uphold the sūtra, and shall produce a corrupted mind towards that dharmabhāṇaka, by them the saddharma will have been rejected.
+"Those sattvas who in the last epoch, in the last age, shall revile, abuse, disparage, and deprecate these dharmabhāṇakas who uphold the sūtra, and shall produce a corrupted mind towards that dharmabhāṇaka, by them the saddharma will have been rejected.
 
 134.4 yaḥ satvaḥ (Asv 134) trisāhasramahāsāhasryāṃ lokadhātau satvānām akṣīṇy utpāṭayet* ayaṃ tato bahutaram apuṇyaskandho bhavet* |  
 *️⃣🤟🚹⨀①(yad) 🚹⨀①(sattva) 🚺⨀②🆎(tri+sāhasra+mahā+sāhasrī) 🚹⨀⑦🆎(loka+dhātu) 🚹⨂⑥(sattva) 🚻⨂①(akṣi) 🟢⨀🤟⏯(utpāṭayati) *️⃣🤟🚹⨀①(idam) ⏏️(tatas) 🚹⨀①(bahutara) 🚹⨀①🆎(na+puṇya+skandha) 🟢⨀🤟⏯(bhavati)  
@@ -3229,7 +3229,7 @@ A profound sūtra, a Buddha's gift, has been illuminated by you.
 153.1 ahaṃ hi paścime kāle $ nirvṛte tvayi nāyake &  
 *️⃣👆⚧⨀①(asmad) ⏏️(hi) 🚹⨀⑦(paścima) 🚹⨀⑦(kāla) 🚹⨀⑦🔽(ta)(nirvṛta) *️⃣🤘⚧⨀⑦(yuṣmad) 🚹⨀⑦(nāyaka)  
 I | indeed | in the last | in time | when extinguished | you | the nāyaka  
-Indeed, in the last kāla, when you, nāyaka, have attained extinguishment,
+Indeed, in the last time, when you, nāyaka, have attained extinguishment,
 
 154.1 idaṃ sūtraṃ prakāśiṣye % hitāya sarvaprāṇinām* //  
 *️⃣🤟🚻⨀②(idam) 🚻⨀②(sūtra) 🔵⨀👆⏭(prakāśayati) 🚻⨀④(hita) 🚹⨂⑥🆎(sarva+prāṇin)  
@@ -3328,34 +3328,36 @@ that | and | entire | assembly | of Bhagavān | spoken word | rejoiced in
 Exposition of the Prediction of Ajitasena | by name | sūtra of the Great Vehicle | completed
 
 And that entire assembly rejoiced in what was spoken by Bhagavān.  
-The Mahāyāna sūtra named the Exposition of the Prediction of Ajitasena is complete.
+*The Mahāyāna sūtra named the Exposition of the Prediction of Ajitasena is complete.*
 
 165.1 deyadharmo 'yaṃ bālosiṃhena sārdhaṃ bhāryājājatitrana sārdhaṃ mātāpitroḥ paramaduṣkartroḥ sārdhaṃ kṣiṇīena akhiloṭiena diśoṭajāja maṃgali ...  
 🚹⨀①🆎(deya+dharma) *️⃣🤟🚹⨀①(idam) 🚹⨀③🆎(bāla+siṃha) ⏏️(sārdham) 🚺⨀③🆎(bhāryā+jājatitrā) ⏏️(sārdham) 🚹⨁⑥🆎(mātā+pitṛ) 🚹⨁⑥🆎(parama+duṣkartṛ) ⏏️(sārdham) 🚺⨀③(kṣiṇī) 🚺⨀③(akhiloṭī) 🚹⨀①(diśoṭajāja) 🚺⨀⓪(maṅgalī)  
 religious gift | this | by Bālosiṃha | together with | with wife Jājatitra | together with | of mother and father | of those who do what is supremely difficult | together with | with Kṣiṇī | with Akhiloṭi | Diśoṭajāja | Maṅgali  
-This is the `deyadharma` (religious gift) of Bālosiṃha, together with his wife Jājatitrā, together with his mother and father who performed what is most difficult to do, together with Kṣiṇī, Akhiloṭī, Diśoṭajāja, Maṃgali...
+*This is the `deyadharma` (religious gift) of Bālosiṃha, together with his wife Jājatitrā, together with his mother and father who performed what is most difficult to do, together with Kṣiṇī, Akhiloṭī, Diśoṭajāja, Maṃgali...*
 
 165.2 utrayannagarvidoṭiena vaṭrari-khuśoṭi-khuśogoṭiena sārdhaṃ sarvasatvaiḥ sarva ...  
 🚺⨀③(utrayannagarvidoṭī) 🚺⨀③(vaṭrari-khuśoṭi-khuśogoṭī) ⏏️(sārdham) 🚹⨂③🆎(sarva+sattva) *️⃣🤟🚹⨀①(sarva)  
 with Utrayannagarvidoṭi | with Vaṭrari-Khuśoṭi-Khuśogoṭi | together with | with all beings | all  
-Utrayannagarvidoṭī, Vaṭrari-khuśoṭi-khuśogoṭī, together with all beings, with all...,
+*Utrayannagarvidoṭī, Vaṭrari-khuśoṭi-khuśogoṭī, together with all beings, with all...,*
 
 165.3 bhir yatra puṇya tadbha ...  
 ⏏️(bhiḥ) ⏏️(yatra) 🚹⨀①(puṇya) *️⃣🤟🚻⨀①(tad) 🚹⨀①(bha)  
 (fragment) | wherein | merit | that | may be  
-whatever `puṇya` (merit) there is therein...
+*whatever `puṇya` (merit) there is therein...*
 
 165.4 sarvasatvānām anuttaraḥ ...  
 🚹⨂⑥🆎(sarva+sattva) 🚹⨀①🆎(na+uttara)  
 of all beings | unsurpassed  
-unsurpassed of all beings...
+*unsurpassed of all beings...*
 
 165.5 sārdhaṃ paramakalyāṇamitrasthirabandhuena |  
 ⏏️(sārdham) 🚹⨀③🆎(parama+kalyāṇa+mitra+sthira+bandhu)  
 together with | with the supreme spiritual friend Sthirabandhu  
-together with the supreme spiritual friend Sthirabandhu.
+*together with the supreme spiritual friend Sthirabandhu.*
 
 165.6 likhitam idaṃ pustakaṃ dharmabhāṇakanarendradattena |  
 🚻⨀①🔽(ta)(likhita) *️⃣🤟🚻⨀①(idam) 🚻⨀①(pustaka) 🚹⨀③🆎(dharma+bhāṇaka+narendra+datta)  
 written | this | manuscript | by the Dharmabhāṇaka Narendradatta  
-This book was written by Dharmabhāṇakanarendradatta.
+*This book was written by Dharmabhāṇakanarendradatta.*
+
+[^dvātriṃśat]: Emendation: the translation reads *dvātriṃśat* ("thirty-two"); the Gilgit/GRETIL Sanskrit text reads *dvāviṃśati* ("twenty-two"), an apparent scribal error (cf. *dvātṛṃśatā* / *dvātriṃśatā* at 119.2 and 143.2).

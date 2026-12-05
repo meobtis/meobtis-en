@@ -117,15 +117,15 @@ from the thicket of dissatisfaction of the cycle of rebirth | from great fear
 From the great fear of the tangle of the `duḥkha` (dissatisfaction) of the `saṃsāra` (cycle of rebirth).
 
 9.1 {vimocayeyaṃ tava lokanāyakāḥ} /  
-🟢⨀👆⏯(vimocayati) *️⃣🤘⚧⨀⑥(yuṣmad) 🚹⨂②🆎(loka+nāyaka)  
-may I release | your | guides of the world
+🟢⨀🤟⏯(vimocayati) *️⃣🤘⚧⨀⑥(yuṣmad) 🚹⨂①🆎(loka+nāyaka)  
+may release | you | lokanāyaka
 
 
 9.2 mahānubhāvo varadakṣiṇīyo  
 🚹⨀①(mahānubhāva) 🚹⨀①🆎(vara+dakṣiṇīya)  
 mahānubhāva | most worthy of offerings  
 
-{May the `lokanāyaka` (leader of the world) release you.}  
+{May the `lokanāyaka` (leader of the worlds) release you.}  
 The `mahānubhāva` (Magnanimous), supreme worthy of offerings.
 
 10.1 vimocayitvā {bahavaṃ hi satvā /  

@@ -44,8 +44,8 @@ Homage to the `sarvajña` (All Knowing).
 
 3.1 āryāvalokiteśvarabodhisattvo gambhīrāyāṃ prajñāpāramitāyāṃ caryāṃ caramāṇo vyavalokayati sma|  
 🚹⨀①🆎(ārya+avalokiteśvara+bodhisattva) 🚺⨀⑦(gambhīra) 🚺⨀⑦🆎(prajñā+pāramitā) 🚺⨀②(caryā) 🚹⨀①🔽(māna)(carati) 🟢⨀🤟▶️(vyavalokayati) ⏏️(sma)  
-the liberated bodhisattva Avalokiteśvara | in the profound | in the perfection of wisdom | practice | practising | examines closely | (past)  
-The liberated bodhisattva Avalokiteśvara, while carrying out the practice in the profound `prajñāpāramitā` (perfection of wisdom), looked closely.
+the bodhisattva ārya Avalokiteśvara | in the profound | in the perfection of wisdom | practice | practising | examines closely | (past)  
+The bodhisattva ārya Avalokiteśvara, while carrying out the practice in the profound `prajñāpāramitā` (perfection of wisdom), looked closely.
 
 3.2 pañca skandhāḥ, tāṃśca svabhāvaśūnyān paśyati sma||  
 🚹⨂①(pañcan) 🚹⨂①(skandha) , *️⃣🤟🚹⨂②(tad) ⏏️(ca) 🚹⨂②🆎(sva+bhāva+śūnya) 🟢⨀🤟▶️(paśyati) ⏏️(sma)  

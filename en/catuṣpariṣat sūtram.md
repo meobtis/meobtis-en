@@ -42,7 +42,7 @@ In the first watch of the night, he directs his citta to the abhijñā of the di
 
 Thus the bodhisattva Bhagavān, dwelling at Uruvilvā on the bank of the river Nairañjanā at the root of awakening, acting continuously and prudently, dwelling devoted to the practice of cultivation in the qualities pertaining to awakening, recollects past abodes in the first watch of the night. Then the bodhisattva Bhagavān, dwelling at Uruvilvā, as before, and so forth up to, dwells devoted.
 
-In the middle watch of the night, he directs his citta to the abhijñā of the direct realisation of the knowledge of the celestial ear; with the purified celestial ear that surpasses the human, he hears both, and human ones, whether those far away or those nearby.
+In the middle watch of the night, he directs his citta to the abhijñā of the direct realisation of the knowledge of the celestial ear; with the purified celestial ear that surpasses the human, he hears both kinds of sounds, human and non-human, whether those far away or those nearby.[^sounds]
 
 Thus the bodhisattva Bhagavān, dwelling at Uruvilvā on the bank of the river Nairañjanā at the root of awakening, acting continuously and prudently, dwelling devoted to the practice of cultivation in the qualities pertaining to awakening, experiences the knowledge of the celestial ear in the middle watch of the night.
 
@@ -75,3 +75,5 @@ The citta of him who thus knows and thus sees is liberated from the defilement o
 > '`Jāti` (birth of dissatisfaction) is destroyed for me, `brahmacarya` (the optimal life) has been lived, what had to be done has been done, and I understand there is no further `bhava` (existence of dissatisfaction) beyond this.'
 
 Thus Bhagavān, dwelling at Urubilvā on the bank of the river Nairañjanā at the root of awakening, having accomplished what was to be accomplished, having done what had to be done, having fully awakened to awakening, entered into the fire `dhātu` (component).
+
+[^sounds]: The DSBC text reads *ubhayāṃ śṛṇoti mānuṣāṃśca*; the [TITUS text](https://meobtis.github.io/read/titus/cps/) (E.10, in part restored) reads *ubhayāṃ śabdāṃ śṛṇoti mānuṣāṃś cāmānuṣāṃś ca*, which the translation follows here.

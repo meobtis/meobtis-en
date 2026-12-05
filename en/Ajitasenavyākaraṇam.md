@@ -38,7 +38,7 @@ Having bowed with their heads at the feet of Bhagavān, they stood before Bhagav
 > From the fear of hell, from the great fear of `jāti` (birth) and old age.
 > 
 > From the great fear of the tangle of the `duḥkha` (dissatisfaction) of the `saṃsāra` (cycle of rebirth).  
-> {May the `lokanāyaka` (leader of the world) release you.}
+> {May the `lokanāyaka` (leader of the worlds) release you.}
 > 
 > The `mahānubhāva` (Magnanimous), supreme worthy of offerings.  
 > Having released indeed many beings.  

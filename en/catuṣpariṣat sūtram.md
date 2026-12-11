@@ -99,7 +99,7 @@ Then one deity of Brahmā's retinue spoke a gāthā.
 ### 1.5
 
 Arise, `vijitasaṃgrāma` (victor in battle),  
-`sārthavāhānigha` (untroubled caravan-leader), wander in the loka!  
+leader, free from evil, please wander in the world!  
 Teach, Sugata, the excellent Dhamma;  
 there will be those who understand the jewel of the Dhamma.
 
@@ -110,7 +110,7 @@ The second deity of Brahmā's retinue spoke a gāthā at that time.
 ### 1.7
 
 Arise, `vijitasaṃgrāma` (victor in battle),  
-`pūrṇalopānigha` (untroubled one free from lack), wander in the loka!  
+`pūrṇalopa` (one of complete elimination),[^purnalopa] free from evil, please wander in the world!  
 For your `citta` (mind) is thoroughly pure,  
 like the full moon on the fifteenth day.
 
@@ -1274,3 +1274,5 @@ Then the Bhagavān addressed the bhikṣus: "I am freed, bhikṣus, from all sna
 "Yes, Bhadanta," the bhikṣus assented to the Bhagavān, and set out on tour through the countryside.
 
 [^sounds]: The DSBC text reads *ubhayāṃ śṛṇoti mānuṣāṃśca*; the [TITUS text](https://meobtis.github.io/read/titus/cps/) (E.10, in part restored) reads *ubhayāṃ śabdāṃ śṛṇoti mānuṣāṃś cāmānuṣāṃś ca*, which the translation follows here.
+
+[^purnalopa]: A textual crux in Waldschmidt's *Catuṣpariṣatsūtra* (§1.7, with *pū-* restored; compare *Saṅghabhedavastu* *parṇalopānigha* and *Mahāvastu* *pūrṇabharo ... anṛṇa*), corresponding to Pāḷi *paṇṇabhāra anaṇa* ("one who has laid down the burden, debt-free").

@@ -270,8 +270,8 @@ Then one deity of Brahmā's retinue spoke a gāthā.
 arise | conqueror of battle
 
 5.2 sārthavāhānigha vicara loke |  
-🚹⨀⓪🆎(sārtha+vāha+na+nigha) 🟢⨀🤘⏹(vicarati) 🚹⨀⑦(loka)  
-untroubled caravan leader | wander | in the world
+🚹⨀⓪🆎(sārtha+vāha) 🚹⨀⓪🆎(na+nigha) 🟢⨀🤘⏹(vicarati) 🚹⨀⑦(loka)  
+leader | free from evil | wander | in the world
 
 5.3 deśaya sugata varadharmaṃ  
 🟢⨀🤘⏹(deśayati) 🚹⨀⓪(sugata) 🚹⨀②🆎(vara+dharma)  
@@ -282,7 +282,7 @@ teach | Sugata | excellent Dharma
 will be | of the jewel of the Dharma | understanders | — | —
 
 Arise, `vijitasaṃgrāma` (victor in battle),  
-`sārthavāhānigha` (untroubled caravan-leader), wander in the loka!  
+leader, free from evil, please wander in the world!  
 Teach, Sugata, the excellent Dhamma;  
 there will be those who understand the jewel of the Dhamma.
 
@@ -300,8 +300,8 @@ The second deity of Brahmā's retinue spoke a gāthā at that time.
 arise | conqueror of battle
 
 7.2 pūrṇalopānigha vicara loke |  
-🚹⨀⓪🆎(pūrṇa+lopa+na+nigha) 🟢⨀🤘⏹(vicarati) 🚹⨀⑦(loka)  
-untroubled one of complete destruction | wander | in the world
+🚹⨀⓪🆎(pūrṇa+lopa) 🚹⨀⓪🆎(na+nigha) 🟢⨀🤘⏹(vicarati) 🚹⨀⑦(loka)  
+one of complete elimination | free from evil | wander | in the world
 
 7.3 cittaṃ hi te suviśuddham  
 🚻⨀①(citta) ⏏️(hi) *️⃣🤟🚹⨂①(tad) 🚻⨀①(suviśuddha)  
@@ -312,7 +312,7 @@ mind | for | your | completely pure
 on the fifteenth day | like | moon | completely full
 
 Arise, `vijitasaṃgrāma` (victor in battle),  
-`pūrṇalopānigha` (untroubled one free from lack), wander in the loka!  
+`pūrṇalopa` (one of complete elimination),[^purnalopa] free from evil, please wander in the world!  
 For your `citta` (mind) is thoroughly pure,  
 like the full moon on the fifteenth day.
 
@@ -3042,3 +3042,5 @@ freed | I | bhikṣavaḥ | from all snares | which | divine | which | and | hum
 ⏏️(evam) 🚹⨂⓪(bhadanta) ⏏️(iti) 🚹⨂①(bhikṣu) 🚹⨀⑥(bhagavat) 🔽(ya)(pratiśṛṇoti) 🚹⨂⑦🆎(jana+pada) 🚺⨀②(caryā) 🚹⨂①🔽(ta)(prakrānta)  
 so | Bhadantā | thus | bhikṣus | to the Bhagavān | having assented | in the regions | wandering | set out  
 "Yes, Bhadanta," the bhikṣus assented to the Bhagavān, and set out on tour through the countryside.
+
+[^purnalopa]: A textual crux in Waldschmidt's *Catuṣpariṣatsūtra* (§1.7, with *pū-* restored; compare *Saṅghabhedavastu* *parṇalopānigha* and *Mahāvastu* *pūrṇabharo ... anṛṇa*), corresponding to Pāḷi *paṇṇabhāra anaṇa* ("one who has laid down the burden, debt-free").

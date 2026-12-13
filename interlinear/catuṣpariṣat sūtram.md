@@ -771,7 +771,7 @@ not | so long | evil one | evil one | I will enter complete extinguishment | unt
 45.1 atha mārasya pāpīyasa etad abhavat parinirvāsyate śramaṇo gautama iti viditvā duḥkhī durmanā vipratisārī tatraivāṃtarhitaḥ |  
 ⏏️(atha) 🚹⨀⑥(māra) 🚹⨀⑥(pāpīyas) *️⃣🤟🚻⨀①(etad) 🟢⨀🤟↩️(bhavati) 🔵⨀🤟⏭(parinirvāyate) 🚹⨀①(śramaṇa) 🚹⨀①(gautama) ⏏️(iti) 🔽(tvā)(vindati) 🚹⨀①(duḥkhin) 🚹⨀①(durmanas) 🚹⨀①(vipratisārin) ⏏️(tatra) ⏏️(eva) 🚹⨀①🆎(antar+hita)  
 then | to Māra | to the evil one | this | occurred | will enter complete extinguishment | śramaṇa | Gautama | thus | having known | distressed | dejected | remorseful | there | right | vanished  
-Then this thought occurred to Māra Pāpīyan: "The śramaṇa Gautama will pass into final extinguishment." Knowing this, dissatisfied, displeased, and regretful, he vanished right there.
+Then this thought occurred to Māra Pāpīyan: "The śramaṇa Gautama will not pass into final extinguishment."[^na-parinirvasyate] Knowing this, dissatisfied, displeased, and regretful, he vanished right there.
 
 ## Section 5
 
@@ -3044,3 +3044,5 @@ so | Bhadantā | thus | bhikṣus | to the Bhagavān | having assented | in the 
 "Yes, Bhadanta," the bhikṣus assented to the Bhagavān, and set out on tour through the countryside.
 
 [^purnalopa]: A textual crux in Waldschmidt's *Catuṣpariṣatsūtra* (§1.7, with *pū-* restored; compare *Saṅghabhedavastu* *parṇalopānigha* and *Mahāvastu* *pūrṇabharo ... anṛṇa*), corresponding to Pāḷi *paṇṇabhāra anaṇa* ("one who has laid down the burden, debt-free").
+
+[^na-parinirvasyate]: Emendation: the translation supplies *na* ("not") before *parinirvāsyate*. The [TITUS text](https://meobtis.github.io/read/titus/cps/) (§4.7, mostly reconstructed in parentheses) omits *na*, reading *(atha mārasya pāpīyasa etad abhavat parinirvāsyate śramaṇo gautama iti vi)di(tvā...)*; the *Saṅghabhedavastu* parallel (SBV I 126) reads *na parinirvāsyati bata śramaṇo gautamaḥ*, consistent with §4.6 and Māra's dejection here.

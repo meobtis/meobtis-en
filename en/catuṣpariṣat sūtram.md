@@ -292,7 +292,7 @@ Then Māra Pāpīyan, knowing that a wind-affliction illness had arisen in the B
 
 ### 4.7
 
-Then this thought occurred to Māra Pāpīyan: "The śramaṇa Gautama will pass into final extinguishment." Knowing this, dissatisfied, displeased, and regretful, he vanished right there.
+Then this thought occurred to Māra Pāpīyan: "The śramaṇa Gautama will not pass into final extinguishment."[^na-parinirvasyate] Knowing this, dissatisfied, displeased, and regretful, he vanished right there.
 
 ## Section 5
 
@@ -1276,3 +1276,5 @@ Then the Bhagavān addressed the bhikṣus: "I am freed, bhikṣus, from all sna
 [^sounds]: The DSBC text reads *ubhayāṃ śṛṇoti mānuṣāṃśca*; the [TITUS text](https://meobtis.github.io/read/titus/cps/) (E.10, in part restored) reads *ubhayāṃ śabdāṃ śṛṇoti mānuṣāṃś cāmānuṣāṃś ca*, which the translation follows here.
 
 [^purnalopa]: A textual crux in Waldschmidt's *Catuṣpariṣatsūtra* (§1.7, with *pū-* restored; compare *Saṅghabhedavastu* *parṇalopānigha* and *Mahāvastu* *pūrṇabharo ... anṛṇa*), corresponding to Pāḷi *paṇṇabhāra anaṇa* ("one who has laid down the burden, debt-free").
+
+[^na-parinirvasyate]: Emendation: the translation supplies *na* ("not") before *parinirvāsyate*. The [TITUS text](https://meobtis.github.io/read/titus/cps/) (§4.7, mostly reconstructed in parentheses) omits *na*, reading *(atha mārasya pāpīyasa etad abhavat parinirvāsyate śramaṇo gautama iti vi)di(tvā...)*; the *Saṅghabhedavastu* parallel (SBV I 126) reads *na parinirvāsyati bata śramaṇo gautamaḥ*, consistent with §4.6 and Māra's dejection here.

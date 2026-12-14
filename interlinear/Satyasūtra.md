@@ -36,7 +36,7 @@ The setting is in Śrāvastī.
 2.2 2 ye kecid bhikṣavaḥ samyag eva śraddhayā agārād anagārikāṃ pravrajaṃti sarve te caturṇām ā*rya*satyānāṃ jñānāya /  
 *️⃣🤟🚹⨂①(yad) *️⃣🤟🚹⨂①(kaścit) 🚹⨂①(bhikṣu) ⏏️(samyak) ⏏️(eva) 🚺⨀③(śraddhā) 🚻⨀⑤(agāra) 🚺⨀②🆎(na+agārikā) 🟢⨂🤟▶️(pravrajati) *️⃣🤟🚹⨂①(sarva) *️⃣🤟🚹⨂①(tad) 🚻⨂⑥(catur) 🚻⨂⑥🆎(ārya+satya) 🚻⨀④(jñāna)  
 who | any | bhikṣus | rightly | indeed | with confidence | from home | into homelessness | go forth | all | they | of the four | of the realisations | for knowledge  
-Bhikṣavaḥ, whoever indeed rightly goes forth with `śraddhā` (confidence) from the household life into homelessness, all of them do so for the `jñāna` (knowledge) of the four `āryasatyas` (realisations).
+Bhikṣavaḥ, whoever indeed rightly goes forth with `śraddhā` (confidence) from the household life into homelessness, all of them do so for the `jñāna` (wisdom) of the four `āryasatyas` (realisations).
 
 2.3 3 katameṣāṃ caturṇām /  
 *️⃣🤟🚻⨂⑥(katama) 🚻⨂⑥(catur)  

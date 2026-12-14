@@ -44,7 +44,7 @@ The bodhisattva Bhagavān, dwelling at Urubilvā on the bank of the river Naira�
 2.2 sa rātryāḥ prathame yāme ṛddhiviṣayajñānasākṣīkriyāyā abhijñāyāṃ cittaṃ abhinirnāmayatyanekavidham ṛddhiviṣayaṃ pratyanubhavati |  
 *️⃣🤟🚹⨀①(tad) 🚺⨀⑥(rātri) 🚹⨀⑦(prathama) 🚹⨀⑦(yāma) 🚺⨀⑥🆎(ṛddhi+viṣaya+jñāna+sākṣi+kriyā) 🚺⨀⑦(abhijñā) 🚻⨀②(citta) 🟢⨀🤟▶️(abhinirnāmayati) 🚹⨀②🆎(aneka+vidha) 🚹⨀②🆎(ṛddhi+viṣaya) 🟢⨀🤟▶️(pratyanubhavati)  
 he | of the night | in the first | in the watch | of realisation of knowledge of the range of psychic power | in experiential understanding | mind | directs | manifold | range of psychic power | experiences  
-In the first watch of the night, he directs his `citta` (mind) to the `abhijñā` (experiential understanding) of the direct realisation of the `jñāna` (knowledge) of the domain of extraordinary abilities, and he experiences the manifold domain of extraordinary abilities.
+In the first watch of the night, he directs his `citta` (mind) to the `abhijñā` (experiential understanding) of the direct realisation of the `jñāna` (wisdom) of the domain of extraordinary abilities, and he experiences the manifold domain of extraordinary abilities.
 
 2.3 tadyathā eko bhūtvā bahudhā bhavati |bahudhā bhūtvā eko bhavati |āvirbhavati tirobhāvaṃ jñānadarśanena pratyanubhavati |  
 ⏏️🆎(tad+yathā) *️⃣🤟🚹⨀①(eka) 🔽(tvā)(bhavati) ⏏️(bahudhā) 🟢⨀🤟▶️(bhavati) ⏏️(bahudhā) 🔽(tvā)(bhavati) *️⃣🤟🚹⨀①(eka) 🟢⨀🤟▶️(bhavati) 🟢⨀🤟▶️(āvirbhavati) 🚹⨀②🆎(tiras+bhāva) 🚻⨀③🆎(jñāna+darśana) 🟢⨀🤟▶️(pratyanubhavati)  
@@ -538,7 +538,7 @@ in a bowl | bhadanta | by former | by Samyaksaṃbuddha | alms-food | accepted |
 24.3 bhagavato 'pi samanvāhṛtya jñānadarśanaṃ pravartate pātre pūrvakaiḥ samyaksaṃbuddhaiḥ piṇḍapātaḥ pratigṛhīto hitāya prāṇinām iti |  
 🚹⨀⑥(bhagavat) ⏏️(api) 🔽(ya)(samanvāharati) 🚻⨀①🆎(jñāna+darśana) 🔵⨀🤟▶️(pravartate) 🚻⨀⑦(pātra) 🚹⨂③(pūrvaka) 🚹⨂③(samyaksaṃbuddha) 🚹⨀①🆎(piṇḍa+pāta) 🚹⨀①🔽(ta)(pratigṛhīta) 🚻⨀④(hita) 🚹⨂⑥(prāṇin) ⏏️(iti)  
 of Bhagavān | also | having brought to mind | knowledge and vision | arises | in a bowl | by former | by Samyaksaṃbuddha | alms-food | accepted | for the welfare | of living beings | thus  
-And for the Bhagavān too, having directed his attention, `jñāna` (knowledge) and vision arose: "In a bowl piṇḍapāta was accepted by previous Samyaksaṃbuddhas for the welfare of living beings."
+And for the Bhagavān too, having directed his attention, `jñāna` (wisdom) and vision arose: "In a bowl piṇḍapāta was accepted by previous Samyaksaṃbuddhas for the welfare of living beings."
 
 ### 2.13
 
@@ -927,7 +927,7 @@ Having approached, he sat down on the prepared grass mat, folded his legs crossw
 61.1 yad utāsmin satīdaṃ bhavaty asyotpādād idam utpadyate yad utāvidyāpratyayāḥ saṃskārāḥ saṃskārapratyayaṃ vijñānaṃ vijñānapratyayaṃ nāmarūpam nāmarūpapratyayaṃ ṣaḍāyatanaṃ ṣaḍāyatanapratyayaḥ sparśaḥ sparśapratyayā vedanā vedanāpratyayā tṛṣṇā tṛṣṇāpratyayam upadānam upādānapratyayo bhavo bhavapratyayā jātir jātipratyayā jarāmaraṇaśokaparidevaduḥkhadaurmanasyopāyāsāḥ saṃbhavaṃty evam asya kevalasya mahato duḥkhaskandhasya samudayo bhavati |  
 *️⃣🤟🚻⨀①(yad) ⏏️(uta) *️⃣🤟🚻⨀⑦(idam) 🚻⨀⑦(sat) *️⃣🤟🚻⨀①(idam) 🟢⨀🤟▶️(bhavati) *️⃣🤟🚻⨀⑥(idam) 🚹⨀⑤(utpāda) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(utpadyate) *️⃣🤟🚻⨀①(yad) 🚹⨂①🆎(uta+avidyā+pratyaya) 🚹⨂①(saṃskāra) 🚻⨀①🆎(saṃskāra+pratyaya) 🚻⨀①(vijñāna) 🚻⨀①🆎(vijñāna+pratyaya) 🚻⨀①🆎(nāma+rūpa) 🚻⨀①🆎(nāma+rūpa+pratyaya) 🚻⨀①(ṣaḍāyatana) 🚹⨀①🆎(ṣaḍāyatana+pratyaya) 🚹⨀①(sparśa) 🚺⨀①🆎(sparśa+pratyaya) 🚺⨀①(vedanā) 🚺⨀①🆎(vedanā+pratyaya) 🚺⨀①(tṛṣṇā) 🚻⨀①🆎(tṛṣṇā+pratyaya) 🚻⨀①(upadāna) 🚹⨀①🆎(upādāna+pratyaya) 🚹⨀①(bhava) 🚺⨀①🆎(bhava+pratyaya) 🚺⨀①(jāti) 🚹⨂①🆎(jāti+pratyaya) 🚹⨂①🆎(jarā+maraṇa+śoka+parideva+duḥkha+daurmanasya+upāyāsa) 🟢⨂🤟▶️(saṃbhavati) ⏏️(evam) *️⃣🤟🚹⨀⑥(idam) 🚹⨀⑥(kevala) 🚹⨀⑥(mahat) 🚹⨀⑥🆎(duḥkha+skandha) 🚹⨀①(samudaya) 🟢⨀🤟▶️(bhavati)  
 namely | indeed | with this | existing | this | comes to be | of this | from the arising | this | arises | namely | namely, with ignorance as cause | mental constructions | with mental construction as cause | consciousness | with consciousness as cause | phenomenal objects | with phenomenal objects as cause | the six sense bases | with the six sense bases as cause | contact | with contact as cause | feeling | with feeling as cause | craving | with craving as cause | fuel | with fuel as cause | existence | with existence as cause | birth | with birth as cause | ageing and death, sorrow, lamentation, dissatisfaction, displeasure, and despair | come into being | thus | of this | of the entire | of the great | of the collection of dissatisfaction | origin | comes to be  
-Namely, when this exists, that comes to be; from the `utpāda` (arising) of this, that arises. Namely, with `avidyā` (ignorance) as `pratyaya` (cause), mental constructions; with mental constructions as cause, `vijñāna` (consciousness); with consciousness as cause, `nāmarūpa` (phenomenal objects); with phenomenal objects as cause, `ṣaḍāyatana` (the six sense bases); with the six sense bases as cause, `sparśa` (contact); with contact as cause, `vedanā` (feeling); with feeling as cause, `tṛṣṇā` (craving); with craving as cause, `upādāna` (fuel); with fuel as cause, `bhava` (existence); with existence as cause, `jāti` (birth); with birth as cause, `jarāmaraṇa` (ageing and death), sorrow, lamentation, dissatisfaction, `daurmanasya` (displeasure), and `upāyāsa` (despair) come into being. Thus is the `samudaya` (origin) of this entire great `duḥkhaskandha` (collection of dissatisfaction).
+Namely, when this exists, that comes to be; from the `utpāda` (arising) of this, that arises. Namely, with `avidyā` (ignorance) as `pratyaya` (cause), `saṃskāras` (mental constructions); with saṃskāras as cause, `vijñāna` (consciousness); with consciousness as cause, `nāmarūpa` (phenomenal objects); with phenomenal objects as cause, `ṣaḍāyatana` (the six sense bases); with the six sense bases as cause, `sparśa` (contact); with contact as cause, `vedanā` (feeling); with feeling as cause, `tṛṣṇā` (craving); with craving as cause, `upādāna` (fuel); with fuel as cause, `bhava` (existence); with existence as cause, `jāti` (birth); with birth as cause, `jarāmaraṇa` (ageing and death), sorrow, lamentation, `duḥkha` (dissatisfaction), `daurmanasya` (displeasure), and `upāyāsa` (despair) come into being. Thus is the `samudaya` (origin) of this entire great `duḥkhaskandha` (collection of dissatisfaction).
 
 ### 7.4
 
@@ -1287,7 +1287,7 @@ of good disposition, easy to train, with little dust in their eyes, of the natur
 85.3 dṛṣṭvā ca punar asya mahākaruṇā satveṣv avakrāṃtā |  
 🔽(tvā)(paśyati) ⏏️(ca) ⏏️(punar) *️⃣🤟🚹⨀⑥(idam) 🚺⨀①🆎(mahā+karuṇā) 🚹⨂⑦(sattva) 🚺⨀①🔽(ta)(avakrānta)  
 having seen | and | moreover | of him | great compassion | towards beings | entered  
-And having seen them, great `karuṇā` (compassion) entered him for sattvas.
+And having seen them, great `karuṇā` (compassion) entered him for `sattvas` (beings).
 
 ### 8.16
 
@@ -1773,7 +1773,7 @@ that | from what | from primary cause | who | anyone | bhikṣavaḥ | Tathāgat
 125.1 ta evam āhus tayā tāvat tvam āyuṣmaṃ gautama pūrvikayā īryayā caryayā duṣkaracaryayā na kiṃcid adhigatavān uttaraṃ manuṣyadharmam alamāryaviśeṣādhigamaṃ jñānaṃ vā darśanaṃ vā sparśavihāratāṃ ca |  
 *️⃣🤟🚹⨂①(tad) ⏏️(evam) 🟢⨂🤟🔄(ahnoti) *️⃣🤟🚺⨀③(tad) ⏏️(tāvat) *️⃣🤘⚧⨀①(yuṣmad) 🚹⨀②🆎(āyus+ma) 🚹⨀⓪(gautama) 🚺⨀③(pūrvika) 🚺⨀③(īryā) 🚺⨀③(caryā) 🚺⨀③🆎(duṣkara+caryā) ⏏️(na) *️⃣🤟🚻⨀②(kaścit) 🚹⨀①🔽(tavat)(adhigatavat) *️⃣🤟🚹⨀②(uttara) 🚹⨀②🆎(manuṣya+dharma) 🚹⨀②🆎(alam+ārya+viśeṣa+adhigama) 🚻⨀②(jñāna) ⏏️(vā) 🚻⨀②(darśana) ⏏️(vā) 🚺⨀②🔽(tā)🆎(sparśa+vihāra) ⏏️(ca)  
 they | thus | spoke | by that | even | you | āyuṣman | gautama pl. Gautama's family, Hariv. 1788 | by former | by deportment | by conduct | by difficult conduct | not | anything | attained | higher than | human state | attainment of distinction worthy of the liberated | knowledge | or | vision | or | state of dwelling in contact | and  
-They spoke thus: "Even by that former deportment, practice, and austere practice, āyuṣman Gautama, you did not attain any superhuman state, any distinction in `jñāna` (knowledge) and vision worthy of the `āryas` (liberated ones), or a comfortable dwelling.
+They spoke thus: "Even by that former deportment, practice, and austere practice, āyuṣman Gautama, you did not attain any superhuman state, any distinction in `jñāna` (wisdom) and vision worthy of the `āryas` (liberated ones), or a comfortable dwelling.
 
 125.2 kutaḥ punar yas tvam etarhi śaithiliko bāhuliko bahulājīvaḥ prahāṇavibhrāṃtaḥ sa tvam etarhy audārikam cāhāram āhārayasi odanakunmāsaṃ sarpistailena gātrāṇi mrakṣayasi sukhodakena ca kāyaṃ pariṣiñcasi |  
 ⏏️(kutas) ⏏️(punar) *️⃣🤟🚹⨀①(yad) *️⃣🤘⚧⨀①(yuṣmad) ⏏️(etarhi) 🚹⨀①(śaithilika) 🚹⨀①(bāhulika) 🚹⨀①🆎(bahula+ājīva) 🚹⨀①🔽(ta)🆎(prahāṇa+vibhrānta) *️⃣🤟🚹⨀①(tad) *️⃣🤘⚧⨀①(yuṣmad) ⏏️(etarhi) 🚹⨀②(audārika) ⏏️(ca) 🚹⨀②🆎(na+hāra) 🟢⨀🤘▶️(āhārayati) ?(odanakunmāsaṃ) 🚻⨀①(sarpis) *️⃣🤟🚺⨂①(tad) 🚹⨀③(ela) 🚻⨂②(gātra) 🟢⨀🤘▶️(mrakṣayati) 🚻⨀③(sukhodaka) ⏏️(ca) 🚹⨀②(kāya) 🟢⨀🤘▶️(pariṣiñcati)  
@@ -1804,7 +1804,7 @@ yes | bho | gautama pl. Gautama's family, Hariv. 1788
 128.1 dvāv imau bhikṣavaḥ antau pravrajitena na sevitavyau na bhajitavyau na paryupāsitavyau yaś ca kāmeṣu kāmasukhalikānuyogo hīno grāmyaḥ prākṛtaḥ pārthagjanikaḥ |  
 🚹⨁①(dvi) *️⃣🤟🚹⨁①(idam) 🚹⨂⓪(bhikṣu) 🚹⨁①(anta) 🚹⨀③🔽(ta)(pravrajita) ⏏️(na) 🚹⨁①🔽(tavya)(sevitavya) ⏏️(na) 🚹⨁①(bhajitavya) ⏏️(na) 🚹⨁①🔽(tavya)(paryupāsitavya) *️⃣🤟🚹⨀①(yad) ⏏️(ca) 🚹⨂⑦(kāma) ?(kāmasukhalikānuyogo) 🚹⨀①(hīna) 🚹⨀①(grāmya) 🚹⨀①(prākṛta) 🚹⨀①🔽(ika)(pārthagjanika)  
 two | these | bhikṣavaḥ | extremes | by one gone forth | not | to be pursued | not | to be practised | not | to be frequented | which | and | in sensual pleasures | devotion to the pleasure of sensual desires | low | vulgar | common | of an ordinary person  
-"These two extremes, bhikṣus, are not to be pursued, not to be followed, not to be cultivated by one who has gone forth: devotion to the happiness of sensual pleasures in sensual desires, which is low, vulgar, coarse, belonging to `pṛthagjana` (an ordinary person);
+"These two `antas` (extremes), bhikṣus, are not to be pursued, not to be followed, not to be cultivated by one who has gone forth: devotion to the happiness of sensual pleasures in sensual desires, which is low, vulgar, coarse, belonging to `pṛthagjana` (an ordinary person);
 
 128.2 yaś cātmaklamathānuyogaḥ duḥkhaḥ anāryaḥ anarthopasaṃhitaḥ ity=  
 *️⃣🤟🚹⨀①(yad) ⏏️(ca) 🚹⨀①🆎(ātman+klamatha+anuyoga) 🚹⨀①(duḥkha) 🚹⨀①🆎(na+ārya) 🚹⨀①🔽(ta)🆎(na+artha+upasaṃhita) ⏏️(iti)  
@@ -1816,7 +1816,7 @@ and devotion to self-mortification, which is duḥkha, not of the liberated, and
 129.1 etāv ubhāv antāv anupagamya asti madhyamā pratipac cakṣuṣkaraṇī jñānakaraṇī upaśamakaraṇi upaśamasaṃvarttanī abhijñāyai saṃbodhaye nirvāṇāya saṃvartate |  
 *️⃣🤟🚹⨁②(etad) *️⃣🤟🚹⨁②(ubha) 🚹⨁②(anta) 🔽(ya)(anupagamayati) 🟢⨀🤟▶️(asti) 🚺⨀①(madhyama) 🚺⨀①(pratipad) 🚺⨀①🆎(cakṣus+karaṇī) 🚺⨀①🆎(jñāna+karaṇī) 🚺⨀⓪🆎(upaśama+karaṇī) 🚺⨀①🆎(upaśama+saṃvartanī) 🚺⨀④(abhijñā) 🚺⨀④(sambodhi) 🚻⨀④(nirvāṇa) 🔵⨀🤟▶️(saṃvartate)  
 these | both | extremes | not having approached | exists | middle | way of practice | maker of vision | maker of knowledge | maker of calming | conducing to calming | for experiential understanding | for full awakening | for extinguishment | leads  
-"Without approaching either of these two antas, there is the middle way, making for vision, making for knowledge, making for calm, leading to calm, which leads to `abhijñā` (experiential understanding), to full awakening, to `nirvāṇa` (extinguishment).
+"Without approaching either of these two antas, there is the middle way, making for vision, making for knowledge, making for calm, leading to calm, which leads to `abhijñā` (experiential understanding), to `saṃbodhi` (full awakening), to `nirvāṇa` (extinguishment).
 
 ### 11.16
 
@@ -1828,7 +1828,7 @@ middle | way of practice | which
 130.2 āryāṣṭāṅgo mārgas tadyathā samyagdṛṣṭjiḥ samyaksaṃkalpaḥ samyagvāk samyakkarmāntaḥ samyagājīvaḥ samyagvyāyāmaḥ samyaksṃrtiḥ samyaksamādhir evāṣṭamaḥ |  
 🚹⨀①🆎(ārya+aṣṭāṅga) 🚹⨀①(mārga) ⏏️🆎(tad+yathā) ?(samyagdṛṣṭjiḥ) 🚹⨀①🆎(samyak+saṃkalpa) 🚺⨀①(samyagvāc) 🚹⨀①🆎(samyak+karmānta) 🚹⨀①(samyagājīva) 🚹⨀①(samyagvyāyāma) ?(samyaksṃrtiḥ) 🚹⨀①🆎(samyak+samādhi) ⏏️(eva) 🚹⨀①(aṣṭama)  
 liberated eightfold | path | namely | right view | right resolve | right speech | right action | right livelihood | right effort | right awareness | right focus | indeed | eighth  
-The eightfold `mārga` (path) of the āryas, namely: right view, `samyaksaṃkalpa` (right resolve), `samyagvāc` (right speech), `samyakkarmānta` (right action), `samyagājīva` (right livelihood), `samyagvyāyāma` (right effort), right awareness, and `samyaksamādhi` (right focus) indeed as the eighth."
+The eightfold `mārga` (path) of the āryas, namely: `samyagdṛṣṭi` (right view), `samyaksaṃkalpa` (right resolve), `samyagvāc` (right speech), `samyakkarmānta` (right action), `samyagājīva` (right livelihood), `samyagvyāyāma` (right effort), `samyaksmṛti` (right awareness), and `samyaksamādhi` (right focus) indeed as the eighth."
 
 ### 11.17
 
@@ -1858,84 +1858,84 @@ Then the Bhagavān addressed the group of five bhikṣus.
 134.1 idaṃ duḥkham āryasatyam iti me bhikṣavaḥ pūrvam ananuśruteṣu dharmeṣu yoniśo manasi kurvataś cakṣur udapādi jñānaṃ vidyā buddhir udapādi |  
 *️⃣🤟🚻⨀①(idam) 🚻⨀①(duḥkha) 🚻⨀①🆎(ārya+satya) ⏏️(iti) *️⃣👆⚧⨀⑥(asmad) 🚹⨂⓪(bhikṣu) ⏏️(pūrvam) 🚹⨂⑦🆎(na+anuśruta) 🚹⨂⑦(dharma) ⏏️(yoniśas) 🚻⨀⑦(manas) 🚹⨀⑥🔽(at)(kurvat) 🚻⨀①(cakṣus) 🟢⨀🤟⏮(utpadyate) 🚻⨀①(jñāna) 🚺⨀①(vidyā) 🚺⨀①(buddhi) 🟢⨀🤟⏮(utpadyate)  
 this | dissatisfaction | realisation | thus | of me | bhikṣavaḥ | previously | in unheard | in phenomena | thoroughly | in mind | of one making | vision | arose | knowledge | knowledge | understanding | arose  
-"'This is the `āryasatya` (realisation) of `duḥkha` (dissatisfaction)': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
+"'This is the `āryasatya` (realisation) of `duḥkha` (dissatisfaction)': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, `jñāna` (wisdom), `vidyā` (knowledge), and understanding arose.
 
 ### 12.3
 
 135.1 ayaṃ duḥkhasamudaya ayaṃ duḥkhanirodha iyaṃ duḥkhanirodhagāminī pratipad āryasatyam iti me bhikṣavaḥ pūrvam ananuśruteṣu dharmeṣu yoniśo manasi kurvataś cakṣur udapādi jñānaṃ vidyā buddhir udapādi |  
 *️⃣🤟🚹⨀①(idam) 🚹⨀①🆎(duḥkha+samudaya) *️⃣🤟🚹⨀①(idam) 🚹⨀①🆎(duḥkha+nirodha) *️⃣🤟🚺⨀①(idam) 🚺⨀①🆎(duḥkha+nirodha+gāmin) 🚺⨀①(pratipad) 🚻⨀①🆎(ārya+satya) ⏏️(iti) *️⃣👆⚧⨀⑥(asmad) 🚹⨂⓪(bhikṣu) ⏏️(pūrvam) 🚹⨂⑦🆎(na+anuśruta) 🚹⨂⑦(dharma) ⏏️(yoniśas) 🚻⨀⑦(manas) 🚹⨀⑥🔽(at)(kurvat) 🚻⨀①(cakṣus) 🟢⨀🤟⏮(utpadyate) 🚻⨀①(jñāna) 🚺⨀①(vidyā) 🚺⨀①(buddhi) 🟢⨀🤟⏮(utpadyate)  
 this | origin of dissatisfaction | this | cessation of dissatisfaction | this | leading to cessation of dissatisfaction | way of practice | realisation | thus | of me | bhikṣavaḥ | previously | in unheard | in phenomena | thoroughly | in mind | of one making | vision | arose | knowledge | knowledge | understanding | arose  
-"'This is the origin of dissatisfaction, this is the cessation of dissatisfaction, this is the āryasatya of the path leading to the cessation of dissatisfaction': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
+"'This is the origin of dissatisfaction, this is the cessation of dissatisfaction, this is the āryasatya of the path leading to the cessation of dissatisfaction': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
 
 ### 12.4
 
 136.1 tat khalu duḥkhaṃ āryasatyam abhijñāya parijñātavyam iti me bhikṣavaḥ pūrvam ananuśruteṣu dharmeṣu yoniśo manasi kurvataś cakṣur udapādi jñānaṃ vidyā buddhir udapādi |  
 *️⃣🤟🚻⨀①(tad) ⏏️(khalu) 🚻⨀①(duḥkha) 🚻⨀①🆎(ārya+satya) 🔽(ya)(abhijānāti) 🚻⨀①🔽(tavya)(parijñātavya) ⏏️(iti) *️⃣👆⚧⨀⑥(asmad) 🚹⨂⓪(bhikṣu) ⏏️(pūrvam) 🚹⨂⑦🆎(na+anuśruta) 🚹⨂⑦(dharma) ⏏️(yoniśas) 🚻⨀⑦(manas) 🚹⨀⑥🔽(at)(kurvat) 🚻⨀①(cakṣus) 🟢⨀🤟⏮(utpadyate) 🚻⨀①(jñāna) 🚺⨀①(vidyā) 🚺⨀①(buddhi) 🟢⨀🤟⏮(utpadyate)  
 that | indeed | dissatisfaction | realisation | having experientially understood | to be fully understood | thus | of me | bhikṣavaḥ | previously | in unheard | in phenomena | thoroughly | in mind | of one making | vision | arose | knowledge | knowledge | understanding | arose  
-"'That āryasatya of duḥkha indeed is to be thoroughly understood by experiential understanding': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
+"'That āryasatya of duḥkha indeed is to be thoroughly understood by `abhijñā` (experiential understanding)': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
 
 ### 12.5
 
 137.1 tat khalu duḥkhasamudayam āryasatyam abhijñāya prahātavyam iti me bhikṣavaḥ pūrvam ananuśruteṣu dharmeṣu yoniśo manasi kurvataś cakṣur udapādi jñānaṃ vidyā buddhir udapādi |  
 *️⃣🤟🚻⨀①(tad) ⏏️(khalu) 🚹⨀①🆎(duḥkha+sa+mud) *️⃣🤟🚹⨀①(idam) 🚻⨀①🆎(ārya+satya) 🔽(ya)(abhijānāti) 🚻⨀①🔽(tavya)(prahātavya) ⏏️(iti) *️⃣👆⚧⨀⑥(asmad) 🚹⨂⓪(bhikṣu) ⏏️(pūrvam) 🚹⨂⑦🆎(na+anuśruta) 🚹⨂⑦(dharma) ⏏️(yoniśas) 🚻⨀⑦(manas) 🚹⨀⑥🔽(at)(kurvat) 🚻⨀①(cakṣus) 🟢⨀🤟⏮(utpadyate) 🚻⨀①(jñāna) 🚺⨀①(vidyā) 🚺⨀①(buddhi) 🟢⨀🤟⏮(utpadyate)  
 that | indeed | origin of dissatisfaction | origin | realisation | having experientially understood | to be given up | thus | of me | bhikṣavaḥ | previously | in unheard | in phenomena | thoroughly | in mind | of one making | vision | arose | knowledge | knowledge | understanding | arose  
-"'That āryasatya of the origin of dissatisfaction indeed is to be given up by experiential understanding': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
+"'That āryasatya of the origin of dissatisfaction indeed is to be given up by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
 
 ### 12.6
 
 138.1 tat khalu duḥkhanirodham āryasatyam abhijñayā sākṣātkartavyam iti me bhikṣavaḥ pūrvam ananuśruteṣu dharmeṣu yoniśo manasi kurvataś cakṣur udapādi jñānam vidyā buddhir udapādi |  
 *️⃣🤟🚻⨀①(tad) ⏏️(khalu) 🚻⨀①🆎(duḥkha+nirodha) 🚻⨀①🆎(ārya+satya) 🚺⨀③(abhijñā) 🚻⨀①(sākṣātkartavya) ⏏️(iti) *️⃣👆⚧⨀⑥(asmad) 🚹⨂⓪(bhikṣu) ⏏️(pūrvam) 🚹⨂⑦🆎(na+anuśruta) 🚹⨂⑦(dharma) ⏏️(yoniśas) 🚻⨀⑦(manas) 🚹⨀⑥🔽(at)(kurvat) 🚻⨀①(cakṣus) 🟢⨀🤟⏮(utpadyate) 🚻⨀①(jñāna) 🚺⨀①(vidyā) 🚺⨀①(buddhi) 🟢⨀🤟⏮(utpadyate)  
 that | indeed | cessation of dissatisfaction | realisation | by experiential understanding | to be directly experienced | thus | of me | bhikṣavaḥ | previously | in unheard | in phenomena | thoroughly | in mind | of one making | vision | arose | knowledge | knowledge | understanding | arose  
-"'That āryasatya of the cessation of dissatisfaction indeed is to be realised directly by `abhijñā` (experiential understanding)': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
+"'That āryasatya of the cessation of dissatisfaction indeed is to be realised directly by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
 
 ### 12.7
 
 139.1 tat khalu duḥkhanirodhagāminī pratipad āryasatyam abhijñayā bhāvayitavyam iti me bhikṣavaḥ pūrvam ananuśruteṣu dharmeṣu yoniśo manasi kurvataś cakṣur udapādi jñānaṃ vidyā buddhir udapādi |  
 *️⃣🤟🚻⨀①(tad) ⏏️(khalu) 🚺⨀①🆎(duḥkha+nirodha+gāmin) 🚺⨀①(pratipad) 🚻⨀①🆎(ārya+satya) 🚺⨀③(abhijñā) 🚻⨀①🔽(tavya)(bhāvayitavya) ⏏️(iti) *️⃣👆⚧⨀⑥(asmad) 🚹⨂⓪(bhikṣu) ⏏️(pūrvam) 🚹⨂⑦🆎(na+anuśruta) 🚹⨂⑦(dharma) ⏏️(yoniśas) 🚻⨀⑦(manas) 🚹⨀⑥🔽(at)(kurvat) 🚻⨀①(cakṣus) 🟢⨀🤟⏮(utpadyate) 🚻⨀①(jñāna) 🚺⨀①(vidyā) 🚺⨀①(buddhi) 🟢⨀🤟⏮(utpadyate)  
 that | indeed | leading to cessation of dissatisfaction | way of practice | realisation | by experiential understanding | to be developed | thus | of me | bhikṣavaḥ | previously | in unheard | in phenomena | thoroughly | in mind | of one making | vision | arose | knowledge | knowledge | understanding | arose  
-"'That āryasatya of the path leading to the cessation of dissatisfaction indeed is to be developed by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
+"'That āryasatya of the path leading to the cessation of dissatisfaction indeed is to be developed by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
 
 ### 12.8
 
 140.1 tat khalu duḥkham āryasatyam abhijñayā parijñātam iti me bhikṣavaḥ pūrvam ananuśruteṣu dharmeṣu yoniśo manasi kurvataś cakṣur udapādi jñānaṃ vidyā buddhir udapādi |  
 *️⃣🤟🚻⨀①(tad) ⏏️(khalu) 🚻⨀①(duḥkha) 🚻⨀①🆎(ārya+satya) 🚺⨀③(abhijñā) 🚻⨀①(parijñāta) ⏏️(iti) *️⃣👆⚧⨀⑥(asmad) 🚹⨂⓪(bhikṣu) ⏏️(pūrvam) 🚹⨂⑦🆎(na+anuśruta) 🚹⨂⑦(dharma) ⏏️(yoniśas) 🚻⨀⑦(manas) 🚹⨀⑥🔽(at)(kurvat) 🚻⨀①(cakṣus) 🟢⨀🤟⏮(utpadyate) 🚻⨀①(jñāna) 🚺⨀①(vidyā) 🚺⨀①(buddhi) 🟢⨀🤟⏮(utpadyate)  
 that | indeed | dissatisfaction | realisation | by experiential understanding | fully understood | thus | of me | bhikṣavaḥ | previously | in unheard | in phenomena | thoroughly | in mind | of one making | vision | arose | knowledge | knowledge | understanding | arose  
-"'That āryasatya of duḥkha indeed has been thoroughly understood by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
+"'That āryasatya of duḥkha indeed has been thoroughly understood by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
 
 ### 12.9
 
 141.1 tat khalu duḥkhasamudayam āryasatyam abhijñayā prahīṇam iti me bhikṣavaḥ pūrvam ananuśruteṣu dharmeṣu yoniśo manasi kurvataś cakṣur udapādi jñānmaṃ vidyā buddhir udapādi |  
 *️⃣🤟🚻⨀①(tad) ⏏️(khalu) 🚹⨀①🆎(duḥkha+sa+mud) *️⃣🤟🚹⨀①(idam) 🚻⨀①🆎(ārya+satya) 🚺⨀③(abhijñā) 🚻⨀①🔽(ta)(prahīṇa) ⏏️(iti) *️⃣👆⚧⨀⑥(asmad) 🚹⨂⓪(bhikṣu) ⏏️(pūrvam) 🚹⨂⑦🆎(na+anuśruta) 🚹⨂⑦(dharma) ⏏️(yoniśas) 🚻⨀⑦(manas) 🚹⨀⑥🔽(at)(kurvat) 🚻⨀①(cakṣus) 🟢⨀🤟⏮(utpadyate) 🚹⨀⑤(jña) 🚹⨀②(ma) 🚺⨀①(vidyā) 🚺⨀①(buddhi) 🟢⨀🤟⏮(utpadyate)  
 that | indeed | origin of dissatisfaction | origin | realisation | by experiential understanding | given up | thus | of me | bhikṣavaḥ | previously | in unheard | in phenomena | thoroughly | in mind | of one making | vision | arose | knowledge | knowledge | knowledge | understanding | arose  
-"'That āryasatya of the origin of dissatisfaction indeed has been `prahīṇa` (given up) by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, `vidyā` (knowledge), knowledge, and understanding arose.
+"'That āryasatya of the origin of dissatisfaction indeed has been given up by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
 
 ### 12.10
 
 142.1 tat khalu duḥkhanirodham āryasatyam abhijñayā sākṣātkṛtam iti me bhikṣavaḥ pūrvam ananuśruteṣu dharmeṣu yoniśo manasi kurvataś cakṣur udapādi jñānam vidyā buddhir udapādi |  
 *️⃣🤟🚻⨀①(tad) ⏏️(khalu) 🚻⨀①🆎(duḥkha+nirodha) 🚻⨀①🆎(ārya+satya) 🚺⨀③(abhijñā) 🚻⨀①(sākṣātkṛta) ⏏️(iti) *️⃣👆⚧⨀⑥(asmad) 🚹⨂⓪(bhikṣu) ⏏️(pūrvam) 🚹⨂⑦🆎(na+anuśruta) 🚹⨂⑦(dharma) ⏏️(yoniśas) 🚻⨀⑦(manas) 🚹⨀⑥🔽(at)(kurvat) 🚻⨀①(cakṣus) 🟢⨀🤟⏮(utpadyate) 🚻⨀①(jñāna) 🚺⨀①(vidyā) 🚺⨀①(buddhi) 🟢⨀🤟⏮(utpadyate)  
 that | indeed | cessation of dissatisfaction | realisation | by experiential understanding | directly experienced | thus | of me | bhikṣavaḥ | previously | in unheard | in phenomena | thoroughly | in mind | of one making | vision | arose | knowledge | knowledge | understanding | arose  
-"'That āryasatya of the cessation of dissatisfaction indeed has been realised directly by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
+"'That āryasatya of the cessation of dissatisfaction indeed has been realised directly by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
 
 ### 12.11
 
 143.1 tat khalu duḥkhanirodhagāmimī pratipad āryasatyam abhijñayā bhāvitam iti me bhikṣavaḥ pūrvam ananuśruteṣu dharmeṣu yoniśo manasi kurvataś cakṣur udapādi jñānaṃ vidyā buddhir udapādi |  
 *️⃣🤟🚻⨀①(tad) ⏏️(khalu) ?(duḥkhanirodhagāmimī) 🚺⨀①(pratipad) 🚻⨀①🆎(ārya+satya) 🚺⨀③(abhijñā) 🚻⨀①🔽(ta)(bhāvita) ⏏️(iti) *️⃣👆⚧⨀⑥(asmad) 🚹⨂⓪(bhikṣu) ⏏️(pūrvam) 🚹⨂⑦🆎(na+anuśruta) 🚹⨂⑦(dharma) ⏏️(yoniśas) 🚻⨀⑦(manas) 🚹⨀⑥🔽(at)(kurvat) 🚻⨀①(cakṣus) 🟢⨀🤟⏮(utpadyate) 🚻⨀①(jñāna) 🚺⨀①(vidyā) 🚺⨀①(buddhi) 🟢⨀🤟⏮(utpadyate)  
 that | indeed | leading to cessation of dissatisfaction | way of practice | realisation | by experiential understanding | developed | thus | of me | bhikṣavaḥ | previously | in unheard | in phenomena | thoroughly | in mind | of one making | vision | arose | knowledge | knowledge | understanding | arose  
-"'That āryasatya of the path leading to the cessation of dissatisfaction indeed has been developed by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
+"'That āryasatya of the path leading to the cessation of dissatisfaction indeed has been developed by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
 
 ### 12.12
 
 144.1 yāvac ca mama bhikṣava eṣu caturṣv āryasatyeṣv evaṃ triparivartaṃ dvādaśākāraṃ na cakṣur udapādi na jñānaṃ na vidyā na buddhir udapādi na tāvad aham asmād bhikṣavaḥ sadevakāl lokāt samārakāt sabrahmakāt saśramaṇabrāhmaṇikāyāḥ prajāyāḥ sadevamānuṣāyā mukto nisṛto visaṃyukto vipramukto viparyāsāpagatena cetasā bahulaṃ vyahāṛsaṃ na tāvad ahaṃ bhiksavaḥ anuttarāṃ samyaksaṃbodhim abhisaṃbuddho 'smīty adhyajñāsiṣaṃ |  
 ⏏️(yāvat) ⏏️(ca) *️⃣👆⚧⨀⑥(asmad) 🚹⨂⓪(bhikṣu) *️⃣🤟🚻⨂⑦(idam) 🚹⨂⑦(catur) 🚻⨂⑦🆎(ārya+satya) ⏏️(evam) 🚻⨀②🆎(tri+parivarta) 🚻⨀②(dvādaśākāra) ⏏️(na) 🚻⨀①(cakṣus) 🟢⨀🤟⏮(utpadyate) ⏏️(na) 🚻⨀①(jñāna) ⏏️(na) 🚺⨀①(vidyā) ⏏️(na) 🚺⨀①(buddhi) 🟢⨀🤟⏮(utpadyate) ⏏️(na) ⏏️(tāvat) *️⃣👆⚧⨀①(asmad) *️⃣🤟🚹⨀⑤(idam) 🚹⨂⓪(bhikṣu) 🚹⨀⑤🆎(sa+devaka) 🚹⨀⑤(loka) 🚹⨀⑤🆎(sa+māraka) 🚹⨀⑤(sabrahmaka) 🚺⨀⑤🆎(sa+śramaṇa+brāhmaṇika) 🚺⨀⑤(prajā) 🚺⨀⑤🆎(sa+deva+mānuṣa) 🚹⨀①🔽(ta)(mukta) 🚹⨀①(nisṛta) 🚹⨀①🔽(ta)(visaṃyukta) 🚹⨀①🔽(ta)(vipramukta) 🚻⨀③🆎(viparyāsa+apagata) 🚻⨀③(cetas) 🚻⨀②(bahula) 🚹⨀②🆎(vyan+hārisa) ⏏️(na) ⏏️(tāvat) *️⃣👆⚧⨀①(asmad) ?(bhiksavaḥ) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🚹⨀①(abhisambuddha) 🟢⨀👆▶️(asti) ⏏️(iti) 🟢⨀👆⏮(adhijānāti)  
 as long as | and | of me | bhikṣavaḥ | in these | in four | in realisations | thus | in three turnings | in twelve aspects | not | vision | arose | not | knowledge | not | knowledge | not | understanding | arose | not | so long | I | from this | bhikṣavaḥ | with gods | from the world | with Māra | with Brahmā | with wanderers and brahmins | from the generation | with gods and humans | freed | escaped | detached | completely released | with distortion gone | with mind | abundantly | I dwelt | not | so long | I | bhikṣavaḥ | unsurpassed | perfect awakening | fully awakened to | I am | thus | I claimed  
-"And as long, bhikṣus, as vision had not arisen in me, nor knowledge, nor knowledge, nor understanding, in this way in three turnings and twelve aspects regarding these four āryasatyas, so long, bhikṣus, I did not dwell abundantly released, escaped, detached, completely freed, with a mind free from distortion, from this `loka` (world) with its devas, with its Māras, with its Brahmās, from this generation with its śramaṇas and brāhmaṇas, with its devas and humans; nor so long, bhikṣus, did I claim to have fully awakened to unsurpassed `samyaksaṃbodhi` (perfect awakening).
+"And as long, bhikṣus, as vision had not arisen in me, nor jñāna, nor vidyā, nor understanding, in this way in three turnings and twelve aspects regarding these four āryasatyas, so long, bhikṣus, I did not dwell abundantly released, escaped, detached, completely freed, with a mind free from distortion, from this `loka` (world) with its devas, with its Māras, with its Brahmās, from this generation with its śramaṇas and brāhmaṇas, with its devas and humans; nor so long, bhikṣus, did I claim to have fully awakened to unsurpassed `samyaksaṃbodhi` (perfect awakening).
 
 ### 12.13
 
 145.1 yataś ca mama bhikṣava eṣu caturṣv āryasatyeṣv evaṃ triparivartaṃ dvādaśākāraṃ cakṣur udapādi jñānaṃ vidyā buddhir udapādi tato 'ham asmāt sadevakāl lokāt samārakāt sabrahmakāt saśramaṇabrāhmaṇikāyāḥ prajāyāḥ sadevamānuṣāyā mukto nissṛto visaṃyukto vipramukto viparyāsāpagatena cetasā bahulaṃ vyahārṣam tataś cāhaṃ bhikṣavaḥ anuttarāṃ samyaksaṃbodhim abhisaṃbuddho 'smīty adhyajñāsiṣam |  
 ⏏️(yatas) ⏏️(ca) *️⃣👆⚧⨀⑥(asmad) 🚹⨂⓪(bhikṣu) *️⃣🤟🚻⨂⑦(idam) 🚹⨂⑦(catur) 🚻⨂⑦🆎(ārya+satya) ⏏️(evam) 🚻⨀②🆎(tri+parivarta) 🚻⨀②(dvādaśākāra) 🚻⨀①(cakṣus) 🟢⨀🤟⏮(utpadyate) 🚻⨀①(jñāna) 🚺⨀①(vidyā) 🚺⨀①(buddhi) 🟢⨀🤟⏮(utpadyate) ⏏️(tatas) *️⃣👆⚧⨀①(asmad) *️⃣🤟🚹⨀⑤(idam) 🚹⨀⑤🆎(sa+devaka) 🚹⨀⑤(loka) 🚹⨀⑤🆎(sa+māraka) 🚹⨀⑤(sabrahmaka) 🚺⨀⑤🆎(sa+śramaṇa+brāhmaṇika) 🚺⨀⑤(prajā) 🚺⨀⑤🆎(sa+deva+mānuṣa) 🚹⨀①🔽(ta)(mukta) 🚹⨀①🔽(ta)(nissṛta) 🚹⨀①🔽(ta)(visaṃyukta) 🚹⨀①🔽(ta)(vipramukta) 🚻⨀③🆎(viparyāsa+apagata) 🚻⨀③(cetas) 🚻⨀②(bahula) 🟢⨀👆⏮(viharati) ⏏️(tatas) ⏏️(ca) *️⃣👆⚧⨀①(asmad) 🚹⨂⓪(bhikṣu) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🚹⨀①(abhisambuddha) 🟢⨀👆▶️(asti) ⏏️(iti) 🟢⨀👆⏮(adhijānāti)  
 since | and | of me | bhikṣavaḥ | in these | in four | in realisations | thus | in three turnings | in twelve aspects | vision | arose | knowledge | knowledge | understanding | arose | then | I | from this | with gods | from the world | with Māra | with Brahmā | with wanderers and brahmins | from the generation | with gods and humans | freed | escaped | detached | completely released | with distortion gone | with mind | abundantly | I dwelt | then | and | I | bhikṣavaḥ | unsurpassed | perfect awakening | fully awakened to | I am | thus | I claimed  
-"And when, bhikṣus, vision arose in me, and knowledge, knowledge, and understanding, in this way in three turnings and twelve aspects regarding these four āryasatyas, then I dwelt abundantly released, escaped, detached, completely freed, with a mind free from distortion, from this loka with its devas, with its Māras, with its Brahmās, from this generation with its śramaṇas and brāhmaṇas, with its devas and humans; and then, bhikṣus, I claimed to have fully awakened to unsurpassed samyaksaṃbodhi."
+"And when, bhikṣus, vision arose in me, and jñāna, vidyā, and understanding, in this way in three turnings and twelve aspects regarding these four āryasatyas, then I dwelt abundantly released, escaped, detached, completely freed, with a mind free from distortion, from this loka with its devas, with its Māras, with its Brahmās, from this generation with its śramaṇas and brāhmaṇas, with its devas and humans; and then, bhikṣus, I claimed to have fully awakened to unsurpassed samyaksaṃbodhi."
 
 ## Section 13
 

@@ -28,7 +28,7 @@ keywords:
 
 The setting is in Śrāvastī.
 
-Bhikṣavaḥ, whoever indeed rightly goes forth with `śraddhā` (confidence) from the household life into homelessness, all of them do so for the `jñāna` (knowledge) of the four `āryasatyas` (realisations).
+Bhikṣavaḥ, whoever indeed rightly goes forth with `śraddhā` (confidence) from the household life into homelessness, all of them do so for the `jñāna` (wisdom) of the four `āryasatyas` (realisations).
 
 Of which four?
 

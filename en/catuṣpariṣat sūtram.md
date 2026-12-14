@@ -36,7 +36,7 @@ technical_details:
 
 The bodhisattva Bhagavān, dwelling at Urubilvā on the bank of the river Nairañjanā at the root of `bodhi` (awakening), acting continuously and prudently, dwells devoted to the practice of cultivation in the qualities pertaining to awakening.
 
-In the first watch of the night, he directs his `citta` (mind) to the `abhijñā` (experiential understanding) of the direct realisation of the `jñāna` (knowledge) of the domain of extraordinary abilities, and he experiences the manifold domain of extraordinary abilities. Namely, having been one, he becomes many; having been many, he becomes one; he becomes manifest, and through knowledge and vision he experiences disappearance. Through walls, through rocks, and through ramparts he goes unhindered with his body, just as in `ākāśa` (space); he rises up and sinks down in the earth just as in water. He goes unhindered on water with his body just as on the earth. He moves cross-legged through ākāśa just as a winged bird. Even these moon and sun, so greatly powerful, of such great might, he touches and strokes with his hand, and he exercises mastery with his body even up to the world of Brahmā.
+In the first watch of the night, he directs his `citta` (mind) to the `abhijñā` (experiential understanding) of the direct realisation of the `jñāna` (wisdom) of the domain of extraordinary abilities, and he experiences the manifold domain of extraordinary abilities. Namely, having been one, he becomes many; having been many, he becomes one; he becomes manifest, and through knowledge and vision he experiences disappearance. Through walls, through rocks, and through ramparts he goes unhindered with his body, just as in `ākāśa` (space); he rises up and sinks down in the earth just as in water. He goes unhindered on water with his body just as on the earth. He moves cross-legged through ākāśa just as a winged bird. Even these moon and sun, so greatly powerful, of such great might, he touches and strokes with his hand, and he exercises mastery with his body even up to the world of Brahmā.
 
 Thus the bodhisattva Bhagavān, dwelling at Uruvilvā on the bank of the river Nairañjanā at the root of awakening, acting continuously and prudently, dwelling devoted to the practice of cultivation in the qualities pertaining to awakening, experiences the manifold domain of extraordinary abilities in the first watch of the night. Then the bodhisattva Bhagavān, dwelling at Uruvilvā, as before, and so forth up to, dwells devoted.
 
@@ -191,7 +191,7 @@ Then this thought occurred to the Bhagavān: "It would not be fitting for me to 
 
 ### 2.12
 
-Deities informed the Bhagavān: "In a bowl, Bhadanta, piṇḍapāta was accepted by previous Samyaksaṃbuddhas for the welfare of living beings." And for the Bhagavān too, having directed his attention, `jñāna` (knowledge) and vision arose: "In a bowl piṇḍapāta was accepted by previous Samyaksaṃbuddhas for the welfare of living beings."
+Deities informed the Bhagavān: "In a bowl, Bhadanta, piṇḍapāta was accepted by previous Samyaksaṃbuddhas for the welfare of living beings." And for the Bhagavān too, having directed his attention, `jñāna` (wisdom) and vision arose: "In a bowl piṇḍapāta was accepted by previous Samyaksaṃbuddhas for the welfare of living beings."
 
 ### 2.13
 
@@ -364,7 +364,7 @@ Having approached, he sat down on the prepared grass mat, folded his legs crossw
 
 ### 7.3
 
-Namely, when this exists, that comes to be; from the `utpāda` (arising) of this, that arises. Namely, with `avidyā` (ignorance) as `pratyaya` (cause), mental constructions; with mental constructions as cause, `vijñāna` (consciousness); with consciousness as cause, `nāmarūpa` (phenomenal objects); with phenomenal objects as cause, `ṣaḍāyatana` (the six sense bases); with the six sense bases as cause, `sparśa` (contact); with contact as cause, `vedanā` (feeling); with feeling as cause, `tṛṣṇā` (craving); with craving as cause, `upādāna` (fuel); with fuel as cause, `bhava` (existence); with existence as cause, `jāti` (birth); with birth as cause, `jarāmaraṇa` (ageing and death), sorrow, lamentation, dissatisfaction, `daurmanasya` (displeasure), and `upāyāsa` (despair) come into being. Thus is the `samudaya` (origin) of this entire great `duḥkhaskandha` (collection of dissatisfaction).
+Namely, when this exists, that comes to be; from the `utpāda` (arising) of this, that arises. Namely, with `avidyā` (ignorance) as `pratyaya` (cause), `saṃskāras` (mental constructions); with saṃskāras as cause, `vijñāna` (consciousness); with consciousness as cause, `nāmarūpa` (phenomenal objects); with phenomenal objects as cause, `ṣaḍāyatana` (the six sense bases); with the six sense bases as cause, `sparśa` (contact); with contact as cause, `vedanā` (feeling); with feeling as cause, `tṛṣṇā` (craving); with craving as cause, `upādāna` (fuel); with fuel as cause, `bhava` (existence); with existence as cause, `jāti` (birth); with birth as cause, `jarāmaraṇa` (ageing and death), sorrow, lamentation, `duḥkha` (dissatisfaction), `daurmanasya` (displeasure), and `upāyāsa` (despair) come into being. Thus is the `samudaya` (origin) of this entire great `duḥkhaskandha` (collection of dissatisfaction).
 
 ### 7.4
 
@@ -492,7 +492,7 @@ Then this thought occurred to the Bhagavān: "What if I myself indeed were to su
 
 ### 8.15
 
-Surveying the loka himself indeed with the eye of a Buddha, the Bhagavān saw: "There are beings born in the loka and grown up in the loka, with sharp faculties, with medium faculties, and with dull faculties, of good disposition, easy to train, with little dust in their eyes, of the nature of having little dust, who are falling away from not hearing the Dharma." And having seen them, great `karuṇā` (compassion) entered him for sattvas.
+Surveying the loka himself indeed with the eye of a Buddha, the Bhagavān saw: "There are beings born in the loka and grown up in the loka, with sharp faculties, with medium faculties, and with dull faculties, of good disposition, easy to train, with little dust in their eyes, of the nature of having little dust, who are falling away from not hearing the Dharma." And having seen them, great `karuṇā` (compassion) entered him for `sattvas` (beings).
 
 ### 8.16
 
@@ -674,7 +674,7 @@ Then the Bhagavān addressed the group of five bhikṣus: "Do not, bhikṣus, ad
 
 ### 11.11
 
-They spoke thus: "Even by that former deportment, practice, and austere practice, āyuṣman Gautama, you did not attain any superhuman state, any distinction in `jñāna` (knowledge) and vision worthy of the `āryas` (liberated ones), or a comfortable dwelling. How much less now, when you are lax, living in abundance, of abundant livelihood, fallen away from striving, and now take coarse food, boiled rice and sour gruel, anoint your limbs with ghee and oil, and bathe your body with warm water?"
+They spoke thus: "Even by that former deportment, practice, and austere practice, āyuṣman Gautama, you did not attain any superhuman state, any distinction in `jñāna` (wisdom) and vision worthy of the `āryas` (liberated ones), or a comfortable dwelling. How much less now, when you are lax, living in abundance, of abundant livelihood, fallen away from striving, and now take coarse food, boiled rice and sour gruel, anoint your limbs with ghee and oil, and bathe your body with warm water?"
 
 ### 11.12
 
@@ -686,15 +686,15 @@ Then the Bhagavān spoke thus to the group of five bhikṣus: "Do you not see, b
 
 ### 11.14
 
-"These two extremes, bhikṣus, are not to be pursued, not to be followed, not to be cultivated by one who has gone forth: devotion to the happiness of sensual pleasures in sensual desires, which is low, vulgar, coarse, belonging to `pṛthagjana` (an ordinary person); and devotion to self-mortification, which is duḥkha, not of the liberated, and connected with harm.
+"These two `antas` (extremes), bhikṣus, are not to be pursued, not to be followed, not to be cultivated by one who has gone forth: devotion to the happiness of sensual pleasures in sensual desires, which is low, vulgar, coarse, belonging to `pṛthagjana` (an ordinary person); and devotion to self-mortification, which is duḥkha, not of the liberated, and connected with harm.
 
 ### 11.15
 
-"Without approaching either of these two antas, there is the middle way, making for vision, making for knowledge, making for calm, leading to calm, which leads to `abhijñā` (experiential understanding), to full awakening, to `nirvāṇa` (extinguishment).
+"Without approaching either of these two antas, there is the middle way, making for vision, making for knowledge, making for calm, leading to calm, which leads to `abhijñā` (experiential understanding), to `saṃbodhi` (full awakening), to `nirvāṇa` (extinguishment).
 
 ### 11.16
 
-"What is the middle way? The eightfold `mārga` (path) of the āryas, namely: right view, `samyaksaṃkalpa` (right resolve), `samyagvāc` (right speech), `samyakkarmānta` (right action), `samyagājīva` (right livelihood), `samyagvyāyāma` (right effort), right awareness, and `samyaksamādhi` (right focus) indeed as the eighth."
+"What is the middle way? The eightfold `mārga` (path) of the āryas, namely: `samyagdṛṣṭi` (right view), `samyaksaṃkalpa` (right resolve), `samyagvāc` (right speech), `samyakkarmānta` (right action), `samyagājīva` (right livelihood), `samyagvyāyāma` (right effort), `samyaksmṛti` (right awareness), and `samyaksamādhi` (right focus) indeed as the eighth."
 
 ### 11.17
 
@@ -712,51 +712,51 @@ Then the Bhagavān addressed the group of five bhikṣus.
 
 ### 12.2
 
-"'This is the `āryasatya` (realisation) of `duḥkha` (dissatisfaction)': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
+"'This is the `āryasatya` (realisation) of `duḥkha` (dissatisfaction)': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, `jñāna` (wisdom), `vidyā` (knowledge), and understanding arose.
 
 ### 12.3
 
-"'This is the origin of dissatisfaction, this is the cessation of dissatisfaction, this is the āryasatya of the path leading to the cessation of dissatisfaction': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
+"'This is the origin of dissatisfaction, this is the cessation of dissatisfaction, this is the āryasatya of the path leading to the cessation of dissatisfaction': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
 
 ### 12.4
 
-"'That āryasatya of duḥkha indeed is to be thoroughly understood by experiential understanding': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
+"'That āryasatya of duḥkha indeed is to be thoroughly understood by `abhijñā` (experiential understanding)': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
 
 ### 12.5
 
-"'That āryasatya of the origin of dissatisfaction indeed is to be given up by experiential understanding': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
+"'That āryasatya of the origin of dissatisfaction indeed is to be given up by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
 
 ### 12.6
 
-"'That āryasatya of the cessation of dissatisfaction indeed is to be realised directly by `abhijñā` (experiential understanding)': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
+"'That āryasatya of the cessation of dissatisfaction indeed is to be realised directly by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
 
 ### 12.7
 
-"'That āryasatya of the path leading to the cessation of dissatisfaction indeed is to be developed by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
+"'That āryasatya of the path leading to the cessation of dissatisfaction indeed is to be developed by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
 
 ### 12.8
 
-"'That āryasatya of duḥkha indeed has been thoroughly understood by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
+"'That āryasatya of duḥkha indeed has been thoroughly understood by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
 
 ### 12.9
 
-"'That āryasatya of the origin of dissatisfaction indeed has been `prahīṇa` (given up) by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, `vidyā` (knowledge), knowledge, and understanding arose.
+"'That āryasatya of the origin of dissatisfaction indeed has been given up by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
 
 ### 12.10
 
-"'That āryasatya of the cessation of dissatisfaction indeed has been realised directly by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
+"'That āryasatya of the cessation of dissatisfaction indeed has been realised directly by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
 
 ### 12.11
 
-"'That āryasatya of the path leading to the cessation of dissatisfaction indeed has been developed by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
+"'That āryasatya of the path leading to the cessation of dissatisfaction indeed has been developed by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
 
 ### 12.12
 
-"And as long, bhikṣus, as vision had not arisen in me, nor knowledge, nor knowledge, nor understanding, in this way in three turnings and twelve aspects regarding these four āryasatyas, so long, bhikṣus, I did not dwell abundantly released, escaped, detached, completely freed, with a mind free from distortion, from this `loka` (world) with its devas, with its Māras, with its Brahmās, from this generation with its śramaṇas and brāhmaṇas, with its devas and humans; nor so long, bhikṣus, did I claim to have fully awakened to unsurpassed `samyaksaṃbodhi` (perfect awakening).
+"And as long, bhikṣus, as vision had not arisen in me, nor jñāna, nor vidyā, nor understanding, in this way in three turnings and twelve aspects regarding these four āryasatyas, so long, bhikṣus, I did not dwell abundantly released, escaped, detached, completely freed, with a mind free from distortion, from this `loka` (world) with its devas, with its Māras, with its Brahmās, from this generation with its śramaṇas and brāhmaṇas, with its devas and humans; nor so long, bhikṣus, did I claim to have fully awakened to unsurpassed `samyaksaṃbodhi` (perfect awakening).
 
 ### 12.13
 
-"And when, bhikṣus, vision arose in me, and knowledge, knowledge, and understanding, in this way in three turnings and twelve aspects regarding these four āryasatyas, then I dwelt abundantly released, escaped, detached, completely freed, with a mind free from distortion, from this loka with its devas, with its Māras, with its Brahmās, from this generation with its śramaṇas and brāhmaṇas, with its devas and humans; and then, bhikṣus, I claimed to have fully awakened to unsurpassed samyaksaṃbodhi."
+"And when, bhikṣus, vision arose in me, and jñāna, vidyā, and understanding, in this way in three turnings and twelve aspects regarding these four āryasatyas, then I dwelt abundantly released, escaped, detached, completely freed, with a mind free from distortion, from this loka with its devas, with its Māras, with its Brahmās, from this generation with its śramaṇas and brāhmaṇas, with its devas and humans; and then, bhikṣus, I claimed to have fully awakened to unsurpassed samyaksaṃbodhi."
 
 ## Section 13
 

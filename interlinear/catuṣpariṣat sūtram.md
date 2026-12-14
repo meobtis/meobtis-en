@@ -131,7 +131,7 @@ With the purified celestial eye that surpasses the human, he sees beings passing
 2.19 itīme bhavantaḥ sattvāḥ kāyaduścaritena samanvāgatā vāṅmanoduścaritena samanvāgatā āryāṇām apavādakā mithyādṛṣṭayo mithyādṛṣṭikarmadharmasamādānahetostaddhetostatpratyayaṃ kāyasya bhedāt paraṃ maraṇād apāyadurgativinipātam narakeṣūpapadyante |  
 ⏏️(iti) *️⃣🤟🚹⨂①(idam) 🚹⨂①(bhavat) 🚹⨂①(sattva) 🚻⨀③🔽(ta)🆎(kāya+duścarita) 🚹⨂①🔽(ta)(samanvāgata) 🚻⨀③🆎(vāc+manas+duścarita) 🚹⨂①🔽(ta)(samanvāgata) 🚹⨂⑥(ārya) 🚹⨂①(apavādaka) 🚹⨂①🆎(mithyā+dṛṣṭi) 🚹⨀⑤🆎(mithyā+dṛṣṭi+karman+dharma+samādāna+hetu) 🚹⨀⑤🆎(tad+hetu) ⏏️(tatpratyayam) 🚹⨀⑥(kāya) 🚹⨀⑤(bheda) ⏏️(param) 🚻⨀⑤(maraṇa) 🚹⨀②🆎(apāya+durgati+vinipāta) 🚹⨂⑦(naraka) 🔵⨂🤟▶️(upapadyate)  
 thus | these | worthy | beings | with bodily misconduct | endowed | with misconduct of speech and mind | endowed | of the ārya | revilers | holders of wrong view | because of the primary cause of undertaking the actions and practices of wrong view | because of that primary cause | with that cause | of the body | from breakup | after | from death | state of loss, bad destination, downfall | in hells | re-arise  
-Thus: these worthy beings endowed with misconduct of body, endowed with misconduct of speech and mind, revilers of the āryas, holders of wrong `dṛṣṭi` (view), because of the `hetu` (primary cause) of undertaking `karman` (actions) and practices of wrong view, with that as primary cause and with that as cause, upon the breakup of the body, after death, rearise in a place of deprivation, a bad destination, a downfall, in the hells.
+Thus: these worthy beings endowed with misconduct of body, endowed with misconduct of speech and mind, revilers of the `āryas` (liberated ones), holders of wrong `dṛṣṭi` (view), because of the `hetu` (primary cause) of undertaking `karman` (actions) and practices of wrong view, with that as primary cause and with that as cause, upon the breakup of the body, after death, rearise in a place of deprivation, a bad destination, a downfall, in the hells.
 
 2.20 ime vā punarbhavantaḥ sattvāḥ kāyasucaritena samanvāgatā vāṅmanaḥsucaritena samanvāgatā āryāṇām anapavādakāḥ samyagdṛṣṭayaḥ samyagdṛṣṭikarmadharmasamādānahetostaddhetostatpratyayaṃ kāyasya bhedāt sugatau svargaloke deveṣūpapadyante |  
 *️⃣🤟🚹⨂①(idam) ⏏️(vā) ⏏️(punar) 🚹⨂①(bhavat) 🚹⨂①(sattva) 🚻⨀③🆎(kāya+sucarita) 🚹⨂①🔽(ta)(samanvāgata) 🚻⨀③🆎(vāc+manas+sucarita) 🚹⨂①🔽(ta)(samanvāgata) 🚹⨂⑥(ārya) 🚹⨂①🆎(na+apavādaka) 🚹⨂①🆎(samyak+dṛṣṭi) 🚹⨀⑤🆎(samyak+dṛṣṭi+karman+dharma+samādāna+hetu) 🚹⨀⑤🆎(tad+hetu) ⏏️(tatpratyayam) 🚹⨀⑥(kāya) 🚹⨀⑤(bheda) 🚺⨀⑦(sugati) 🚹⨀⑦🆎(svarga+loka) 🚹⨂⑦(deva) 🔵⨂🤟▶️(upapadyate)  
@@ -283,8 +283,8 @@ will be | of the jewel of the Dharma | understanders | — | —
 
 Arise, `vijitasaṃgrāma` (victor in battle),  
 leader, free from evil, please wander in the world!  
-Teach, Sugata, the excellent Dhamma;  
-there will be those who understand the jewel of the Dhamma.
+Teach, Sugata, the excellent Dharma;  
+there will be those who understand the jewel of the Dharma.
 
 ### 1.6
 
@@ -311,7 +311,7 @@ mind | for | your | completely pure
 🚺⨀⑦(pañcadaśī) *️⃣🤘⚧⨂②(yuṣmad) 🚹⨀①(candra) 🚹⨀①🆎(paripū+ṛṇa)  
 on the fifteenth day | like | moon | completely full
 
-Arise, `vijitasaṃgrāma` (victor in battle),  
+Arise, vijitasaṃgrāma,  
 `pūrṇalopa` (one of complete elimination),[^purnalopa] free from evil, please wander in the world!  
 For your `citta` (mind) is thoroughly pure,  
 like the full moon on the fifteenth day.
@@ -437,7 +437,7 @@ The Buddha, the Bhagavān, is spending seven days in a single cross-legged postu
 16.3 taṃ tripusabhallikau vaṇijau tatprathamataḥ piṇḍakena pratipādayetāṃ tat syāt tripusabhallikayor vaṇijor dīrgharātram arthāya hitāya sukhāya |  
 *️⃣🤟🚹⨀②(tad) 🚹⨁①🆎(tripu+sa+bhallika) 🚹⨁①(vaṇij) ⏏️(tatprathamatas) 🚹⨀③(piṇḍaka) 🟢⨁🤟⏯(pratipādayati) *️⃣🤟🚻⨀①(tad) 🟢⨀🤟⏯(asti) 🚹⨁⑥🆎(tripu+sa+bhallika) 🚹⨁⑥(vaṇij) ⏏️(dīrgharātram) 🚻⨀④(artha) 🚻⨀④(hita) 🚻⨀④(sukha)  
 him | Tripusa and Bhallika | two merchants | for the first time | with alms | might present | that | would be | of Tripusa and Bhallika | of the two merchants | for a long time | for benefit | for welfare | for happiness  
-If the two merchants Tripusa and Bhallika were to offer him a morsel of food first of all, that would be for the benefit, welfare, and sukha of the two merchants Tripusa and Bhallika for a long time.
+If the two merchants Tripusa and Bhallika were to offer him a morsel of food first of all, that would be for the benefit, welfare, and `sukha` (happiness) of the two merchants Tripusa and Bhallika for a long time.
 
 16.4 yanv ahaṃ svayam evautsukyam āpadyeyaṃ piṇḍapātapratipādanahetor iti |  
 ?(yanv) *️⃣👆⚧⨀①(asmad) ⏏️(svayam) ⏏️(eva) 🚻⨀②(autsukya) 🟢⨀🤟⏮(āpnoti) *️⃣🤟🚺⨀①(yad) *️⃣🤟🚺⨀①(idam) 🚹⨀⑤🆎(piṇḍa+pāta+pratipādana+hetu) ⏏️(iti)  
@@ -473,7 +473,7 @@ You two should offer him a morsel of food first of all; that will be for your be
 19.1 atha tripusabhallikayor vaṇijor etad abhavan na batāvaro buddho bhaviṣyati nāvaraṃ dharmākhyānam |  
 ⏏️(atha) 🚹⨁⑥🆎(tripu+sa+bhallika) 🚹⨁⑥(vaṇij) *️⃣🤟🚻⨀①(etad) 🟢⨀🤟↩️(bhavati) ⏏️(na) 🚹⨀①🆎(bata+avara) 🚹⨀①(buddha) 🟢⨀🤟⏭(bhavati) ⏏️(na) 🚻⨀①(avara) 🚻⨀①(dharmākhyāna)  
 then | of Tripusa and Bhallika | of the two merchants | this | occurred | not | indeed inferior | Buddha | will be | not | inferior | exposition of the Dharma  
-Then this thought occurred to the two merchants Tripusa and Bhallika: "Surely this Buddha cannot be inferior, nor can the proclamation of the Dhamma be inferior,
+Then this thought occurred to the two merchants Tripusa and Bhallika: "Surely this Buddha cannot be inferior, nor can the proclamation of the Dharma be inferior,
 
 19.2 yatredānīm devatā apy autsukyam āpadyante tasya tathāgatasyārhataḥ samyaksaṃbuddhasya piṇḍapātapratipādanahetor=  
 ⏏️(yatra) ⏏️(idānīm) 🚺⨂①🔽(tā)(devatā) ⏏️(api) 🚻⨀②(autsukya) 🔵⨂🤟▶️(āpadyate) *️⃣🤟🚹⨀⑥(tad) 🚹⨀⑥(tathāgata) 🚹⨀⑥(arhat) 🚹⨀⑥(samyaksaṃbuddha) 🚹⨀⑤🆎(piṇḍa+pāta+pratipādana+hetu)  
@@ -580,7 +580,7 @@ here | by us | bhadanta | of Bhagavān | with a bowl | arisen | need of a bowl |
 29.2 atra bhagavāṃs tripusabhallikayor vaṇijoḥ piṇḍapātaṃ pratigṛhṇātu hitāya prāṇinām |  
 ⏏️(atra) 🚹⨀①(bhagavat) 🚹⨁⑥🆎(tripu+sa+bhallika) 🚹⨁⑥(vaṇij) 🚹⨀②🆎(piṇḍa+pāta) 🟢⨀🤟⏹(pratigṛhṇāti) 🚻⨀④(hita) 🚹⨂⑥(prāṇin)  
 in these | Bhagavān | of Tripusa and Bhallika | of the two merchants | alms-food | may accept | for the welfare | of living beings  
-In these may the Bhagavān accept the piṇḍapāta of the two merchants Tripusa and Bhallika for the welfare of living beings."
+In these may the Bhagavān accept the `piṇḍapāta` (alms-food) of the two merchants Tripusa and Bhallika for the welfare of living beings."
 
 ### 3.5
 
@@ -628,14 +628,14 @@ Then the Bhagavān addressed the two merchants Tripusa and Bhallika:
 33.2 eta yuvāṃ vaṇijau buddhaṃ śaraṇaṃ gacchatāṃ dharmaṃ śaraṇaṃ gacchatāṃ yo 'sau bhaviṣyaty anāgate 'dhvani saṃgho nāma tam api yuvāṃ śaraṇaṃ gacchatāṃ|  
 🟢⨂🤘⏹(aiti) *️⃣🤘⚧⨁①(yuṣmad) 🚹⨁⓪(vaṇij) 🚹⨀②(buddha) 🚻⨀②(śaraṇa) 🟢⨁🤟⏹(gacchati) 🚹⨀②(dharma) 🚻⨀②(śaraṇa) 🟢⨁🤟⏹(gacchati) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀①(adas) 🟢⨀🤟⏭(bhavati) 🚹⨀⑦🔽(ta)🆎(na+āgata) 🚹⨀⑦(adhvan) 🚹⨀①(saṃgha) ⏏️(nāma) *️⃣🤟🚹⨀②(tad) ⏏️(api) *️⃣🤘⚧⨁①(yuṣmad) 🚻⨀②(śaraṇa) 🟢⨁🤟⏹(gacchati)  
 come | you two | merchants | the Buddha | refuge | go | the Dharma | refuge | go | which | that | will be | in the future | in time | Saṃgha | by name | that | also | you two | refuge | go  
-"Come, you two merchants, go to the Buddha for refuge, go to the Dhamma for refuge, and whatever Saṃgha by name will exist in future time, to that too you two should go for refuge."
+"Come, you two merchants, go to the Buddha for refuge, go to the Dharma for refuge, and whatever Saṃgha by name will exist in future time, to that too you two should go for refuge."
 
 ### 3.9
 
 34.1 etāv āvāṃ bhadanta buddhaṃ śaraṇaṃ gacchāva dharmaṃ śaraṇam gacchāva yo 'sau bhaviṣyaty anāgate 'dhvani saṃgho nāma tam apy āvām śaraṇaṃ gacchāvaḥ |  
 *️⃣🤟🚹⨁①(etad) *️⃣👆⚧⨁①(asmad) 🚹⨀⓪(bhadanta) 🚹⨀②(buddha) 🚻⨀②(śaraṇa) 🟢⨁👆▶️(gacchati) 🚹⨀②(dharma) 🚻⨀②(śaraṇa) 🟢⨁👆▶️(gacchati) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀①(adas) 🟢⨀🤟⏭(bhavati) 🚹⨀⑦🔽(ta)🆎(na+āgata) 🚹⨀⑦(adhvan) 🚹⨀①(saṃgha) ⏏️(nāma) *️⃣🤟🚹⨀②(tad) ⏏️(api) *️⃣👆⚧⨁①(asmad) 🚻⨀②(śaraṇa) 🟢⨁👆▶️(gacchati)  
 here | we two | bhadanta | the Buddha | refuge | we two go | the Dharma | refuge | we two go | which | that | will be | in the future | in time | Saṃgha | by name | that | also | we two | refuge | we two go  
-"Here we two, Bhadanta, go to the Buddha for refuge, we go to the Dhamma for refuge, and whatever Saṃgha by name will exist in future time, to that too we two go for refuge."
+"Here we two, Bhadanta, go to the Buddha for refuge, we go to the Dharma for refuge, and whatever Saṃgha by name will exist in future time, to that too we two go for refuge."
 
 ### 3.10
 
@@ -709,8 +709,8 @@ of dissatisfaction | for making an extreme | indeed
 comfort | becomes | of one who sees clearly
 
 For if he exerts himself,  
-generous, with the `prajñā` (wisdom) of the āryas,  
-indeed for making an `anta` (extreme) of duḥkha  
+generous, with the `prajñā` (wisdom) of the `āryas` (liberated ones),  
+indeed for making an `anta` (extreme) of `duḥkha` (dissatisfaction)  
 there is ease for one who sees clearly.
 
 ### 3.14
@@ -727,7 +727,7 @@ Then the two merchants Tripusa and Bhallika, having delighted in and rejoiced at
 40.1 atha bhagavāṃ tripusabhallikayor vaṇijor antikāt piṇḍapātam ādāyānyatarasmiṃ pradeśe bhaktakṛtyam akārṣīt  
 ⏏️(atha) *️⃣🤟🚹⨁①🆎(bhaga+yuṣmad) 🚹⨁⑥🆎(tripu+sa+bhallika) 🚹⨁⑥(vaṇij) 🚻⨀⑤(antika) 🚹⨀②🆎(piṇḍa+pāta) 🔽(ya)(ādadāti) *️⃣🤟🚺⨀⓪(anyatara) 🚹⨀⑦(pradeśa) 🚻⨀②🆎(bhakta+kṛtya) 🟢⨀🤟⏮(kṛṇoti)  
 then | Bhagavān | of Tripusa and Bhallika | of the two merchants | from the presence | alms-food | having taken | in a certain | in a place | duty of a meal | performed  
-Then the Bhagavān, having taken the piṇḍapāta from the presence of the two merchants Tripusa and Bhallika, performed the meal-duty in a certain place.
+Then the Bhagavān, having taken the `piṇḍapāta` (alms-food) from the presence of the two merchants Tripusa and Bhallika, performed the meal-duty in a certain place.
 
 ### 4.2
 
@@ -764,7 +764,7 @@ enter complete extinguishment | Bhagavān | Bhagavān | time of complete extingu
 44.1 na tāvat pāpīyaṃ parinirvāsyāmi yāvan na me śrāvakāḥ paṇḍitā bhaviṣyanti vyaktā medhāvinaḥ alam utpannotpannānāṃ parapravādināṃ saha dharmeṇa nigrahītāraḥ alaṃ svasya vādasya paryavadātāro bhikṣavo bhikṣuṇya upāsakā upāsikā vaistārikaṃ ca me brahmacaryaṃ bhaviṣyati bāhujanyaṃ pṛthubhūtaṃ yāvad devamanuṣyebhyaḥ samyaksuprakāśitam |  
 ⏏️(na) ⏏️(tāvat) 🚻⨀①(pāpin) *️⃣🤟🚺⨀①(idam) 🟢⨀👆⏭(parinirvāti) ⏏️(yāvat) ⏏️(na) *️⃣👆⚧⨀⑥(asmad) 🚹⨂①(śrāvaka) 🚹⨂①(paṇḍita) 🟢⨂🤟⏭(bhavati) 🚹⨂①(vyakta) 🚹⨂①(medhāvin) ⏏️(alam) 🚹⨂⑥🔽(ta)🆎(utpanna+utpanna) 🚹⨂⑥🆎(para+pravādin) ⏏️(saha) 🚹⨀③(dharma) 🚹⨂①(nigrahītṛ) ⏏️(alam) *️⃣🤟🚹⨀⑥(sva) 🚹⨀⑥(vāda) 🚹⨂①(paryavadātṛ) 🚹⨂①(bhikṣu) 🚺⨂①(bhikṣuṇī) 🚹⨂①(upāsaka) 🚺⨂①(upāsikā) 🚻⨀①(vaistārika) ⏏️(ca) *️⃣👆⚧⨀⑥(asmad) 🚻⨀①🆎(brahma+carya) 🟢⨀🤟⏭(bhavati) 🚻⨀①🆎(bāhu+janya) 🚻⨀①🔽(ta)🆎(pṛthu+bhūta) ⏏️(yāvat) 🚹⨂④(devamanuṣya) 🚻⨀①🔽(ta)🆎(samyak+suprakāśita)  
 not | so long | evil one | evil one | I will enter complete extinguishment | until | not | my | śrāvakas | wise | will become | accomplished | intelligent | able | of each arisen | of rival teachers | with | by the Dharma | refuters | able | of one's own | of doctrine | expounders | bhikṣus | bhikṣuṇīs | upāsakas | upāsikās | widespread | and | my | the optimal life | will become | known to many people | become extensive | as far as | to devas and humans | properly and well proclaimed  
-"I will not yet pass into final extinguishment, Pāpīyan, as long as my śrāvakas—bhikṣus, bhikṣuṇīs, upāsakas, and upāsikās—are not learned, accomplished, intelligent, able to refute with the Dhamma rival teachers who have arisen, able to clarify their own doctrine, and as long as my optimal life has not become widespread, for many people, extensive, and well and rightly proclaimed to devas and humans."
+"I will not yet pass into final extinguishment, Pāpīyan, as long as my śrāvakas—bhikṣus, bhikṣuṇīs, upāsakas, and upāsikās—are not learned, accomplished, intelligent, able to refute with the Dharma rival teachers who have arisen, able to clarify their own doctrine, and as long as my optimal life has not become widespread, for many people, extensive, and well and rightly proclaimed to devas and humans."
 
 ### 4.7
 
@@ -780,7 +780,7 @@ Then this thought occurred to Māra Pāpīyan: "The śramaṇa Gautama will not 
 46.1 atha śakro devendro bhagavato vātābādhikaṃ glānyam utpannaṃ viditvā yasyā jaṃbvā nāmnā jaṃbudvīpaś ca prajñāyate tasyā nātidūre mahad dharītakīvanaṃ tato harītakīr varṇagandharasopetā ādāya yena bhagavāṃs tenopajagāma |  
 ⏏️(atha) 🚹⨀①(śakra) 🚹⨀①(devendra) 🚹⨀⑥(bhagavat) 🚻⨀②🆎(vāta+ābādhika) 🚻⨀②(glānya) 🚻⨀②🔽(ta)(utpanna) 🔽(tvā)(vindati) *️⃣🤟🚺⨀⑥(yad) 🚺⨀⑥(jambu) 🚻⨀③(nāman) 🚹⨀①🆎(jambu+dvīpa) ⏏️(ca) 🔵⨀🤟▶️(prajñāyate) *️⃣🤟🚺⨀⑤(tad) ⏏️(na) 🚻⨀⑦(atidūra) 🚻⨀①(mahat) ?(dharītakīvanaṃ) ⏏️(tatas) 🚺⨂②(harītakī) 🚺⨂②🔽(ta)🆎(varṇa+gandha+rasa+upeta) 🔽(ya)(ādadāti) ⏏️(yena) 🚹⨀①(bhagavat) ⏏️(tena) 🟢⨀🤟🔄(upagacchati)  
 then | Śakra | lord of devas | of Bhagavān | of wind-affliction | illness | arisen | having known | of which | of the jambu tree | by the name | Jambudvīpa | and | is known | from that | not | very far | great | grove of harītakī trees | from there | harītakī fruits | endowed with colour, fragrance, and flavour | having taken | where | Bhagavān | there | approached  
-Then Śakra, Bhagavān of devas, knowing that a wind-affliction illness had arisen in the Bhagavān, went to a great myrobalan grove not very far from the of the jambu tree tree by whose name Jambudvīpa is known, took from there myrobalan fruits endowed with colour, fragrance, and taste, and approached where the Bhagavān was.
+Then Śakra, lord of devas, knowing that a wind-affliction illness had arisen in the Bhagavān, went to a great myrobalan grove not very far from the jambu tree by whose name Jambudvīpa is known, took from there myrobalan fruits endowed with colour, fragrance, and taste, and approached where the Bhagavān was.
 
 47.1 upetya bhagavatpādau śirasā vanditvaikānte asthād=  
 🔽(ya)(upaiti) 🚹⨁②🆎(bhagavat+pāda) 🚻⨀③(śiras) 🔽(tvā)(vandate) 🚹⨀⑦(ekānta) 🟢⨀🤟⏮(tiṣṭhati)  
@@ -792,12 +792,12 @@ Having approached and honoured the feet of the Bhagavān with his head, he stood
 48.1 ekāntasthitaḥ śakro devendro bhagavantam idam avocat |  
 🚹⨀①🆎(ekānta+sthita) 🚹⨀①(śakra) 🚹⨀①(devendra) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(idam) 🟢⨀🤟⏮(vakti)  
 standing to one side | Śakra | lord of devas | Bhagavān | this | said  
-Standing to one side, Śakra, Bhagavān of devas, spoke thus to the Bhagavān:
+Standing to one side, Śakra, lord of devas, spoke thus to the Bhagavān:
 
 48.2 ihāhaṃ bhadaṃta bhagavato vātābādhikaṃ glānyam utpannaṃ viditvā yasyā jambvā nāmnā jambudvīpaḥ prajñāyate tasyā nātidūre mahad dharītakīvanaṃ tato mayā harītakyo varṇagandharasopetā ānītās tā bhagavān paribhuṅktāṃ tā bhagavatā paribhuktā vātaṃ cānulomayiṣyanti vātābādhikaṃ ca glānyaṃ praśamayiṣyanti |  
 ⏏️(iha) *️⃣👆⚧⨀①(asmad) 🚹⨀⓪(bhadanta) 🚹⨀⑥(bhagavat) 🚻⨀②🆎(vāta+ābādhika) 🚻⨀②(glānya) 🚻⨀②🔽(ta)(utpanna) 🔽(tvā)(vindati) *️⃣🤟🚺⨀⑥(yad) 🚺⨀⑥(jambu) 🚻⨀③(nāman) 🚹⨀①🆎(jambu+dvīpa) 🔵⨀🤟▶️(prajñāyate) *️⃣🤟🚺⨀⑤(tad) ⏏️(na) 🚻⨀⑦(atidūra) 🚻⨀①(mahat) ?(dharītakīvanaṃ) ⏏️(tatas) *️⃣👆⚧⨀③(asmad) 🚺⨂①(harītakī) 🚺⨂①🔽(ta)🆎(varṇa+gandha+rasa+upeta) 🚺⨂①🔽(ta)(ānīta) *️⃣🤟🚺⨂②(tad) 🚹⨀①(bhagavat) 🟢⨀🤟⏹(paribhunakti) *️⃣🤟🚺⨂①(tad) 🚹⨀③(bhagavat) 🚺⨂①(paribhukta) 🚻⨀②(vāta) ⏏️(ca) 🚹⨀①🆎(na+ula) 🔵⨂🤟⏭(mayyate) 🚻⨀②🆎(vāta+ābādhika) ⏏️(ca) 🚻⨀②(glānya) 🟢⨂🤟⏭(praśamayati)  
 here | I | Bhadaṃta | of Bhagavān | of wind-affliction | illness | arisen | having known | of which | of the jambu tree | by the name | Jambudvīpa | is known | from that | not | very far | great | grove of harītakī trees | from there | by me | harītakī fruits | endowed with colour, fragrance, and flavour | brought | them | Bhagavān | may partake of | they | by Bhagavān | partaken of | wind | and | will regulate | will regulate | of wind-affliction | and | illness | will allay  
-"Here, Bhadanta, knowing that a wind-affliction illness had arisen in the Bhagavān, from a great myrobalan grove not very far from the of the jambu tree tree by whose name Jambudvīpa is known, myrobalan fruits endowed with colour, fragrance, and taste have been brought by me. May the Bhagavān eat them; eaten by the Bhagavān, they will regulate the wind and allay the wind-affliction illness."
+"Here, Bhadanta, knowing that a wind-affliction illness had arisen in the Bhagavān, from a great myrobalan grove not very far from the jambu tree by whose name Jambudvīpa is known, myrobalan fruits endowed with colour, fragrance, and taste have been brought by me. May the Bhagavān eat them; eaten by the Bhagavān, they will regulate the wind and allay the wind-affliction illness."
 
 ### 5.3
 
@@ -858,7 +858,7 @@ not | for Bhagavān | during this | seven days | cold | was | not | heat | not |
 56.1 atha bhagavāṃs tasyāṃ velāyāṃ gāthā babhāṣe |  
 ⏏️(atha) 🚹⨀①(bhagavat) *️⃣🤟🚺⨀⑦(tad) 🚺⨀⑦(velā) 🚺⨂②(gāthā) 🟢⨀🤟🔄(bhāṣate)  
 then | Bhagavān | at that | at the time | verses | spoke  
-Then the Bhagavān spoke gāthās at that time.
+Then the Bhagavān spoke `gāthās` (verses) at that time.
 
 ### 6.7
 
@@ -879,8 +879,8 @@ non-harming | happiness | in the world
 toward living beings | restraint
 
 Happy is seclusion for one who is content,  
-who has heard the Dhamma and sees;  
-non-harming is sukha in the loka,  
+who has heard the Dharma and sees;  
+non-harming is `sukha` (happiness) in the `loka` (world),  
 restraint towards living beings.
 
 ### 6.8
@@ -941,7 +941,7 @@ Namely, when this does not exist, that does not come to be; from the `nirodha` (
 63.1 atha bhagavāṃs tasyaiva saptāhasyātyayāt tasmāt samādher vyutthāya tasyāṃ velāyāṃ gāthā babhāṣe |  
 ⏏️(atha) 🚹⨀①(bhagavat) *️⃣🤟🚻⨀⑥(tad) ⏏️(eva) 🚹⨀⑤🆎(saptāha+sya+atyaya) ⏏️(tasmāt) 🚹⨀⑤(samādhi) 🔽(ya)(vyuttiṣṭhate) *️⃣🤟🚺⨀⑦(tad) 🚺⨀⑦(velā) 🚺⨂②(gāthā) 🟢⨀🤟🔄(bhāṣate)  
 then | Bhagavān | of that | indeed | after the passing of the week | from that | from focus | having risen | at that | at the time | verses | spoke  
-Then the Bhagavān, at the passing of those very seven days, having emerged from that samādhi, spoke gāthās at that time.
+Then the Bhagavān, at the passing of those very seven days, having emerged from that `samādhi` (focus), spoke `gāthās` (verses) at that time.
 
 ### 7.6
 
@@ -951,7 +951,7 @@ when | these | manifest | become | phenomena
 
 64.2 ātāpino dhyāyato brāhmaṇasya |  
 🚹⨀⑥(ātāpin) 🚹⨀⑥🔽(at)(dhyāyat) 🚹⨀⑥(brāhmaṇa)  
-of the ardent | of the meditating | of the brāhmaṇa
+of the ardent | of the contemplating | of the brāhmaṇa
 
 64.3 athāsya kāṃkṣā vyapayānti sarvā  
 ⏏️(atha) *️⃣🤟🚹⨀⑥(idam) 🚺⨂①(kāṅkṣā) 🟢⨂🤟▶️(vyapayāti) *️⃣🤟🚺⨂①(sarva)  
@@ -962,7 +962,7 @@ then | of him | doubts | vanish | all
 when | understands | phenomenon with its primary cause
 
 When these phenomena become manifest  
-to the ardent, meditating brāhmaṇa,  
+to the ardent, contemplating brāhmaṇa,  
 then all his doubts vanish,  
 when he understands a phenomenon with its primary cause.
 
@@ -974,7 +974,7 @@ when | these | manifest | become | phenomena
 
 65.2 ātāpino dhāyato brāhmanasya |  
 🚹⨀⑥(ātāpin) 🚺⨀④(dhā) ⏏️(atas) 🚹⨀⑥🆎(brāhma+na)  
-of the ardent | of the meditating | from this | of the brahmin
+of the ardent | of the contemplating | from this | of the brahmin
 
 65.3 athāsya kāṃkṣā vyapayānti sarvā  
 ⏏️(atha) *️⃣🤟🚹⨀⑥(idam) 🚺⨂①(kāṅkṣā) 🟢⨂🤟▶️(vyapayāti) *️⃣🤟🚺⨂①(sarva)  
@@ -985,7 +985,7 @@ then | of him | doubts | vanish | all
 when | understands | dissatisfaction with its primary cause
 
 When these phenomena become manifest  
-to the ardent, meditating brāhmaṇa,  
+to the ardent, contemplating brāhmaṇa,  
 then all his doubts vanish,  
 when he understands dissatisfaction with its primary cause.
 
@@ -997,7 +997,7 @@ when | these | manifest | become | phenomena
 
 66.2 ātāpino dhyāyato brāhmaṇasya |  
 🚹⨀⑥(ātāpin) 🚹⨀⑥🔽(at)(dhyāyat) 🚹⨀⑥(brāhmaṇa)  
-of the ardent | of the meditating | of the brāhmaṇa
+of the ardent | of the contemplating | of the brāhmaṇa
 
 66.3 athāsya kāṃkṣā vyapayānti sarvā  
 ⏏️(atha) *️⃣🤟🚹⨀⑥(idam) 🚺⨂①(kāṅkṣā) 🟢⨂🤟▶️(vyapayāti) *️⃣🤟🚺⨂①(sarva)  
@@ -1008,7 +1008,7 @@ then | of him | doubts | vanish | all
 when | exhaustion | of feelings | understands
 
 When these phenomena become manifest  
-to the ardent, meditating brāhmaṇa,  
+to the ardent, contemplating brāhmaṇa,  
 then all his doubts vanish,  
 when he understands the destruction of vedanās.
 
@@ -1020,7 +1020,7 @@ when | these | manifest | become | phenomena
 
 67.2 ātāpino dhyāyato brāhmaṇasya |  
 🚹⨀⑥(ātāpin) 🚹⨀⑥🔽(at)(dhyāyat) 🚹⨀⑥(brāhmaṇa)  
-of the ardent | of the meditating | of the brāhmaṇa
+of the ardent | of the contemplating | of the brāhmaṇa
 
 67.3 athāsya kāṃkṣā vyapayānti sarvā  
 ⏏️(atha) *️⃣🤟🚹⨀⑥(idam) 🚺⨂①(kāṅkṣā) 🟢⨂🤟▶️(vyapayāti) *️⃣🤟🚺⨂①(sarva)  
@@ -1031,7 +1031,7 @@ then | of him | doubts | vanish | all
 when | exhaustion | of causes | understands
 
 When these phenomena become manifest  
-to the ardent, meditating brāhmaṇa,  
+to the ardent, contemplating brāhmaṇa,  
 then all his doubts vanish,  
 when he understands the destruction of causes.
 
@@ -1043,7 +1043,7 @@ when | these | manifest | become | phenomena
 
 68.2 ātāpino dhyāyato brāhmaṇasya |  
 🚹⨀⑥(ātāpin) 🚹⨀⑥🔽(at)(dhyāyat) 🚹⨀⑥(brāhmaṇa)  
-of the ardent | of the meditating | of the brāhmaṇa
+of the ardent | of the contemplating | of the brāhmaṇa
 
 68.3 athāsya kāṃkṣā vyapayānti sarvā  
 ⏏️(atha) *️⃣🤟🚹⨀⑥(idam) 🚺⨂①(kāṅkṣā) 🟢⨂🤟▶️(vyapayāti) *️⃣🤟🚺⨂①(sarva)  
@@ -1054,7 +1054,7 @@ then | of him | doubts | vanish | all
 when | exhaustion | of defilements | understands
 
 When these phenomena become manifest  
-to the ardent, meditating brāhmaṇa,  
+to the ardent, contemplating brāhmaṇa,  
 then all his doubts vanish,  
 when he understands the destruction of `āsrava` (defilements).
 
@@ -1066,7 +1066,7 @@ when | these | manifest | become | phenomena
 
 69.2 ātāpino dhyāyato brāhmaṇasya |  
 🚹⨀⑥(ātāpin) 🚹⨀⑥🔽(at)(dhyāyat) 🚹⨀⑥(brāhmaṇa)  
-of the ardent | of the meditating | of the brāhmaṇa
+of the ardent | of the contemplating | of the brāhmaṇa
 
 69.3 avabhāsayaṃs tiṣṭhati sarvalokaṃ  
 🚹⨀①🔽(at)(avabhāsayat) 🟢⨀🤟▶️(tiṣṭhati) 🚹⨀②🆎(sarva+loka)  
@@ -1077,7 +1077,7 @@ illuminating | stands | the whole world
 sun | just as risen | in the sky
 
 When these phenomena become manifest  
-to the ardent, meditating brāhmaṇa,  
+to the ardent, contemplating brāhmaṇa,  
 he stands illuminating the entire world,  
 just like the sun risen in the sky.
 
@@ -1089,7 +1089,7 @@ when | these | manifest | become | phenomena
 
 70.2 ātāpino dhyāyato brāhmaṇasya |  
 🚹⨀⑥(ātāpin) 🚹⨀⑥🔽(at)(dhyāyat) 🚹⨀⑥(brāhmaṇa)  
-of the ardent | of the meditating | of the brāhmaṇa
+of the ardent | of the contemplating | of the brāhmaṇa
 
 70.3 vidhūpayaṃs tiṣṭhati mārasainyaṃ  
 🚹⨀①🔽(at)(vidhūpayat) 🟢⨀🤟▶️(tiṣṭhati) 🚻⨀②🆎(māra+sainya)  
@@ -1100,7 +1100,7 @@ scattering | stands | army of Māra
 Buddha | for | freed from fetters
 
 When these phenomena become manifest  
-to the ardent, meditating brāhmaṇa,  
+to the ardent, contemplating brāhmaṇa,  
 he stands routing the army of Māra,  
 for the Buddha is completely freed from fetters.
 
@@ -1118,7 +1118,7 @@ Then this thought occurred to the Bhagavān.
 72.1 adhigato me dharmo gambhīro gambhīrāvabhāso durdṛśo duranubodhaḥ atarkyo 'tarkyāvacara sūkṣmo nipuṇa paṇḍitavijñavedanīyaḥ |  
 🚹⨀①🔽(ta)(adhigata) *️⃣👆⚧⨀⑥(asmad) 🚹⨀①(dharma) 🚹⨀①(gambhīra) 🚹⨀①🆎(gambhīra+avabhāsa) 🚹⨀①(durdṛśa) 🚹⨀①(duranubodha) 🚹⨀①🔽(ya)🆎(na+tarkya) 🚹⨁①🔽(ya)🆎(na+tarkya) 🟢⨀🤘↩️(carati) 🚹⨀①(sūkṣma) 🚹⨀①(nipuṇa) 🚹⨀①🔽(anīya)🆎(paṇḍita+vijña+vedanīya)  
 attained | by me | dharma | profound | of profound appearance | hard to see | hard to comprehend | beyond reasoning | beyond reasoning | domain | subtle | refined | to be experienced by the wise and discerning  
-"The Dhamma attained by me is profound, of profound radiance, hard to see, hard to understand, beyond reasoning, not within the sphere of reasoning, subtle, refined, to be experienced by the wise and learned.
+"The Dharma attained by me is profound, of profound radiance, hard to see, hard to understand, beyond reasoning, not within the sphere of reasoning, subtle, refined, to be experienced by the wise and learned.
 
 ### 8.3
 
@@ -1137,7 +1137,7 @@ What if I were to dwell alone in a sloping forest, devoted to the practice of dw
 74.1 iti tatra bhagavata alpotsukavihāratāyāṃ cittaṃ krāmati na dharmadeśanāyām=  
 ⏏️(iti) ⏏️(tatra) 🚹⨀⑥(bhagavat) 🚺⨀⑦🔽(tā)🆎(alpa+utsuka+vihāra) 🚻⨀①(citta) 🟢⨀🤟▶️(krāmati) ⏏️(na) 🚺⨀⑦🆎(dharma+deśanā)  
 thus | there | of Bhagavān | towards dwelling with little exertion | mind | inclines | not | towards teaching of dharma  
-Thus then the citta of the Bhagavān inclined to dwelling at little trouble, not to teaching the Dhamma.
+Thus then the `citta` (mind) of the Bhagavān inclined to dwelling at little trouble, not to teaching the Dharma.
 
 ### 8.5
 
@@ -1151,12 +1151,12 @@ Then this thought occurred to Brahmā Sabhāpati.
 76.1 vinaśyati batāyaṃ lokaḥ praṇaśyati batāyaṃ lokaḥ yatredānīṃ kadācit karhicit tathāgatā arhantaḥ samyaksaṃbuddhā loke utpadyante tadyathā udumbarapuṣpam |  
 🟢⨀🤟▶️(vinaśyati) ⏏️(bata) *️⃣🤟🚹⨀①(idam) 🚹⨀①(loka) 🟢⨀🤟▶️(praṇaśyati) ⏏️(bata) *️⃣🤟🚹⨀①(idam) 🚹⨀①(loka) ⏏️(yatra) ⏏️(idānīm) ⏏️(kadācit) ⏏️(karhicit) 🚹⨂①(tathāgata) 🚹⨂①(arhat) 🚹⨂①(samyaksaṃbuddha) 🚹⨀⑦(loka) 🔵⨂🤟▶️(utpadyate) ⏏️🆎(tad+yathā) 🚻⨀①🆎(udumbara+puṣpa)  
 perishes | alas | this | world | is ruined | alas | this | world | where | now | sometimes | occasionally | Tathāgatas | arhats | Samyaksaṃbuddhas | in the world | arise | just like | flower of the udumbara  
-"Alas, this loka is perishing! Alas, this loka is utterly perishing! For now, only occasionally and rarely do Tathāgatas, arhats, Samyaksaṃbuddhas arise in the loka, like the udumbara flower,
+"Alas, this `loka` (world) is perishing! Alas, this loka is utterly perishing! For now, only occasionally and rarely do Tathāgatas, arhats, Samyaksaṃbuddhas arise in the loka, like the udumbara flower,
 
 76.2 tasya cādya bhagavata alpotsukavihāratāyāṃ cittaṃ krāmati na dharmadeśanāyām |  
 *️⃣🤟🚹⨀⑥(tad) 🔽(ya)(cādayati) 🚹⨀⑥(bhagavat) 🚺⨀⑦🔽(tā)🆎(alpa+utsuka+vihāra) 🚻⨀①(citta) 🟢⨀🤟▶️(krāmati) ⏏️(na) 🚺⨀⑦🆎(dharma+deśanā)  
 of that | and today | of Bhagavān | towards dwelling with little exertion | mind | inclines | not | towards teaching of dharma  
-and today the citta of that Bhagavān inclines to dwelling at little trouble, not to teaching the Dhamma.
+and today the citta of that Bhagavān inclines to dwelling at little trouble, not to teaching the Dharma.
 
 76.3 yanv ahaṃ gatvā adhyeṣeyaṃ |  
 ?(yanv) *️⃣👆⚧⨀①(asmad) 🔽(tvā)(gacchati) 🚺⨀①(adhyeṣā) *️⃣🤟🚺⨀①(idam)  
@@ -1175,7 +1175,7 @@ Then, just as a strong man might extend a bent arm or bend an extended arm, even
 78.1 atha brahmā sabhāpatis tasyām velāyāṃ gāthāṃ babhāṣe |  
 ⏏️(atha) 🚹⨀①(brahman) 🚹⨀①🆎(sabhā+pati) *️⃣🤟🚺⨀⑦(tad) 🚺⨀⑦(velā) 🚺⨀②(gāthā) 🟢⨀🤟🔄(bhāṣate)  
 then | Brahmā | Sabhāpati | at that | at the time | verse | spoke  
-Then Brahmā Sabhāpati spoke a gāthā at that time.
+Then Brahmā Sabhāpati spoke a `gāthā` (verse) at that time.
 
 ### 8.9
 
@@ -1196,9 +1196,9 @@ open | of the deathless | door
 speak | dharma | understood by the stainless
 
 Formerly there appeared among the Magadhas  
-an impure Dhamma, conceived by those with stain;  
+an impure Dharma, conceived by those with stain;  
 open the door of the `amṛta` (deathless),  
-speak the Dhamma awakened to by the stainless one.
+speak the Dharma awakened to by the stainless one.
 
 ### 8.10
 
@@ -1228,7 +1228,7 @@ not this | dharma | easily understood
 With difficulty it was attained by me,  
 the obstructions, Brahmā, were shattered;  
 for by those overcome by `rāga` (passion) for existence  
-this Dhamma is not easily awakened to.
+this Dharma is not easily awakened to.
 
 ### 8.12
 
@@ -1258,12 +1258,12 @@ shrouded in a mass of darkness.
 83.1 saṃti bhadanta satvāḥ loke jātā loke vṛddhās tīkṣṇendriyā api madhyendriyā api mṛdvindriyā api svākārāḥ suvineyā alparajasaḥ alparajaskajātīyāh ye aśravaṇād dharmasya parihīyaṃte |  
 🟢⨂🤟▶️(asti) 🚹⨀⓪(bhadanta) 🚹⨂①(sattva) 🚹⨀⑦(loka) 🚹⨂①🔽(ta)(jāta) 🚹⨀⑦(loka) 🚹⨂①🔽(ta)(vṛddha) 🚹⨂①🆎(tīkṣṇa+indriya) ⏏️(api) 🚹⨂①🆎(madhya+indriya) ⏏️(api) 🚹⨂①🆎(mṛdu+indriya) ⏏️(api) 🚹⨂①(svākāra) 🚹⨂①(suvineya) 🚹⨂①🆎(alpa+rajas) ?(alparajaskajātīyāh) *️⃣🤟🚹⨂①(yad) 🚻⨀⑤🆎(na+śravaṇa) 🚹⨀⑥(dharma) 🔵⨂🤟▶️(parihīyate)  
 exist | bhadanta | beings | in the world | born | in the world | grown | of keen faculties | also | of middling faculties | also | of mild faculties | also | of good disposition | easy to train | with little dust | of a nature with little dust | who | from not hearing | of dharma | decline  
-"There are, Bhadanta, `sattva` (beings) born in the loka and grown up in the loka, with sharp faculties, with medium faculties, and with dull faculties, of good disposition, easy to train, with little dust in their eyes, of the nature of having little dust, who are falling away from not hearing the Dhamma.
+"There are, Bhadanta, `sattva` (beings) born in the loka and grown up in the loka, with sharp faculties, with medium faculties, and with dull faculties, of good disposition, easy to train, with little dust in their eyes, of the nature of having little dust, who are falling away from not hearing the Dharma.
 
 83.2 deśayatu bhagavāṃ dharmaṃ deśayatu sugato dharmaṃ bhavisyaṃti dharmaratnasyājñātāraḥ |  
 🟢⨀🤟⏹(deśayati) *️⃣🤟🚹⨁①🆎(bhaga+yuṣmad) 🚹⨀②(dharma) 🟢⨀🤟⏹(deśayati) 🚹⨀①(sugata) 🚹⨀②(dharma) 🚹⨀⑦🆎(bha+visi+anta) 🚻⨀⑥🆎(dharma+ratna) 🚺⨀①🆎(na+jña) ⏏️(atas) 🚺⨀⑤(ṝ)  
 let teach | Bhagavān | dharma | let teach | Sugata | dharma | will be | of the jewel of dharma | understanders | from this | understanders  
-May the Bhagavān teach the Dhamma, may the Sugata teach the Dhamma; there will be those who understand the jewel of the Dhamma."
+May the Bhagavān teach the Dharma, may the Sugata teach the Dharma; there will be those who understand the jewel of the Dharma."
 
 ### 8.14
 
@@ -1282,7 +1282,7 @@ Surveying the loka himself indeed with the eye of a Buddha, the Bhagavān saw: "
 85.2 svākārāḥ suvineyāḥ alparajasaḥ alparajaskajātīyāḥ ye aśravaṇād dharmasya parihīyaṃte |  
 🚹⨂①(svākāra) 🚹⨂①(suvineya) 🚹⨂①🆎(alpa+rajas) 🚹⨂①🆎(alpa+rajaska+jātīya) *️⃣🤟🚹⨂①(yad) 🚻⨀⑤🆎(na+śravaṇa) 🚹⨀⑥(dharma) 🔵⨂🤟▶️(parihīyate)  
 of good disposition | easy to train | with little dust | of a nature with little dust | who | from not hearing | of dharma | decline  
-of good disposition, easy to train, with little dust in their eyes, of the nature of having little dust, who are falling away from not hearing the Dhamma."
+of good disposition, easy to train, with little dust in their eyes, of the nature of having little dust, who are falling away from not hearing the Dharma."
 
 85.3 dṛṣṭvā ca punar asya mahākaruṇā satveṣv avakrāṃtā |  
 🔽(tvā)(paśyati) ⏏️(ca) ⏏️(punar) *️⃣🤟🚹⨀⑥(idam) 🚺⨀①🆎(mahā+karuṇā) 🚹⨂⑦(sattva) 🚺⨀①🔽(ta)(avakrānta)  
@@ -1317,7 +1317,7 @@ dharma | excellent | among humans | brahman pious effusion or utterance, outpour
 I will open the door of the deathless;  
 let those with confidence who wish to hear rejoice.  
 Foreseeing vexation, I did not speak abundantly  
-the refined Dhamma among humans, Brahmā.
+the refined Dharma among humans, Brahmā.
 
 ### 8.18
 
@@ -1329,7 +1329,7 @@ Then this thought occurred to Brahmā Sabhāpati:
 88.2 deśayiṣyati bhagavān dharmaṃ deśayiṣyati sugato dharmam iti viditvā hṛṣṭas tuṣṭa pramudita udagra prītisaumanasyajāto bhagavatpādau śirasā vanditvā bhagavantaṃ triḥpradakṣiṇīkṛtya tatraivāntarhitaḥ |  
 🟢⨀🤟⏭(deśayati) 🚹⨀①(bhagavat) 🚹⨀②(dharma) 🟢⨀🤟⏭(deśayati) 🚹⨀①(sugata) 🚹⨀②(dharma) ⏏️(iti) 🔽(tvā)(vindati) 🚹⨀①🔽(ta)(hṛṣṭa) 🚹⨀①(tuṣṭa) 🚹⨀①(pramudita) 🚹⨀①(udagra) 🚹⨀①🆎(prīti+saumanasya+jāta) 🚹⨁②🆎(bhagavat+pāda) 🚻⨀③(śiras) 🔽(tvā)(vandate) 🚹⨀②(bhagavat) 🚹⨀①🔽(ya)🆎(tri+pradakṣiṇa+kṛtya) ⏏️(tatra) ⏏️(eva) 🚹⨀①🆎(antar+hita)  
 will teach | Bhagavān | dharma | will teach | Sugata | dharma | thus | having known | thrilled | pleased | delighted | elated | born of joy and gladness | feet of Bhagavān | with the head | having saluted | Bhagavān | having circumambulated three times | there | indeed | vanished  
-"The Bhagavān will teach the Dhamma, the Sugata will teach the Dhamma." Knowing this, glad, content, delighted, elated, filled with joy and gladness, he honoured the feet of the Bhagavān with his head, circumambulated the Bhagavān three times to the right, and vanished right there.
+"The Bhagavān will teach the Dharma, the Sugata will teach the Dharma." Knowing this, glad, content, delighted, elated, filled with joy and gladness, he honoured the feet of the Bhagavān with his head, circumambulated the Bhagavān three times to the right, and vanished right there.
 
 ## Section 9
 
@@ -1343,14 +1343,14 @@ Then this thought occurred to the Bhagavān.
 90.1 kasya nv ahaṃ prathamato dharmaṃ deśayeyam |  
 *️⃣🤟🚹⨀⑥(kim) ⏏️(nu) *️⃣👆⚧⨀①(asmad) ⏏️(prathamatas) 🚹⨀②(dharma) 🟢⨀👆⏯(deśayati)  
 to whom | now | I | first | dharma | should teach  
-"To whom should I teach the Dhamma first?"
+"To whom should I teach the Dharma first?"
 
 ### 9.2
 
 91.1 atha bhagavata etad abhavad yanv aham ārāḍakālāmasya prathamato dharmaṃ deśayeyaṃ yo me pūrvācārya eva samānaḥ paramayā mānanayā mānitavān paramayā pūjanayā pūjitavān parameṣu ca pratyayeṣu āptamanāś cābhūd abhirāddhaś ca |  
 ⏏️(atha) 🚹⨀⑥(bhagavat) *️⃣🤟🚻⨀①(etad) 🟢⨀🤟↩️(bhavati) ?(yanv) *️⃣👆⚧⨀①(asmad) 🚹⨀⑥🆎(ārāḍa+kālāma) ⏏️(prathamatas) 🚹⨀②(dharma) 🟢⨀👆⏯(deśayati) *️⃣🤟🚹⨀①(yad) *️⃣👆⚧⨀⑥(asmad) *️⃣🤟🚺⨀①(pūrva) 🚹⨀①(ācārya) ⏏️(eva) 🚹⨀①🆎(sa+māna) 🚺⨀③(parama) 🚺⨀③(mānanā) 🚹⨀①🔽(tavat)(mānitavat) 🚺⨀③(parama) 🚺⨀③(pūjanā) 🚹⨀①🔽(tavat)(pūjitavat) 🚹⨂⑦(parama) ⏏️(ca) 🚹⨂⑦(pratyaya) 🚹⨀①🆎(āpta+manas) ⏏️(ca) 🟢⨀🤟⏮(bhavati) 🚹⨀①🔽(ta)(abhirāddha) ⏏️(ca)  
 then | of Bhagavān | this | occurred | what if | I | to Ārāḍakālāma | first | dharma | were to teach | who | my | former | ācārya | indeed | being | with supreme | with honouring | honoured | with supreme | with reverence | revered | in the supreme | and | in causes | glad of mind | and | became | pleased | and  
-Then this thought occurred to the Bhagavān: "What if I were to teach the Dhamma first to Ārāḍakālāma, who, being indeed my former ācārya, honoured me with the highest honour, revered me with the highest reverence, and was both satisfied in mind and pleased with the highest pratyayas?"
+Then this thought occurred to the Bhagavān: "What if I were to teach the Dharma first to Ārāḍakālāma, who, being indeed my former `ācārya` (teacher), honoured me with the highest honour, revered me with the highest reverence, and was both satisfied in mind and pleased with the highest pratyayas?"
 
 ### 9.3
 
@@ -1376,12 +1376,12 @@ gone to his time a week ago | Ārāḍakālāma
 94.1 atha bhagavata etad abhavad mahatī bateyaṃ jyānir ārāḍasya kālakriyāyai ya imaṃ dharmavinayaṃ nāśrauṣīt |  
 ⏏️(atha) 🚹⨀⑥(bhagavat) *️⃣🤟🚻⨀①(etad) 🟢⨀🤟↩️(bhavati) 🚺⨀①(mahat) ⏏️(bata) *️⃣🤟🚺⨀①(idam) 🚺⨀①(jyāni) 🚹⨀⑥(ārāḍa) 🚺⨀④🆎(kāla+kriyā) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀②(idam) 🚹⨀①🆎(dharma+vid) *️⃣🤟🚹⨀①(idam) ⏏️(na) 🟢⨀🤟⏮(śṛṇoti)  
 then | of Bhagavān | this | occurred | great | alas | this | loss | of Ārāḍa | for completion of time | who | this | Dharma- | -discipline | not | heard  
-Then this thought occurred to the Bhagavān: "Alas, this is a great loss for Ārāḍa in his dying, who did not hear this Dhamma and discipline.
+Then this thought occurred to the Bhagavān: "Alas, this is a great loss for Ārāḍa in his dying, who did not hear this Dharma and discipline.
 
 94.2 sacet sa imaṃ dharmavinayam aśroṣyad ajñāsyat sa imaṃ dharmavinayam ity=  
 ⏏️(sacet) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚹⨀②(idam) 🚹⨀①🆎(dharma+vid) *️⃣🤟🚹⨀①(idam) 🟢⨀🤟🔀(śṛṇoti) 🟢⨀🤟🔀(jānāti) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚹⨀②(idam) 🚹⨀①🆎(dharma+vid) *️⃣🤟🚹⨀①(idam) ⏏️(iti)  
 if | he | this | Dharma- | -discipline | had heard | would have understood | he | this | Dharma- | -discipline | thus  
-If he had heard this Dhamma and discipline, he would have understood this Dhamma and discipline."
+If he had heard this Dharma and discipline, he would have understood this Dharma and discipline."
 
 ### 9.6
 
@@ -1393,7 +1393,7 @@ Then this thought occurred to the Bhagavān:
 95.2 kasya nv ahaṃ prathamato dharmaṃ deśayeyam |  
 *️⃣🤟🚹⨀⑥(kim) ⏏️(nu) *️⃣👆⚧⨀①(asmad) ⏏️(prathamatas) 🚹⨀②(dharma) 🟢⨀👆⏯(deśayati)  
 to whom | now | I | first | Dharma | should teach  
-"To whom should I teach the Dhamma first?"
+"To whom should I teach the Dharma first?"
 
 95.3 atha bhagavata etad abhavat |  
 ⏏️(atha) 🚹⨀⑥(bhagavat) *️⃣🤟🚻⨀①(etad) 🟢⨀🤟↩️(bhavati)  
@@ -1403,14 +1403,14 @@ Then this thought occurred to the Bhagavān:
 95.4 yanv aham udrakasya rāmaputrasya prathamato dharmaṃ deśayeyaṃ yo me pūrvācārya eva samānaḥ paramayā mānanayā mānitavān paramayā pūjanayā pujitavān parameṣu ca pratyayeṣv āptamanāś cābhūd abhirāddhaś ca |  
 ?(yanv) *️⃣👆⚧⨀①(asmad) 🚹⨀⑥(udraka) 🚹⨀⑥🆎(rāma+putra) ⏏️(prathamatas) 🚹⨀②(dharma) 🟢⨀👆⏯(deśayati) *️⃣🤟🚹⨀①(yad) *️⃣👆⚧⨀⑥(asmad) *️⃣🤟🚺⨀①(pūrva) 🚹⨀①(ācārya) ⏏️(eva) 🚹⨀①🆎(sa+māna) 🚺⨀③(parama) 🚺⨀③(mānanā) 🚹⨀①🔽(tavat)(mānitavat) 🚺⨀③(parama) 🚺⨀③(pūjanā) ?(pujitavān) 🚹⨂⑦(parama) ⏏️(ca) 🚹⨂⑦(pratyaya) 🚹⨀①🆎(āpta+manas) ⏏️(ca) 🟢⨀🤟⏮(bhavati) 🚹⨀①🔽(ta)(abhirāddha) ⏏️(ca)  
 what if | I | to Udraka | to Rāmaputra | first | Dharma | should teach | who | my | former | ācārya | indeed | being | with supreme | with honouring | honoured | with supreme | with reverence | revered | in supreme | and | in causes | gladdened in mind | and | became | pleased | and  
-"What if I were to teach the Dhamma first to Udraka Rāmaputra, who, being indeed my former ācārya, honoured me with the highest honour, revered me with the highest reverence, and was both satisfied in mind and pleased with the highest pratyayas?"
+"What if I were to teach the Dharma first to Udraka Rāmaputra, who, being indeed my former ācārya, honoured me with the highest honour, revered me with the highest reverence, and was both satisfied in mind and pleased with the highest pratyayas?"
 
 ### 9.7
 
 96.1 devatā bhagavata ārocayanti abhidoṣakālagato māriṣa udrako rāmaputraḥ |  
 🚺⨂①🔽(tā)(devatā) 🚹⨀⑥(bhagavat) 🟢⨂🤟▶️(ārocayati) 🚹⨀①🆎(na+bhi+doṣa+kāla+gata) 🚹⨀⓪(māriṣa) 🚹⨀①(udraka) 🚹⨀①🆎(rāma+putra)  
-deities | to Bhagavān | announce | gone to time last evening | māriṣa (perhaps fr. Pāli mārisa = mādṛśa, ‘colleague’ | Udraka | Rāmaputra  
-Deities informed the Bhagavān: "Udraka Rāmaputra died last evening, māriṣa (perhaps fr. Pāli mārisa = mādṛśa, ‘colleague’."
+deities | to Bhagavān | announce | gone to time last evening | colleague | Udraka | Rāmaputra  
+Deities informed the Bhagavān: "Udraka Rāmaputra died last evening, `māriṣa` (colleague)."
 
 ### 9.8
 
@@ -1432,7 +1432,7 @@ Then this thought occurred to the Bhagavān:
 97.4 mahatī bateyaṃ jyānir udrakasya rāmaputrasya kālakriyāyai ya imaṃ dharmavinayaṃ nāśrauṣīt sacet sa imaṃ dharmavinayam aśroṣyad ajñāsyat sa imaṃ dharmavinayam ity=  
 🚺⨀①(mahat) ⏏️(bata) *️⃣🤟🚺⨀①(idam) 🚺⨀①(jyāni) 🚹⨀⑥(udraka) 🚹⨀⑥🆎(rāma+putra) 🚺⨀④🆎(kāla+kriyā) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀②(idam) 🚹⨀①🆎(dharma+vid) *️⃣🤟🚹⨀①(idam) ⏏️(na) 🟢⨀🤟⏮(śṛṇoti) ⏏️(sacet) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚹⨀②(idam) 🚹⨀①🆎(dharma+vid) *️⃣🤟🚹⨀①(idam) 🟢⨀🤟🔀(śṛṇoti) 🟢⨀🤟🔀(jānāti) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚹⨀②(idam) 🚹⨀①🆎(dharma+vid) *️⃣🤟🚹⨀①(idam) ⏏️(iti)  
 great | alas | this | loss | of Udraka | of Rāmaputra | for completion of time | who | this | Dharma- | -discipline | not | heard | if | he | this | Dharma- | -discipline | had heard | would have understood | he | this | Dharma- | -discipline | thus  
-"Alas, this is a great loss for Udraka Rāmaputra in his dying, who did not hear this Dhamma and discipline. If he had heard this Dhamma and discipline, he would have understood this Dhamma and discipline."
+"Alas, this is a great loss for Udraka Rāmaputra in his dying, who did not hear this Dharma and discipline. If he had heard this Dharma and discipline, he would have understood this Dharma and discipline."
 
 ### 9.9
 
@@ -1444,7 +1444,7 @@ Then this thought occurred to the Bhagavān:
 98.2 kasya nv ahaṃ prathamato dharmaṃ deśayeyaṃ |  
 *️⃣🤟🚹⨀⑥(kim) ⏏️(nu) *️⃣👆⚧⨀①(asmad) ⏏️(prathamatas) 🚹⨀②(dharma) 🟢⨀👆⏯(deśayati)  
 to whom | now | I | first | Dharma | should teach  
-"To whom should I teach the Dhamma first?"
+"To whom should I teach the Dharma first?"
 
 98.3 atha bhagavata etad abhavat |  
 ⏏️(atha) 🚹⨀⑥(bhagavat) *️⃣🤟🚻⨀①(etad) 🟢⨀🤟↩️(bhavati)  
@@ -1454,7 +1454,7 @@ Then this thought occurred to the Bhagavān:
 98.4 yanv ahaṃ paṃcakānāṃ bhikṣūṇāṃ prathamato dharmaṃ deśayeyaṃ ye māṃ pūrvaṃ duḥkhaprahāṇayogam anuyuktaṃ viharantaṃ satkṛtyopatasthuḥ preṃnā ca gauraveṇa ca |  
 ?(yanv) *️⃣👆⚧⨀①(asmad) 🚹⨂⑥(pañcaka) 🚹⨂⑥(bhikṣu) ⏏️(prathamatas) 🚹⨀②(dharma) 🟢⨀👆⏯(deśayati) *️⃣🤟🚹⨂①(yad) *️⃣👆⚧⨀②(asmad) ⏏️(pūrvam) 🚹⨀②🆎(duḥkha+prahāṇa+yoga) 🚹⨀②🔽(ta)(anuyukta) 🚹⨀②🔽(at)(viharat) ⏏️🆎(sat+kṛtya) 🟢⨂🤟🔄(upatiṣṭhati) 🚺⨀①(pra) 🚺⨀①(ina) ⏏️(ca) 🚻⨀③(gaurava) ⏏️(ca)  
 what if | I | to the group of five | to bhikṣus | first | Dharma | should teach | who | me | formerly | practice of abandoning dissatisfaction | devoted | dwelling | respectfully | attended upon | with | affection | and | with respect | and  
-"What if I were to teach the Dhamma first to the group of five bhikṣus, who formerly attended on me with respect, with affection and with reverence, when I was dwelling devoted to the practice of giving up dissatisfaction?"
+"What if I were to teach the Dharma first to the group of five bhikṣus, who formerly attended on me with respect, with affection and with reverence, when I was dwelling devoted to the practice of giving up dissatisfaction?"
 
 ### 9.10
 
@@ -1504,14 +1504,14 @@ and having seen him, spoke thus.
 103.1 viprasannāni te āyuṣman gautama indriyāṇi pariśuddho mukhavaṛṇa paryavadātaś chavivarṇaḥ kas te āyuṣman gautama śāstā kaṃ vāsy uddiśya pravrajitaḥ kasya vā dharmaṃ rocayasi |  
 🚻⨂①(viprasanna) *️⃣🤟🚹⨂①(tad) 🚹⨀⓪(āyuṣmat) 🚹⨀⓪(gautama) 🚻⨂①(indriya) 🚹⨀①(pariśuddha) ?(mukhavaṛṇa) 🚹⨀①(paryavadāta) 🚹⨀①🆎(chavi+varṇa) *️⃣🤟🚹⨀①(kim) *️⃣🤟🚹⨂①(tad) 🚹⨀⓪(āyuṣmat) 🚹⨀⓪(gautama) 🚹⨀①(śāstṛ) *️⃣🤟🚹⨀②(kim) 🚹⨀①(vāsin) 🔽(ya)(uddiśati) 🚹⨀①🔽(ta)(pravrajita) *️⃣🤟🚹⨀⑥(kim) ⏏️(vā) 🚹⨀②(dharma) 🟢⨀🤘▶️(rocayati)  
 serene | your | āyuṣman | gautama pl. Gautama's family, Hariv. 1788 | faculty | pure | colour of face | bright | colour of skin | who | your | āyuṣman | gautama pl. Gautama's family, Hariv. 1788 | Śāstṛ | whom | or are | having pointed to | gone forth | of whom | or | Dharma | approve  
-"Clear are your faculties, āyuṣman Gautama, thoroughly pure is the colour of your face, and bright is your complexion. Who is your Śāstṛ, āyuṣman Gautama, or in whose name have you gone forth, or whose Dhamma do you favour?"
+"Clear are your faculties, āyuṣman Gautama, thoroughly pure is the colour of your face, and bright is your complexion. Who is your `Śāstṛ` (teacher), āyuṣman Gautama, or in whose name have you gone forth, or whose Dharma do you favour?"
 
 ### 10.3
 
 104.1 atha bhagavāṃs tasyāṃ velāyāṃ gāthā babhāṣe |  
 ⏏️(atha) 🚹⨀①(bhagavat) *️⃣🤟🚺⨀⑦(tad) 🚺⨀⑦(velā) 🚺⨂②(gāthā) 🟢⨀🤟🔄(bhāṣate)  
 then | Bhagavān | at that | at time | verses | spoke  
-Then the Bhagavān spoke gāthās at that time.
+Then the Bhagavān spoke `gāthās` (verses) at that time.
 
 ### 10.4
 
@@ -1531,9 +1531,9 @@ alone | am | in the world | fully awakened
 🚹⨀①🔽(ta)(prāpta) 🚺⨀②(saṃbodhi) 🚺⨀②(uttama)  
 attained | full awakening | highest
 
-I have no ācārya at all,  
+I have no `ācārya` (teacher) at all,  
 one like me is not found;  
-alone in the loka I am fully awakened,  
+alone in the `loka` (world) I am fully awakened,  
 having attained supreme `saṃbodhi` (full awakening).
 
 ### 10.5
@@ -1578,7 +1578,7 @@ Tathāgata | teacher of gods and humans
 All Knowing | with powers of the All Knowing | endowed
 
 To whom should I point, being indeed unequalled and incomparable,  
-myself a proclaimer, having attained bodhi,  
+myself a proclaimer, having attained `bodhi` (awakening),  
 a Tathāgata, Śāstṛ of devas and humans,  
 `sarvajña` (All Knowing), endowed with the powers of the All Knowing?
 
@@ -1657,8 +1657,8 @@ wheel of Dharma | to set in motion
 which | in the worlds | not set in motion
 
 I will go to Bārāṇasī  
-to beat the drum of the Dhamma,  
-to turn the wheel of the Dhamma  
+to beat the drum of the Dharma,  
+to turn the wheel of the Dharma  
 which has not been turned in the lokas.
 
 ### 10.10
@@ -1766,14 +1766,14 @@ Then the Bhagavān addressed the group of five bhikṣus: "Do not, bhikṣus, ad
 124.1 tat kasmād dhetor yaḥ kaścid bhikṣavaḥ tathāgatam atyarthaṃ nāmavādena gotravādenāyuṣmadvādena samudācarati tat tasya bhavati mohapuruṣasya dīrgharātram anarthāyāhitāya duḥkhāya |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀①(kaścit) 🚹⨂⓪(bhikṣu) 🚹⨀②(tathāgata) ⏏️(atyartham) 🚺⨀②(na) 🚹⨀③🆎(na+vāda) 🚹⨀③🆎(gotra+vāda) 🚹⨀③🆎(āyuṣmat+vāda) 🟢⨀🤟▶️(samudācarati) *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(tad) 🟢⨀🤟▶️(bhavati) 🚹⨀⑥🆎(moha+puruṣa) ⏏️(dīrgharātram) 🚹⨀④🆎(na+artha) 🚻⨀④🔽(ta)🆎(na+hita) 🚻⨀④(duḥkha)  
 that | from what | from primary cause | who | anyone | bhikṣavaḥ | Tathāgata | excessively | by name | address | by clan address | by āyuṣmān address | addresses | that | of that | becomes | of the man of delusion | for a long time | for harm | for disadvantage | for dissatisfaction  
-"For what hetu? Whoever, bhikṣus, repeatedly addresses the Tathāgata by name, by clan, and with the term āyuṣman, that is for the harm, disadvantage, and duḥkha of that deluded man for a long time."
+"For what `hetu` (primary cause)? Whoever, bhikṣus, repeatedly addresses the Tathāgata by name, by clan, and with the term āyuṣman, that is for the harm, disadvantage, and `duḥkha` (dissatisfaction) of that deluded man for a long time."
 
 ### 11.11
 
 125.1 ta evam āhus tayā tāvat tvam āyuṣmaṃ gautama pūrvikayā īryayā caryayā duṣkaracaryayā na kiṃcid adhigatavān uttaraṃ manuṣyadharmam alamāryaviśeṣādhigamaṃ jñānaṃ vā darśanaṃ vā sparśavihāratāṃ ca |  
 *️⃣🤟🚹⨂①(tad) ⏏️(evam) 🟢⨂🤟🔄(ahnoti) *️⃣🤟🚺⨀③(tad) ⏏️(tāvat) *️⃣🤘⚧⨀①(yuṣmad) 🚹⨀②🆎(āyus+ma) 🚹⨀⓪(gautama) 🚺⨀③(pūrvika) 🚺⨀③(īryā) 🚺⨀③(caryā) 🚺⨀③🆎(duṣkara+caryā) ⏏️(na) *️⃣🤟🚻⨀②(kaścit) 🚹⨀①🔽(tavat)(adhigatavat) *️⃣🤟🚹⨀②(uttara) 🚹⨀②🆎(manuṣya+dharma) 🚹⨀②🆎(alam+ārya+viśeṣa+adhigama) 🚻⨀②(jñāna) ⏏️(vā) 🚻⨀②(darśana) ⏏️(vā) 🚺⨀②🔽(tā)🆎(sparśa+vihāra) ⏏️(ca)  
 they | thus | spoke | by that | even | you | āyuṣman | gautama pl. Gautama's family, Hariv. 1788 | by former | by deportment | by conduct | by difficult conduct | not | anything | attained | higher than | human state | attainment of distinction worthy of the liberated | knowledge | or | vision | or | state of dwelling in contact | and  
-They spoke thus: "Even by that former deportment, practice, and austere practice, āyuṣman Gautama, you did not attain any superhuman state, any distinction in jñāna and vision worthy of the āryas, or a comfortable dwelling.
+They spoke thus: "Even by that former deportment, practice, and austere practice, āyuṣman Gautama, you did not attain any superhuman state, any distinction in `jñāna` (knowledge) and vision worthy of the `āryas` (liberated ones), or a comfortable dwelling.
 
 125.2 kutaḥ punar yas tvam etarhi śaithiliko bāhuliko bahulājīvaḥ prahāṇavibhrāṃtaḥ sa tvam etarhy audārikam cāhāram āhārayasi odanakunmāsaṃ sarpistailena gātrāṇi mrakṣayasi sukhodakena ca kāyaṃ pariṣiñcasi |  
 ⏏️(kutas) ⏏️(punar) *️⃣🤟🚹⨀①(yad) *️⃣🤘⚧⨀①(yuṣmad) ⏏️(etarhi) 🚹⨀①(śaithilika) 🚹⨀①(bāhulika) 🚹⨀①🆎(bahula+ājīva) 🚹⨀①🔽(ta)🆎(prahāṇa+vibhrānta) *️⃣🤟🚹⨀①(tad) *️⃣🤘⚧⨀①(yuṣmad) ⏏️(etarhi) 🚹⨀②(audārika) ⏏️(ca) 🚹⨀②🆎(na+hāra) 🟢⨀🤘▶️(āhārayati) ?(odanakunmāsaṃ) 🚻⨀①(sarpis) *️⃣🤟🚺⨂①(tad) 🚹⨀③(ela) 🚻⨂②(gātra) 🟢⨀🤘▶️(mrakṣayati) 🚻⨀③(sukhodaka) ⏏️(ca) 🚹⨀②(kāya) 🟢⨀🤘▶️(pariṣiñcati)  
@@ -1828,7 +1828,7 @@ middle | way of practice | which
 130.2 āryāṣṭāṅgo mārgas tadyathā samyagdṛṣṭjiḥ samyaksaṃkalpaḥ samyagvāk samyakkarmāntaḥ samyagājīvaḥ samyagvyāyāmaḥ samyaksṃrtiḥ samyaksamādhir evāṣṭamaḥ |  
 🚹⨀①🆎(ārya+aṣṭāṅga) 🚹⨀①(mārga) ⏏️🆎(tad+yathā) ?(samyagdṛṣṭjiḥ) 🚹⨀①🆎(samyak+saṃkalpa) 🚺⨀①(samyagvāc) 🚹⨀①🆎(samyak+karmānta) 🚹⨀①(samyagājīva) 🚹⨀①(samyagvyāyāma) ?(samyaksṃrtiḥ) 🚹⨀①🆎(samyak+samādhi) ⏏️(eva) 🚹⨀①(aṣṭama)  
 liberated eightfold | path | namely | right view | right resolve | right speech | right action | right livelihood | right effort | right awareness | right focus | indeed | eighth  
-The eightfold mārga of the āryas, namely: right view, `samyaksaṃkalpa` (right resolve), `samyagvāc` (right speech), `samyakkarmānta` (right action), `samyagājīva` (right livelihood), `samyagvyāyāma` (right effort), right awareness, and `samyaksamādhi` (right focus) indeed as the eighth."
+The eightfold `mārga` (path) of the āryas, namely: right view, `samyaksaṃkalpa` (right resolve), `samyagvāc` (right speech), `samyakkarmānta` (right action), `samyagājīva` (right livelihood), `samyagvyāyāma` (right effort), right awareness, and `samyaksamādhi` (right focus) indeed as the eighth."
 
 ### 11.17
 
@@ -1858,7 +1858,7 @@ Then the Bhagavān addressed the group of five bhikṣus.
 134.1 idaṃ duḥkham āryasatyam iti me bhikṣavaḥ pūrvam ananuśruteṣu dharmeṣu yoniśo manasi kurvataś cakṣur udapādi jñānaṃ vidyā buddhir udapādi |  
 *️⃣🤟🚻⨀①(idam) 🚻⨀①(duḥkha) 🚻⨀①🆎(ārya+satya) ⏏️(iti) *️⃣👆⚧⨀⑥(asmad) 🚹⨂⓪(bhikṣu) ⏏️(pūrvam) 🚹⨂⑦🆎(na+anuśruta) 🚹⨂⑦(dharma) ⏏️(yoniśas) 🚻⨀⑦(manas) 🚹⨀⑥🔽(at)(kurvat) 🚻⨀①(cakṣus) 🟢⨀🤟⏮(utpadyate) 🚻⨀①(jñāna) 🚺⨀①(vidyā) 🚺⨀①(buddhi) 🟢⨀🤟⏮(utpadyate)  
 this | dissatisfaction | realisation | thus | of me | bhikṣavaḥ | previously | in unheard | in phenomena | thoroughly | in mind | of one making | vision | arose | knowledge | knowledge | understanding | arose  
-"'This is the `āryasatya` (realisation) of duḥkha': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
+"'This is the `āryasatya` (realisation) of `duḥkha` (dissatisfaction)': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
 
 ### 12.3
 
@@ -1886,7 +1886,7 @@ that | indeed | origin of dissatisfaction | origin | realisation | having experi
 138.1 tat khalu duḥkhanirodham āryasatyam abhijñayā sākṣātkartavyam iti me bhikṣavaḥ pūrvam ananuśruteṣu dharmeṣu yoniśo manasi kurvataś cakṣur udapādi jñānam vidyā buddhir udapādi |  
 *️⃣🤟🚻⨀①(tad) ⏏️(khalu) 🚻⨀①🆎(duḥkha+nirodha) 🚻⨀①🆎(ārya+satya) 🚺⨀③(abhijñā) 🚻⨀①(sākṣātkartavya) ⏏️(iti) *️⃣👆⚧⨀⑥(asmad) 🚹⨂⓪(bhikṣu) ⏏️(pūrvam) 🚹⨂⑦🆎(na+anuśruta) 🚹⨂⑦(dharma) ⏏️(yoniśas) 🚻⨀⑦(manas) 🚹⨀⑥🔽(at)(kurvat) 🚻⨀①(cakṣus) 🟢⨀🤟⏮(utpadyate) 🚻⨀①(jñāna) 🚺⨀①(vidyā) 🚺⨀①(buddhi) 🟢⨀🤟⏮(utpadyate)  
 that | indeed | cessation of dissatisfaction | realisation | by experiential understanding | to be directly experienced | thus | of me | bhikṣavaḥ | previously | in unheard | in phenomena | thoroughly | in mind | of one making | vision | arose | knowledge | knowledge | understanding | arose  
-"'That āryasatya of the cessation of dissatisfaction indeed is to be realised directly by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
+"'That āryasatya of the cessation of dissatisfaction indeed is to be realised directly by `abhijñā` (experiential understanding)': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, knowledge, knowledge, and understanding arose.
 
 ### 12.7
 
@@ -1928,7 +1928,7 @@ that | indeed | leading to cessation of dissatisfaction | way of practice | real
 144.1 yāvac ca mama bhikṣava eṣu caturṣv āryasatyeṣv evaṃ triparivartaṃ dvādaśākāraṃ na cakṣur udapādi na jñānaṃ na vidyā na buddhir udapādi na tāvad aham asmād bhikṣavaḥ sadevakāl lokāt samārakāt sabrahmakāt saśramaṇabrāhmaṇikāyāḥ prajāyāḥ sadevamānuṣāyā mukto nisṛto visaṃyukto vipramukto viparyāsāpagatena cetasā bahulaṃ vyahāṛsaṃ na tāvad ahaṃ bhiksavaḥ anuttarāṃ samyaksaṃbodhim abhisaṃbuddho 'smīty adhyajñāsiṣaṃ |  
 ⏏️(yāvat) ⏏️(ca) *️⃣👆⚧⨀⑥(asmad) 🚹⨂⓪(bhikṣu) *️⃣🤟🚻⨂⑦(idam) 🚹⨂⑦(catur) 🚻⨂⑦🆎(ārya+satya) ⏏️(evam) 🚻⨀②🆎(tri+parivarta) 🚻⨀②(dvādaśākāra) ⏏️(na) 🚻⨀①(cakṣus) 🟢⨀🤟⏮(utpadyate) ⏏️(na) 🚻⨀①(jñāna) ⏏️(na) 🚺⨀①(vidyā) ⏏️(na) 🚺⨀①(buddhi) 🟢⨀🤟⏮(utpadyate) ⏏️(na) ⏏️(tāvat) *️⃣👆⚧⨀①(asmad) *️⃣🤟🚹⨀⑤(idam) 🚹⨂⓪(bhikṣu) 🚹⨀⑤🆎(sa+devaka) 🚹⨀⑤(loka) 🚹⨀⑤🆎(sa+māraka) 🚹⨀⑤(sabrahmaka) 🚺⨀⑤🆎(sa+śramaṇa+brāhmaṇika) 🚺⨀⑤(prajā) 🚺⨀⑤🆎(sa+deva+mānuṣa) 🚹⨀①🔽(ta)(mukta) 🚹⨀①(nisṛta) 🚹⨀①🔽(ta)(visaṃyukta) 🚹⨀①🔽(ta)(vipramukta) 🚻⨀③🆎(viparyāsa+apagata) 🚻⨀③(cetas) 🚻⨀②(bahula) 🚹⨀②🆎(vyan+hārisa) ⏏️(na) ⏏️(tāvat) *️⃣👆⚧⨀①(asmad) ?(bhiksavaḥ) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🚹⨀①(abhisambuddha) 🟢⨀👆▶️(asti) ⏏️(iti) 🟢⨀👆⏮(adhijānāti)  
 as long as | and | of me | bhikṣavaḥ | in these | in four | in realisations | thus | in three turnings | in twelve aspects | not | vision | arose | not | knowledge | not | knowledge | not | understanding | arose | not | so long | I | from this | bhikṣavaḥ | with gods | from the world | with Māra | with Brahmā | with wanderers and brahmins | from the generation | with gods and humans | freed | escaped | detached | completely released | with distortion gone | with mind | abundantly | I dwelt | not | so long | I | bhikṣavaḥ | unsurpassed | perfect awakening | fully awakened to | I am | thus | I claimed  
-"And as long, bhikṣus, as vision had not arisen in me, nor knowledge, nor knowledge, nor understanding, in this way in three turnings and twelve aspects regarding these four āryasatyas, so long, bhikṣus, I did not dwell abundantly released, escaped, detached, completely freed, with a mind free from distortion, from this loka with its devas, with its Māras, with its Brahmās, from this generation with its śramaṇas and brāhmaṇas, with its devas and humans; nor so long, bhikṣus, did I claim to have fully awakened to unsurpassed `samyaksaṃbodhi` (perfect awakening).
+"And as long, bhikṣus, as vision had not arisen in me, nor knowledge, nor knowledge, nor understanding, in this way in three turnings and twelve aspects regarding these four āryasatyas, so long, bhikṣus, I did not dwell abundantly released, escaped, detached, completely freed, with a mind free from distortion, from this `loka` (world) with its devas, with its Māras, with its Brahmās, from this generation with its śramaṇas and brāhmaṇas, with its devas and humans; nor so long, bhikṣus, did I claim to have fully awakened to unsurpassed `samyaksaṃbodhi` (perfect awakening).
 
 ### 12.13
 
@@ -1943,8 +1943,8 @@ since | and | of me | bhikṣavaḥ | in these | in four | in realisations | thu
 
 146.1 asmiṃ khalu dharmaparyāye bhāṣyamāṇe āyuṣmatah kauṇḍinyasya virajo vigatamalaṃ dharmeṣu dharmacakṣur utpannam aśītīnāñ ca devatāsahasrāṇām |  
 🚹⨀②(asmi) ⏏️(khalu) 🚹⨀⑦🆎(dharma+paryāya) 🚹⨀⑦🔽(māna)(bhāṣamāṇa) ?(āyuṣmatah) 🚹⨀⑥(kauṇḍinya) 🚻⨀①(virajas) 🚻⨀①🆎(vigata+mala) 🚹⨂⑦(dharma) 🚻⨀①🆎(dharma+cakṣus) 🚻⨀①🔽(ta)(utpanna) 🚺⨁①(aśīti) 🚹⨂②(ina) ⏏️(ca) 🚻⨂⑥🆎(devatā+sa+hasra)  
-in this | indeed | in the method of teaching | being spoken | of āyuṣmān | of Kauṇḍinya | dustless | with stain departed | in phenomena | Dhamma Eye | arisen | of eighty | of eighty | and | of thousands of deities  
-While this `dharmaparyāya` (method of teaching) was indeed being spoken, the spotless, stainless `dharmacakṣus` (Dhamma Eye) in phenomena arose in āyuṣman Kauṇḍinya, and in eighty thousand deities.
+in this | indeed | in the method of teaching | being spoken | of āyuṣmān | of Kauṇḍinya | dustless | with stain departed | in phenomena | Dharma Eye | arisen | of eighty | of eighty | and | of thousands of deities  
+While this `dharmaparyāya` (method of teaching) was indeed being spoken, the spotless, stainless `dharmacakṣus` (Dharma Eye) in phenomena arose in āyuṣman Kauṇḍinya, and in eighty thousand deities.
 
 ### 13.2
 
@@ -1957,8 +1957,8 @@ Then the Bhagavān addressed āyuṣman Kauṇḍinya.
 
 148.1 ājñātas te kauṇḍinya dharma  
 🚹⨀①🔽(ta)(ājñāta) *️⃣🤘⚧⨀④(yuṣmad) 🚹⨀⓪(kauṇḍinya) 🚹⨀①(dharma)  
-understood | by you | Kauṇḍinya | Dhamma  
-"Have you understood the Dhamma, Kauṇḍinya?"
+understood | by you | Kauṇḍinya | Dharma  
+"Have you understood the Dharma, Kauṇḍinya?"
 
 ### 13.4
 
@@ -1971,8 +1971,8 @@ understood | Bhagavann
 
 150.1 ājñātas te kauṇḍinya dharma  
 🚹⨀①🔽(ta)(ājñāta) *️⃣🤘⚧⨀④(yuṣmad) 🚹⨀⓪(kauṇḍinya) 🚹⨀①(dharma)  
-understood | by you | Kauṇḍinya | Dhamma  
-"Have you understood the Dhamma, Kauṇḍinya?"
+understood | by you | Kauṇḍinya | Dharma  
+"Have you understood the Dharma, Kauṇḍinya?"
 
 ### 13.6
 
@@ -1985,27 +1985,27 @@ understood | Sugata
 
 152.1 ājnāta āyuṣmatā kauṇḍinyena dharmas tasmād āyuṣmataḥ kauṇḍinyasyājñātakauṇḍinya ity adhivacanam |  
 ?(ājnāta) 🚹⨀③(āyuṣmat) 🚹⨀③(kauṇḍinya) 🚹⨀①(dharma) ⏏️(tasmāt) 🚹⨀⑥(āyuṣmat) 🚹⨀①🆎(kauṇḍinya+sya+ājñātakauṇḍinya) ⏏️(iti) 🚻⨀①(adhivacana)  
-understood | by āyuṣmān | by Kauṇḍinya | Dhamma | therefore | of āyuṣmān | of Kauṇḍinyasyājñātakauṇḍinya | thus | designation  
-The Dhamma was understood by āyuṣman Kauṇḍinya; therefore the designation of āyuṣman Kauṇḍinya became "Ājñātakauṇḍinya".
+understood | by āyuṣmān | by Kauṇḍinya | Dharma | therefore | of āyuṣmān | of Kauṇḍinyasyājñātakauṇḍinya | thus | designation  
+The Dharma was understood by āyuṣman Kauṇḍinya; therefore the designation of āyuṣman Kauṇḍinya became "Ājñātakauṇḍinya".
 
 ### 13.8
 
 153.1 ājñāta āyuṣmatā kauṇḍinyena dharma iti bhaumā yakṣāḥ śabdam udīrayaṃti ghoṣam anuśrāvayaṃti  
 🚹⨀①🔽(ta)(ājñāta) 🚹⨀③(āyuṣmat) 🚹⨀③(kauṇḍinya) 🚹⨀①(dharma) ⏏️(iti) 🚹⨂①(bhauma) 🚹⨂①(yakṣa) 🚻⨀②(śabda) 🟢⨂🤟▶️(udīrayati) 🚹⨀②(ghoṣa) 🟢⨂🤟▶️(anuśrāvayati)  
-understood | by āyuṣmān | by Kauṇḍinya | Dhamma | thus | earth-dwelling | yakṣas | cry | they raise | proclamation | they make resound  
-"The Dhamma has been understood by āyuṣman Kauṇḍinya!" Thus the earth-dwelling yakṣas raised a cry and proclaimed a shout.
+understood | by āyuṣmān | by Kauṇḍinya | Dharma | thus | earth-dwelling | yakṣas | cry | they raise | proclamation | they make resound  
+"The Dharma has been understood by āyuṣman Kauṇḍinya!" Thus the earth-dwelling yakṣas raised a cry and proclaimed a shout.
 
 ### 13.9
 
 154.1 etan māriṣā bhagavatā bārāṇasyām ṛṣivadane ṃrgadāpe triparivartaṃ dvādaśākāram dhārmyaṃ dharmacakraṃ pravartitam |  
 *️⃣🤟🚻⨀①(etad) 🚹⨂⓪(māriṣa) 🚹⨀③(bhagavat) 🚹⨂①(bāra) 🚺⨀②🔽(ya)(aṇasya) 🚻⨀⑦(ṛṣivadana) ?(ṃrgadāpe) 🚻⨀①🆎(tri+parivarta) 🚻⨀①(dvādaśākāra) 🚻⨀①(dhārmya) 🚻⨀①🆎(dharma+cakra) 🚻⨀①🔽(ta)(pravartita)  
-this | māriṣa (perhaps fr. Pāli mārisa = mādṛśa, ‘colleague’ | by Bhagavān | in Bārāṇasī | in Bārāṇasī | in Ṛṣivadana | in Mṛgadāva | of three turnings | of twelve aspects | relating to Dhamma | wheel of Dhamma | set in motion  
-"Here, colleagues, by the Bhagavān at Bārāṇasī, in Ṛṣivadana, in the Deer Park, the lawful wheel of the Dhamma in three turnings and twelve aspects has been turned
+this | colleague | by Bhagavān | in Bārāṇasī | in Bārāṇasī | in Ṛṣivadana | in Mṛgadāva | of three turnings | of twelve aspects | relating to Dharma | wheel of Dharma | set in motion  
+"Here, colleagues, by the Bhagavān at Bārāṇasī, in Ṛṣivadana, in the Deer Park, the lawful wheel of the Dharma in three turnings and twelve aspects has been turned
 
 154.2 aprativartyaṃ śramaṇena vā brāhmaṇena vā devena vā māreṇa vā brahmaṇā vā kenacid vā loke sahadharmataḥ bahujanahitāya bahujanasukhāya lokānukampāya arthāya hitāya sukhāya devamanuṣyāṇām iti divyāḥ kāyā abhivardhiṣyanty asurāḥ kāyāh parihāsyante iti |  
 🚻⨀①🔽(ya)🆎(na+prativartya) 🚹⨀③(śramaṇa) ⏏️(vā) 🚹⨀③(brāhmaṇa) ⏏️(vā) 🚹⨀③(deva) ⏏️(vā) 🚹⨀③(māra) ⏏️(vā) 🚹⨀③(brahman) ⏏️(vā) *️⃣🤟🚹⨀③(kaścit) ⏏️(vā) 🚹⨀⑦(loka) ⏏️(sahadharmatas) 🚻⨀④🆎(bahu+jana+hita) 🚻⨀④🆎(bahu+jana+sukha) 🚻⨀④🆎(loka+anukampa) 🚻⨀④(artha) 🚻⨀④(hita) 🚻⨀④(sukha) 🚹⨂⑥(devamanuṣya) ⏏️(iti) 🚹⨂①(divya) 🚹⨂①(kāya) 🟢⨂🤟⏭(abhivardhati) 🚹⨂①(asura) ?(kāyāh) 🔵⨂🤟⏭(parihāyate) ⏏️(iti)  
 not to be turned back | by a śramaṇa | or | by a brāhmaṇa | or | by a deva | or | by Māra | or | by Brahmā | or | by anyone | or | in the world | in accordance with Dharma | for the welfare of many people | for the happiness of many people | for compassion towards the world | for the benefit | for the welfare | for the happiness | of gods and humans | thus | divine | hosts | will increase | asura | hosts | will diminish | thus  
-not to be turned back in accordance with the Dhamma by a śramaṇa, or by a brāhmaṇa, or by a deva, or by Māra, or by a Brahmā, or by anyone in the loka—for the welfare of many people, for the sukha of many people, out of compassion for the loka, for the benefit, welfare, and sukha of devas and humans! Thus the divine hosts will increase and the asura hosts will decrease!"
+not to be turned back in accordance with the Dharma by a śramaṇa, or by a brāhmaṇa, or by a deva, or by Māra, or by a Brahmā, or by anyone in the `loka` (world)—for the welfare of many people, for the `sukha` (happiness) of many people, out of compassion for the loka, for the benefit, welfare, and sukha of devas and humans! Thus the divine hosts will increase and the asura hosts will decrease!"
 
 ### 13.10
 
@@ -2025,15 +2025,15 @@ The Brahmakāyika devas raised a cry and proclaimed a shout.
 
 157.1 etaṃ māriṣā bhagavatā bārāṇasyām ṛṣivadane ṃrgadāpe triparivartaṃ dvādaśākāraṃ dhārmyaṃ dharmacakraṃ pravartitam aprativartyaṃ śramaṇena vā brāhmaṇena vā devena vā māreṇa vā brahmaṇā va kenacid vā loke sahadharmataḥ bahujanahitāya bahujanasukhāya lokānukampāya arthāya hitāya sukhāya devamanuṣyāṇām iti divyāḥ kāyā abhivardhiṣyanti asurakāyā parihāsyante iti |  
 *️⃣🤟🚹⨀②(etad) 🚹⨂⓪(māriṣa) 🚹⨀③(bhagavat) 🚹⨂①(bāra) 🚺⨀②🔽(ya)(aṇasya) 🚻⨀⑦(ṛṣivadana) ?(ṃrgadāpe) 🚻⨀①🆎(tri+parivarta) 🚻⨀①(dvādaśākāra) 🚻⨀①(dhārmya) 🚻⨀①🆎(dharma+cakra) 🚻⨀①🔽(ta)(pravartita) 🚻⨀①🔽(ya)🆎(na+prativartya) 🚹⨀③(śramaṇa) ⏏️(vā) 🚹⨀③(brāhmaṇa) ⏏️(vā) 🚹⨀③(deva) ⏏️(vā) 🚹⨀③(māra) ⏏️(vā) 🚹⨀③(brahman) *️⃣🤘⚧⨂②(yuṣmad) *️⃣🤟🚹⨀③(kaścit) ⏏️(vā) 🚹⨀⑦(loka) ⏏️(sahadharmatas) 🚻⨀④🆎(bahu+jana+hita) 🚻⨀④🆎(bahu+jana+sukha) 🚻⨀④🆎(loka+anukampa) 🚻⨀④(artha) 🚻⨀④(hita) 🚻⨀④(sukha) 🚹⨂⑥(devamanuṣya) ⏏️(iti) 🚹⨂①(divya) 🚹⨂①(kāya) 🟢⨂🤟⏭(abhivardhati) 🚹⨂①🆎(asura+kāya) 🔵⨂🤟⏭(parihāyate) ⏏️(iti)  
-this | māriṣa (perhaps fr. Pāli mārisa = mādṛśa, ‘colleague’ | by Bhagavān | in Bārā- | -ṇasī | at Ṛṣivadana | in Mṛgadāpa | of three turnings | of twelve aspects | of Dharma | wheel of Dharma | set in motion | not to be turned back | by a śramaṇa | or | by a brāhmaṇa | or | by a deva | or | by Māra | or | by Brahmā | or | by anyone | or | in the world | in accordance with Dharma | for the welfare of many people | for the happiness of many people | for compassion towards the world | for the benefit | for the welfare | for the happiness | of gods and humans | thus | divine | hosts | will increase | hosts of asuras | will diminish | thus  
-"Here, māriṣa (perhaps fr. Pāli mārisa = mādṛśa, ‘colleague’, by the Bhagavān at Bārāṇasī, in Ṛṣivadana, in the Deer Park, the lawful wheel of the Dhamma in three turnings and twelve aspects has been turned—not to be turned back in accordance with the Dhamma by a śramaṇa, or by a brāhmaṇa, or by a deva, or by Māra, or by a Brahmā, or by anyone in the loka—for the welfare of many people, for the sukha of many people, out of compassion for the loka, for the benefit, welfare, and sukha of devas and humans! Thus the divine hosts will increase and the asura hosts will decrease!"
+this | colleague | by Bhagavān | in Bārā- | -ṇasī | at Ṛṣivadana | in Mṛgadāpa | of three turnings | of twelve aspects | of Dharma | wheel of Dharma | set in motion | not to be turned back | by a śramaṇa | or | by a brāhmaṇa | or | by a deva | or | by Māra | or | by Brahmā | or | by anyone | or | in the world | in accordance with Dharma | for the welfare of many people | for the happiness of many people | for compassion towards the world | for the benefit | for the welfare | for the happiness | of gods and humans | thus | divine | hosts | will increase | hosts of asuras | will diminish | thus  
+"Here, `māriṣa` (colleague), by the Bhagavān at Bārāṇasī, in Ṛṣivadana, in the Deer Park, the lawful wheel of the Dharma in three turnings and twelve aspects has been turned—not to be turned back in accordance with the Dharma by a śramaṇa, or by a brāhmaṇa, or by a deva, or by Māra, or by a Brahmā, or by anyone in the loka—for the welfare of many people, for the sukha of many people, out of compassion for the loka, for the benefit, welfare, and sukha of devas and humans! Thus the divine hosts will increase and the asura hosts will decrease!"
 
 ### 13.13
 
 158.1 pravarttitaṃ bhagavatā bārāṇasyām ṛṣivadane ṃrgadāve triparivartaṃ dvādaśākāraṃ dhārmyaṃ dharmacakraṃ tasmād asya dharmaparyāyasya dharmacakrapravartanam ity adhivacanam |  
 🚻⨀①🔽(ta)(pravartita) 🚹⨀③(bhagavat) 🚹⨂①(bāra) 🚺⨀②🔽(ya)(aṇasya) 🚻⨀⑦(ṛṣivadana) ?(ṃrgadāve) 🚻⨀①🆎(tri+parivarta) 🚻⨀①(dvādaśākāra) 🚻⨀①(dhārmya) 🚻⨀①🆎(dharma+cakra) ⏏️(tasmāt) *️⃣🤟🚹⨀⑥(idam) 🚹⨀⑥🆎(dharma+paryāya) 🚻⨀①🆎(dharma+cakra+pravartana) ⏏️(iti) 🚻⨀①(adhivacana)  
 set in motion | by Bhagavān | in Bārā- | -ṇasī | at Ṛṣivadana | in Mṛgadāva | of three turnings | of twelve aspects | of Dharma | wheel of Dharma | therefore | of this | of the method of teaching | setting in motion of the wheel of Dharma | thus | designation  
-The lawful wheel of the Dhamma in three turnings and twelve aspects was turned by the Bhagavān at Bārāṇasī, in Ṛṣivadana, in the Deer Park; therefore the designation of this dharmaparyāya is "The Turning of the Wheel of the Dhamma".
+The lawful wheel of the Dharma in three turnings and twelve aspects was turned by the Bhagavān at Bārāṇasī, in Ṛṣivadana, in the Deer Park; therefore the designation of this dharmaparyāya is "The Turning of the Wheel of the Dharma".
 
 ## Section 14
 
@@ -2049,14 +2049,14 @@ Then the Bhagavān addressed the group of five bhikṣus a second time.
 160.1 catvārīmāni bhikṣava āryasatyāni katamāni catvāri |  
 🚻⨂①(catur) 🚻⨂①(ima) 🚹⨂⓪(bhikṣu) 🚻⨂①🆎(ārya+satya) *️⃣🤟🚻⨂①(katama) 🚻⨂①(catur)  
 four | these | bhikṣavaḥ | realisations | which | four  
-"There are these four āryasatyas, bhikṣus. Which four?
+"There are these four `āryasatyas` (realisations), bhikṣus. Which four?
 
 ### 14.3
 
 161.1 duḥkham āryasatyam duḥkhasamudayo duḥkhanirodho duḥkhanirodhagāminī pratipad āryasatyam |  
 🚻⨀①(duḥkha) 🚻⨀①🆎(ārya+satya) 🚹⨀①🆎(duḥkha+samudaya) 🚹⨀①🆎(duḥkha+nirodha) 🚺⨀①🆎(duḥkha+nirodha+gāmin) 🚺⨀①(pratipad) 🚻⨀①🆎(ārya+satya)  
 dissatisfaction | realisation | origin of dissatisfaction | cessation of dissatisfaction | leading to the cessation of dissatisfaction | practice | realisation  
-"The āryasatya of duḥkha, the origin of duḥkha, the cessation of duḥkha, and the āryasatya of the path leading to the cessation of duḥkha.
+"The āryasatya of `duḥkha` (dissatisfaction), the origin of duḥkha, the cessation of duḥkha, and the āryasatya of the path leading to the cessation of duḥkha.
 
 ### 14.4
 
@@ -2070,7 +2070,7 @@ dissatisfaction | realisation | which
 163.1 jātir duḥkham jarā duḥkham vyādhir duḥkhaṃ maraṇam duḥkhaṃ priyaviprayogo duḥkham apriyasaṃprayogo duḥkhaṃ yad apīcchan paryeṣamāṇo na labhate tad api duḥkhaṃ saṃkṣiptena pañcopādānaskandhā duḥkhaṃ tasya parijñāyai āryāṣṭāṅgon mārgo bhāvayitavyaḥ |  
 🚺⨀①(jāti) 🚻⨀①(duḥkha) 🚺⨀①(jarā) 🚻⨀①(duḥkha) 🚹⨀①(vyādhi) 🚻⨀①(duḥkha) 🚻⨀①(maraṇa) 🚻⨀①(duḥkha) 🚹⨀①🆎(priya+viprayoga) 🚻⨀①(duḥkha) 🚹⨀①🆎(na+priya+saṃprayoga) 🚻⨀①(duḥkha) *️⃣🤟🚻⨀②(yad) ⏏️(api) 🚹⨀①🔽(at)(icchat) 🚹⨀①🔽(māna)(paryeṣamāṇa) ⏏️(na) 🔵⨀🤟▶️(labhate) *️⃣🤟🚻⨀①(tad) ⏏️(api) 🚻⨀①(duḥkha) 🚻⨀③🔽(ta)(saṃkṣipta) 🚹⨂①🆎(pañca+upādāna+skandha) 🚻⨀①(duḥkha) *️⃣🤟🚻⨀⑥(tad) 🚺⨀④(parijñā) ?(āryāṣṭāṅgon) 🚹⨀①(mārga) 🚹⨀①🔽(tavya)(bhāvayitavya)  
 birth | dissatisfaction | old age | dissatisfaction | disease | dissatisfaction | death | dissatisfaction | separation from the dear | dissatisfaction | union with the unloved | dissatisfaction | whatever | even | wishing | searching for | not | obtains | that | also | dissatisfaction | in brief | five collections of fuel | dissatisfaction | of that | for thorough understanding | liberated eightfold | path | to be cultivated  
-"jāti is duḥkha, ageing is duḥkha, sickness is duḥkha, death is duḥkha, separation from the pleasant is duḥkha, union with the unpleasant is duḥkha, even what one wishing and seeking does not obtain, that too is duḥkha; in brief, the five collections of fuel are duḥkha. For the thorough understanding of that, the eightfold mārga of the āryas is to be developed.
+"`jāti` (birth) is duḥkha, ageing is duḥkha, sickness is duḥkha, death is duḥkha, separation from the pleasant is duḥkha, union with the unpleasant is duḥkha, even what one wishing and seeking does not obtain, that too is duḥkha; in brief, the five collections of fuel are duḥkha. For the thorough understanding of that, the eightfold `mārga` (path) of the `āryas` (liberated ones) is to be developed.
 
 ### 14.6
 
@@ -2084,7 +2084,7 @@ origin of dissatisfaction | realisation | which
 165.1 tṛṣṇā paunarbhavikī nandirāgasahagatā tatratatrābhinandinī tasya prahāṇāya āryāṣṭāṅgo mārgo bhāvayitavyaḥ |  
 🚺⨀①(tṛṣṇā) 🚺⨀①(paunarbhavika) 🚺⨀①🆎(nandi+rāga+saha+gata) 🚺⨀①🆎(tatra+tatra+abhinandin) *️⃣🤟🚹⨀⑥(tad) 🚻⨀④(prahāṇa) 🚹⨀①🆎(ārya+aṣṭāṅga) 🚹⨀①(mārga) 🚹⨀①🔽(tavya)(bhāvayitavya)  
 craving | leading to rebirth | accompanied by delight and passion | delighting here and there | of that | for abandoning | liberated eightfold | path | to be cultivated  
-"tṛṣṇā, leading to appearing again, accompanied by delight and passion, delighting here and there. For the giving up of that, the eightfold mārga of the āryas is to be developed.
+"`tṛṣṇā` (craving), leading to appearing again, accompanied by delight and passion, delighting here and there. For the giving up of that, the eightfold mārga of the āryas is to be developed.
 
 ### 14.8
 
@@ -2098,7 +2098,7 @@ cessation of dissatisfaction | realisation | which
 167.1 asyā eva tṛṣṇāyāḥ paunarbhavikyā nandirāgasahagatāyās tatratatrābhinandinyā yad aśeṣaṃ prahāṇaṃ pratinisargo vyantibhāvaḥ kṣayo virāgo nirodho upaśamo 'staṃgamas tasya sākṣīkriyāyai āryāṣṭāṅgo mārgo bhāvayitavyaḥ |  
 *️⃣🤟🚺⨀⑥(idam) ⏏️(eva) 🚺⨀⑥(tṛṣṇā) 🚺⨀⑥(paunarbhavika) 🚺⨀⑥🆎(nandi+rāga+saha+gata) 🚺⨀⑥🆎(tatra+tatra+abhinandin) *️⃣🤟🚻⨀①(yad) 🚻⨀①🆎(na+śeṣa) 🚻⨀①(prahāṇa) 🚹⨀①(pratinisarga) 🚹⨀①🆎(vianti+bhāva) 🚹⨀①(kṣaya) 🚹⨀①(virāga) 🚹⨀①(nirodha) 🚹⨀①(upaśama) 🚹⨀①🆎(asta+gama) *️⃣🤟🚻⨀⑥(tad) 🚺⨀④🆎(sākṣi+kriyā) 🚹⨀①🆎(ārya+aṣṭāṅga) 🚹⨀①(mārga) 🚹⨀①🔽(tavya)(bhāvayitavya)  
 of this | very | of craving | of leading to rebirth | of accompanied by delight and passion | of delighting here and there | which | remainderless | abandoning | relinquishment | making non-existent | exhaustion | fading of passion | cessation | appeasement | disappearance | of that | for direct experience | liberated eightfold | path | to be cultivated  
-"Whatever is the complete giving up, relinquishment, forsaking, destruction, dispassion, nirodha, calming, and passing away of this very tṛṣṇā, leading to appearing again, accompanied by delight and passion, delighting here and there. For the direct realisation of that, the eightfold mārga of the āryas is to be developed.
+"Whatever is the complete giving up, relinquishment, forsaking, destruction, dispassion, `nirodha` (cessation), calming, and passing away of this very tṛṣṇā, leading to appearing again, accompanied by delight and passion, delighting here and there. For the direct realisation of that, the eightfold mārga of the āryas is to be developed.
 
 ### 14.10
 
@@ -2112,14 +2112,14 @@ leading to the cessation of dissatisfaction | practice | realisation | which
 169.1 āryāṣṭāṅgo mārgas tadyathā samyagdṛṣṭiḥ samyaksaṃkalpaḥ samyagvāk samyakkarmāntaḥ samyagājīvaḥ samyagvyāyāmaḥ samyaksmṛtiḥ samyaksamādhiḥ so 'pi bhāvayitavyaḥ |  
 🚹⨀①🆎(ārya+aṣṭāṅga) 🚹⨀①(mārga) ⏏️🆎(tad+yathā) 🚺⨀①(samyagdṛṣṭi) 🚹⨀①🆎(samyak+saṃkalpa) 🚺⨀①(samyagvāc) 🚹⨀①🆎(samyak+karmānta) 🚹⨀①(samyagājīva) 🚹⨀①(samyagvyāyāma) 🚺⨀①🆎(samyak+smṛti) 🚹⨀①🆎(samyak+samādhi) *️⃣🤟🚹⨀①(tad) ⏏️(api) 🚹⨀①🔽(tavya)(bhāvayitavya)  
 liberated eightfold | path | namely | right view | right resolve | right speech | right action | right livelihood | right effort | right awareness | right focus | that | also | to be cultivated  
-"The eightfold mārga of the āryas, namely: `samyagdṛṣṭi` (right view), samyaksaṃkalpa, samyagvāc, samyakkarmānta, samyagājīva, samyagvyāyāma, `samyaksmṛti` (right awareness), and samyaksamādhi. That too is to be developed."
+"The eightfold mārga of the āryas, namely: `samyagdṛṣṭi` (right view), `samyaksaṃkalpa` (right resolve), `samyagvāc` (right speech), `samyakkarmānta` (right action), `samyagājīva` (right livelihood), `samyagvyāyāma` (right effort), `samyaksmṛti` (right awareness), and `samyaksamādhi` (right focus). That too is to be developed."
 
 ### 14.12
 
 170.1 asmiṃ khalu dharmaparyāye bhāṣyamāṇe āyuṣmata ājñātakauṇḍinyasyānupādāyāsravebhyaś cittaṃ vimuktam avaśiṣṭānāṃ paṃcakānāṃ bhikṣūṇāṃ virajo vigatamalaṃ dharmeṣu dharmacakṣur utpannaṃ tena khalu samayena eko loke arhaṃ  bhagavāṃś ca dvitīyaḥ |  
 🚹⨀②(asmi) ⏏️(khalu) 🚹⨀⑦🆎(dharma+paryāya) 🚹⨀⑦🔽(māna)(bhāṣamāṇa) 🚹⨀⑥(āyuṣmat) 🚹⨀⑥(ājñātakauṇḍinya) 🔽(ya)🆎(na+upādadāti+tvā) 🚹⨂⑤🆎(na+srava) 🚻⨀①(citta) 🚻⨀①🔽(ta)(vimukta) 🚹⨂⑥🔽(ta)(avaśiṣṭa) 🚹⨂⑥(pañcaka) 🚹⨂⑥(bhikṣu) 🚻⨀①(virajas) 🚻⨀①🆎(vigata+mala) 🚹⨂⑦(dharma) 🚻⨀①🆎(dharma+cakṣus) 🚻⨀①🔽(ta)(utpanna) *️⃣🤟🚹⨀③(tad) ⏏️(khalu) 🚹⨀③(samaya) *️⃣🤟🚹⨀①(eka) 🚹⨀⑦(loka) 🚻⨀①(arha) 🚹⨀①(bhagavat) ⏏️(ca) 🚹⨀①(dvitīya)  
-in this | indeed | in the method of teaching | being spoken | of āyuṣmān | of Ājñātakauṇḍinya | without clinging | from the outflows | mind | freed | of the remaining | of the group of five | of the bhikṣus | dustless | stainless | in phenomena | Dhamma Eye | arisen | at that | indeed | at the time | one | in the world | liberated one | Bhagavān | and | second  
-While this dharmaparyāya was indeed being spoken, the citta of āyuṣman Ājñātakauṇḍinya was liberated from defilements without fuel, and the spotless, stainless dharmacakṣus in phenomena arose in the remaining four of the group of five bhikṣus. At that time indeed, there was one arhat in the loka, and the Bhagavān as the second.
+in this | indeed | in the method of teaching | being spoken | of āyuṣmān | of Ājñātakauṇḍinya | without clinging | from the outflows | mind | freed | of the remaining | of the group of five | of the bhikṣus | dustless | stainless | in phenomena | Dharma Eye | arisen | at that | indeed | at the time | one | in the world | liberated one | Bhagavān | and | second  
+While this `dharmaparyāya` (method of teaching) was indeed being spoken, the `citta` (mind) of āyuṣman Ājñātakauṇḍinya was liberated from defilements without fuel, and the spotless, stainless `dharmacakṣus` (Dharma Eye) in phenomena arose in the remaining four of the group of five bhikṣus. At that time indeed, there was one arhat in the `loka` (world), and the Bhagavān as the second.
 
 ## Section 15
 
@@ -2135,7 +2135,7 @@ Then the Bhagavān addressed the remaining four of the group of five bhikṣus.
 172.1 rūpaṃ bhikṣavo 'nātmā rūpañ ced ātmā syān na rūpam ābādhāya duḥkhāya saṃvartteta labhyeta ca rūpasya evaṃ me rūpaṃ bhavatv evaṃ mā bhūd iti |  
 🚻⨀①(rūpa) 🚹⨂⓪(bhikṣu) 🚹⨀①(anātman) ?(rūpañ) ⏏️(ced) 🚹⨀①(ātman) 🟢⨀🤟⏯(asti) ⏏️(na) 🚻⨀①(rūpa) 🚹⨀④(ābādha) 🚻⨀④(duḥkha) 🟢⨀🤟⏯(saṃvartate) 🔴⨀🤟⏯(labhyate) ⏏️(ca) 🚻⨀⑥(rūpa) ⏏️(evam) *️⃣👆⚧⨀⑥(asmad) 🚻⨀①(rūpa) 🟢⨀🤟⏹(bhavati) ⏏️(evam) *️⃣👆⚧⨀②(asmad) ?(bhūd) ⏏️(iti)  
 form | bhikṣavo | not-self | form | if | self | were | not | form | to affliction | to dissatisfaction | would lead | would be obtained | and | of form | thus | my | form | let it be | thus | not | let it be | thus  
-"`rūpa` (form), bhikṣus, is `anātman` (not-self). If rūpa were `ātman` (self), rūpa would not lead to affliction and duḥkha, and it would be possible to obtain regarding rūpa: 'Let my rūpa be thus, let it not be thus.'
+"`rūpa` (form), bhikṣus, is `anātman` (not-self). If rūpa were `ātman` (self), rūpa would not lead to affliction and `duḥkha` (dissatisfaction), and it would be possible to obtain regarding rūpa: 'Let my rūpa be thus, let it not be thus.'
 
 ### 15.3
 
@@ -2149,7 +2149,7 @@ because | then | bhikṣavo | form | not-self | therefore | form | to affliction
 174.1 vedanā saṃjñā saṃskārā vijñānaṃ bhikṣavo 'nātmā vijñānaṃ ced bhikṣavaḥ ātmā syān na vijñānam ābādhāya saṃvartteta labhyeta ca vijñānasyaivaṃ me vijnānaṃ bhavatv evaṃ mā bhūd iti |  
 🚺⨀①(vedanā) 🚺⨀①(saṃjñā) 🚹⨂①(saṃskāra) 🚻⨀①(vijñāna) 🚹⨂⓪(bhikṣu) 🚹⨀①(anātman) 🚻⨀①(vijñāna) ⏏️(ced) 🚹⨂⓪(bhikṣu) 🚹⨀①(ātman) 🟢⨀🤟⏯(asti) ⏏️(na) 🚻⨀①(vijñāna) 🚹⨀④(ābādha) 🟢⨀🤟⏯(saṃvartate) 🔴⨀🤟⏯(labhyate) ⏏️(ca) 🚻⨀⑥(vijñāna) ⏏️(evam) *️⃣👆⚧⨀⑥(asmad) ?(vijnānaṃ) 🟢⨀🤟⏹(bhavati) ⏏️(evam) *️⃣👆⚧⨀②(asmad) ?(bhūd) ⏏️(iti)  
 feeling | apperception | mental constructions | consciousness | bhikṣavo | not-self | consciousness | if | bhikṣavaḥ | self | were | not | consciousness | to affliction | would lead | would be obtained | and | of consciousness | thus | my | consciousness | let it be | thus | not | let it be | thus  
-"vedanā, `saṃjñā` (apperception), saṃskāras, and vijñāna, bhikṣus, are anātman. If vijñāna, bhikṣus, were ātman, vijñāna would not lead to affliction, and it would be possible to obtain regarding vijñāna: 'Let my vijñāna be thus, let it not be thus.'
+"`vedanā` (feeling), `saṃjñā` (apperception), `saṃskāras` (mental constructions), and `vijñāna` (consciousness), bhikṣus, are anātman. If vijñāna, bhikṣus, were ātman, vijñāna would not lead to affliction, and it would be possible to obtain regarding vijñāna: 'Let my vijñāna be thus, let it not be thus.'
 
 ### 15.5
 
@@ -2267,7 +2267,7 @@ when | and | bhikṣavaḥ | learned | disciple of the liberated | these | five 
 188.2 sa evaṃ samanupaśyaṃ na kiṃcil loka upādatte |  
 *️⃣🤟🚹⨀①(tad) ⏏️(evam) 🚻⨀①🔽(ya)(samanupaśya) ⏏️(na) 🚻⨀②🆎(kim+cit) 🚹⨀①(loka) 🔵⨀🤟▶️(upādadāti)  
 he | thus | regarding | not | anything | in the world | clings to  
-seeing thus he does not take up anything in the loka as fuel.
+seeing thus he does not take up anything in the `loka` (world) as fuel.
 
 188.3 anupādadāno na paritasyate aparitasyan pratyātmam eva parinirvāti |  
 🚹⨀①🔽(na)🆎(na+upādadāna+āna) ⏏️(na) 🔵⨀🤟▶️(paritasyate) 🚹⨀①🔽(at)🆎(na+paritasyat) ⏏️(pratyātmam) ⏏️(eva) 🟢⨀🤟▶️(parinirvāti)  
@@ -2277,14 +2277,14 @@ Not taking up fuel, he is not agitated; unagitated, he attains final extinguishm
 188.4 kṣīṇā me jātir uṣitaṃ brahmacaryaṃ kṛtaṃ karaṇīyaṃ na param asmād bhavaṃ prajānāmīty=  
 🚺⨀①🔽(ta)(kṣīṇa) *️⃣👆⚧⨀⑥(asmad) 🚺⨀①(jāti) 🚻⨀①🔽(ta)(uṣita) 🚻⨀①🆎(brahma+carya) 🚻⨀①🔽(ta)(kṛta) 🚻⨀①🔽(anīya)(karaṇīya) ⏏️(na) *️⃣🤟🚹⨀②(para) *️⃣🤟🚹⨀⑤(idam) 🚹⨀②(bhava) 🟢⨀👆▶️(prajānāti) ⏏️(iti)  
 exhausted | my | birth | lived | the optimal life | done | what is to be done | not | further | beyond this | existence | I understand | thus  
-'jāti is destroyed for me, the `brahmacarya` (the optimal life) has been lived, what was to be done has been done, I know no further bhava beyond this.'"
+'`jāti` (birth) is destroyed for me, the `brahmacarya` (the optimal life) has been lived, what was to be done has been done, I know no further `bhava` (existence) beyond this.'"
 
 ### 15.19
 
 189.1 asmiṃ khalu dharmaparyāye bhāṣyamāṇe avaśiṣṭāṇāṃ paṃcakānāṃ bhikṣūṇāṃ anupādāyāsravebhyaś cittāni vimuktāni |  
 🚹⨀②(asmi) ⏏️(khalu) 🚹⨀⑦🆎(dharma+paryāya) 🚹⨀⑦🔽(māna)(bhāṣamāṇa) 🚺⨀①🔽(ta)(avaśiṣṭa) 🚺⨀②(āṇā) 🚹⨂⑥(pañcaka) 🚹⨂⑥(bhikṣu) 🔽(ya)🆎(na+upādadāti+tvā) 🚹⨂⑤🆎(na+srava) 🚻⨂①(citta) 🚻⨂①🔽(ta)(vimukta)  
 in this | indeed | in the method of teaching | being spoken | of the remaining | (plural ending) | of the group of five | of bhikṣus | without clinging | from effluents | minds | freed  
-While this dharmaparyāya was indeed being spoken, the cittas of the remaining four of the group of five bhikṣus were liberated from defilements without fuel.
+While this `dharmaparyāya` (method of teaching) was indeed being spoken, the `cittas` (minds) of the remaining four of the group of five bhikṣus were liberated from defilements without fuel.
 
 189.2 tena khalu samayena paṃca loke 'rhanto bhagavāṃś ca ṣaṣṭhaḥ |  
 *️⃣🤟🚹⨀③(tad) ⏏️(khalu) 🚹⨀③(samaya) 🚹⨀⓪(pañca) 🚹⨀⑦(loka) 🚹⨂①(arhat) 🚹⨀①(bhagavat) ⏏️(ca) 🚹⨀①(ṣaṣṭha)  
@@ -2333,8 +2333,8 @@ Then Yaśa, the son of the foremost guild-master, got down from his great couch,
 
 193.3 upadruto 'smy upasṛṣṭo 'smi māriṣā iti |  
 🚹⨀①🔽(ta)(upadruta) 🟢⨀👆▶️(asti) 🚹⨀①🔽(ta)(upasṛṣṭa) 🟢⨀👆▶️(asti) 🚹⨂⓪(māriṣa) ⏏️(iti)  
-afflicted | I am | beset | I am | māriṣa (perhaps fr. Pāli mārisa = mādṛśa, ‘colleague’ | thus  
-"I am afflicted! I am beset, māriṣa (perhaps fr. Pāli mārisa = mādṛśa, ‘colleague’!"
+afflicted | I am | beset | I am | colleague | thus  
+"I am afflicted! I am beset, `māriṣa` (colleague)!"
 
 193.4 tasyāmanuṣyā dvāraṃ vivṛṇvanti śabdaṃ cāntardhāpayanti |  
 *️⃣🤟🚹⨀⑥(tad) 🚹⨂①🆎(na+manuṣya) 🚻⨀②(dvāra) 🟢⨂🤟▶️(vivṛṇoti) 🚻⨀②(śabda) ⏏️(ca) ⏏️(antar) 🟢⨂🤟▶️(dhāpayati)  
@@ -2350,8 +2350,8 @@ Then Yaśa, the son of the foremost guild-master, approached the door of the hou
 
 194.2 upadruto 'smy upasṛṣṭo 'smi māriṣā iti |  
 🚹⨀①🔽(ta)(upadruta) 🟢⨀👆▶️(asti) 🚹⨀①🔽(ta)(upasṛṣṭa) 🟢⨀👆▶️(asti) 🚹⨂⓪(māriṣa) ⏏️(iti)  
-afflicted | I am | beset | I am | māriṣa (perhaps fr. Pāli mārisa = mādṛśa, ‘colleague’ | thus  
-"I am afflicted! I am beset, māriṣa (perhaps fr. Pāli mārisa = mādṛśa, ‘colleague’!"
+afflicted | I am | beset | I am | colleague | thus  
+"I am afflicted! I am beset, māriṣa!"
 
 194.3 tasyāmanuṣyā dvāraṃ vivṛṇvanti śabdaṃ cāntardhāpayanti |  
 *️⃣🤟🚹⨀⑥(tad) 🚹⨂①🆎(na+manuṣya) 🚻⨀②(dvāra) 🟢⨂🤟▶️(vivṛṇoti) 🚻⨀②(śabda) ⏏️(ca) ⏏️(antar) 🟢⨂🤟▶️(dhāpayati)  
@@ -2367,8 +2367,8 @@ Then Yaśa, the son of the foremost guild-master, approached the city gate. Havi
 
 195.2 upadruto 'smy upasṛṣṭo 'smi māriṣā iti |  
 🚹⨀①🔽(ta)(upadruta) 🟢⨀👆▶️(asti) 🚹⨀①🔽(ta)(upasṛṣṭa) 🟢⨀👆▶️(asti) 🚹⨂⓪(māriṣa) ⏏️(iti)  
-afflicted | I am | beset | I am | māriṣa (perhaps fr. Pāli mārisa = mādṛśa, ‘colleague’ | thus  
-"I am afflicted! I am beset, māriṣa (perhaps fr. Pāli mārisa = mādṛśa, ‘colleague’!"
+afflicted | I am | beset | I am | colleague | thus  
+"I am afflicted! I am beset, māriṣa!"
 
 195.3 tasyāmanuṣyā dvāraṃ vivṛṇvanti śabdaṃ cāntardhāpayanti |  
 *️⃣🤟🚹⨀⑥(tad) 🚹⨂①🆎(na+manuṣya) 🚻⨀②(dvāra) 🟢⨂🤟▶️(vivṛṇoti) 🚻⨀②(śabda) ⏏️(ca) ⏏️(antar) 🟢⨂🤟▶️(dhāpayati)  
@@ -2408,7 +2408,7 @@ Then the Bhagavān spoke thus to Yaśa, the son of the foremost guild-master:
 
 198.2 ehi kumāra idan te anupadrutam idam anupasṛṣṭam=  
 🟢⨀🤘⏹(aiti) 🚹⨀⓪(kumāra) ?(idan) *️⃣🤘⚧⨀④(yuṣmad) 🚻⨀①🔽(ta)🆎(na+upadruta) *️⃣🤟🚻⨀①(idam) 🚻⨀①🔽(ta)🆎(na+upasṛṣṭa)  
-come | kumāra as | this | for you | unafflicted | this | unbeset  
+come | young man | this | for you | unafflicted | this | unbeset  
 "Come, young man! Here for you there is no affliction, here there is no being beset."
 
 ### 16.10
@@ -2430,14 +2430,14 @@ Having approached and honoured the feet of the Bhagavān with his head, he stood
 201.1 niṣadya bhagavān yaśam agrakulikaputraṃ dhārmyā kathayā saṃdarśayati samādāpayati samuttejayati saṃpraharṣayati yā sā buddhānāṃ bhagavatāṃ pūrve kālakaraṇīyā dhārmī kathā tadyathā dānakathā śīlakathā svargakathā kāmānām āsvādādmavaṃ saṃkleśavyavadānaṃ naiṣkramyapraviveke ānuśaṃsaṃ vyavadānapakṣyān dharmān vistareṇa saṃprakāśayati |  
 🔽(ya)(niṣīdati) 🚹⨀①(bhagavat) 🚹⨀②(yaśa) 🚹⨀②🆎(agra+kulika+putra) 🚺⨀③(dhārmī) 🚺⨀③(kathā) 🟢⨀🤟▶️(saṃdarśayati) 🟢⨀🤟▶️(samādāpayati) 🟢⨀🤟▶️(samuttejayati) 🟢⨀🤟▶️(saṃpraharṣayati) *️⃣🤟🚺⨀①(yad) *️⃣🤟🚺⨀①(tad) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) *️⃣🤟🚹⨀⑦(pūrva) 🚺⨀①🔽(anīya)🆎(kāla+karaṇīya) 🚺⨀①(dhārmī) 🚺⨀①(kathā) ⏏️🆎(tad+yathā) 🚺⨀①🆎(dāna+kathā) 🚺⨀①🆎(śīla+kathā) 🚺⨀①🆎(svarga+kathā) 🚹⨂⑥(kāma) 🚹⨀⑤(āsvāda) 🚹⨀②(mava) 🚻⨀②🆎(saṃkleśa+vyavadāna) 🚹⨀⑦🆎(naiṣkramya+praviveka) 🚹⨀②(ānuśaṃsa) 🚹⨂②🔽(ya)🆎(vyavadāna+pakṣya) 🚹⨂②(dharma) 🚹⨀③(vistara) 🟢⨀🤟▶️(saṃprakāśayati)  
 having sat down | Bhagavān | Yaśa | son of a foremost family | with doctrinal | talk | instructs | encourages | inspires | gladdens | which | that | of Buddhas | of Bhagavāns | at first | to be done in time | doctrinal | talk | namely | talk on giving | talk on virtue | talk on heaven | of sensual pleasures | gratification | and danger | defilement and purification | in renunciation and seclusion | benefit | on the side of purification | qualities | in detail | expounds  
-Having sat down, the Bhagavān instructed, roused, inspired, and gladdened Yaśa, the son of the foremost guild-master, with a talk on the Dhamma—that talk on the Dhamma of Buddhas, Bhagavāns, which is to be given first at the proper time, namely: talk on generosity, talk on `śīla` (virtue), talk on heaven, the gratification and danger of sensual pleasures, defilement and purification, the benefit in renunciation and seclusion, and phenomena on the side of purification—he proclaimed in detail.
+Having sat down, the Bhagavān instructed, roused, inspired, and gladdened Yaśa, the son of the foremost guild-master, with a talk on the Dharma—that talk on the Dharma of Buddhas, Bhagavāns, which is to be given first at the proper time, namely: talk on generosity, talk on `śīla` (virtue), talk on heaven, the gratification and danger of sensual pleasures, defilement and purification, the benefit in renunciation and seclusion, and phenomena on the side of purification—he proclaimed in detail.
 
 ### 16.13
 
 202.1 yadainaṃ bhagavān adrākṣīd dhṛṣṭacittaṃ kalyacittaṃ muditacittaṃ vinivaraṇacittaṃ bhavyaṃ pratibalaṃ sāmutkarṣikīṃ dharmadeśanām ājñātuṃ tadā yā sā buddhānāṃ bhagavatāṃ sāmutkarṣikī dharmadeśanā tadyathā duḥkhaṃ samudayo nirodho mārgaś catvāry āryasatyāni vistareṇa saṃprakāśayati |  
 *️⃣🤟🚻⨀①(yad) 🚹⨀②(aina) 🚹⨀①(bhagavat) 🟢⨀🤟⏮(paśyati) 🚹⨀②🆎(hṛṣṭa+citta) 🚹⨀②🆎(kalya+citta) 🚹⨀②🆎(mudita+citta) 🚹⨀②🆎(vinivaraṇa+citta) 🚹⨀②(bhavya) 🚹⨀②(pratibala) 🚺⨀②(sāmutkarṣika) 🚺⨀②🆎(dharma+deśanā) 🔽(tum)(ājānāti) ⏏️(tadā) *️⃣🤟🚺⨀①(yad) *️⃣🤟🚺⨀①(tad) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚺⨀①(sāmutkarṣika) 🚺⨀①🆎(dharma+deśanā) ⏏️🆎(tad+yathā) 🚻⨀①(duḥkha) 🚹⨀①(samudaya) 🚹⨀①(nirodha) 🚹⨀①(mārga) 🚺⨀③(catū) 🚹⨀⑦(ṛ) 🚻⨂②🆎(ārya+satya) 🚹⨀③(vistara) 🟢⨀🤟▶️(saṃprakāśayati)  
-when | him | Bhagavān | saw | of glad mind | of ready mind | of joyful mind | of unhindered mind | capable | competent | exalted | teaching of the Dhamma | to understand | then | which | that | of Buddhas | of Bhagavāns | exalted | teaching of the Dhamma | namely | dissatisfaction | origin | cessation | path | four | (part of four) | realisations | in detail | expounds  
-When the Bhagavān saw him with a gladdened mind, a ready mind, a joyful mind, a mind free from hindrances, capable and able to understand the elevated teaching of the Dhamma, then he proclaimed in detail that elevated teaching of the Dhamma of Buddhas, Bhagavāns, namely: duḥkha, samudaya, nirodha, and mārga—the four āryasatyas.
+when | him | Bhagavān | saw | of glad mind | of ready mind | of joyful mind | of unhindered mind | capable | competent | exalted | teaching of the Dharma | to understand | then | which | that | of Buddhas | of Bhagavāns | exalted | teaching of the Dharma | namely | dissatisfaction | origin | cessation | path | four | (part of four) | realisations | in detail | expounds  
+When the Bhagavān saw him with a gladdened mind, a ready mind, a joyful mind, a mind free from hindrances, capable and able to understand the elevated teaching of the Dharma, then he proclaimed in detail that elevated teaching of the Dharma of Buddhas, Bhagavāns, namely: `duḥkha` (dissatisfaction), `samudaya` (origin), `nirodha` (cessation), and `mārga` (path)—the four `āryasatyas` (realisations).
 
 ### 16.14
 
@@ -2455,15 +2455,15 @@ even so Yaśa, the son of the foremost guild-master, seated on that very seat, c
 
 204.1 atha yaśo 'grakulikaputro dṛṣṭadharmā prāptadharmā viditadharmā paryavagāḍhadharmā tīrṇakāṃkṣas tīrṇavicikitsaḥ aparapratyayo 'nanyaneyaḥ śāstuḥ śāsane dharmeṣu vaiśāradyaprāpta utthāyāsanād ekāṃsam uttarāsaṃgaṃ kṛtvā yena bhagavāṃs tenāṃjaliṃ praṇamya bhagavaṃtam idam avocat |  
 ⏏️(atha) 🚹⨀①(yaśa) 🚹⨀①🆎(agra+kulika+putra) 🚹⨂①🆎(dṛṣṭa+dharma) 🚹⨀①🆎(prāpta+dharman) 🚹⨀①🆎(vidita+dharman) 🚹⨀①🆎(par+avagāḍha+dharman) 🚹⨀①🆎(tīrṇa+kāṅkṣa) 🚹⨀①🆎(tīrṇa+vicikitsa) 🚹⨀①🆎(na+para+pratyaya) 🚹⨀①🆎(na+anya+neya) 🚹⨀⑥(śāstṛ) 🚻⨀⑦(śāsana) 🚹⨂⑦(dharma) 🚹⨀①🔽(ta)🆎(vaiśāradya+prāpta) 🔽(ya)(uttiṣṭhati) 🚻⨀⑤(āsana) *️⃣🤟🚹⨀①(eka) 🚹⨀②(aṃsa) 🚹⨀②(uttarāsaṃga) 🔽(tvā)(karoti) ⏏️(yena) 🚹⨀①(bhagavat) ⏏️(tena) 🚹⨀②(añjali) 🔽(ya)(praṇamati) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(idam) 🟢⨀🤟⏮(vakti)  
-then | Yaśa | son of a foremost family | having seen the Dhamma | having attained the Dhamma | having known the Dhamma | having plunged into the Dhamma | having crossed over doubt | having crossed over perplexity | not having another as cause | not led by another | of the Śāstṛ | in the dispensation | in the teachings | having attained confidence | having risen | from the seat | one | over the shoulder | upper robe | having arranged | where | Bhagavān | towards there | joined palms | having bowed | Bhagavān | this | said  
-Then Yaśa, the son of the foremost guild-master—having seen the Dhamma, attained the Dhamma, known the Dhamma, plunged into the Dhamma, crossed over doubt, crossed over perplexity, not relying on another, not to be led by another, having attained self-assurance in the phenomena in the teaching of the Śāstṛ—rose from his seat, arranged his upper robe over one shoulder, extended his joined palms towards where the Bhagavān was, and spoke thus to the Bhagavān.
+then | Yaśa | son of a foremost family | having seen the Dharma | having attained the Dharma | having known the Dharma | having plunged into the Dharma | having crossed over doubt | having crossed over perplexity | not having another as cause | not led by another | of the Śāstṛ | in the dispensation | in the teachings | having attained confidence | having risen | from the seat | one | over the shoulder | upper robe | having arranged | where | Bhagavān | towards there | joined palms | having bowed | Bhagavān | this | said  
+Then Yaśa, the son of the foremost guild-master—having seen the Dharma, attained the Dharma, known the Dharma, plunged into the Dharma, crossed over doubt, crossed over perplexity, not relying on another, not to be led by another, having attained self-assurance in the phenomena in the teaching of the `Śāstṛ` (teacher)—rose from his seat, arranged his upper robe over one shoulder, extended his joined palms towards where the Bhagavān was, and spoke thus to the Bhagavān.
 
 ### 16.16
 
 205.1 abhikrānto 'haṃ bhadantaḥ abhikrāntaḥ eṣo 'haṃ bhagavaṃtaṃ śaraṇaṃ gacchāmi dharmañ ca bhikṣusaṃghaṃ ca upāsakaṃ ca mān dhārayādyāgreṇa yāvajjīvaṃ prāṇopetaṃ śaraṇaṃ gatam abhiprasannam |  
 🚹⨀①(abhikrānta) *️⃣👆⚧⨀①(asmad) 🚹⨀①(bhadanta) 🚹⨀①(abhikrānta) *️⃣🤟🚹⨀①(etad) *️⃣👆⚧⨀①(asmad) 🚹⨀②(bhagavat) 🚻⨀②(śaraṇa) 🟢⨀👆▶️(gacchati) 🚻⨀⓪(dharman) ⏏️(ca) 🚹⨀②🆎(bhikṣu+saṃgha) ⏏️(ca) 🚹⨀②(upāsaka) ⏏️(ca) 🚹⨂②(ma) 🚺⨀③(dhārā) ⏏️(adyāgreṇa) 🚻⨀②(yāvajjīva) 🚹⨀②(prāṇopeta) 🚻⨀②(śaraṇa) 🚹⨀②🔽(ta)(gata) 🚹⨀②(abhiprasanna)  
-advanced | I | bhadanta | advanced | this | I | Bhagavān | refuge | I go to | Dhamma | and | community of bhikṣus | and | upāsaka | and | me | accept | from today onwards | for as long as life lasts | while breath remains | refuge | gone to | deeply confident  
-"I have come forward, Bhadanta, I have come forward! Here I go to the Bhagavān for refuge, and to the Dhamma, and to the Saṃgha of bhikṣus. Accept me as an upāsaka from this day onward for as long as life lasts, gone for refuge with life intact, filled with confidence."
+advanced | I | bhadanta | advanced | this | I | Bhagavān | refuge | I go to | Dharma | and | community of bhikṣus | and | upāsaka | and | me | accept | from today onwards | for as long as life lasts | while breath remains | refuge | gone to | deeply confident  
+"I have come forward, Bhadanta, I have come forward! Here I go to the Bhagavān for refuge, and to the Dharma, and to the Saṃgha of bhikṣus. Accept me as an upāsaka from this day onward for as long as life lasts, gone for refuge with life intact, filled with confidence."
 
 ## Section 17
 
@@ -2482,7 +2482,7 @@ And having seen this, she approached the foremost guild-master, the householder.
 207.2 yat khalv ārya jānīyā yaśaḥ kumāraḥ sve mahāśayane na dṛśyate |  
 *️⃣🤟🚻⨀②(yad) ⏏️(khalu) 🚹⨀⓪(ārya) 🟢⨀🤘⏯(jānāti) 🚹⨀①(yaśa) 🚹⨀①(kumāra) *️⃣🤟🚻⨀⑦(sva) 🚻⨀⑦🆎(mahā+śayana) ⏏️(na) 🔵⨀🤟▶️(dṛśyate)  
 that | indeed | ārya | you should know | Yaśa | youth | on his own | on the great couch | not | is seen  
-"May ārya know indeed that young Yaśa is not to be seen on his great couch."
+"May `ārya` (sir) know indeed that young Yaśa is not to be seen on his great couch."
 
 ### 17.2
 
@@ -2565,48 +2565,48 @@ surely | by Bhagavān | Yaśa | youth | seen | will have been | so | for | Bhaga
 216.3 tena hi gṛhapate niṣīda sthānam etad vidyate yad asminn evāsane nisaṇṇaṃ yaśaṃ kumāraṃ drakṣyasīti viditvā hṛṣṭas tuṣṭaḥ pramudita udagraḥ prītisaumanasyajāto bhagavatpādau śirasā vanditvaikānte nyaṣīdad=  
 *️⃣🤟🚻⨀③(tad) ⏏️(hi) 🚹⨀⓪🆎(gṛha+pati) 🟢⨀🤘⏹(niṣīdati) 🚻⨀①(sthāna) *️⃣🤟🚻⨀①(etad) 🔵⨀🤟▶️(vidyate) *️⃣🤟🚻⨀①(yad) *️⃣🤟🚻⨀⑦(idam) ⏏️(eva) 🚻⨀⑦(āsana) ?(nisaṇṇaṃ) 🚹⨀②(yaśa) 🚹⨀②(kumāra) 🟢⨀🤘⏭(paśyati) ⏏️(iti) 🔽(tvā)(vindati) 🚹⨀①🔽(ta)(hṛṣṭa) 🚹⨀①🔽(ta)(tuṣṭa) 🚹⨀①(pramudita) 🚹⨀①(udagra) 🚹⨀①🆎(prīti+saumanasya+jāta) 🚹⨁②🆎(bhagavat+pāda) 🚻⨀③(śiras) 🔽(tvā)(vandate) 🚹⨀⑦(ekānta) 🟢⨀🤟↩️(niṣīdati)  
 then | indeed | gṛhapati (= Pali gahapati), lit. householder, in ˚tiratna, as one of the 7 ‘jewels’ of a cakravartin: LV | sit down | possibility | this | exists | that | on this | very | on the seat | seated | Yaśa | youth | you will see | thus | having known | thrilled | pleased | delighted | elated | born of joy and gladness | feet of Bhagavān | with the head | having bowed to | to one side | sat down  
-'Therefore indeed, `gṛhapate` (householder), sit down; it is possible that you will see young Yaśa seated on this very seat.'" Knowing this, glad, content, delighted, elated, filled with joy and gladness, he honoured the feet of the Bhagavān with his head and sat down to one side.
+'Therefore indeed, gṛhapate, sit down; it is possible that you will see young Yaśa seated on this very seat.'" Knowing this, glad, content, delighted, elated, filled with joy and gladness, he honoured the feet of the Bhagavān with his head and sat down to one side.
 
 ### 17.11
 
 217.1 ekāntaniṣaṇṇam agrakulikaṃ gṛhapatiṃ bhagavān dhārmyā kathayā saṃdarśayatisamādāpayati samuttejayati saṃprahaṛsayatiyā sā buddhānāṃ bhagavatāṃ pūrve kālakaranīyā dhārmī kathā tadyathā dānakathā śīlakathā svargakathā kāmānām āsvādādīnavaṃ saṃkleśavyavadānaṃ naiṣkramyapraviveke ānuśaṃsaṃ vyavadānapakṣyān dharmān vistareṇa saṃprakāśayati yadā cainaṃ bhagavān adrākṣīd dhṛṣṭacittam kalyacittaṃ muditacittaṃ vinivaraṇacittaṃ bhavyaṃ pratibalaṃ sāmutkarṣikīṃ dharmadeśanām ājñātuṃ tadā yā sā buddhānāṃ bhagavatāṃ sāmutkarṣikī dharmadeśanā tadyathā duḥkhaṃ samudayo nirodho mārgaś catvāry āryasatyāni vistareṇa saṃprakāśayati tadyathā śuddhaṃ vastram apagatakādakaṃ rajanopagaṃ raṃge prakṣiptaṃ samyag eva raṃgaṃ pratigṛhṇāti evam evāgrakuliko gṛhapatis tasminn evāsane niṣaṇṇaś catvary āryasatyāny abhisamayati tadyathā duḥkhaṃ samudayaṃ nirodhaṃ mārgam |  
 *️⃣🤟🚹⨀①(eka) 🚹⨀②🔽(ta)🆎(anta+niṣaṇṇa) 🚹⨀②🆎(agra+kulika) 🚹⨀②🆎(gṛha+pati) 🚹⨀①(bhagavat) 🚺⨀③(dhārmī) 🚺⨀③(kathā) 🚺⨀⓪🆎(saṃdarśa+yati+samādā+āpa+yanti) 🟢⨀🤟▶️(samuttejayati) 🚺⨀①🆎(sampra+hari+sa+yati+yad) *️⃣🤟🚺⨀①(tad) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) *️⃣🤟🚻⨀⑦(pūrva) *️⃣🤟🚺⨀①(kim) 🚹⨀⑦🆎(alaka+ran) 🟢⨀🤘⏯(eti) 🚺⨀①(dhārmī) 🚺⨀①(kathā) ⏏️🆎(tad+yathā) 🚺⨀①🆎(dāna+kathā) 🚺⨀①🆎(śīla+kathā) 🚺⨀①🆎(svarga+kathā) 🚹⨂⑥(kāma) 🚹⨀②🆎(āsvāda+ādīnava) 🚻⨀②🆎(saṃkleśa+vyavadāna) 🚹⨀⑦🆎(naiṣkramya+praviveka) 🚹⨀②(ānuśaṃsa) 🚹⨂②🔽(ya)🆎(vyavadāna+pakṣya) 🚹⨂②(dharma) 🚹⨀③(vistara) 🟢⨀🤟▶️(saṃprakāśayati) ⏏️(yadā) ⏏️(ca) 🚹⨀②(aina) 🚹⨀①(bhagavat) 🟢⨀🤟⏮(paśyati) 🚹⨀②🆎(hṛṣṭa+citta) 🚹⨀②🆎(kalya+citta) 🚹⨀②🆎(mudita+citta) 🚹⨀②🆎(vinivaraṇa+citta) 🚹⨀②(bhavya) 🚹⨀②(pratibala) 🚺⨀②(sāmutkarṣika) 🚺⨀②🆎(dharma+deśanā) 🔽(tum)(ājānāti) ⏏️(tadā) *️⃣🤟🚺⨀①(yad) *️⃣🤟🚺⨀①(tad) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚺⨀①(sāmutkarṣika) 🚺⨀①🆎(dharma+deśanā) ⏏️🆎(tad+yathā) 🚻⨀①(duḥkha) 🚹⨀①(samudaya) 🚹⨀①(nirodha) 🚹⨀①(mārga) 🚺⨀③(catū) 🚹⨀⑦(ṛ) 🚻⨂②🆎(ārya+satya) 🚹⨀③(vistara) 🟢⨀🤟▶️(saṃprakāśayati) ⏏️🆎(tad+yathā) 🚻⨀①(śuddha) 🚻⨀①(vastra) 🚹⨀⑤🆎(ap+gataka) 🚻⨀①(aka) 🚻⨀①🆎(rajana+upaga) 🚹⨀⑦(raṅga) 🚻⨀①🔽(ta)(prakṣipta) ⏏️(samyak) ⏏️(eva) 🚹⨀②(raṅga) 🟢⨀🤟▶️(pratigṛhṇāti) ⏏️(evam) ⏏️(eva) 🚹⨀①🆎(agra+kulika) 🚹⨀①🆎(gṛha+pati) *️⃣🤟🚻⨀⑦(tad) ⏏️(eva) 🚻⨀⑦(āsana) 🚹⨀①🔽(ta)(niṣaṇṇa) 🚺⨀①(catvarī) 🚻⨂②🆎(ārya+satya) 🟢⨀🤟▶️(abhisamayati) ⏏️🆎(tad+yathā) 🚻⨀②(duḥkha) 🚹⨀②(samudaya) 🚹⨀②(nirodha) 🚹⨀②(mārga)  
-one | seated at a side | of foremost family | householder | Bhagavān | concerning the Dhamma | with talk | instructs and encourages | inspires | gladdens | that | of Buddhas | of Bhagavāns | at first | preliminary | to be done | timely | concerning the Dhamma | talk | namely | talk on giving | talk on virtue | talk on heaven | of sensual desires | gratification and danger | defilement and purification | in renunciation and seclusion | benefit | on the side of purification | qualities | in detail | expounds | when | and | him | Bhagavān | saw | with joyful mind | with ready mind | with glad mind | with unhindered mind | capable | able | exalted | teaching of the Dhamma | to understand | then | which | that | of Buddhas | of Bhagavāns | exalted | teaching of the Dhamma | namely | dissatisfaction | origin | cessation | path | four | four | realisations | in detail | expounds | just as | clean | cloth | free from | stain | fit for dyeing | into dye | dipped | thoroughly | indeed | dye | takes | thus | just so | of foremost family | householder | on that | very | on the seat | seated | four | realisations | comprehends | namely | dissatisfaction | origin | cessation | path  
-The Bhagavān instructed, roused, inspired, and gladdened the foremost guild-master, the householder, who was seated to one side, with a talk on the Dhamma—that talk on the Dhamma of Buddhas, Bhagavāns, which is to be given first at the proper time, namely: talk on generosity, talk on virtue, talk on heaven, the gratification and danger of sensual pleasures, defilement and purification, the benefit in renunciation and seclusion, and phenomena on the side of purification—he proclaimed in detail. And when the Bhagavān saw him with a gladdened mind, a ready mind, a joyful mind, a mind free from hindrances, capable and able to understand the elevated teaching of the Dhamma, then he proclaimed in detail that elevated teaching of the Dhamma of Buddhas, Bhagavāns, namely: duḥkha, samudaya, nirodha, and mārga—the four āryasatyas. Just as a clean cloth, free from dark spots and ready for dye, when dipped into dye properly receives the dye, even so the foremost guild-master, the householder, seated on that very seat, comprehended the four āryasatyas, namely: duḥkha, samudaya, nirodha, and mārga.
+one | seated at a side | of foremost family | householder | Bhagavān | concerning the Dharma | with talk | instructs and encourages | inspires | gladdens | that | of Buddhas | of Bhagavāns | at first | preliminary | to be done | timely | concerning the Dharma | talk | namely | talk on giving | talk on virtue | talk on heaven | of sensual desires | gratification and danger | defilement and purification | in renunciation and seclusion | benefit | on the side of purification | qualities | in detail | expounds | when | and | him | Bhagavān | saw | with joyful mind | with ready mind | with glad mind | with unhindered mind | capable | able | exalted | teaching of the Dharma | to understand | then | which | that | of Buddhas | of Bhagavāns | exalted | teaching of the Dharma | namely | dissatisfaction | origin | cessation | path | four | four | realisations | in detail | expounds | just as | clean | cloth | free from | stain | fit for dyeing | into dye | dipped | thoroughly | indeed | dye | takes | thus | just so | of foremost family | householder | on that | very | on the seat | seated | four | realisations | comprehends | namely | dissatisfaction | origin | cessation | path  
+The Bhagavān instructed, roused, inspired, and gladdened the foremost guild-master, the householder, who was seated to one side, with a talk on the Dharma—that talk on the Dharma of Buddhas, Bhagavāns, which is to be given first at the proper time, namely: talk on generosity, talk on virtue, talk on heaven, the gratification and danger of sensual pleasures, defilement and purification, the benefit in renunciation and seclusion, and phenomena on the side of purification—he proclaimed in detail. And when the Bhagavān saw him with a gladdened mind, a ready mind, a joyful mind, a mind free from hindrances, capable and able to understand the elevated teaching of the Dharma, then he proclaimed in detail that elevated teaching of the Dharma of Buddhas, Bhagavāns, namely: `duḥkha` (dissatisfaction), `samudaya` (origin), `nirodha` (cessation), and `mārga` (path)—the four `āryasatyas` (realisations). Just as a clean cloth, free from dark spots and ready for dye, when dipped into dye properly receives the dye, even so the foremost guild-master, the householder, seated on that very seat, comprehended the four āryasatyas, namely: duḥkha, samudaya, nirodha, and mārga.
 
 ### 17.12
 
 218.1 athāgrakuliko gṛhapatir dṛṣṭadharmā prāptadharmā viditadharmā paryavagāḍhadharmā tīrṇakāṃkṣas tīrṇavicikitsaḥ aparapratyayo 'nanyaneyaḥ śāstuḥ śāsane dharmeṣu vaiśāradyaprāpta utthāyāsanād ekāṃsam uttarāsaṃgaṃ kṛtvā yena bhagavāṃs tenāṃjaliṃ praṇamya bhagavaṃtam idam avocat |  
 ⏏️(atha) 🚹⨀①🆎(agra+kulika) 🚹⨀①🆎(gṛha+pati) 🚹⨂①🆎(dṛṣṭa+dharma) 🚹⨀①🆎(prāpta+dharman) 🚹⨀①🆎(vidita+dharman) 🚹⨀①🆎(par+avagāḍha+dharman) 🚹⨀①🆎(tīrṇa+kāṅkṣa) 🚹⨀①🆎(tīrṇa+vicikitsa) 🚹⨀①🆎(na+para+pratyaya) 🚹⨀①🆎(na+anya+neya) 🚹⨀⑥(śāstṛ) 🚻⨀⑦(śāsana) 🚹⨂⑦(dharma) 🚹⨀①🔽(ta)🆎(vaiśāradya+prāpta) 🔽(ya)(uttiṣṭhati) 🚻⨀⑤(āsana) *️⃣🤟🚹⨀①(eka) 🚹⨀②(aṃsa) 🚹⨀②(uttarāsaṅga) 🔽(tvā)(karoti) ⏏️(yena) 🚹⨀①(bhagavat) ⏏️(tena) 🚹⨀②(añjali) 🔽(ya)(praṇamati) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(idam) 🟢⨀🤟⏮(vakti)  
-then | of foremost family | householder | having seen the Dhamma | having attained the Dhamma | having known the Dhamma | having plunged into the Dhamma | having crossed over doubt | having crossed over perplexity | not having another as cause | not led by another | of the Śāstṛ | in the teaching | in the teachings | having attained confidence | having risen | from the seat | one | shoulder | upper robe | having placed | where | Bhagavān | there | joined palms | having raised in salutation | Bhagavān | this | said  
-Then the foremost guild-master, the householder—having seen the Dhamma, attained the Dhamma, known the Dhamma, plunged into the Dhamma, crossed over doubt, crossed over perplexity, not relying on another, not to be led by another, having attained self-assurance in the phenomena in the teaching of the Śāstṛ—rose from his seat, arranged his upper robe over one shoulder, extended his joined palms towards where the Bhagavān was, and spoke thus to the Bhagavān.
+then | of foremost family | householder | having seen the Dharma | having attained the Dharma | having known the Dharma | having plunged into the Dharma | having crossed over doubt | having crossed over perplexity | not having another as cause | not led by another | of the Śāstṛ | in the teaching | in the teachings | having attained confidence | having risen | from the seat | one | shoulder | upper robe | having placed | where | Bhagavān | there | joined palms | having raised in salutation | Bhagavān | this | said  
+Then the foremost guild-master, the householder—having seen the Dharma, attained the Dharma, known the Dharma, plunged into the Dharma, crossed over doubt, crossed over perplexity, not relying on another, not to be led by another, having attained self-assurance in the phenomena in the teaching of the `Śāstṛ` (teacher)—rose from his seat, arranged his upper robe over one shoulder, extended his joined palms towards where the Bhagavān was, and spoke thus to the Bhagavān.
 
 ### 17.13
 
 219.1 abhikrānto 'haṃ bhadantaḥ abhikrāntaḥ eṣo 'haṃ bhagavaṃtaṃ śaraṇaṃ gacchāmi dharmaṃ ca bhikṣusaṃghaṃ ca upāsakaṃ ca mān dhārayādyāgreṇa yāvajjīvaṃ prāṇopataṃ śaraṇaṃ gatam abhiprasannam |  
 🚹⨀①(abhikrānta) *️⃣👆⚧⨀①(asmad) 🚹⨀①(bhadanta) 🚹⨀①(abhikrānta) *️⃣🤟🚹⨀①(etad) *️⃣👆⚧⨀①(asmad) 🚹⨀②(bhagavat) 🚻⨀②(śaraṇa) 🟢⨀👆▶️(gacchati) 🚹⨀②(dharma) ⏏️(ca) 🚹⨀②🆎(bhikṣu+saṃgha) ⏏️(ca) 🚹⨀②(upāsaka) ⏏️(ca) 🚹⨂②(ma) 🚺⨀③(dhārā) ⏏️(adyāgreṇa) 🚻⨀②(yāvajjīva) 🚹⨀①🔽(ta)(prāṇa) 🟢⨀👆↩️(patati) 🚻⨀②(śaraṇa) 🚹⨀②🔽(ta)(gata) 🚹⨀②(abhiprasanna)  
-advanced | I | bhadanta | advanced | this | I | Bhagavān | refuge | go to | Dhamma | and | community of bhikṣus | and | upāsaka | and | me | accept | from today onwards | for as long as life lasts | with life | endowed | refuge | gone | deeply confident  
-"I have come forward, Bhadanta, I have come forward! Here I go to the Bhagavān for refuge, and to the Dhamma, and to the Saṃgha of bhikṣus. Accept me as an upāsaka from this day onward for as long as life lasts, gone for refuge with life intact, filled with confidence."
+advanced | I | bhadanta | advanced | this | I | Bhagavān | refuge | go to | Dharma | and | community of bhikṣus | and | upāsaka | and | me | accept | from today onwards | for as long as life lasts | with life | endowed | refuge | gone | deeply confident  
+"I have come forward, Bhadanta, I have come forward! Here I go to the Bhagavān for refuge, and to the Dharma, and to the Saṃgha of bhikṣus. Accept me as an upāsaka from this day onward for as long as life lasts, gone for refuge with life intact, filled with confidence."
 
 ### 17.14
 
 220.1 ta smiṃ khalu dharmaparyāye bhāṣyamāṇe agrakulikasya gṛhapater virajo vigatamalaṃ dharmeṣu dharmacakṣur utpannaṃ yaśasya ca kumārasyānupādāyāsravebhyaś cittam vimuktaṃ |  
 *️⃣🤟🚹⨂①(tad) 🚹⨀②(smi) ⏏️(khalu) 🚹⨀⑦🆎(dharma+paryāya) 🚹⨀⑦🔽(māna)(bhāṣamāṇa) 🚹⨀⑥🆎(agra+kulika) 🚹⨀⑥🆎(gṛha+pati) 🚻⨀①(virajas) 🚻⨀①🆎(vigata+mala) 🚹⨂⑦(dharma) 🚻⨀①🆎(dharma+cakṣus) 🚻⨀①🔽(ta)(utpanna) 🚹⨀⑥(yaśa) ⏏️(ca) 🚹⨀⑥(kumāra) 🔽(ya)🆎(na+upādadāti+tvā) 🚹⨂⑤🆎(na+srava) 🚻⨀①(citta) 🚻⨀①🔽(ta)(vimukta)  
-in that | that | indeed | in the method of teaching | while being spoken | of the foremost family | of the householder | dustless | free from stain | in phenomena | Dhamma Eye | arisen | of Yaśa | and | of the youth | without clinging | from taints | mind | freed  
-While that dharmaparyāya was indeed being spoken, the spotless, stainless dharmacakṣus in phenomena arose in the foremost guild-master, the householder, and the citta of young Yaśa was liberated from defilements without fuel.
+in that | that | indeed | in the method of teaching | while being spoken | of the foremost family | of the householder | dustless | free from stain | in phenomena | Dharma Eye | arisen | of Yaśa | and | of the youth | without clinging | from taints | mind | freed  
+While that `dharmaparyāya` (method of teaching) was indeed being spoken, the spotless, stainless `dharmacakṣus` (Dharma Eye) in phenomena arose in the foremost guild-master, the householder, and the `citta` (mind) of young Yaśa was liberated from defilements without fuel.
 
 ### 17.15
 
 221.1 atha bhagavāṃs tān ṛdhyabhisaṃskārāṃ pratiprasrabhya tasyāṃ velāyāṃ gāthāṃ babhāṣe |  
 ⏏️(atha) 🚹⨀①(bhagavat) *️⃣🤟🚹⨂②(tad) 🚹⨀⑦(ṛdh) 🚹⨀①(abhisaṃskṛ) 🚺⨀②(ara) ?(pratiprasrabhya) *️⃣🤟🚺⨀⑦(tad) 🚺⨀⑦(velā) 🚺⨀②(gāthā) 🟢⨀🤟🔄(bhāṣate)  
 then | Bhagavān | those | psychic power | formations | formations | having withdrawn | at that | at time | verse | spoke  
-Then the Bhagavān, having stilled those mental constructions of psychic power, spoke a gāthā at that time.
+Then the Bhagavān, having stilled those mental constructions of psychic power, spoke a `gāthā` (verse) at that time.
 
 ### 17.16
 
 222.1 alaṃkṛtaś cāpi careta dharmaṃ  
 🚹⨀①🆎(alaṃ+kṛta) ⏏️(ca) ⏏️(api) 🟢⨂🤘⏯(carati) 🚹⨀②(dharma)  
-adorned | and | even | might practise | Dhamma
+adorned | and | even | might practise | Dharma
 
 222.2 dāntaḥ śāntaḥ saṃyato brahmacārī |  
 🚹⨀①🔽(ta)(dānta) 🚹⨀①🔽(ta)(śānta) 🚹⨀①(saṃyata) 🚹⨀①🆎(brahma+cārin)  
@@ -2620,7 +2620,7 @@ towards all | towards beings | having laid down | rod
 *️⃣🤟🚹⨀①(tad) 🚹⨀①(brāhmaṇa) *️⃣🤟🚹⨀①(tad) 🚹⨀①(śramaṇa) *️⃣🤟🚹⨀①(tad) 🚹⨀①(bhikṣu)  
 he | brāhmaṇa | he | śramaṇa | he | bhikṣu
 
-Even if adorned, if he practises the Dhamma,  
+Even if adorned, if he practises the Dharma,  
 tamed, peaceful, restrained, living the optimal life,  
 having laid aside the rod towards all beings,  
 he is a brāhmaṇa, he is a śramaṇa, he is a bhikṣu.
@@ -2636,8 +2636,8 @@ Then the foremost guild-master, the householder, spoke thus to young Yaśa.
 
 224.1 ehi kumāra niveśanaṃ gamiṣyāmaḥ mātā te śrāntakāyā klāntakāyā paridevati |  
 🟢⨀🤘⏹(aiti) 🚹⨀⓪(kumāra) 🚻⨀②(niveśana) 🟢⨂👆⏭(gacchati) 🚺⨀①(mātṛ) *️⃣🤟🚹⨂①(tad) 🚺⨀⑤(śrāntaka) 🚺⨀⑤(klāntaka) 🟢⨀🤟▶️(paridevati)  
-come | kumāra as | house | we shall go | mother | of you | with weary body | with exhausted body | laments  
-"Come, kumāra as, let us go home; your mother is weeping with a tired body and an exhausted body."
+come | young man | house | we shall go | mother | of you | with weary body | with exhausted body | laments  
+"Come, young man, let us go home; your mother is weeping with a tired body and an exhausted body."
 
 ### 17.19
 
@@ -2651,7 +2651,7 @@ Then the Bhagavān spoke thus to the foremost guild-master, the householder.
 226.1 kiṃ manyase gṛhapate yenedānīm aśaikṣeṇa jñānena aśaikṣeṇa darśanena catvāry āryasatyāny abhisamitāni duḥkhaṃ samudayo nirodho mārgaḥ api nu sa punar api gṛhī gṛham adhyāvaset samnidhikāraparibhogena vā kāmāṃ paribhuṃjīta |  
 *️⃣🤟🚻⨀②(kim) 🔵⨀🤘▶️(manyate) 🚹⨀⓪🆎(gṛha+pati) *️⃣🤟🚹⨀③(yad) ⏏️(idānīm) 🚹⨀③🆎(na+śaikṣa) 🚻⨀③(jñāna) 🚹⨀③🆎(na+śaikṣa) 🚻⨀③(darśana) 🚺⨀③(catū) 🚹⨀⑦(ṛ) 🚻⨂①🆎(ārya+satya) 🚻⨂①🔽(ta)(abhisamita) 🚻⨀①(duḥkha) 🚹⨀①(samudaya) 🚹⨀①(nirodha) 🚹⨀①(mārga) ⏏️(api) ⏏️(nu) *️⃣🤟🚹⨀①(tad) ⏏️(punar) ⏏️(api) 🚹⨀①(gṛhin) 🚻⨀②(gṛha) 🟢⨀🤟⏯(adhyāvasati) 🚹⨀③🆎(samnidhi+kāra+paribhoga) ⏏️(vā) ⏏️(kām) 🟢⨀🤟⏯(paribhunakti)  
 what | do you think | gṛhapati (= Pali gahapati), lit. householder, in ˚tiratna, as one of the 7 ‘jewels’ of a cakravartin: LV | by whom | now | with beyond-training | with knowledge | with beyond-training | with vision | four | four | realisations | comprehended | dissatisfaction | origin | cessation | path | even | now | he | again | also | householder | household | would dwell in | with enjoyment of stored things | or | sensual pleasures | would enjoy  
-"What do you think, `gṛhapate` (householder): one by whom the four āryasatyas—duḥkha, samudaya, nirodha, and mārga—have now been comprehended with the knowledge of one beyond training and the vision of one beyond training, could he again dwell in a house as a householder or enjoy sensual pleasures by hoarding provisions?"
+"What do you think, gṛhapate: one by whom the four āryasatyas—duḥkha, samudaya, nirodha, and mārga—have now been comprehended with the knowledge of one beyond training and the vision of one beyond training, could he again dwell in a house as a householder or enjoy sensual pleasures by hoarding provisions?"
 
 ### 17.21
 
@@ -2665,7 +2665,7 @@ no | bhadanta
 228.1 yathā khalu tvayā gṛhapate śaikṣeṇa jñānena śaikṣeṇa darśanena catvāry āryasatyāny abhisamitāni duḥkhaṃ samudayo nirodho mārga evam eva yaśena kumāreṇa aśaikṣeṇa jñānena aśaikṣeṇa darśanena catvāry āryasatyāny abhisamitāni duḥkhaṃ samudayo nirodho mārgaḥ |  
 ⏏️(yathā) ⏏️(khalu) *️⃣🤘⚧⨀③(yuṣmad) 🚹⨀⓪🆎(gṛha+pati) 🚻⨀③(śaikṣa) 🚻⨀③(jñāna) 🚻⨀③(śaikṣa) 🚻⨀③(darśana) 🚺⨀③(catū) 🚹⨀⑦(ṛ) 🚻⨂①🆎(ārya+satya) 🚻⨂①🔽(ta)(abhisamita) 🚻⨀①(duḥkha) 🚹⨀①(samudaya) 🚹⨀①(nirodha) 🚹⨀①(mārga) ⏏️(evam) ⏏️(eva) 🚹⨀③(yaśa) 🚹⨀③(kumāra) 🚹⨀③🆎(na+śaikṣa) 🚻⨀③(jñāna) 🚹⨀③🆎(na+śaikṣa) 🚻⨀③(darśana) 🚺⨀③(catū) 🚹⨀⑦(ṛ) 🚻⨂①🆎(ārya+satya) 🚻⨂①🔽(ta)(abhisamita) 🚻⨀①(duḥkha) 🚹⨀①(samudaya) 🚹⨀①(nirodha) 🚹⨀①(mārga)  
 just as | indeed | by you | gṛhapati (= Pali gahapati), lit. householder, in ˚tiratna, as one of the 7 ‘jewels’ of a cakravartin: LV | with a trainee's | with knowledge | with a trainee's | with vision | four | four | realisations | comprehended | dissatisfaction | origin | cessation | path | thus | just so | by Yaśa | by the youth | with beyond-training | with knowledge | with beyond-training | with vision | four | four | realisations | comprehended | dissatisfaction | origin | cessation | path  
-"Just as, `gṛhapate` (householder), by you the four āryasatyas—duḥkha, samudaya, nirodha, and mārga—have been comprehended with the knowledge of a trainee and the vision of a trainee, even so by young Yaśa the four āryasatyas—duḥkha, samudaya, nirodha, and mārga—have been comprehended with the knowledge of one beyond training and the vision of one beyond training."
+"Just as, gṛhapate, by you the four āryasatyas—duḥkha, samudaya, nirodha, and mārga—have been comprehended with the knowledge of a trainee and the vision of a trainee, even so by young Yaśa the four āryasatyas—duḥkha, samudaya, nirodha, and mārga—have been comprehended with the knowledge of one beyond training and the vision of one beyond training."
 
 ### 17.23
 
@@ -2698,7 +2698,7 @@ Then the foremost guild-master, the householder, knowing the Bhagavān's consent
 232.1 tena khalu samayena ṣaḍ loke arhaṃto bhagavāṃś ca saptamaḥ |  
 *️⃣🤟🚹⨀③(tad) ⏏️(khalu) 🚹⨀③(samaya) 🚹⨂①(ṣaṣ) 🚹⨀⑦(loka) 🚹⨂①(arhat) 🚹⨀①(bhagavat) ⏏️(ca) 🚹⨀①(saptama)  
 at that | indeed | at time | six | in the world | arhats | Bhagavān | and | seventh  
-At that time indeed, there were six arhats in the loka, and the Bhagavān as the seventh.
+At that time indeed, there were six arhats in the `loka` (world), and the Bhagavān as the seventh.
 
 ## Section 18
 
@@ -2744,15 +2744,15 @@ Then the aged mother and former wife of āyuṣman Yaśa honoured the feet of th
 
 237.1 ekāntaniṣaṇṇe āyuṣmato yaśasya mahallikāṃ purāṇadvitīyāṃ ca bhagavāṃ dhārmyā kathayā saṃdarśayati samādāpayati samuttejayati saṃprahaṛsayati yā sā buddhānāṃ bhagavatāṃ pūrve kālakaraṇīya dhārmī kathā tadyathā dānakathā śīlakathā svargakathā kāmānām āsvādādmavaṃ saṃkleśavyavadānaṃ naiṣkramyapraviveke ānuśaṃsaṃ vyavadānapakṣyān dharmān vistareṇa saṃprakāśayati |  
 *️⃣🤟🚹⨀①(eka) 🚺⨁②🔽(ta)🆎(anta+niṣaṇṇa) 🚹⨀⑥(āyuṣmat) 🚹⨀⑥(yaśa) 🚺⨀②(mahallikā) 🚺⨀②🆎(purāṇa+dvitīyā) ⏏️(ca) *️⃣🤟🚹⨁①🆎(bhaga+yuṣmad) 🚺⨀③(dhārmī) 🚺⨀③(kathā) 🟢⨀🤟▶️(saṃdarśayati) 🟢⨀🤟▶️(samādāpayati) 🟢⨀🤟▶️(samuttejayati) 🚻⨀①🆎(sampra+hari+sa+yati) *️⃣🤟🚺⨀①(yad) *️⃣🤟🚺⨀①(tad) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) *️⃣🤟🚻⨀⑦(pūrva) 🚹⨂①🆎(kālaka+raṇya) 🚺⨀①(dhārmī) 🚺⨀①(kathā) ⏏️🆎(tad+yathā) 🚺⨀①🆎(dāna+kathā) 🚺⨀①🆎(śīla+kathā) 🚺⨀①🆎(svarga+kathā) 🚹⨂⑥(kāma) 🚹⨀⑤(āsvāda) 🚹⨀②(mava) 🚻⨀②🆎(saṃkleśa+vyavadāna) 🚹⨀⑦🆎(naiṣkramya+praviveka) 🚹⨀②(ānuśaṃsa) 🚹⨂②🔽(ya)🆎(vyavadāna+pakṣya) 🚹⨂②(dharma) 🚹⨀③(vistara) 🟢⨀🤟▶️(saṃprakāśayati)  
-one | two seated at a side | of āyuṣmān | of Yaśa | mother | former wife | and | Bhagavān | concerning the Dhamma | with talk | instructs | encourages | inspires | gladdens | which | that | of Buddhas | of Bhagavāns | at first | preliminary | concerning the Dhamma | talk | namely | talk on giving | talk on virtue | talk on heaven | of sensual desires | gratification | danger | defilement and purification | in renunciation and seclusion | benefit | on the side of purification | qualities | in detail | expounds  
-The Bhagavān instructed, roused, inspired, and gladdened the aged mother and former wife of āyuṣman Yaśa, who were seated to one side, with a talk on the Dhamma—that talk on the Dhamma of Buddhas, Bhagavāns, which is to be given first at the proper time, namely: talk on generosity, talk on virtue, talk on heaven, the gratification and danger of sensual pleasures, defilement and purification, the benefit in renunciation and seclusion, and phenomena on the side of purification—he proclaimed in detail.
+one | two seated at a side | of āyuṣmān | of Yaśa | mother | former wife | and | Bhagavān | concerning the Dharma | with talk | instructs | encourages | inspires | gladdens | which | that | of Buddhas | of Bhagavāns | at first | preliminary | concerning the Dharma | talk | namely | talk on giving | talk on virtue | talk on heaven | of sensual desires | gratification | danger | defilement and purification | in renunciation and seclusion | benefit | on the side of purification | qualities | in detail | expounds  
+The Bhagavān instructed, roused, inspired, and gladdened the aged mother and former wife of āyuṣman Yaśa, who were seated to one side, with a talk on the Dharma—that talk on the Dharma of Buddhas, Bhagavāns, which is to be given first at the proper time, namely: talk on generosity, talk on virtue, talk on heaven, the gratification and danger of sensual pleasures, defilement and purification, the benefit in renunciation and seclusion, and phenomena on the side of purification—he proclaimed in detail.
 
 ### 18.6
 
 238.1 yadaite bhagavān adrākṣīd dhṛṣṭacitte kalyacitte muditacitte vinivaraṇacitte bhavye pratibale sāmutkarṣikīṃ dharmadeśanām ājñātuṃ tadā yā sā buddhānāṃ bhagavatāṃ sāmutkarṣikī dharmadeśanā tadyathā duḥkhaṃ samudayo nirodho mārgaś catvāry āryasatyāni vistareṇa saṃprakāśayati |  
 ⏏️(yadā) *️⃣🤟🚺⨁②(etad) 🚹⨀①(bhagavat) 🟢⨀🤟⏮(paśyati) 🚺⨁②🆎(hṛṣṭa+citta) 🚺⨁②🆎(kalya+citta) 🚺⨁②🆎(mudita+citta) 🚺⨁②🆎(vinivaraṇa+citta) 🚺⨁②🔽(ya)(bhavya) 🚺⨁②(pratibala) 🚺⨀②(sāmutkarṣika) 🚺⨀②🆎(dharma+deśanā) 🔽(tum)(ājānāti) ⏏️(tadā) *️⃣🤟🚺⨀①(yad) *️⃣🤟🚺⨀①(tad) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚺⨀①(sāmutkarṣika) 🚺⨀①🆎(dharma+deśanā) ⏏️🆎(tad+yathā) 🚻⨀①(duḥkha) 🚹⨀①(samudaya) 🚹⨀①(nirodha) 🚹⨀①(mārga) 🚺⨀③(catū) 🚹⨀⑦(ṛ) 🚻⨂②🆎(ārya+satya) 🚹⨀③(vistara) 🟢⨀🤟▶️(saṃprakāśayati)  
-when | these two | Bhagavān | saw | two with joyful minds | two with ready minds | two with glad minds | two with unhindered minds | two capable | two able | exalted | teaching of the Dhamma | to understand | then | which | that | of Buddhas | of Bhagavāns | exalted | teaching of the Dhamma | namely | dissatisfaction | origin | cessation | path | four | four | realisations | in detail | expounds  
-When the Bhagavān saw them with gladdened minds, ready minds, joyful minds, minds free from hindrances, capable and able to understand the elevated teaching of the Dhamma, then he proclaimed in detail that elevated teaching of the Dhamma of Buddhas, Bhagavāns, namely: duḥkha, samudaya, nirodha, and mārga—the four āryasatyas.
+when | these two | Bhagavān | saw | two with joyful minds | two with ready minds | two with glad minds | two with unhindered minds | two capable | two able | exalted | teaching of the Dharma | to understand | then | which | that | of Buddhas | of Bhagavāns | exalted | teaching of the Dharma | namely | dissatisfaction | origin | cessation | path | four | four | realisations | in detail | expounds  
+When the Bhagavān saw them with gladdened minds, ready minds, joyful minds, minds free from hindrances, capable and able to understand the elevated teaching of the Dharma, then he proclaimed in detail that elevated teaching of the Dharma of Buddhas, Bhagavāns, namely: `duḥkha` (dissatisfaction), `samudaya` (origin), `nirodha` (cessation), and `mārga` (path)—the four `āryasatyas` (realisations).
 
 ### 18.7
 
@@ -2766,14 +2766,14 @@ Just as a clean cloth, free from dark spots and ready for dye, when dipped into 
 240.1 athāyuṣmato yaśasya mahallikā purāṇadvitīyā ca dṛṣṭadharme prāptadharme viditadharme paryavagāḍhadharme tīrṇakāṃkṣe tīrṇavicikitse aparapratyaye ananyaneye śāstuḥ śāsane dharmeṣu vaiśāradyaprāpte utthāyāsanād ekāṃsam uttarāsaṃgaṃ kṛtvā yena bhagavāṃs tenāṃjaliṃ praṇamya bhagavantam idam avocatām=  
 ⏏️(atha) 🚹⨀⑥(āyuṣmat) 🚹⨀⑥(yaśa) 🚺⨀①(mahallikā) 🚺⨀①🆎(purāṇa+dvitīyā) ⏏️(ca) 🚺⨁①🆎(dṛṣṭa+dharma) 🚺⨁①🆎(prāpta+dharma) 🚺⨁①🆎(vidita+dharma) 🚺⨁①🆎(par+avagāḍha+dharma) 🚺⨁①🆎(tīrṇa+kāṅkṣā) 🚺⨁①🆎(tīrṇa+vicikitsā) 🚺⨁①🆎(na+para+pratyaya) 🚺⨁①🆎(na+anya+neya) 🚹⨀⑥(śāstṛ) 🚻⨀⑦(śāsana) 🚹⨂⑦(dharma) 🚺⨁①(vaiśāradyaprāpta) 🔽(ya)(uttiṣṭhati) 🚻⨀⑤(āsana) *️⃣🤟🚹⨀①(eka) 🚹⨀②(aṃsa) 🚹⨀②(uttarāsaṃga) 🔽(tvā)(karoti) ⏏️(yena) 🚹⨀①(bhagavat) ⏏️(tena) 🚹⨀②(añjali) 🔽(ya)(praṇamati) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(idam) 🟢⨁🤟⏮(vakti)  
 then | of āyuṣmān | of Yaśa | elder woman | former wife | and | having seen the dharma | having attained the dharma | having understood the dharma | having plunged into the dharma | having crossed over uncertainty | having crossed over doubt | without another as cause | not led by another | of the Śāstṛ | in the teaching | in the dharmas | Vaiśāradyaprāpta | having risen | from the seat | one | shoulder | upper garment | having arranged | where | Bhagavān | there | joined palms | having bowed | Bhagavān | this | spoke  
-Then the aged mother and former wife of āyuṣman Yaśa—having seen the Dhamma, attained the Dhamma, known the Dhamma, plunged into the Dhamma, crossed over doubt, crossed over perplexity, not relying on another, not to be led by another, having attained self-assurance in the phenomena in the teaching of the Śāstṛ—rose from their seats, arranged their upper robes over one shoulder, extended their joined palms towards where the Bhagavān was, and spoke thus to the Bhagavān.
+Then the aged mother and former wife of āyuṣman Yaśa—having seen the Dharma, attained the Dharma, known the Dharma, plunged into the Dharma, crossed over doubt, crossed over perplexity, not relying on another, not to be led by another, having attained self-assurance in the phenomena in the teaching of the `Śāstṛ` (teacher)—rose from their seats, arranged their upper robes over one shoulder, extended their joined palms towards where the Bhagavān was, and spoke thus to the Bhagavān.
 
 ### 18.9
 
 241.1 abhikrānte āvāṃ bhadantābhikrānte ete āvāṃ bhagavantaṃ śaraṇaṃ gacchāvo dharmañ ca bhikṣusaṃghaṃ ca |  
 🚺⨁①🔽(ta)(abhikrānta) *️⃣👆⚧⨁①(asmad) 🚺⨁①🔽(ta)🆎(bhadanta+abhikrānta) *️⃣🤟🚺⨁①(etad) *️⃣👆⚧⨁①(asmad) 🚹⨀②(bhagavat) 🚻⨀②(śaraṇa) 🟢⨁👆▶️(gacchati) 🚻⨀⓪(dharman) ⏏️(ca) 🚹⨀②🆎(bhikṣu+saṃgha) ⏏️(ca)  
 magnificent | we two | bhadanta, magnificent | these two | we two | Bhagavān | refuge | we two go | dharma | and | community of bhikṣus | and  
-"We two have come forward, Bhadanta, we have come forward! Here we two go to the Bhagavān for refuge, and to the Dhamma, and to the Saṃgha of bhikṣus.
+"We two have come forward, Bhadanta, we have come forward! Here we two go to the Bhagavān for refuge, and to the Dharma, and to the Saṃgha of bhikṣus.
 
 241.2 upāsike cāvāṃ dhārayādyāgreṇa yāvajjīvaṃ prāṇopete śaraṇagate abhiprasanne |  
 🚺⨁②(upāsikā) ⏏️(ca) *️⃣👆⚧⨁②(asmad) 🚺⨀③(dhārā) ⏏️(adyāgreṇa) 🚻⨀②(yāvajjīva) 🚺⨁②(prāṇopeta) 🚺⨁②🔽(ta)🆎(śaraṇa+gata) 🚺⨁②(abhiprasanna)  
@@ -2785,7 +2785,7 @@ Accept us two as upāsikās from this day onward for as long as life lasts, gone
 242.1 atha bhagavān āyuṣmato yaśasya mahallikāṃ purāṇadvitīyāṃ ca dhārmyā kathayā saṃdarśayitvā samādāpayitvā samuttejayitvā saṃpraharṣayitvā utthāyāsanāt prakrāṇtaḥ |  
 ⏏️(atha) 🚹⨀①(bhagavat) 🚹⨀⑥(āyuṣmat) 🚹⨀⑥(yaśa) 🚺⨀②(mahallikā) 🚺⨀②🆎(purāṇa+dvitīyā) ⏏️(ca) 🚺⨀③(dhārmī) 🚺⨀③(kathā) 🔽(tvā)(saṃdarśayati) 🔽(tvā)(samādāpayati) 🔽(tvā)(samuttejayati) 🔽(tvā)(saṃpraharṣayati) 🔽(ya)(uttiṣṭhati) 🚻⨀⑤(āsana) 🚹⨀①🔽(ta)(prakrānta)  
 then | Bhagavān | of āyuṣmān | of Yaśa | elder woman | former wife | and | with a dharma | with a discourse | having instructed | having encouraged | having roused | having gladdened | having risen | from the seat | departed  
-Then the Bhagavān, having instructed, roused, inspired, and gladdened the aged mother and former wife of āyuṣman Yaśa with a talk on the Dhamma, rose from his seat and departed.
+Then the Bhagavān, having instructed, roused, inspired, and gladdened the aged mother and former wife of āyuṣman Yaśa with a talk on the Dharma, rose from his seat and departed.
 
 ## Section 19
 
@@ -2794,14 +2794,14 @@ Then the Bhagavān, having instructed, roused, inspired, and gladdened the aged 
 243.1 aśrauṣur bārāṇasyāṃ dvitīyatṛtīyacaturthapaṃcamāḥ kulikaputrāḥ pūrṇo vimalo gavāṃpatiḥ subāhur yaśo 'grakulikaputraḥ keśaśmaśrūṇy avatārya kāṣāyāṇi vastrāṇy ācchādya samyag eva śraddhayā agārād anagārikāṃ pravrajitaḥ |  
 🟢⨂🤟⏮(śṛṇoti) 🚹⨂①(bāra) 🚺⨀②🔽(ya)(aṇasya) 🚹⨂①🆎(dvitīya+tṛtīya+caturtha+pañcama) 🚹⨂①🆎(kulika+putra) 🚹⨀①(pūrṇa) 🚹⨀①(vimala) 🚹⨀①(gavāmpati) 🚹⨀①(subāhu) 🚹⨀①(yaśa) 🚹⨀①🆎(agra+kulika+putra) 🚻⨂②🆎(keśa+śmaśru) 🔽(ya)(avatārayati) 🚻⨂②(kāṣāya) 🚻⨂②(vastra) 🟢⨀🤘⏮(ācchyati) ⏏️(adya) ⏏️(samyak) ⏏️(eva) 🚺⨀③(śraddhā) 🚻⨀⑤(agāra) 🚺⨀②🆎(na+agārikā) 🚹⨀①🔽(ta)(pravrajita)  
 heard | in Bārāṇasī | in Bārāṇasī | second, third, fourth, and fifth | sons of guild-masters | Pūrṇa | pure | Gavāmpati | Subāhu | Yaśa | son of the chief guild-master | hair and beard | having shaved off | ochre | robes | having put | on | rightly | indeed | with confidence | from the household | homelessness | gone forth  
-The sons of the second, third, fourth, and fifth guild-masters in Bārāṇasī—Pūrṇa, `vimala` (pure), Gavāṃpati, and Subāhu—heard that Yaśa, the son of the foremost guild-master, having shaved off his hair and beard and put on ochre robes, had rightly gone forth in `śraddhā` (confidence) from the household life into homelessness.
+The sons of the second, third, fourth, and fifth guild-masters in Bārāṇasī—Pūrṇa, Vimala, Gavāṃpati, and Subāhu—heard that Yaśa, the son of the foremost guild-master, having shaved off his hair and beard and put on ochre robes, had rightly gone forth in `śraddhā` (confidence) from the household life into homelessness.
 
 ### 19.2
 
 244.1 śrutvā ca punar eṣām etad abhavan na batāvaro buddho bhaviṣyati nāvaraṃ dharmākhyānaṃ yatredānīṃ yaśo 'grakulikaputras tathā sukumāras tathā sukhaiṣī keśaśmasrūṇy avatārya kāṣāyāṇi vastrāṇy ācchādya samyag eva śraddhayā agārād anagārikāṃ pravrajitaḥ |  
 🔽(tvā)(śṛṇoti) ⏏️(ca) ⏏️(punar) *️⃣🤟🚹⨂⑥(idam) *️⃣🤟🚻⨀①(etad) 🟢⨀🤟↩️(bhavati) ⏏️(na) 🚹⨀①🆎(bata+avara) 🚹⨀①(buddha) 🟢⨀🤟⏭(bhavati) ⏏️(na) 🚻⨀①(avara) 🚻⨀①(dharmākhyāna) ⏏️(yatra) ⏏️(idānīm) 🚹⨀①(yaśa) 🚹⨀①🆎(agra+kulika+putra) ⏏️(tathā) 🚹⨀①(sukumāra) ⏏️(tathā) 🚹⨀①(sukhaiṣin) 🚻⨂②🆎(keśa+śman+srū) 🔽(ya)(avatārayati) 🚻⨂②(kāṣāya) 🚻⨂②(vastra) 🟢⨀🤘⏮(ācchyati) ⏏️(adya) ⏏️(samyak) ⏏️(eva) 🚺⨀③(śraddhā) 🚻⨀⑤(agāra) 🚺⨀②🆎(na+agārikā) 🚹⨀①🔽(ta)(pravrajita)  
 having heard | and | furthermore | of these | this | occurred | not | indeed inferior | Buddha | will be | not | inferior | proclamation of the dharma | where | now | Yaśa | son of the chief guild-master | so | delicate | so | seeker of happiness | hair and beard | having shaved off | ochre | robes | having put | on | rightly | indeed | with confidence | from the household | homelessness | gone forth  
-And having heard this, this thought occurred to them: "Surely this Buddha cannot be inferior, nor can the proclamation of the Dhamma be inferior, when now Yaśa, the son of the foremost guild-master, so delicate and so fond of happiness, having shaved off his hair and beard and put on ochre robes, has rightly gone forth in śraddhā from the household life into homelessness.
+And having heard this, this thought occurred to them: "Surely this Buddha cannot be inferior, nor can the proclamation of the Dharma be inferior, when now Yaśa, the son of the foremost guild-master, so delicate and so fond of happiness, having shaved off his hair and beard and put on ochre robes, has rightly gone forth in śraddhā from the household life into homelessness.
 
 244.2 yannu vayam api keśaśmaśrūṇy avatārya kāṣāyāṇi vastrāṇy ācchādya samyag eva śraddhayā agārād anagārikāṃ pravrajemeti |  
 *️⃣🤟🚻⨀①(yad) ⏏️(nu) *️⃣👆⚧⨂①(asmad) ⏏️(api) 🚻⨂②🆎(keśa+śmaśru) 🔽(ya)(avatārayati) 🚻⨂②(kāṣāya) 🚻⨂②(vastra) 🟢⨀🤘⏮(ācchyati) ⏏️(adya) ⏏️(samyak) ⏏️(eva) 🚺⨀③(śraddhā) 🚻⨀⑤(agāra) 🚺⨀②🆎(na+agārikā) 🟢⨂👆⏯(pravrajati) ⏏️(iti)  
@@ -2813,28 +2813,28 @@ What if we too, having shaved off our hair and beards and put on ochre robes, we
 245.1 atha dvitīyatṛtīyacaturthapaṃcamāḥ kulikaputrāḥ pūrṇo vimalo gavāṃpatiḥ subāhur yena bhagavāṃs tenopajagmur upetya bhagavatpādau śirasā vanditvaikānte 'sthur=  
 ⏏️(atha) 🚹⨂①🆎(dvitīya+tṛtīya+caturtha+pañcama) 🚹⨂①🆎(kulika+putra) 🚹⨀①(pūrṇa) 🚹⨀①(vimala) 🚹⨀①(gavāmpati) 🚹⨀①(subāhu) ⏏️(yena) 🚹⨀①(bhagavat) ⏏️(tena) 🟢⨂🤟🔄(upagacchati) 🔽(ya)(upaiti) 🚹⨁②🆎(bhagavat+pāda) 🚻⨀③(śiras) 🔽(tvā)(vandate) 🚹⨀⑦(ekānta) 🟢⨂🤟⏮(tiṣṭhati)  
 then | second, third, fourth, and fifth | sons of guild-masters | Pūrṇa | pure | Gavāmpati | Subāhu | where | Bhagavān | there | approached | having approached | feet of Bhagavān | with the head | having paid homage | to one side | stood  
-Then the sons of the second, third, fourth, and fifth guild-masters—Pūrṇa, vimala, Gavāṃpati, and Subāhu—approached where the Bhagavān was. Having approached and honoured the feet of the Bhagavān with their heads, they stood to one side.
+Then the sons of the second, third, fourth, and fifth guild-masters—Pūrṇa, Vimala, Gavāṃpati, and Subāhu—approached where the Bhagavān was. Having approached and honoured the feet of the Bhagavān with their heads, they stood to one side.
 
 ### 19.4
 
 246.1 ekāntasthitāḥ pūrṇo vimalo gavāṃpatiḥ subāhur bhagavantam idam avocan |  
 🚹⨂①🆎(ekānta+sthita) 🚹⨀①(pūrṇa) 🚹⨀①(vimala) 🚹⨀①(gavāmpati) 🚹⨀①(subāhu) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(idam) 🟢⨂🤟⏮(vakti)  
 standing to one side | Pūrṇa | pure | Gavāmpati | Subāhu | Bhagavān | this | spoke  
-Standing to one side, Pūrṇa, vimala, Gavāṃpati, and Subāhu spoke thus to the Bhagavān.
+Standing to one side, Pūrṇa, Vimala, Gavāṃpati, and Subāhu spoke thus to the Bhagavān.
 
 ### 19.5
 
 247.1 labhemahi vayaṃ bhadanta svākhyāte dharmavinaye pravrajyām upasaṃpadaṃ bhikṣubhāvaṃ carema vayaṃ bhagavato 'ntike brahmacaryaṃ |  
 🔵⨂👆⏯(labhate) *️⃣👆⚧⨂①(asmad) 🚹⨀⓪(bhadanta) *️⃣🤟🚹⨀①(sva) 🚹⨀⑦🔽(ta)🆎(na+khyāta) 🚹⨀⑦🆎(dharma+vinaya) 🚺⨀②(pravrajyā) 🚹⨀②(upasaṃpad) 🚹⨀②🆎(bhikṣu+bhāva) 🟢⨂👆⏯(carati) *️⃣👆⚧⨂①(asmad) 🚹⨀⑥(bhagavat) ⏏️(antike) 🚻⨀②🆎(brahma+carya)  
 may we obtain | we | bhadanta | well | in the expounded | in the dharma and discipline | going forth | full ordination | state of a bhikṣu | may we practise | we | of Bhagavān | in the presence | the optimal life  
-"May we obtain, Bhadanta, in the well-proclaimed Dhamma and discipline, the going forth, full admission, and the state of being a bhikṣu; may we live the brahmacarya in the presence of the Bhagavān."
+"May we obtain, Bhadanta, in the well-proclaimed Dharma and discipline, the going forth, full admission, and the state of being a bhikṣu; may we live the `brahmacarya` (the optimal life) in the presence of the Bhagavān."
 
 ### 19.6
 
 248.1 labdhavantas te āyuṣmantaḥ svākhyāte dharmavinaye pravrajyām upasaṃpadaṃ bhikṣubhāvam |  
 🚹⨂①🔽(tavat)(labdhavat) *️⃣🤟🚹⨂①(tad) 🚹⨂①(āyuṣmat) *️⃣🤟🚹⨀①(sva) 🚹⨀⑦🔽(ta)🆎(na+khyāta) 🚹⨀⑦🆎(dharma+vinaya) 🚺⨀②(pravrajyā) 🚹⨀②(upasaṃpad) 🚹⨀②🆎(bhikṣu+bhāva)  
 obtained | those | āyuṣmāns | well | in the expounded | in the dharma and discipline | going forth | full ordination | state of a bhikṣu  
-Those āyuṣmans obtained in the well-proclaimed Dhamma and discipline the going forth, full admission, and the state of being a bhikṣu.
+Those āyuṣmans obtained in the well-proclaimed Dharma and discipline the going forth, full admission, and the state of being a bhikṣu.
 
 248.2 evaṃ pravrajitās te āyuṣmanta ekākino vyapakṛṣṭā apramattā ātāpinaḥ prahitātmā vyāhārṣur=  
 ⏏️(evam) 🚹⨂①🔽(ta)(pravrajita) *️⃣🤟🚹⨂①(tad) 🚹⨂①(āyuṣmat) *️⃣🤟🚹⨀①(eka) 🚹⨂①(akin) 🚹⨂①🔽(ta)(vyapakṛṣṭa) 🚹⨂①🔽(ta)🆎(na+pramatta) 🚹⨂①(ātāpin) 🚹⨀①(prahitātman) 🟢⨂🤟⏮(vyāharati)  
@@ -2851,14 +2851,14 @@ Dwelling alone, secluded, diligent, ardent, and resolute, that unsurpassed culmi
 249.2 tad anuttaraṃ brahmacaryaparyavasānaṃ dṛṣṭa eva dharme svayam abhijñayā sākṣātkṛtvopasaṃpadya pravedayaṃti kṣīṇā no jātir uṣitam brahmacaryaṃ kṛtaṃ karaṇīyaṃ nāparam asmād bhavaṃ prajānīmaḥ |  
 *️⃣🤟🚻⨀②(tad) 🚻⨀②🆎(na+uttara) 🚻⨀②🆎(brahman+cari) 🚺⨀①(aparī) 🚻⨀①🔽(māna)🆎(na+vasāna) 🚹⨀①🔽(ta)(dṛṣṭa) ⏏️(eva) 🚹⨀⑦(dharma) ⏏️(svayam) 🚺⨀③(abhijñā) 🔽(ya)🆎(sākṣātkṛ+tva+upasaṃpadyate) 🟢⨂🤟▶️(pravedayati) 🚺⨀①🔽(ta)(kṣīṇa) *️⃣👆⚧⨂⑥(asmad) 🚺⨀①(jāti) 🚻⨀①🔽(ta)(uṣita) 🚻⨀①🆎(brahma+carya) 🚻⨀①🔽(ta)(kṛta) 🚻⨀①🔽(anīya)(karaṇīya) ⏏️(na) *️⃣🤟🚹⨀②🆎(na+para) *️⃣🤟🚹⨀⑤(idam) 🚹⨀②(bhava) 🟢⨂👆▶️(prajānāti)  
 that | unsurpassed | of the optimal life | culmination | culmination | in this seen | indeed | in the dharma | by themselves | by experiential understanding | having directly realised and attained | declare | exhausted | our | birth | lived | the optimal life | done | what was to be done | not | another | beyond this | existence | we know  
-having realised it directly by their own abhijñā in this very present state and attained it, they declared: "Jāti is destroyed for us, the brahmacarya has been lived, what was to be done has been done, we know no further bhava beyond this."
+having realised it directly by their own `abhijñā` (experiential understanding) in this very present state and attained it, they declared: "`Jāti` (birth) is destroyed for us, the brahmacarya has been lived, what was to be done has been done, we know no further `bhava` (existence) beyond this."
 
 ### 19.8
 
 250.1 tena khalu samayena daśa loke 'rhanto bhagavān ekadaśamaḥ |  
 *️⃣🤟🚹⨀③(tad) ⏏️(khalu) 🚹⨀③(samaya) 🚹⨂①(daśan) 🚹⨀⑦(loka) 🚹⨂①(arhat) 🚹⨀①(bhagavat) 🚹⨀①🆎(eka+daśama)  
 at that | indeed | at the time | ten | in the world | arhats | Bhagavān | eleventh  
-At that time indeed, there were ten arhats in the loka, and the Bhagavān as the eleventh.
+At that time indeed, there were ten arhats in the `loka` (world), and the Bhagavān as the eleventh.
 
 ## Section 20
 
@@ -2867,7 +2867,7 @@ At that time indeed, there were ten arhats in the loka, and the Bhagavān as the
 251.1 aśrauṣur bārāṇasyāṃ paṃcāśad utsadotsadā grāmikadārakā yaśo 'grakulikaputro dvitīyatṛtīyacaturthapañcamāḥ kulikaputrāḥ pūrno vimalo gavāṃpatiḥ subāhuḥ keśaśmaśrūṇy avatārya kāṣāyāṇi vastrāṇy ācchādya samyag eva śraddhayā agārād anagārikāṃ pravrajitāḥ |  
 🟢⨂🤟⏮(śṛṇoti) 🚹⨂①(bāra) 🚺⨀②🔽(ya)(aṇasya) 🚺⨀①(pañcāśat) 🚹⨂①🆎(utsada+utsada) 🚹⨂①🆎(grāmika+dāraka) 🚹⨀①(yaśa) 🚹⨀①🆎(agra+kulika+putra) 🚹⨂①🆎(dvitīya+tṛtīya+caturtha+pañcama) 🚹⨂①🆎(kulika+putra) 🚻⨀⑤🆎(pur+ran) 🚹⨀①(vimala) 🚹⨀①(gavāmpati) 🚹⨀①(subāhu) 🚻⨂②🆎(keśa+śmaśru) 🔽(ya)(avatārayati) 🚻⨂②(kāṣāya) 🚻⨂②(vastra) 🟢⨀🤘⏮(ācchyati) ⏏️(adya) ⏏️(samyak) ⏏️(eva) 🚺⨀③(śraddhā) 🚻⨀⑤(agāra) 🚺⨀②🆎(na+agārikā) 🚹⨂①🔽(ta)(pravrajita)  
 heard | in Bārāṇasī | in Bārāṇasī | fifty | most prominent | sons of village headmen | Yaśa | son of the chief guild-master | second, third, fourth, and fifth | sons of guild-masters | Pūrṇa | pure | Gavāmpati | Subāhu | hair and beard | having shaved off | ochre | robes | having put | on | rightly | indeed | with confidence | from the household | homelessness | gone forth  
-Fifty wealthy young men of village headmen in Bārāṇasī heard that Yaśa, the son of the foremost guild-master, and the sons of the second, third, fourth, and fifth guild-masters—Pūrṇa, vimala, Gavāṃpati, and Subāhu—having shaved off their hair and beards and put on ochre robes, had rightly gone forth in śraddhā from the household life into homelessness.
+Fifty wealthy young men of village headmen in Bārāṇasī heard that Yaśa, the son of the foremost guild-master, and the sons of the second, third, fourth, and fifth guild-masters—Pūrṇa, Vimala, Gavāṃpati, and Subāhu—having shaved off their hair and beards and put on ochre robes, had rightly gone forth in `śraddhā` (confidence) from the household life into homelessness.
 
 ### 20.2
 
@@ -2879,7 +2879,7 @@ And having heard this, this thought occurred to them:
 252.2 na batāvaro buddho bhaviṣyati nāvaraṃ dharmākhyānaṃ yatredānīṃ yaśaḥ pūrṇo vimalo gavāṃpatiḥ subāhus tathā sukumārās tathā sukhaiṣiṇaḥ keśaśmaśrūṇy avatārya kāṣāyāṇi vastrāṇy ācchādya samyag eva śraddhayā agārād anagārikāṃ pravrajitāḥ |  
 ⏏️(na) 🚹⨀①🆎(bata+avara) 🚹⨀①(buddha) 🟢⨀🤟⏭(bhavati) ⏏️(na) 🚻⨀①(avara) 🚻⨀①(dharmākhyāna) ⏏️(yatra) ⏏️(idānīm) 🚹⨀①(yaśa) 🚹⨀①(pūrṇa) 🚹⨀①(vimala) 🚹⨀①(gavāmpati) 🚹⨀①(subāhu) ⏏️(tathā) 🚹⨂①(sukumāra) ⏏️(tathā) 🚹⨂①(sukhaiṣin) 🚻⨂②🆎(keśa+śmaśru) 🔽(ya)(avatārayati) 🚻⨂②(kāṣāya) 🚻⨂②(vastra) 🟢⨀🤘⏮(ācchyati) ⏏️(adya) ⏏️(samyak) ⏏️(eva) 🚺⨀③(śraddhā) 🚻⨀⑤(agāra) 🚺⨀②🆎(na+agārikā) 🚹⨂①🔽(ta)(pravrajita)  
 not | indeed inferior | Buddha | will be | not | inferior | proclamation of the dharma | where | now | Yaśa | Pūrṇa | pure | Gavāmpati | Subāhu | so | delicate | so | seekers of happiness | hair and beard | having shaved off | ochre | robes | having put | on | rightly | indeed | with confidence | from the household | homelessness | gone forth  
-"Surely this Buddha cannot be inferior, nor can the proclamation of the Dhamma be inferior, when now Yaśa, Pūrṇa, vimala, Gavāṃpati, and Subāhu, so delicate and so fond of happiness, having shaved off their hair and beards and put on ochre robes, have rightly gone forth in śraddhā from the household life into homelessness."
+"Surely this Buddha cannot be inferior, nor can the proclamation of the Dharma be inferior, when now Yaśa, Pūrṇa, Vimala, Gavāṃpati, and Subāhu, so delicate and so fond of happiness, having shaved off their hair and beards and put on ochre robes, have rightly gone forth in śraddhā from the household life into homelessness."
 
 ### 20.3
 
@@ -2900,28 +2900,28 @@ Standing to one side, the fifty wealthy young men of village headmen spoke thus 
 255.1 labhemahi vayaṃ bhadanta svākhyāte dharmavinaye pravrajyām upasaṃpadaṃ bhikṣubhāvaṃ carema vayaṃ bhagavato 'ntike brahmacaryam |  
 🔵⨂👆⏯(labhate) *️⃣👆⚧⨂①(asmad) 🚹⨀⓪(bhadanta) *️⃣🤟🚹⨀①(sva) 🚹⨀⑦🔽(ta)🆎(na+khyāta) 🚹⨀⑦🆎(dharma+vinaya) 🚺⨀②(pravrajyā) 🚹⨀②(upasaṃpad) 🚹⨀②🆎(bhikṣu+bhāva) 🟢⨂👆⏯(carati) *️⃣👆⚧⨂①(asmad) 🚹⨀⑥(bhagavat) ⏏️(antike) 🚻⨀②🆎(brahma+carya)  
 may we obtain | we | bhadanta | well | in the expounded | in the dharma and discipline | going forth | full ordination | state of a bhikṣu | may we practise | we | of Bhagavān | in the presence | the optimal life  
-"May we obtain, Bhadanta, in the well-proclaimed Dhamma and discipline, the going forth, full admission, and the state of being a bhikṣu; may we live the brahmacarya in the presence of the Bhagavān."
+"May we obtain, Bhadanta, in the well-proclaimed Dharma and discipline, the going forth, full admission, and the state of being a bhikṣu; may we live the `brahmacarya` (the optimal life) in the presence of the Bhagavān."
 
 ### 20.6
 
 256.1 labdhavantas te āyuṣmantaḥ svākhyāte dharmavinaye pravrajyām upasaṃpadaṃ bhikṣubhāvam evaṃ pravrajitās te āyuṣmanto ekākino vyapakṛṣṭā apramattā ātāpinaḥ prahitātmano vyāhārṣur=  
 🚹⨂①🔽(tavat)(labdhavat) *️⃣🤟🚹⨂①(tad) 🚹⨂①(āyuṣmat) *️⃣🤟🚹⨀①(sva) 🚹⨀⑦🔽(ta)🆎(na+khyāta) 🚹⨀⑦🆎(dharma+vinaya) 🚺⨀②(pravrajyā) 🚹⨀②(upasaṃpad) 🚹⨀②🆎(bhikṣu+bhāva) ⏏️(evam) 🚹⨂①🔽(ta)(pravrajita) *️⃣🤟🚹⨂①(tad) 🚹⨂①(āyuṣmat) *️⃣🤟🚹⨀①(eka) 🚹⨂①(akin) 🚹⨂①🔽(ta)(vyapakṛṣṭa) 🚹⨂①🔽(ta)🆎(na+pramatta) 🚹⨂①(ātāpin) 🚹⨀⑤(prahitātman) 🟢⨂🤟⏮(vyāharati)  
 obtained | those | āyuṣmāns | well | in the expounded | in the dharma and discipline | going forth | full ordination | state of a bhikṣu | thus | gone forth | those | āyuṣmāns | alone | solitary | secluded | diligent | ardent | resolute | dwelt  
-Those āyuṣmans obtained in the well-proclaimed Dhamma and discipline the going forth, full admission, and the state of being a bhikṣu. Having thus gone forth, those āyuṣmans dwelt alone, secluded, diligent, ardent, and resolute.
+Those āyuṣmans obtained in the well-proclaimed Dharma and discipline the going forth, full admission, and the state of being a bhikṣu. Having thus gone forth, those āyuṣmans dwelt alone, secluded, diligent, ardent, and resolute.
 
 ### 20.7
 
 257.1 ekākino vyapakṛṣṭā apramattā ātāpinaḥ prahitātmano viharanto yadarthaṃ kulaputrāḥ keśaśmasrūṇy avatārya kāṣāyāṇi vastrāṇy ācchādya samyag eva śraddhayāgārād anagārikāṃ pravrajanti tad anuttaraṃ brahmacaryaparyavasānaṃ dṛṣṭa eva dharme svayam abhijñayā sākṣātkṛtvopasaṃpadya pravedayanti kṣīṇā no jātir uṣitaṃ brahmacaryaṃ kṛtaṃ karaṇīyaṃ nāparam asmād bhavaṃ prajānīmaḥī  
 *️⃣🤟🚹⨀①(eka) 🚹⨂①(akin) 🚹⨂①🔽(ta)(vyapakṛṣṭa) 🚹⨂①🔽(ta)🆎(na+pramatta) 🚹⨂①(ātāpin) 🚹⨀⑤(prahitātman) 🚹⨂①🔽(at)(viharat) ⏏️(yadartham) 🚹⨂①🆎(kula+putra) 🚻⨂②🆎(keśa+śman+srū) 🔽(ya)(avatārayati) 🚻⨂②(kāṣāya) 🚻⨂②(vastra) 🟢⨀🤘⏮(ācchyati) ⏏️(adya) ⏏️(samyak) ⏏️(eva) 🚻⨀⑤🆎(śraddha+agāra) 🚺⨀②🆎(na+agārikā) 🟢⨂🤟▶️(pravrajati) *️⃣🤟🚻⨀②(tad) 🚻⨀②🆎(na+uttara) 🚻⨀②🆎(brahman+cari) 🚺⨀①(aparī) 🚻⨀①🔽(māna)🆎(na+vasāna) 🚹⨀①🔽(ta)(dṛṣṭa) ⏏️(eva) 🚹⨀⑦(dharma) ⏏️(svayam) 🚺⨀③(abhijñā) 🔽(ya)🆎(sākṣātkṛ+tva+upasaṃpadyate) 🟢⨂🤟▶️(pravedayati) 🚺⨀①🔽(ta)(kṣīṇa) *️⃣👆⚧⨂⑥(asmad) 🚺⨀①(jāti) 🚻⨀①🔽(ta)(uṣita) 🚻⨀①🆎(brahma+carya) 🚻⨀①🔽(ta)(kṛta) 🚻⨀①🔽(anīya)(karaṇīya) ⏏️(na) *️⃣🤟🚹⨀②🆎(na+para) *️⃣🤟🚹⨀⑤(idam) 🚹⨀②(bhava) ?(prajānīmaḥī)  
 alone | solitary | secluded | diligent | ardent | resolute | dwelling | for which purpose | kulaputras | hair and beard | having shaved off | ochre | robes | having put | on | rightly | indeed | with confidence from the household | homelessness | go forth | that | unsurpassed | of the optimal life | culmination | culmination | in this seen | indeed | in the dharma | by themselves | by experiential understanding | having directly realised and attained | declare | exhausted | our | birth | lived | the optimal life | done | what was to be done | not | another | beyond this | existence | we know  
-Dwelling alone, secluded, diligent, ardent, and resolute, that unsurpassed culmination of the brahmacarya for whose sake sons of good families shave off their hair and beards, put on ochre robes, and rightly go forth in confidence from the household life into homelessness—having realised it directly by their own abhijñā in this very present state and attained it, they declared: "Jāti is destroyed for us, the brahmacarya has been lived, what was to be done has been done, we know no further bhava beyond this."
+Dwelling alone, secluded, diligent, ardent, and resolute, that unsurpassed culmination of the brahmacarya for whose sake sons of good families shave off their hair and beards, put on ochre robes, and rightly go forth in confidence from the household life into homelessness—having realised it directly by their own `abhijñā` (experiential understanding) in this very present state and attained it, they declared: "`Jāti` (birth) is destroyed for us, the brahmacarya has been lived, what was to be done has been done, we know no further `bhava` (existence) beyond this."
 
 ### 20.8
 
 258.1 tena khalu samayena ṣaṣṭir loke 'rhanto bhagavāṃś ca ekaṣaṣtimaḥ |  
 *️⃣🤟🚹⨀③(tad) ⏏️(khalu) 🚹⨀③(samaya) 🚺⨀①(ṣaṣṭi) 🚹⨀⑦(loka) 🚹⨂①(arhat) 🚹⨀①(bhagavat) ⏏️(ca) 🚹⨀①🆎(eka+ṣa+tima)  
 at that | indeed | at the time | sixty | in the world | arhats | Bhagavān | and | sixty-first  
-At that time indeed, there were sixty arhats in the loka, and the Bhagavān as the sixty-first.
+At that time indeed, there were sixty arhats in the `loka` (world), and the Bhagavān as the sixty-first.
 
 ## Section 21
 
@@ -2935,7 +2935,7 @@ Then the Bhagavān addressed the bhikṣus.
 260.1 mukto 'haṃ bhikṣavaḥ sarvapāśebhyo ye divyā ye ca mānuṣāḥ yūyam api bhikṣavo muktāḥ sarvapāśebhyo ye divya ye ca mānuṣāḥ carata bhikṣavaś caryāṃ prakramiṣyāmo bahujanahitāya bahujanasukhāya lokānukaṃpāyai arthāya hitāya sukhāya devamanuṣyāṇāṃ mā ca vo dvāv ekena gamiṣyatha |  
 🚹⨀①🔽(ta)(mukta) *️⃣👆⚧⨀①(asmad) 🚹⨂⓪(bhikṣu) 🚹⨂⑤🆎(sarva+pāśa) *️⃣🤟🚹⨂①(yad) 🚹⨂①(divya) *️⃣🤟🚹⨂①(yad) ⏏️(ca) 🚹⨂①(mānuṣa) *️⃣🤘⚧⨂①(yuṣmad) ⏏️(api) 🚹⨂⓪(bhikṣu) 🚹⨂①🔽(ta)(mukta) 🚹⨂⑤🆎(sarva+pāśa) *️⃣🤟🚹⨂①(yad) 🚻⨀⓪(divya) *️⃣🤟🚹⨂①(yad) ⏏️(ca) 🚹⨂①(mānuṣa) 🟢⨂🤘⏹(carati) 🚹⨂⓪(bhikṣu) 🚺⨀②(caryā) 🟢⨂👆⏭(prakrāmati) 🚻⨀④🆎(bahu+jana+hita) 🚻⨀④🆎(bahu+jana+sukha) 🚺⨀④🆎(loka+anukaṃpa) 🚻⨀④(artha) 🚻⨀④(hita) 🚻⨀④(sukha) 🚹⨂⑥(devamanuṣya) *️⃣👆⚧⨀②(asmad) ⏏️(ca) *️⃣🤘⚧⨂⑥(yuṣmad) 🚹⨁①(dvi) *️⃣🤟🚹⨀③(eka) 🟢⨂🤘⏭(gacchati)  
 freed | I | bhikṣavaḥ | from all snares | which | divine | which | and | human | you | also | bhikṣavo | freed | from all snares | which | divine | which | and | human | wander | bhikṣavaś | wandering | we shall set out | for welfare of many people | for happiness of many people | for compassion for the world | for benefit | for welfare | for happiness | of gods and humans | do not | and | of you | two | by one | you will go  
-"I am freed, bhikṣus, from all snares, both divine and human. You too, bhikṣus, are freed from all snares, both divine and human. Wander on tour, bhikṣus—we shall set out—for the welfare of many people, for the sukha of many people, out of compassion for the world, for the benefit, welfare, and sukha of devas and humans; and let not two of you go by one road.
+"I am freed, bhikṣus, from all snares, both divine and human. You too, bhikṣus, are freed from all snares, both divine and human. Wander on tour, bhikṣus—we shall set out—for the welfare of many people, for the `sukha` (happiness) of many people, out of compassion for the world, for the benefit, welfare, and sukha of devas and humans; and let not two of you go by one road.
 
 260.2 aham api yenorubilvā senāyanagrāmakas tena caryāṃ prakramiṣyāmy=  
 *️⃣👆⚧⨀①(asmad) ⏏️(api) ⏏️(yena) 🚺⨀①(urubilvā) 🚹⨀①🆎(senā+ayana+grāmaka) ⏏️(tena) 🚺⨀②(caryā) 🟢⨀👆⏭(prakrāmati)  
@@ -2947,7 +2947,7 @@ I too will set out on tour towards the village of Senāyana in Urubilvā."
 261.1 atha mārasya pāpīyasyaitad abhavad ayaṃ śramaṇo gautamo bārāṇasyāṃ viharaty ṛṣivadane mṛgadāpe evaṃ śrāvakāṃ dharmaṃ deśayati mukto 'haṃ bhikṣavaḥ sarvapāśebhyo ye divyā ye ca mānuṣāh yūyam api bhikṣavo muktāḥ sarvapāśebhyo ye divyā ye ca mānuṣāḥ carata bhikṣavaś caryāṃ prakramiṣyāmo bahujanahitāya pūrvavad yāvad aham api yenoruhilvā senāyanagrāmakas tena caryāṃ prakramiṣyāmīti yannv aham asyopasaṃkrameyaṃ yad uta vyākṣepakarmaṇy=  
 ⏏️(atha) 🚹⨀⑥(māra) 🚹⨀⑥(pāpīya) *️⃣🤟🚻⨀①(etad) 🟢⨀🤟↩️(bhavati) *️⃣🤟🚹⨀①(idam) 🚹⨀①(śramaṇa) 🚹⨀①(gautama) 🚹⨂①(bāra) 🚺⨀②🔽(ya)(aṇasya) 🟢⨀🤟▶️(viharati) 🚻⨀⑦(ṛṣivadana) 🚹⨀⑦🆎(mṛga+dā+āpa) ⏏️(evam) 🚺⨀②(śrāvaka) 🚹⨀②(dharma) 🟢⨀🤟▶️(deśayati) 🚹⨀①🔽(ta)(mukta) *️⃣👆⚧⨀①(asmad) 🚹⨂⓪(bhikṣu) 🚹⨂⑤🆎(sarva+pāśa) *️⃣🤟🚹⨂①(yad) 🚹⨂①(divya) *️⃣🤟🚹⨂①(yad) ⏏️(ca) ?(mānuṣāh) *️⃣🤘⚧⨂①(yuṣmad) ⏏️(api) 🚹⨂⓪(bhikṣu) 🚹⨂①🔽(ta)(mukta) 🚹⨂⑤🆎(sarva+pāśa) *️⃣🤟🚹⨂①(yad) 🚹⨂①(divya) *️⃣🤟🚹⨂①(yad) ⏏️(ca) 🚹⨂①(mānuṣa) 🟢⨂🤘⏹(carati) 🚹⨂⓪(bhikṣu) 🚺⨀②(caryā) 🟢⨂👆⏭(prakrāmati) 🚻⨀④🆎(bahu+jana+hita) ⏏️(pūrvavat) ⏏️(yāvat) *️⃣👆⚧⨀①(asmad) ⏏️(api) ?(yenoruhilvā) 🚹⨀①🆎(senā+ayana+grāmaka) ⏏️(tena) 🚺⨀②(caryā) 🟢⨀👆⏭(prakrāmati) ⏏️(iti) ?(yannv) *️⃣👆⚧⨀①(asmad) *️⃣🤟🚹⨀⑥(idam) 🚹⨀③(upasaṃkram) *️⃣🤟🚺⨀①(idam) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚻⨀⑦🆎(vyākṣepa+karman)  
 then | of Māra | of the evil one | this | occurred | this | śramaṇa | Gautama | Bārāṇasī | in Bārāṇasī | dwells | in Ṛṣivadana | in the Deer Park | thus | śrāvaka | dharma | teaches | freed | I | bhikṣavaḥ | from all snares | which | divine | which | and | human | you | also | bhikṣavo | freed | from all snares | which | divine | which | and | human | wander | bhikṣavaś | wandering | we shall set out | for the welfare of many people | as before | up to | I | also | where Urubilvā | village of Senāyana | there | wandering | I shall set out | thus | what if | I | of him | approach | this | that | namely | for the action of distraction  
-Then this thought occurred to Māra Pāpīyan: "This śramaṇa Gautama is dwelling at Bārāṇasī, in Ṛṣivadana, in the Deer Park, and is teaching the Dhamma to his śrāvakas thus: 'I am freed, bhikṣus, from all snares, both divine and human. You too, bhikṣus, are freed from all snares, both divine and human. Wander on tour, bhikṣus—we shall set out—for the welfare of many people, as before, and so forth up to: I too will set out on tour towards the village of Senāyana in Urubilvā.' What if I were to approach him for the `karman` (action) of causing distraction?"
+Then this thought occurred to Māra Pāpīyan: "This śramaṇa Gautama is dwelling at Bārāṇasī, in Ṛṣivadana, in the Deer Park, and is teaching the Dharma to his śrāvakas thus: 'I am freed, bhikṣus, from all snares, both divine and human. You too, bhikṣus, are freed from all snares, both divine and human. Wander on tour, bhikṣus—we shall set out—for the welfare of many people, as before, and so forth up to: I too will set out on tour towards the village of Senāyana in Urubilvā.' What if I were to approach him for the `karman` (action) of causing distraction?"
 
 ### 21.3
 
@@ -2961,7 +2961,7 @@ Then Māra Pāpīyan, having created for himself the appearance of a young brāh
 263.1 upetya tasyāṃ velāyām gāthāṃ babhāṣe |  
 🔽(ya)(upaiti) *️⃣🤟🚺⨀⑦(tad) 🚺⨀⑦(velā) 🚺⨀②(gāthā) 🟢⨀🤟🔄(bhāṣate)  
 having approached | at that | at the time | verse | spoke  
-Having approached, he spoke a gāthā at that time.
+Having approached, he spoke a `gāthā` (verse) at that time.
 
 264.1 amukto muktasaṃjñī san  
 🚹⨀①🔽(ta)🆎(na+mukta) 🚹⨀①🆎(mukta+saṃjñin) 🚹⨀①🔽(at)(sat)  
@@ -3022,7 +3022,7 @@ Then this thought occurred to Māra Pāpīyan:
 267.2 jānāti me śramaṇo gautamaś cetasā cittam iti viditvā duḥkhī durmanā vipratisārī tatraivāntarhitaḥ |  
 🟢⨀🤟▶️(jānāti) *️⃣👆⚧⨀⑥(asmad) 🚹⨀①(śramaṇa) 🚹⨀①(gautama) 🚻⨀③(cetas) 🚻⨀②(citta) ⏏️(iti) 🔽(tvā)(vindati) 🚹⨀①(duḥkhin) 🚹⨀①(durmanas) 🚹⨀①(vipratisārin) ⏏️(tatra) ⏏️(eva) 🚹⨀①🆎(antar+hita)  
 knows | of me | śramaṇa | Gautama | by thought | mind | thus | having known | sorrowful | dejected | regretful | there | indeed | vanished  
-"The śramaṇa Gautama knows my citta with his citta." Knowing this, dissatisfied, displeased, and regretful, he vanished right there.
+"The śramaṇa Gautama knows my `citta` (mind) with his citta." Knowing this, dissatisfied, displeased, and regretful, he vanished right there.
 
 ### 21.7
 

@@ -411,7 +411,7 @@ Then that girl, having heard that sound of the bowl stand, became filled with do
 27.9 ko hetuḥ kaḥ pratyayaḥ |  
 *️⃣🤟🚹⨀①(kim) 🚹⨀①(hetu) *️⃣🤟🚹⨀①(kim) 🚹⨀①(pratyaya)  
 what | primary cause | what | cause  
-"What is the `hetu` (primary cause), what is the `pratyaya` (cause)?
+"What is the hetu, what is the pratyaya?
 
 27.10 mama gṛhe na kadācit piṇḍapātika āgato 'bhūt* |  
 *️⃣👆⚧⨀⑥(asmad) 🚻⨀⑦(gṛha) ⏏️(na) ⏏️(kadācit) 🚹⨀①🆎(piṇḍa+pātika) 🚹⨀①🔽(ta)(āgata) 🟢⨀🤟⏮(bhavati)  
@@ -525,7 +525,7 @@ Then Bhagavān spoke thus to that city-beggar girl:
 32.3 pariṇāmaya tvaṃ dārike yathā pariṇāmitaṃ vipaśyiśikhiviśvabhukkakutsundakanakamunikāśyapaprabhṛtibhiḥ sadbhis tathāgatair arhadbhiḥ samyaksaṃbuddhaiḥ |  
 🟢⨀🤘⏹(pariṇāmayati) *️⃣🤘⚧⨀①(yuṣmad) 🚺⨀⓪(dārikā) ⏏️(yathā) 🚻⨀①🔽(ta)(pariṇāmita) 🚹⨂③🆎(vipaśyin+śikhin+viśvabhū+kakutsunda+kanakamuni+kāśyapa+prabhṛti) 🚹⨂③(sat) 🚹⨂③(tathāgata) 🚹⨂③(arhat) 🚹⨂③(samyaksaṃbuddha)  
 dedicate | you | girl | as | dedicated | by Vipaśyin, Śikhin, Viśvabhū, Kakutsunda, Kanakamuni, Kāśyapa and others | by the good | by the Tathāgata | by the arhat | by the Samyaksaṃbuddha  
-"Dedicate it, `dārike` (girl), just as it has been dedicated by the true Tathāgatas, arhats, Samyaksaṃbuddhas beginning with Vipaśyin, Śikhin, Viśvabhū, Kakutsunda, Kanakamuni, and Kāśyapa.
+"Dedicate it, dārike, just as it has been dedicated by the true Tathāgatas, arhats, Samyaksaṃbuddhas beginning with Vipaśyin, Śikhin, Viśvabhū, Kakutsunda, Kanakamuni, and Kāśyapa.
 
 32.4 anto bhaviṣyati strībhāvād anto bhaviṣyati daridragṛhāt* |  
 ⏏️(antaḥ) 🟢⨀🤟⏭(bhavati) 🚹⨀⑤🆎(strī+bhāva) ⏏️(antaḥ) 🟢⨀🤟⏭(bhavati) 🚻⨀⑤🆎(daridra+gṛha)  
@@ -555,7 +555,7 @@ Then Bhagavān spoke thus to that city-beggar girl:
 32.9 pratinivartasva dārike |  
 🔵⨀🤘⏹(pratinivartate) 🚺⨀⓪(dārikā)  
 turn back | girl  
-"Turn back, `dārike` (girl).
+"Turn back, dārike.
 
 32.10 pūrvajātinidānaṃ samanusmarāmi |  
 🚻⨀②🆎(pūrva+jāti+nidāna) 🟢⨀👆▶️(samanusmarati)  
@@ -615,7 +615,7 @@ you | protector of the world | from old age, disease and sorrow
 may you free | me | of me | of the afflicted one
 
 Have compassion on me, afflicted with dissatisfaction,  
-reborn in the female state, anāyaka (without a protector);  
+reborn in the female state, `anāyaka` (without a protector);  
 you, lokanātha, from old age, illness, and sorrow,  
 release me, afflicted with dissatisfaction.
 
@@ -637,7 +637,7 @@ who | any | beings | here | in Jambudvīpa
 
 Be a protection, a refuge, an ultimate recourse;  
 release me, afflicted with dissatisfaction.  
-for a vow was made by you, `nātha` (protector):  
+for a vow was made by you, nātha:  
 "Whatever beings there are here in Jambudvīpa,
 
 (Asv 110)
@@ -760,7 +760,7 @@ Then Bhagavān spoke thus to that city-beggar girl with a resonant voice like th
 43.3 pratinivartasva [dārike pūrvajātinidānaṃ sa]manusmarāmi tad ahaṃ parikīrtayiṣyāmi |  
 🔵⨀🤘⏹(pratinivartate) 🚺⨀⓪(dārikā) 🚻⨀②🆎(pūrva+jāti+nidāna) 🟢⨀👆▶️(samanusmarati) *️⃣🤟🚻⨀②(tad) *️⃣👆⚧⨀①(asmad) 🟢⨀👆⏭(parikīrtayati)  
 turn back | girl | origin of previous birth | I remember | that | I | I shall proclaim  
-"Turn back, `dārike` (girl); I recollect the origin of your former birth and I shall proclaim it."
+"Turn back, dārike; I recollect the origin of your former birth and I shall proclaim it."
 
 43.4 [atha sā dārikā] pratinivṛtyaivam āha |  
 ⏏️(atha) *️⃣🤟🚺⨀①(tad) 🚺⨀①(dārikā) 🔽(ya)(pratinivartate) ⏏️(evam) 🟢⨀🤟🔄(āha)  
@@ -807,7 +807,7 @@ grateful | I | permanently | I become | to the nāyaka
 You are the `sārthavāha` (caravan leader) here in the entire world;  
 release me here from the female state;  
 Be a protection, a refuge, an ultimate recourse;  
-I am permanently grateful to the nāyaka.
+I am permanently grateful to the `nāyaka` (leader).
 
 46.1 saṃśrāvaye maṃ imu dharmanetrī  
 🟢⨀🤘⏯(saṃśrāvayati) *️⃣👆⚧⨀②(asmad) *️⃣🤟🚺⨀②(idam) 🚺⨀②🆎(dharma+netrī)  
@@ -848,7 +848,7 @@ Then Bhagavān spoke thus to that girl:
 49.2 bhūtapūrvo dārike atīte 'dhvani asaṃkhyeyaiḥ kalpaiḥ ratnaśikhī nāma tathāgato 'rhan samyaksaṃbuddho vidyācaraṇasaṃpannaḥ sugato lokavid anuttaraḥ puruṣadamyasārathiḥ śāstā devānāṃ ca manuṣyāṇāṃ ca buddho bhagavān* |  
 ⏏️🆎(bhūta+pūrvam) 🚺⨀⓪(dārikā) 🚹⨀⑦🔽(ta)(atīta) 🚹⨀⑦(adhvan) 🚹⨂③🔽(ya)🆎(na+saṃkhyeya) 🚹⨂③(kalpa) 🚹⨀①(ratnaśikhin) ⏏️(nāma) 🚹⨀①(tathāgata) 🚹⨀①(arhat) 🚹⨀①(samyaksaṃbuddha) 🚹⨀①🆎(vidyā+caraṇa+sampanna) 🚹⨀①(sugata) 🚹⨀①🆎(loka+vid) 🚹⨀①🆎(na+uttara) 🚹⨀①🆎(puruṣa+damya+sārathi) 🚹⨀①(śāstṛ) 🚹⨂⑥(deva) ⏏️(ca) 🚹⨂⑥(manuṣya) ⏏️(ca) 🚹⨀①(buddha) 🚹⨀①(bhagavat)  
 once upon a time | girl | in the past | in time | by innumerable | by aeons | Ratnaśikhin | by name | Tathāgata | arhan | Samyaksaṃbuddha | endowed with knowledge and conduct | Sugata | lokavid | unsurpassed | puruṣadamyasārathi | Śāstṛ | of devas | and | of humans | and | Buddha | Bhagavān  
-"Formerly, `dārike` (girl), in past time, innumerable aeons ago, there was a Tathāgata named Ratnaśikhin, arhan, Samyaksaṃbuddha, endowed with knowledge and conduct, Sugata, lokavid, unsurpassed puruṣadamyasārathi, Śāstṛ of devas and humans, Buddha, Bhagavān.
+"Formerly, dārike, in past time, innumerable aeons ago, there was a Tathāgata named Ratnaśikhin, arhan, Samyaksaṃbuddha, endowed with knowledge and conduct, Sugata, lokavid, unsurpassed puruṣadamyasārathi, Śāstṛ of devas and humans, Buddha, Bhagavān.
 
 49.3 tena (Asv 112) khalu punaḥ samayena padmāvatī nāma rājadhāny abhūt* |  
 *️⃣🤟🚹⨀③(tad) ⏏️(khalu) ⏏️(punar) 🚹⨀③(samaya) 🚺⨀①(padmāvatī) ⏏️(nāma) 🚺⨀①🆎(rāja+dhānī) 🟢⨀🤟⏮(bhavati)  
@@ -873,7 +873,7 @@ Indeed at that very time a piṇḍapāta collector bhikṣu was going round the
 49.7 yadā tvadgṛham āgato 'bhūt tadā tvaṃ dārike piṇḍapātaṃ gṛhītvā gṛhān niṣkrāntā punar eva praviṣṭābhūḥ |  
 ⏏️(yadā) 🚻⨀②🆎(tvad+gṛha) 🚹⨀①🔽(ta)(āgata) 🟢⨀🤟⏮(bhavati) ⏏️(tadā) *️⃣🤘⚧⨀①(yuṣmad) 🚺⨀⓪(dārikā) 🚹⨀②🆎(piṇḍa+pāta) 🔽(tvā)(gṛhṇāti) 🚻⨀⑤(gṛha) 🚺⨀①🔽(ta)(niṣkrānta) ⏏️(punar) ⏏️(eva) 🚺⨀①🔽(ta)(praviṣṭa) 🟢⨀🤘⏮(bhavati)  
 when | to your house | arrived | was | then | you | girl | alms-food | having taken | from the house | gone out | again | indeed | entered | were  
-When he came to your house, then you, `dārike` (girl), having taken piṇḍapāta and stepped out of the house, went straight back inside again, saying,
+When he came to your house, then you, dārike, having taken piṇḍapāta and stepped out of the house, went straight back inside again, saying,
 
 49.8 na cāhaṃ muṇḍitaśiraso 'dhanyasya piṇḍapātaṃ dāsyāmi |  
 ⏏️(na) ⏏️(ca) *️⃣👆⚧⨀①(asmad) 🚹⨀⑥🆎(muṇḍita+śiras) 🚹⨀⑥🆎(na+dhanya) 🚹⨀②🆎(piṇḍa+pāta) 🟢⨀👆⏭(dadāti)  
@@ -883,7 +883,7 @@ not | and | I | to the shaven-headed one | to the unfortunate one | alms-food | 
 49.9 tena karmopacayena tvayā dārike dvādaśa kalpasahasrāṇi punaḥ punar daridragṛhe duḥkhāny anubhūtāni |  
 *️⃣🤟🚹⨀③(tad) 🚹⨀③🆎(karman+upacaya) *️⃣🤘⚧⨀③(yuṣmad) 🚺⨀⓪(dārikā) 🚻⨂②(dvādaśan) 🚻⨂②🆎(kalpa+sahasra) ⏏️(punar) ⏏️(punar) 🚻⨀⑦🆎(daridra+gṛha) 🚻⨂①(duḥkha) 🚻⨂①🔽(ta)(anubhūta)  
 by that | by the accumulation of action | by you | girl | twelve | thousands of aeons | again | again | in a poor house | dissatisfactions | experienced  
-Through that accumulation of action, `dārike` (girl), for twelve thousand aeons you have experienced duḥkhas again and again in a poor house.
+Through that accumulation of action, dārike, for twelve thousand aeons you have experienced duḥkhas again and again in a poor house.
 
 49.10 ekena tvayā  
 *️⃣🤟🚻⨀③(eka) *️⃣🤘⚧⨀③(yuṣmad)  
@@ -893,12 +893,12 @@ Through this one
 50.1 dārike kuśalamūlena bodhivyākaraṇaṃ pratilapsyase |  
 🚺⨀⓪(dārikā) 🚻⨀③🆎(kuśala+mūla) 🚻⨀②🆎(bodhi+vyākaraṇa) 🔵⨀🤘⏭(pratilabhate)  
 girl | by the root of wholesome merit | prediction of awakening | will obtain  
-root of wholesome merit, `dārike` (girl), you will obtain a prediction of `bodhi` (awakening).
+root of wholesome merit, dārike, you will obtain a prediction of `bodhi` (awakening).
 
 50.2 yat tvayā tasya bhikṣo rūpaliṅgasaṃsthā na dṛṣṭā bhaviṣyasi tvaṃ dārike anāgate 'dhvani acintyair aparimāṇaiḥ kalpair nagaradhvajo nāma tathāgato 'rhan samyaksaṃbuddho vidyācaraṇasaṃpannaḥ sugato lokavid anuttaraḥ puruṣadamyasārathiḥ śāstā devānāṃ ca manuṣyāṇāṃ ca buddho bhagavān* loke |  
 *️⃣🤟🚻⨀①(yad) *️⃣🤘⚧⨀③(yuṣmad) *️⃣🤟🚹⨀⑥(tad) 🚹⨀⑥(bhikṣu) 🚺⨀①🆎(rūpa+liṅga+saṃstha) ⏏️(na) 🚺⨀①🔽(ta)(dṛṣṭa) 🟢⨀🤘⏭(bhavati) *️⃣🤘⚧⨀①(yuṣmad) 🚺⨀⓪(dārikā) 🚹⨀⑦🔽(ta)🆎(na+āgata) 🚹⨀⑦(adhvan) 🚹⨂③🔽(ya)🆎(na+cintya) 🚹⨂③🆎(na+parimāṇa) 🚹⨂③(kalpa) 🚹⨀①🆎(nagara+dhvaja) ⏏️(nāma) 🚹⨀①(tathāgata) 🚹⨀①(arhat) 🚹⨀①(samyaksaṃbuddha) 🚹⨀①🆎(vidyā+caraṇa+sampanna) 🚹⨀①(sugata) 🚹⨀①🆎(loka+vid) 🚹⨀①🆎(na+uttara) 🚹⨀①🆎(puruṣa+damya+sārathi) 🚹⨀①(śāstṛ) 🚹⨂⑥(deva) ⏏️(ca) 🚹⨂⑥(manuṣya) ⏏️(ca) 🚹⨀①(buddha) 🚹⨀①(bhagavat) 🚹⨀⑦(loka)  
 that | by you | of that | of the bhikṣu | form, mark, and appearance | not | seen | will become | you | girl | in the future | in time | by inconceivable | by immeasurable | after aeons | Nagaradhvaja | by name | Tathāgata | arhan | Samyaksaṃbuddha | endowed with knowledge and conduct | Sugata | lokavid | unsurpassed | puruṣadamyasārathi | Śāstṛ | of devas | and | of humans | and | Buddha | Bhagavān | in the world  
-Because the `rūpa` (form), marks, and bearing of that bhikṣu were not looked upon by you, you will become, `dārike` (girl), in future time, after inconceivable, immeasurable aeons, a Tathāgata named Nagaradhvaja in the loka, arhan, Samyaksaṃbuddha, endowed with knowledge and conduct, Sugata, lokavid, unsurpassed puruṣadamyasārathi, Śāstṛ of devas and humans, Buddha, Bhagavān."
+Because the `rūpa` (form), marks, and bearing of that bhikṣu were not looked upon by you, you will become, dārike, in future time, after inconceivable, immeasurable aeons, a Tathāgata named Nagaradhvaja in the loka, arhan, Samyaksaṃbuddha, endowed with knowledge and conduct, Sugata, lokavid, unsurpassed puruṣadamyasārathi, Śāstṛ of devas and humans, Buddha, Bhagavān."
 
 50.3 atha sā dārikā bhagavantaṃ triḥ pradakṣiṇaṃ kṛtvaivam āha |  
 ⏏️(atha) *️⃣🤟🚺⨀①(tad) 🚺⨀①(dārikā) 🚹⨀②(bhagavat) ⏏️(tris) ⏏️(pradakṣiṇam) 🔽(tvā)(karoti) ⏏️(evam) 🟢⨀🤟🔄(āha)  
@@ -928,7 +928,7 @@ And just as that lokadhātu of Sukhāvatī is, such will that Buddha field be.
 50.8 paryaṅkaniṣaṇṇā āryopapādukā bodhisatvā bhaviṣyanti |  
 🚹⨂①🔽(ta)🆎(paryaṅka+niṣaṇṇa) 🚹⨂①🆎(ārya+upapāduka) 🚹⨂①(bodhisattva) 🟢⨂🤟⏭(bhavati)  
 seated cross-legged | liberated and spontaneously born | bodhisattvas | will be  
-There will be spontaneously born ārya bodhisattvas seated cross-legged.
+There will be spontaneously born `ārya` (liberated one) bodhisattvas seated cross-legged.
 
 50.9 īdṛśaṃ tad buddhakṣetram* |  
 🚻⨀①(īdṛśa) *️⃣🤟🚻⨀①(tad) 🚻⨀①🆎(buddha+kṣetra)  
@@ -953,7 +953,7 @@ Then Bhagavān spoke thus to that girl:
 51.3 tvaṃ dārike saptame divase kālaṃ kariṣyasi |  
 *️⃣🤘⚧⨀①(yuṣmad) 🚺⨀⓪(dārikā) 🚹⨀⑦(saptama) 🚹⨀⑦(divasa) 🚹⨀②(kāla) 🟢⨀🤘⏭(karoti)  
 you | girl | on the seventh | on the day | time | will make  
-"You, `dārike` (girl), will pass away on the seventh day.
+"You, dārike, will pass away on the seventh day.
 
 51.4 kālaṃ kṛtvā |  
 🚹⨀②(kāla) 🔽(tvā)(karoti)  
@@ -1327,7 +1327,7 @@ where | you | bhikṣo | go
 62.10 ko hetuḥ kaḥ pratyayaḥ |  
 *️⃣🤟🚹⨀①(kim) 🚹⨀①(hetu) *️⃣🤟🚹⨀①(kim) 🚹⨀①(pratyaya)  
 what | primary cause | what | cause  
-What is the `hetu` (primary cause), what is the `pratyaya` (cause)?"
+What is the hetu, what is the pratyaya?"
 
 62.11 atha nandimitro mahāśrāvako rājānam ajitasenam evam āha |  
 ⏏️(atha) 🚹⨀①🆎(nandi+mitra) 🚹⨀①🆎(mahā+śrāvaka) 🚹⨀②(rājan) 🚹⨀②🆎(na+jita+sena) ⏏️(evam) 🟢⨀🤟🔄(āha)  
@@ -1491,7 +1491,7 @@ Whoever gives a gift to the saṃgha of bhikṣus,
 75.1 na tasya yakṣā na ca rākṣasāś ca //  
 ⏏️(na) *️⃣🤟🚹⨀⑥(tad) 🚹⨂①(yakṣa) ⏏️(na) ⏏️(ca) 🚹⨂①(rākṣasa) ⏏️(ca)  
 not | of him | yakṣas | not | and | rākṣasas | and  
-for him neither yakṣas nor rākṣasas,
+for him neither yakṣas nor `rākṣasas` (demons),
 
 76.1 na {pretakumbhāṇḍamahoragāś} ca (?)  
 ⏏️(na) 🚹⨂①🆎(preta+kumbhāṇḍa+mahoraga) ⏏️(ca)  
@@ -1600,7 +1600,7 @@ Then Nandimitra the mahāśrāvaka spoke thus to King Ajitasena:
 82.3 evam astu mahārāja bhuñje piṇḍapātaṃ tava gṛhe |  
 ⏏️(evam) 🟢⨀🤟⏹(asti) 🚹⨀⓪(mahārāja) 🟢⨀👆▶️(bhunakti) 🚹⨀②🆎(piṇḍa+pāta) *️⃣🤘⚧⨀⑥(yuṣmad) 🚻⨀⑦(gṛha)  
 so | let it be | mahārāja | I partake of | alms-food | of you | in the house  
-"So be it, mahārāja; I shall eat piṇḍapāta in your house."
+"So be it, `mahārāja` (great king); I shall eat piṇḍapāta in your house."
 
 82.4 atha rājā ajitasenaḥ khādanīyena bhojanīyena taṃ nandimitramahāśrāvakaṃ santarpayati sma |  
 ⏏️(atha) 🚹⨀①(rājan) 🚹⨀①🆎(na+jita+sena) 🚻⨀③🔽(anīya)(khādanīya) 🚻⨀③🔽(anīya)(bhojanīya) *️⃣🤟🚹⨀②(tad) 🚹⨀②🆎(nandi+mitra+mahā+śrāvaka) 🟢⨀🤟▶️(saṃtarpayati) ⏏️(sma)  
@@ -2151,7 +2151,7 @@ Then King Ajitasena spoke thus to his own son:
 101.3 kathaṃ tvaṃ kumāra jānīṣe yad ayaṃ bhikṣuḥ samādhiṃ samāpanno 'bhūt* |  
 ⏏️(katham) *️⃣🤘⚧⨀①(yuṣmad) 🚹⨀⓪(kumāra) 🟢⨀🤘▶️(jānāti) *️⃣🤟🚻⨀①(yad) *️⃣🤟🚹⨀①(idam) 🚹⨀①(bhikṣu) 🚹⨀②(samādhi) 🚹⨀①(samāpanna) 🟢⨀🤟⏮(bhavati)  
 how | you | prince | know | that | this | bhikṣu | focus | attained | became  
-"How do you know, kumāra, that this bhikṣu has entered into samādhi?"
+"How do you know, `kumāra` (young man), that this bhikṣu has entered into samādhi?"
 
 101.4 atha sa rājakumāra evam āha |  
 ⏏️(atha) *️⃣🤟🚹⨀①(tad) 🚹⨀①🆎(rāja+kumāra) ⏏️(evam) 🟢⨀🤟🔄(āha)  
@@ -2171,7 +2171,7 @@ Then that prince spoke thus to the king:
 101.7 āgaccha tāta caṃkramaṃ gamiṣyāmaḥ |  
 🟢⨀🤘⏹(āgacchati) 🚹⨀⓪(tāta) 🚹⨀②(caṃkrama) 🟢⨂👆⏭(gacchati)  
 come | tāta | walkway | we will go  
-"Come, tāta, let us go to the walkway."
+"Come, `tāta` (dear son), let us go to the walkway."
 
 101.8 atha sa rājā sa ca rājakumāro bahubhir dārakaśataiḥ sārdhaṃ yena sa caṃkramas tenopasaṃkrāntau |  
 ⏏️(atha) *️⃣🤟🚹⨀①(tad) 🚹⨀①(rājan) *️⃣🤟🚹⨀①(tad) ⏏️(ca) 🚹⨀①🆎(rāja+kumāra) 🚻⨂③(bahu) 🚻⨂③🆎(dāraka+śata) ⏏️(sārdham) ⏏️(yena) *️⃣🤟🚹⨀①(tad) 🚹⨀①(caṃkrama) ⏏️(tena) 🚹⨁①🔽(ta)(upasaṃkrānta)  

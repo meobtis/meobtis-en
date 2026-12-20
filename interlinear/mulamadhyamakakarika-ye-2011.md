@@ -134,7 +134,7 @@ unarisen | in phenomena | cessation | not | is possible
 ⏏️(na) 🚻⨀①🆎(na+antara) ⏏️(atas) 🚻⨀①🔽(ta)(yukta) 🚹⨀⑦🔽(ta)(niruddha) 🚹⨀①(pratyaya) ⏏️(ca) *️⃣🤟🚹⨀①(kim)  
 not | the immediate antecedent | hence | fitting | when ceased | cause | and | what  
 
-When `dharmas` are unarisen, cessation is not possible;  
+When `dharmāḥ` are unarisen, cessation is not possible;  
 hence the immediate antecedent is not fitting; and when something has ceased, what is the cause?
 
 12.1 bhāvānāṃ niḥsvabhāvānāṃ na sattā vidyate yataḥ |  
@@ -196,278 +196,278 @@ since the fruit is non-existent, whence causes and non-causes?
 
 17.1 gataṃ na gamyate tāvad agataṃ naîva gamyate |  
 🚻⨀①🔽(ta)(gata) ⏏️(na) 🔵⨀🤟▶️(gamyate) ⏏️(tāvat) 🚻⨀①🔽(ta)🆎(na+gata) ⏏️(na) ⏏️(eva) 🔵⨀🤟▶️(gamyate)  
-the gone | not | is traversed | to begin with | the not gone | not | indeed | is traversed
+gone | not | is being gone | first | not gone | not | at all | is being gone
 
 17.2 gatāgatavinirmuktaṃ gamyamānaṃ na gamyate || 2.1  
 🚻⨀①🆎(gatāgata+vinirmukta) 🚻⨀①🔽(māna)(gamyamāna) ⏏️(na) 🔵⨀🤟▶️(gamyate)  
-free from the gone and the not gone | the being gone | not | is traversed
+free from gone and not gone | being gone | not | is known
 
-To begin with, the gone is not traversed; the not gone is not traversed at all;  
-the being gone, apart from the gone and the not gone, is not traversed.
+To begin with, `gata` ("gone", a metaphor for being "liberated", or one who has completed the eightfold path) is not currently `gamyamāna` ("being gone", in progress towards "gone"); `agata` ("not gone", not liberated) is not `gamyamāna` at all;  
+and `gamyamāna` itself, free from `gata` and `agata`, is not known.
 
 18.1 ceṣṭā yatra gatis tatra gamyamāne ca sā yataḥ |  
 🚺⨀①(ceṣṭā) ⏏️(yatra) 🚺⨀①(gati) ⏏️(tatra) 🚻⨀⑦(gamyamāna) ⏏️(ca) *️⃣🤟🚺⨀①(tad) ⏏️(yatas)  
-movement | where | going | there | in the being gone | and | that | since
+exertion | where | path / way | there | in being gone | and | that | since
 
 18.2 na gate nâgate ceṣṭā gamyamāne gatis tataḥ || 2.2  
 ⏏️(na) 🚻⨀⑦🔽(ta)(gata) ⏏️(na) 🚻⨀⑦🔽(ta)🆎(na+gata) 🚺⨀①(ceṣṭā) 🚻⨀⑦(gamyamāna) 🚺⨀①(gati) ⏏️(tatas)  
-not | in the gone | not | in the not gone | movement | in the being gone | going | therefore
+not | in gone | not | in not gone | exertion | in being gone | path / way | therefore
 
-Where there is movement there is going; and since that movement is in the being gone,  
-not in the gone nor in the not gone, going is therefore in the being gone.
+Where there is `ceṣṭā` (exertion, a metaphor for the effort to achieve liberation), there is `gati` (a path or way); and since it is in `gamyamāna` —  
+`ceṣṭā` is neither in `gata` nor in `agata` — therefore `gati` is in `gamyamāna`.
 
 19.1 gamyamānasya gamanaṃ kathaṃ nāmôpapatsyate |  
 🚻⨀⑥(gamyamāna) 🚻⨀①(gamana) ⏏️(katham) ⏏️(nāma) 🔵⨀🤟⏭(upapadyate)  
-of the being gone | motion | how | indeed | will be possible
+of being gone | manner of going | how | indeed | will be possible
 
 19.2 gamyamānaṃ vigamanaṃ yadā naîvôpapadyate || 2.3  
 🚻⨀①🔽(māna)(gamyamāna) 🚻⨀①(vigamana) ⏏️(yadā) ⏏️(na) ⏏️(eva) 🔵⨀🤟▶️(upapadyate)  
-the being gone | devoid of motion | when | not | indeed | is possible
+being gone | without manner of going | when | not | indeed | is possible
 
-How indeed will motion of the being gone be possible,  
-when a being gone without motion is not possible at all?
+How indeed will `gamana` ("manner of going", or the process of liberation) of `gamyamāna` be possible,  
+when `gamyamāna` without `gamana` is not possible at all?
 
 20.1 gamyamānasya gamanaṃ yasya tasya prasajyate |  
 🚻⨀⑥(gamyamāna) 🚻⨀①(gamana) *️⃣🤟🚹⨀⑥(yad) *️⃣🤟🚹⨀⑥(tad) 🔵⨀🤟▶️(prasajyate)  
-of the being gone | motion | for whom | for him | follows
+of being gone | manner of going | of whom | of him | follows
 
 20.2 ṛte gater gamyamānaṃ gamyamānaṃ hi gamyate || 2.4  
 ⏏️(ṛte) 🚺⨀⑤(gati) 🚻⨀①🔽(māna)(gamyamāna) 🚻⨀①🔽(māna)(gamyamāna) ⏏️(hi) 🔵⨀🤟▶️(gamyate)  
-without | going | the being gone | the being gone | for | is traversed
+without | path / way | being gone | being gone | for | is being gone
 
-For him for whom there is motion of the being gone, it follows  
-that the being gone is without going, for the being gone is traversed.
+For one who holds `gamana` of `gamyamāna`, it follows  
+that `gamyamāna` is without `gati`, for `gamyamāna` is being gone.
 
 21.1 gamyamānasya gamane prasaktaṃ gamanadvayam |  
 🚻⨀⑥(gamyamāna) 🚻⨀⑦(gamana) 🚻⨀①🔽(ta)(prasakta) 🚻⨀①🆎(gamana+dvaya)  
-of the being gone | in the motion | follows | a pair of motions
+of being gone | in manner of going | follows | pair of manners of going
 
 21.2 yena tad gamyamānaṃ ca yac câtra gamanaṃ punaḥ || 2.5  
 *️⃣🤟🚻⨀③(yad) *️⃣🤟🚻⨀①(tad) 🚻⨀①🔽(māna)(gamyamāna) ⏏️(ca) *️⃣🤟🚻⨀①(yad) ⏏️(ca) ⏏️(atra) 🚻⨀①(gamana) ⏏️(punar)  
-by which | that | the being gone | and | which | and | here | motion | again
+by which | that | being gone | and | which | and | here | manner of going | further
 
-If there is motion of the being gone, a pair of motions follows:  
-that by which it is the being gone, and again the motion that is in it.
+When there is `gamana` of `gamyamāna`, a pair of `gamanāni` follows:  
+that by which it is `gamyamāna`, and the further `gamana` here.
 
 22.1 dvau gantārau prasajyete prasakte gamanadvaye |  
 🚹⨁①(dvi) 🚹⨁①(gantṛ) 🔵⨁🤟▶️(prasajyate) 🚻⨀⑦🔽(ta)(prasakta) 🚻⨀⑦🆎(gamana+dvaya)  
-two | goers | follow | follows | with a pair of motions
+two | seekers | follow | follows | in pair of manners of going
 
 22.2 gantāraṃ hi tiraskṛtya gamanaṃ nôpapadyate || 2.6  
 🚹⨀②(gantṛ) ⏏️(hi) 🔽(ya)(tiraskaroti) 🚻⨀①(gamana) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
-goer | for | having set aside | motion | not | is possible
+seeker | for | setting aside | manner of going | not | is possible
 
-When a pair of motions follows, two goers follow,  
-for motion is not possible when the goer is set aside.
+Two `gantṛ` (ones seeking liberation) follow when a pair of `gamanāni` follows,  
+for, setting aside a `gantṛ`, `gamana` is not possible.
 
 23.1 gantāraṃ cet tiraskṛtya gamanaṃ nôpapadyate |  
 🚹⨀②(gantṛ) ⏏️(cet) 🔽(ya)(tiraskaroti) 🚻⨀①(gamana) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
-goer | if | having set aside | motion | not | is possible
+seeker | if | setting aside | manner of going | not | is possible
 
 23.2 gamane ’sati gantâtha kuta eva bhaviṣyati || 2.7  
 🚻⨀⑦(gamana) 🚻⨀⑦🔽(at)🆎(na+sat) 🚹⨀①(gantṛ) ⏏️(atha) ⏏️(kutas) ⏏️(eva) 🟢⨀🤟⏭(bhavati)  
-with motion | not existing | goer | then | whence | indeed | will come to be
+in manner of going | not existing | seeker | then | whence | indeed | will be
 
-If motion is not possible when the goer is set aside,  
-then, when there is no motion, whence indeed will there be a goer?
+If, setting aside a `gantṛ`, `gamana` is not possible,  
+then when `gamana` does not exist, whence indeed will a `gantṛ` come to be?
 
 24.1 gantā na gacchate tāvad agantā naîva gacchati |  
-🚹⨀①(gantṛ) ⏏️(na) 🔵⨀🤟▶️(gacchati) ⏏️(tāvat) 🚹⨀①🆎(na+gantṛ) ⏏️(na) ⏏️(eva) 🟢⨀🤟▶️(gacchati)  
-goer | not | goes | to begin with | non-goer | not | indeed | goes
+🚹⨀①(gantṛ) ⏏️(na) 🟢⨀🤟▶️(gacchati) ⏏️(tāvat) 🚹⨀①🆎(na+gantṛ) ⏏️(na) ⏏️(eva) 🟢⨀🤟▶️(gacchati)  
+seeker | not | "goes" | first | non-seeker | not | indeed | "goes"
 
 24.2 anyo gantur agantuś ca kas tṛtīyo ’tha gacchati || 2.8  
 *️⃣🤟🚹⨀①(anya) 🚹⨀⑤(gantṛ) 🚹⨀⑤🆎(na+gantṛ) ⏏️(ca) *️⃣🤟🚹⨀①(kim) 🚹⨀①(tṛtīya) ⏏️(atha) 🟢⨀🤟▶️(gacchati)  
-other | than the goer | than the non-goer | and | what | third | then | goes
+other | than seeker | than non-seeker | and | what | third | then | "goes"
 
-To begin with, a goer does not go; a non-goer does not go at all;  
-and what third one, other than a goer and a non-goer, then goes?
+To begin with, a `gantṛ` does not "go"; an `agantṛ` (one not seeking liberation) does not "go" at all.  
+Other than a `gantṛ` and an `agantṛ`, what third one, then, "goes"?
 
 25.1 gantā tāvad gacchatîti katham evôpapatsyate |  
 🚹⨀①(gantṛ) ⏏️(tāvat) 🟢⨀🤟▶️(gacchati) ⏏️(iti) ⏏️(katham) ⏏️(eva) 🔵⨀🤟⏭(upapadyate)  
-goer | to begin with | goes | thus | how | indeed | will be possible
+seeker | first | "goes" | thus | how | indeed | will be possible
 
 25.2 gamanena vinā gantā yadā naîvôpapadyate || 2.9  
 🚻⨀③(gamana) ⏏️(vinā) 🚹⨀①(gantṛ) ⏏️(yadā) ⏏️(na) ⏏️(eva) 🔵⨀🤟▶️(upapadyate)  
-motion | without | goer | when | not | indeed | is possible
+manner of going | without | seeker | when | not | indeed | is possible
 
-To begin with, how indeed will 'a goer goes' be possible,  
-when a goer without motion is not possible at all?
+To begin with, how indeed will 'a `gantṛ` "goes"' be possible,  
+when a `gantṛ` without `gamana` is not possible at all?
 
 26.1 pakṣo gantā gacchatîti yasya tasya prasajyate |  
 🚹⨀①(pakṣa) 🚹⨀①(gantṛ) 🟢⨀🤟▶️(gacchati) ⏏️(iti) *️⃣🤟🚹⨀⑥(yad) *️⃣🤟🚹⨀⑥(tad) 🔵⨀🤟▶️(prasajyate)  
-position | goer | goes | thus | whose | for him | follows
+thesis | seeker | "goes" | thus | of whom | of him | follows
 
 26.2 gamanena vinā gantā gantur gamanam icchataḥ || 2.10  
 🚻⨀③(gamana) ⏏️(vinā) 🚹⨀①(gantṛ) 🚹⨀⑥(gantṛ) 🚻⨀②(gamana) 🚹⨀⑥🔽(at)(icchat)  
-motion | without | goer | of a goer | motion | of one maintaining
+manner of going | without | seeker | of seeker | manner of going | maintaining
 
-For him whose thesis is 'a goer goes', it follows  
-that there is a goer without motion, since he wants motion for a goer.
+For one whose thesis is 'a `gantṛ` "goes"', it follows  
+that there is a `gantṛ` without `gamana`, since one maintains `gamana` of a `gantṛ`.
 
 27.1 gamane dve prasajyete gantā yady uta gacchati |  
 🚻⨁①(gamana) 🚻⨁①(dvi) 🔵⨁🤟▶️(prasajyate) 🚹⨀①(gantṛ) ⏏️(yadi) ⏏️(uta) 🟢⨀🤟▶️(gacchati)  
-motions | two | follow | goer | if | indeed | goes
+manners of going | two | follow | seeker | if | moreover | proceeds
 
 27.2 gantêti câjyate yena gantā san yac ca gacchati || 2.11  
 🚹⨀①(gantṛ) ⏏️(iti) ⏏️(ca) 🔵⨀🤟▶️(ajyate) *️⃣🤟🚻⨀③(yad) 🚹⨀①(gantṛ) 🚹⨀①🔽(at)(sat) *️⃣🤟🚻⨀②(yad) ⏏️(ca) 🟢⨀🤟▶️(gacchati)  
-goer | thus | and | is made manifest | by which | goer | being | which | and | goes
+seeker | thus | and | is manifested | by which | seeker | being | which | and | undergoes
 
-If a goer indeed goes, two motions follow:  
-that by which he is made manifest as 'goer', and that which he goes, being a goer.
+Two `gamanāni` follow if, moreover, a `gantṛ` proceeds:  
+that by which one is manifested as '`gantṛ`', and that which, being a `gantṛ`, one undergoes.
 
 28.1 gate nârabhyate gantuṃ gantuṃ nârabhyate ’gate |  
 🚻⨀⑦🔽(ta)(gata) ⏏️(na) 🔵⨀🤟▶️(ārabhyate) 🔽(tum)(gacchati) 🔽(tum)(gacchati) ⏏️(na) 🔵⨀🤟▶️(ārabhyate) 🚻⨀⑦🔽(ta)🆎(na+gata)  
-in the gone | not | is begun | to go | to go | not | is begun | in the not gone
+in gone | not | is begun | to proceed | to proceed | not | is begun | in not gone
 
 28.2 nârabhyate gamyamāne gantum ārabhyate kuha || 2.12  
 ⏏️(na) 🔵⨀🤟▶️(ārabhyate) 🚻⨀⑦(gamyamāna) 🔽(tum)(gacchati) 🔵⨀🤟▶️(ārabhyate) ⏏️(kuha)  
-not | is begun | in the being gone | to go | is begun | where
+not | is begun | in being gone | to proceed | is begun | where
 
-One does not begin to go in the gone; one does not begin to go in the not gone;  
-one does not begin in the being gone. Where does one begin to go?
+In `gata` one does not begin to proceed; one does not begin to proceed in `agata`;  
+one does not begin in `gamyamāna` — where does one begin to proceed?
 
 29.1 prāg asti gamanārambhād gamyamānaṃ na no gatam |  
 ⏏️(prāk) 🟢⨀🤟▶️(asti) 🚹⨀⑤🆎(gamana+ārambha) 🚻⨀①🔽(māna)(gamyamāna) ⏏️(na) ⏏️(no) 🚻⨀①🔽(ta)(gata)  
-before | exists | the beginning of motion | the being gone | not | nor | the gone
+prior to | exists | beginning of manner of going | being gone | not | nor | gone
 
 29.2 yatrârabhyeta gamanam agate gamanaṃ kutaḥ || 2.13  
 ⏏️(yatra) 🔴⨀🤟⏯(ārabhyate) 🚻⨀①(gamana) 🚻⨀⑦🔽(ta)🆎(na+gata) 🚻⨀①(gamana) ⏏️(kutas)  
-where | would be begun | motion | in the not gone | motion | whence
+where | would be begun | manner of going | in not gone | manner of going | whence
 
-Before the beginning of motion there is neither a being gone nor a gone,  
-where motion might be begun; and in the not gone, whence motion?
+Prior to the beginning of `gamana` neither `gamyamāna` nor `gata` exists,  
+where `gamana` could be begun; in `agata`, whence is `gamana`?
 
 30.1 gataṃ kiṃ gamyamānaṃ kim agataṃ kiṃ vikalpyate |  
-🚻⨀①🔽(ta)(gata) *️⃣🤟🚻⨀①(kim) 🚻⨀①🔽(māna)(gamyamāna) *️⃣🤟🚻⨀①(kim) 🚻⨀①🔽(ta)🆎(na+gata) *️⃣🤟🚻⨀①(kim) 🔵⨀🤟▶️(vikalpyate)  
-the gone | what | the being gone | what | the not gone | what | is imagined
+🚻⨀①🔽(ta)(gata) ⏏️(kim) 🚻⨀①🔽(māna)(gamyamāna) ⏏️(kim) 🚻⨀①🔽(ta)🆎(na+gata) ⏏️(kim) 🔵⨀🤟▶️(vikalpyate)  
+gone | why | being gone | why | not gone | why | is conceptualised
 
 30.2 adṛśyamāna ārambhe gamanasyaîva sarvathā || 2.14  
 🚹⨀⑦🔽(māna)🆎(na+dṛśyamāna) 🚹⨀⑦(ārambha) 🚻⨀⑥(gamana) ⏏️(eva) ⏏️(sarvathā)  
-not being seen | with the beginning | of motion | indeed | in every way
+not being seen | in beginning | of manner of going | indeed | in any way
 
-What is imagined as gone, what as being gone, what as not gone,  
-when a beginning of motion is indeed not seen in any way?
+Why is `gata` conceptualised, why `gamyamāna`, why `agata`,  
+when the beginning of `gamana` is indeed not seen in any way?
 
 31.1 gantā na tiṣṭhate tāvad agantā naîva tiṣṭhati |  
 🚹⨀①(gantṛ) ⏏️(na) 🔵⨀🤟▶️(tiṣṭhati) ⏏️(tāvat) 🚹⨀①🆎(na+gantṛ) ⏏️(na) ⏏️(eva) 🟢⨀🤟▶️(tiṣṭhati)  
-goer | not | stops | to begin with | non-goer | not | indeed | stops
+seeker | not | stops | first | non-seeker | not | indeed | stops
 
 31.2 anyo gantur agantuś ca kas tṛtīyo ’tha tiṣṭhati || 2.15  
 *️⃣🤟🚹⨀①(anya) 🚹⨀⑤(gantṛ) 🚹⨀⑤🆎(na+gantṛ) ⏏️(ca) *️⃣🤟🚹⨀①(kim) 🚹⨀①(tṛtīya) ⏏️(atha) 🟢⨀🤟▶️(tiṣṭhati)  
-other | than the goer | than the non-goer | and | what | third | then | stops
+other | than seeker | than non-seeker | and | what | third | then | stops
 
-To begin with, a goer does not stand still; a non-goer does not stand still at all;  
-and what third one, other than a goer and a non-goer, then stands still?
+To begin with, a `gantṛ` does not stop; an `agantṛ` does not stop at all.  
+Other than a `gantṛ` and an `agantṛ`, what third one, then, stops?
 
 32.1 gantā tāvat tiṣṭhatîti katham evôpapatsyate |  
 🚹⨀①(gantṛ) ⏏️(tāvat) 🟢⨀🤟▶️(tiṣṭhati) ⏏️(iti) ⏏️(katham) ⏏️(eva) 🔵⨀🤟⏭(upapadyate)  
-goer | to begin with | stops | thus | how | indeed | will be possible
+seeker | first | stops | thus | how | indeed | will be possible
 
 32.2 gamanena vinā gantā yadā naîvôpapadyate || 2.16  
 🚻⨀③(gamana) ⏏️(vinā) 🚹⨀①(gantṛ) ⏏️(yadā) ⏏️(na) ⏏️(eva) 🔵⨀🤟▶️(upapadyate)  
-motion | without | goer | when | not | indeed | is possible
+manner of going | without | seeker | when | not | indeed | is possible
 
-To begin with, how indeed will 'a goer stands still' be possible,  
-when a goer without motion is not possible at all?
+To begin with, how indeed will 'a `gantṛ` stops' be possible,  
+when a `gantṛ` without `gamana` is not possible at all?
 
 33.1 na tiṣṭhate gamyamānān na gatān nâgatād api |  
 ⏏️(na) 🔵⨀🤟▶️(tiṣṭhati) 🚻⨀⑤(gamyamāna) ⏏️(na) 🚻⨀⑤🔽(ta)(gata) ⏏️(na) 🚻⨀⑤🔽(ta)🆎(na+gata) ⏏️(api)  
-not | stops | from the being gone | not | from the gone | not | from the not gone | even
+not | stops | from being gone | not | from gone | not | from not gone | even
 
 33.2 gamanaṃ saṃpravṛttiś ca nivṛttiś ca gateḥ samā || 2.17  
-🚻⨀①(gamana) 🚺⨀①(saṃpravṛtti) ⏏️(ca) 🚺⨀①(nivṛtti) ⏏️(ca) 🚺⨀⑥(gati) 🚺⨀①(sama)  
-motion | commencement | and | ceasing | and | to going | equal
+🚻⨀①(gamana) 🚺⨀①(saṃpravṛtti) ⏏️(ca) 🚺⨀①(nivṛtti) ⏏️(ca) 🚺⨀⑥(gati) *️⃣🤟🚺⨀①(sama)  
+manner of going | commencement | and | cessation | and | of path / way | same
 
-One does not come to a stand from the being gone, nor from the gone, nor even from the not gone;  
-the starting and the stopping of motion are the same as going.
+One does not stop from `gamyamāna`, nor from `gata`, nor even from `agata`;  
+`gamana`, commencement, and cessation are the same as `gati`.
 
 34.1 yad eva gamanaṃ gantā sa evêti na yujyate |  
 *️⃣🤟🚻⨀①(yad) ⏏️(eva) 🚻⨀①(gamana) 🚹⨀①(gantṛ) *️⃣🤟🚹⨀①(tad) ⏏️(eva) ⏏️(iti) ⏏️(na) 🔵⨀🤟▶️(yujyate)  
-which | just | motion | goer | that | just | thus | not | is fitting
+which | very | manner of going | seeker | that | very | thus | not | is fitting
 
 34.2 anya eva punar gantā gater iti na yujyate || 2.18  
 *️⃣🤟🚹⨀①(anya) ⏏️(eva) ⏏️(punar) 🚹⨀①(gantṛ) 🚺⨀⑤(gati) ⏏️(iti) ⏏️(na) 🔵⨀🤟▶️(yujyate)  
-other | indeed | moreover | goer | than going | thus | not | is fitting
+other | indeed | again | seeker | than path / way | thus | not | is fitting
 
-'The goer is the very same as the motion': this is not fitting;  
-'the goer is indeed other than the going': this again is not fitting.
+'Whatever is `gamana` is that very `gantṛ`': this is not fitting;  
+'that `gantṛ` is indeed other than `gati`': this again is not fitting.
 
 35.1 yad eva gamanaṃ gantā sa eva hi bhaved yadi |  
 *️⃣🤟🚻⨀①(yad) ⏏️(eva) 🚻⨀①(gamana) 🚹⨀①(gantṛ) *️⃣🤟🚹⨀①(tad) ⏏️(eva) ⏏️(hi) 🟢⨀🤟⏯(bhavati) ⏏️(yadi)  
-which | just | motion | goer | that | just | indeed | would be | if
+which | very | manner of going | seeker | that | very | for | were | if
 
 35.2 ekībhāvaḥ prasajyeta kartuḥ karmaṇa eva ca || 2.19  
 🚹⨀①(ekībhāva) 🔴⨀🤟⏯(prasajyate) 🚹⨀⑥(kartṛ) 🚻⨀⑥(karman) ⏏️(eva) ⏏️(ca)  
-becoming one | would follow | of agent | of action | indeed | and
+oneness | would follow | of agent | of action | indeed | and
 
-For if the goer were the very same as the motion,  
-it would follow that agent and `karman` (action) are indeed one.
+For if whatever is `gamana` were that very `gantṛ`,  
+oneness of `kartṛ` (agent) and of `karman` (action) would indeed follow.
 
 36.1 anya eva punar gantā gater yadi vikalpyate |  
 *️⃣🤟🚹⨀①(anya) ⏏️(eva) ⏏️(punar) 🚹⨀①(gantṛ) 🚺⨀⑤(gati) ⏏️(yadi) 🔵⨀🤟▶️(vikalpyate)  
-other | indeed | moreover | goer | than going | if | is imagined
+other | indeed | again | seeker | than path / way | if | is conceptualised
 
 36.2 gamanaṃ syād ṛte gantur gantā syād gamanād ṛte || 2.20  
 🚻⨀①(gamana) 🟢⨀🤟⏯(asti) ⏏️(ṛte) 🚹⨀⑤(gantṛ) 🚹⨀①(gantṛ) 🟢⨀🤟⏯(asti) 🚻⨀⑤(gamana) ⏏️(ṛte)  
-motion | would exist | without | a goer | goer | would exist | motion | without
+manner of going | would be | without | from seeker | seeker | would be | from manner of going | without
 
-If, again, the goer is imagined as indeed other than the going,  
-there would be motion without a goer and a goer without motion.
+If, on the other hand, `gantṛ` is conceptualised as indeed other than `gati`,  
+there would be `gamana` without a `gantṛ`, and a `gantṛ` without `gamana`.
 
 37.1 ekībhāvena vā siddhir nānābhāvena vā yayoḥ |  
-🚹⨀③(ekībhāva) ⏏️(vā) 🚺⨀①(siddhi) 🚹⨀③🆎(nānā+bhāva) ⏏️(vā) *️⃣🤟🚻⨁⑥(yad)  
-by being one | or | establishment | by being different | or | of which two  
+🚹⨀③(ekībhāva) ⏏️(vā) 🚺⨀①(siddhi) 🚹⨀③🆎(nānā+bhāva) ⏏️(vā) *️⃣🤟🚹⨁⑥(yad)  
+by oneness | or | establishment | by separateness | or | of which two
 
 37.2 na vidyate tayoḥ siddhiḥ kathaṃ nu khalu vidyate || 2.21  
-⏏️(na) 🔵⨀🤟▶️(vidyate) *️⃣🤟🚻⨁⑥(tad) 🚺⨀①(siddhi) ⏏️(katham) ⏏️(nu) ⏏️(khalu) 🔵⨀🤟▶️(vidyate)  
+⏏️(na) 🔵⨀🤟▶️(vidyate) *️⃣🤟🚹⨁⑥(tad) 🚺⨀①(siddhi) ⏏️(katham) ⏏️(nu) ⏏️(khalu) 🔵⨀🤟▶️(vidyate)  
 not | is found | of those two | establishment | how | then | indeed | is found
 
-The two whose establishment is found neither as one nor as different:  
-how, indeed, is the establishment of those two found?
+Those two whose establishment either by oneness or by separateness  
+is not found—how then indeed is the establishment of those two found?
 
 38.1 gatyā yayâjyate gantā gatiṃ tāṃ sa na gacchati |  
 🚺⨀③(gati) *️⃣🤟🚺⨀③(yad) 🔵⨀🤟▶️(ajyate) 🚹⨀①(gantṛ) 🚺⨀②(gati) *️⃣🤟🚺⨀②(tad) *️⃣🤟🚹⨀①(tad) ⏏️(na) 🟢⨀🤟▶️(gacchati)  
-by going | by which | is made manifest | goer | going | that | he | not | goes
+by path / way | by which | is manifested | seeker | path / way | that | one | not | undergoes
 
 38.2 yasmān na gatipūrvo ’sti kaścit kiṃcid dhi gacchati || 2.22  
-⏏️(yasmāt) ⏏️(na) 🚹⨀①🆎(gati+pūrva) 🟢⨀🤟▶️(asti) *️⃣🤟🚹⨀①(kaścit) *️⃣🤟🚻⨀②(kaścit) ⏏️(hi) 🟢⨀🤟▶️(gacchati)  
-because | not | prior to the going | exists | anyone | something | indeed | goes
+⏏️(yasmāt) ⏏️(na) *️⃣🤟🚹⨀①🆎(gati+pūrva) 🟢⨀🤟▶️(asti) *️⃣🤟🚹⨀①(kaścit) *️⃣🤟🚻⨀②(kaścit) ⏏️(hi) 🟢⨀🤟▶️(gacchati)  
+because | not | prior to path / way | exists | someone | something | for | proceeds to
 
-The going by which a goer is made manifest: that going he does not go,  
-since he does not exist before the going; for someone goes somewhere.
+By whatever `gati` a `gantṛ` is manifested, that `gati` one does not undergo,  
+because one does not exist prior to `gati`; for someone proceeds to something.
 
 39.1 gatyā yayâjyate gantā tato ’nyāṃ sa na gacchati |  
 🚺⨀③(gati) *️⃣🤟🚺⨀③(yad) 🔵⨀🤟▶️(ajyate) 🚹⨀①(gantṛ) ⏏️(tatas) *️⃣🤟🚺⨀②(anya) *️⃣🤟🚹⨀①(tad) ⏏️(na) 🟢⨀🤟▶️(gacchati)  
-by the going | by which | is made manifest | goer | than that | another | he | not | goes
+by path / way | by which | is manifested | seeker | than that | other | one | not | undergoes
 
 39.2 gatī dve nôpapadyete yasmād ekatra gantari || 2.23  
 🚺⨁①(gati) 🚺⨁①(dvi) ⏏️(na) 🔵⨁🤟▶️(upapadyate) ⏏️(yasmāt) ⏏️(ekatra) 🚹⨀⑦(gantṛ)  
-goings | two | not | are possible | because | in one | in a goer
+paths / ways | two | not | are possible | because | in one | in seeker
 
-He does not go a going other than that by which the goer is made manifest,  
-since two goings are not possible in a single goer.
+By whatever `gati` a `gantṛ` is manifested, one does not undergo another than that,  
+because two `gatayaḥ` are not possible in a single `gantṛ`.
 
 40.1 sadbhūto gamanaṃ gantā triprakāraṃ na gacchati |  
 🚹⨀①🆎(sad+bhūta) 🚻⨀②(gamana) 🚹⨀①(gantṛ) 🚻⨀②🆎(tri+prakāra) ⏏️(na) 🟢⨀🤟▶️(gacchati)  
-really existing | motion | goer | of three kinds | not | goes
+existent | manner of going | seeker | threefold | not | undergoes
 
 40.2 nâsadbhūto ’pi gamanaṃ triprakāraṃ sa gacchati || 2.24  
 ⏏️(na) 🚹⨀①🆎(na+sad+bhūta) ⏏️(api) 🚻⨀②(gamana) 🚻⨀②🆎(tri+prakāra) *️⃣🤟🚹⨀①(tad) 🟢⨀🤟▶️(gacchati)  
-not | not really existing | even | motion | of three kinds | he | goes
+not | non-existent | even | manner of going | threefold | that | undergoes
 
-A really existing goer does not go the motion of three kinds;  
-nor does he, when not really existing, go the motion of three kinds.
+An existent `gantṛ` does not undergo the threefold `gamana`;  
+nor even does a non-existent `gantṛ` undergo the threefold `gamana`.
 
 41.1 gamanaṃ sadasadbhūtaḥ triprakāraṃ na gacchati |  
 🚻⨀②(gamana) 🚹⨀①🔽(ta)🆎(sad+na+sat+bhūta) 🚻⨀②🆎(tri+prakāra) ⏏️(na) 🟢⨀🤟▶️(gacchati)  
-motion | both really and not really existing | of three kinds | not | goes
+manner of going | existent and non-existent | threefold | not | undergoes
 
 41.2 tasmād gatiś ca gantā ca gantavyaṃ ca na vidyate || 2.25  
 ⏏️(tasmāt) 🚺⨀①(gati) ⏏️(ca) 🚹⨀①(gantṛ) ⏏️(ca) 🚻⨀①🔽(tavya)(gantavya) ⏏️(ca) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
-therefore | going | and | goer | and | what is to be gone to | and | not | is found
+therefore | path / way | and | seeker | and | destination / goal | and | not | is found
 
-One who both really exists and does not really exist does not go the motion of three kinds;  
-therefore going, goer and what is to be traversed are not found.
+One who is both existent and non-existent does not undergo the threefold `gamana`;  
+therefore `gati`, `gantṛ`, and `gantavya` (destination / goal) are not found.
 
 ## The third chapter, named the Examination of the Sense Bases
 
@@ -502,7 +502,7 @@ not | adequate | example of fire | of seeing | for the proof
 together with seeing | that | refuted | by what is being gone over, what is gone and what is not gone
 
 The example of fire is not adequate for establishing seeing;  
-together with seeing, it has been answered by the being gone, the gone and the not gone.
+together with seeing, it has been answered by `gamyamāna`, `gata` and `agata`.
 
 45.1 nâpaśyamānaṃ bhavati yadā kiṃcana darśanam |  
 ⏏️(na) 🚻⨀①🔽(māna)(apaśyamāna) 🟢⨀🤟▶️(bhavati) ⏏️(yadā) *️⃣🤟🚻⨀①(kaścana) 🚻⨀①(darśana)  
@@ -569,7 +569,7 @@ separated from the cause of form | not | form | is perceived
 🚻⨀③(rūpa) ⏏️(api) ⏏️(na) 🚻⨀①🔽(ta)(nirmukta) 🔵⨀🤟▶️(dṛśyate) 🚻⨀①🆎(rūpa+kāraṇa)  
 from form | too | not | separated | is seen | cause of form
 
-Form is not perceived apart from the cause of form;  
+`Rūpa` (form) is not perceived apart from the cause of form;  
 the cause of form, too, is not seen apart from form.
 
 51.1 rūpakāraṇanirmukte rūpe rūpaṃ prasajyate |  
@@ -635,7 +635,7 @@ of feeling, mind and apperception | of mental constructions | and | in every way
 *️⃣🤟🚹⨂⑥(sarva) ⏏️(eva) 🚹⨂⑥(bhāva) 🚻⨀③(rūpa) ⏏️(eva) *️⃣🤟🚹⨀①(sama) 🚹⨀①(krama)  
 of all | indeed | of existents | with form | just | the same | procedure
 
-For feeling, mind and apperception, and for `saṃskāras` (mental constructions), in every respect,  
+For `vedanā` (feeling), `citta` (mind) and `saṃjñā` (apperception), and for `saṃskārāḥ` (mental constructions), in every respect,  
 indeed for all existents, the procedure is the same as for form itself.
 
 57.1 vigrahe yaḥ parīhāraṃ kṛte śūnyatayā vadet |  
@@ -737,7 +737,7 @@ therefore | not | existent | not | non-existent | not | the characterised | not 
 space | equal to space | components | five | which | other
 
 Therefore neither an existent nor a non-existent, neither what is characterised nor even a characteristic,  
-is space; the other five `dhātus` (components) are the same as space.
+is space; the other five `dhātavaḥ` (components) are the same as space.
 
 66.1 astitvaṃ ye tu paśyanti nāstitvaṃ câlpabuddhayaḥ |  
 🚻⨀②🔽(tva)(astitva) *️⃣🤟🚹⨂①(yad) ⏏️(tu) 🟢⨂🤟▶️(paśyati) 🚻⨀②🔽(tva)(nāstitva) ⏏️(ca) 🚹⨂①🆎(alpa+buddhi)  
@@ -860,7 +860,7 @@ thus | with the impassioned | of passion | establishment | not | together | not 
 like passion | of all phenomena | establishment | not | together | not | not together
 
 Thus passion is not established either together with the impassioned or not together;  
-like passion, all `dharmas` (phenomena) are established neither together nor not together.
+like passion, all `dharmāḥ` (phenomena) are established neither together nor not together.
 
 ## The seventh chapter, named the Examination of Arising, Enduring and Dissolution
 
@@ -1016,7 +1016,7 @@ not | what is arising | not | what has arisen | not | the unarisen | in any way
 arises | that | explained | by what is being gone, the gone and the not gone
 
 Neither what is arising, nor the arisen, nor the unarisen arises in any way;  
-that has been explained by the being gone, the gone and the not gone.
+that has been explained by `gamyamāna`, `gata` and `agata`.
 
 91.1 utpadyamānam utpattāv idaṃ na kramate yadā |  
 🚻⨀①🔽(māna)(utpadyamāna) 🚺⨀⑦(utpatti) *️⃣🤟🚻⨀①(idam) ⏏️(na) 🔵⨀🤟▶️(krāmati) ⏏️(yadā)  
@@ -1037,7 +1037,7 @@ in dependence | whatever | whatever | comes to be | that | that | stilled | by i
 ⏏️(tasmāt) 🚻⨀①🔽(māna)(utpadyamāna) ⏏️(ca) 🚻⨀①🔽(ta)(śānta) 🚺⨀①(utpatti) ⏏️(eva) ⏏️(ca)  
 therefore | what is arising | and | stilled | arising | indeed | and  
 
-Whatever comes to be contingently is calm in respect of intrinsic nature;  
+Whatever comes to be contingently is calm in respect of `svabhāva` (intrinsic nature);  
 therefore what is arising is calm, and so indeed is arising.
 
 93.1 yadi kaścid anutpanno bhāvaḥ saṃvidyate kvacit |  
@@ -1180,8 +1180,8 @@ when | indeed | of all phenomena | arising | not | is possible
 ⏏️(tadā) ⏏️(eva) 🚹⨂⑥🆎(sarva+dharma) 🚹⨀①(nirodha) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
 then | indeed | of all phenomena | cessation | not | is possible
 
-Just when the arising of all `dharmas` (phenomena) is not possible,  
-just then the cessation of all `dharmas` is not possible.
+Just when the arising of all `dharmāḥ` (phenomena) is not possible,  
+just then the cessation of all `dharmāḥ` is not possible.
 
 106.1 sataś ca tāvad bhāvasya nirodho nôpapadyate |  
 🚹⨀⑥🔽(at)(sat) ⏏️(ca) ⏏️(tāvat) 🚹⨀⑥(bhāva) 🚹⨀①(nirodha) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
@@ -1248,7 +1248,7 @@ really existing | agent | action | really existing | not | performs | this
 🚹⨀①(kāraka) ⏏️(na) ⏏️(api) 🚹⨀①🆎(na+sad+bhūta) 🚻⨀②(karman) 🚻⨀②🆎(na+sad+bhūta) 🔵⨀🤟▶️(īhate)  
 agent | not | too | not really existing | action | not really existing | attempts
 
-This really existing agent does not do a really existing `karman` (action);  
+This really existing agent does not do a really existing `karman` (object of action);  
 nor does a not really existing agent strive for a not really existing `karman`.
 
 112.1 sadbhūtasya kriyā nâsti karma ca syād akartṛkam |  
@@ -1527,7 +1527,7 @@ if | firewood | would be | fire | oneness | of agent and action
 *️⃣🤟🚹⨀①(anya) ⏏️(ced) 🚻⨀⑤(indhana) 🚹⨀①(agni) 🚻⨀⑤(indhana) ⏏️(api) ⏏️(ṛte) 🟢⨀🤟⏯(bhavati)  
 different | if | from firewood | fire | from firewood | even | apart | would exist
 
-If firewood were fire, agent and `karman` (object) would be one;  
+If firewood were fire, agent and `karman` (object of action) would be one;  
 if fire were other than firewood, it would exist even without firewood.
 
 137.1 nityapradīpta eva syād apradīpanahetukaḥ |  
@@ -1660,7 +1660,7 @@ comes | from elsewhere | not | fire | in firewood | fire | not | is found
 likewise | in the case of firewood | the rest | stated | by what is being gone over, the gone and the not gone
 
 Fire does not come from elsewhere; fire is not found in firewood;  
-likewise, as to firewood, the rest has been stated by the being gone, the gone and the not gone.
+likewise, as to firewood, the rest has been stated by `gamyamāna`, `gata` and `agata`.
 
 149.1 indhanaṃ punar agnir na nâgnir anyatra cêndhanāt |  
 🚻⨀①(indhana) ⏏️(punar) 🚹⨀①(agni) ⏏️(na) ⏏️(na) 🚹⨀①(agni) ⏏️(anyatra) ⏏️(ca) 🚻⨀⑤(indhana)  
@@ -1795,7 +1795,7 @@ by itself | made | made by another | by the two | made | without primary cause
 🚻⨀①(duḥkha) ⏏️(iti) *️⃣🤟🚹⨀①(eka) 🟢⨂🤟▶️(icchati) *️⃣🤟🚻⨀①(tad) ⏏️(ca) 🚻⨀①(kārya) ⏏️(na) 🔵⨀🤟▶️(yujyate)  
 dissatisfaction | thus | some | maintain | that | and | effect | not | is fitting  
 
-Some maintain that `duḥkha` (dissatisfaction) is made by itself, made by another, made by both, or without a primary cause;  
+Some maintain that `duḥkha` (suffering) is made by itself, made by another, made by both, or without a primary cause;  
 and that it is something made is not fitting.
 
 161.1 svayaṃ kṛtaṃ yadi bhavet pratītya na tato bhavet |  
@@ -1807,7 +1807,7 @@ by itself | made | if | were | depending | not | then | would be
 collections | these | those | collections | come to be | depending on | for
 
 If it were made by itself, then it would not come to be contingently;  
-for those `skandhas` (collections) come to be contingent on these `skandhas`.
+for those `skandhāḥ` (collections) come to be contingent on these `skandhāḥ`.
 
 162.1 yady amībhya ime ’nye syur ebhyo vâmī pare yadi |  
 ⏏️(yadi) *️⃣🤟🚹⨂⑤(adas) *️⃣🤟🚹⨂①(idam) *️⃣🤟🚹⨂①(anya) 🟢⨂🤟⏯(asti) *️⃣🤟🚹⨂⑤(idam) ⏏️(vā) *️⃣🤟🚹⨂①(adas) *️⃣🤟🚹⨂①(para) ⏏️(yadi)  
@@ -1897,7 +1897,7 @@ that | false | of deceptive nature | which | Bhagavān | thus | said
 all | and | of deceptive nature | mental constructions | therefore | they | false
 
 'Whatever has a deceptive nature is false', so the Bhagavān said;  
-and all `saṃskāras` (mental constructions) have a deceptive nature; therefore they are false.
+and all `saṃskārāḥ` (mental constructions) have a deceptive nature; therefore they are false.
 
 170.1 tan mṛṣā moṣadharmaṃ yad yadi kiṃ tatra muṣyate |  
 *️⃣🤟🚻⨀①(tad) ⏏️(mṛṣā) 🚻⨀①🆎(moṣa+dharma) *️⃣🤟🚻⨀①(yad) ⏏️(yadi) *️⃣🤟🚻⨀①(kim) ⏏️(tatra) 🔵⨀🤟▶️(muṣyate)  
@@ -1973,7 +1973,7 @@ emptiness | of all views | proclaimed | escape | by the Conquerors
 *️⃣🤟🚹⨂⑥(yad) ⏏️(tu) 🚺⨀①🆎(śūnyatā+dṛṣṭi) *️⃣🤟🚹⨂②(tad) 🚹⨂②🔽(ya)🆎(na+sādhya) 🔵⨂🤟🔄(bhāṣate)  
 of whom | but | view of emptiness | them | incurable | declared
 
-`Śūnyatā` is proclaimed by the Conquerors as the way out of all `dṛṣṭis` (views);  
+`Śūnyatā` is proclaimed by the Conquerors as the way out of all `dṛṣṭayaḥ` (views);  
 but those who have the `dṛṣṭi` of `śūnyatā` they have called incurable.
 
 ## The fourteenth chapter, named the Examination of Conjunction
@@ -1998,7 +1998,7 @@ thus | passion | and | the impassioned | and | the object of passion | and | sho
 in a threefold way | remaining | defilements | and | remaining | sense bases | and
 
 So should passion, the impassioned and what is to be impassioned about be seen,  
-and the remaining `kleśas` (defilements) and the remaining `āyatanas` (sense bases), in the threefold way.
+and the remaining `kleśāḥ` (defilements) and the remaining `āyatanāni` (sense bases), in the threefold way.
 
 179.1 anyenânyasya saṃsargas tac cânyatvaṃ na vidyate |  
 *️⃣🤟🚻⨀③(anya) *️⃣🤟🚻⨀⑥(anya) 🚹⨀①(saṃsarga) *️⃣🤟🚻⨀①(tad) ⏏️(ca) 🚻⨀①🔽(tva)(anyatva) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
@@ -2199,7 +2199,7 @@ mental constructions | transmigrate | if | not | permanent | transmigrate | they
 🟢⨂🤟▶️(saṃsarati) ⏏️(ca) ⏏️(na) 🚹⨂①(anitya) 🚹⨀⑦(sattva) ⏏️(api) *️⃣🤟🚹⨀①(etad) *️⃣🤟🚹⨀①(sama) 🚹⨀①(krama)  
 transmigrate | and | not | impermanent | in the case of a being | too | this | same | procedure
 
-If `saṃskāras` (mental constructions) wander on, they do not wander on as permanent,  
+If `saṃskārāḥ` (mental constructions) wander on, they do not wander on as permanent,  
 nor do they wander on as impermanent; for a being too this procedure is the same.
 
 197.1 pudgalaḥ saṃsarati cet skandhāyatanadhātuṣu |  
@@ -2210,7 +2210,7 @@ person | transmigrates | if | in the collections, sense bases and components
 ⏏️(pañcadhā) 🚹⨀①🔽(māna)(mṛgyate) *️⃣🤟🚹⨀①(adas) ⏏️(na) 🟢⨀🤟▶️(asti) *️⃣🤟🚹⨀①(kim) 🟢⨀🤟⏭(saṃsarati)  
 in five ways | being sought | that one | not | exists | who | will transmigrate
 
-If the person wanders on, then, sought in five ways among the `skandhas` (collections), `āyatanas` (sense bases) and `dhātus` (components),  
+If the person wanders on, then, sought in five ways among the `skandhāḥ` (collections), `āyatanāni` (sense bases) and `dhātavaḥ` (components),  
 he does not exist; who will wander on?
 
 198.1 upādānād upādānaṃ saṃsaran vibhavo bhavet |  
@@ -2232,7 +2232,7 @@ of mental constructions | not | extinguishment | in any way | is possible
 🚹⨀⑥(sattva) ⏏️(api) ⏏️(na) 🚻⨀①(nirvāṇa) ⏏️(kathaṃcit) 🔵⨀🤟▶️(upapadyate)  
 of a being | too | not | extinguishment | in any way | is possible
 
-The `nirvāṇa` (extinguishment) of `saṃskāras` is not possible in any way;  
+The `nirvāṇa` (extinguishment) of `saṃskārāḥ` is not possible in any way;  
 the `nirvāṇa` of a being too is not possible in any way.
 
 200.1 na badhyante na mucyanta udayavyayadharmiṇaḥ |  
@@ -2243,7 +2243,7 @@ not | are bound | not | are released | having the nature of arising and passing 
 🚹⨂①(saṃskāra) ⏏️(pūrvavat) 🚹⨀①(sattva) 🔵⨀🤟▶️(badhyate) ⏏️(na) ⏏️(na) 🔵⨀🤟▶️(mucyate)  
 mental constructions | as before | being | is bound | not | not | is released
 
-`Saṃskāras`, whose nature is rising and falling, are not bound and are not released;  
+`Saṃskārāḥ`, whose nature is rising and falling, are not bound and are not released;  
 as before, a being is not bound and is not released.
 
 201.1 bandhanaṃ ced upādānaṃ sopādāno na badhyate |  
@@ -2266,7 +2266,7 @@ would bind | bondage | granted | to the one to be bound | prior | would be | if
 not | and | exists | that | the rest | stated | by what is being gone over, the gone over and the not gone over
 
 Bondage could admittedly bind if it existed before the one to be bound,  
-and it does not; the rest has been stated through the being gone, the gone and the not gone.
+and it does not; the rest has been stated through `gamyamāna`, `gata` and `agata`.
 
 203.1 baddho na mucyate tāvad abaddho naîva mucyate |  
 🚹⨀①🔽(ta)(baddha) ⏏️(na) 🔵⨀🤟▶️(mucyate) ⏏️(tāvat) 🚹⨀①🔽(ta)🆎(na+baddha) ⏏️(na) ⏏️(eva) 🔵⨀🤟▶️(mucyate)  
@@ -2312,7 +2312,7 @@ restraining oneself | thought | benefiting others | and | which
 friendly | that | dharma | that | seed | of fruit | having passed away | and | here | and
 
 The thought that restrains oneself and that benefits others,  
-the friendly thought: that is `dharma` (righteousness); that is the seed of fruit both hereafter and here.
+the friendly thought: that is `dharma` (merit); that is the seed of fruit both hereafter and here.
 
 207.1 cetanā cetayitvā ca karmôktaṃ paramarṣiṇā |  
 🚺⨀①(cetanā) 🔽(tvā)(cetayati) ⏏️(ca) 🚻⨀①(karman) 🚻⨀①🔽(ta)(ukta) 🚹⨀③(paramarṣi)  
@@ -2356,7 +2356,7 @@ following from use | merit | non-merit | and | of the same kind
 volition | and | thus | seven | these | phenomena | manifestations of action | considered
 
 merit that follows on use, and demerit of the same kind,  
-and intention: so these seven `dharmas` are held to make `karman` manifest.
+and intention: so these seven `dharmāḥ` (phenomena) are held to make `karman` manifest.
 
 211.1 tiṣṭhaty ā pākakālāc cet karma tan nityatām iyāt |  
 🟢⨀🤟▶️(tiṣṭhati) ⏏️(ā) 🚹⨀⑤🆎(pāka+kāla) ⏏️(cet) 🚻⨀①(karman) *️⃣🤟🚻⨀①(tad) 🚺⨀②🔽(tā)(nityatā) 🟢⨀🤟⏯(eti)  
@@ -2466,7 +2466,7 @@ by giving up | not | to be given up | to be given up by cultivation | only | or
 therefore | by the non-perishing | is born | of actions | fruit
 
 It is not to be given up through giving up, or rather it is to be given up through cultivation alone;  
-therefore the fruit of `karmans` is born through the non-perishing.
+therefore the fruit of `karmāṇi` is born through the non-perishing.
 
 221.1 prahāṇataḥ praheyaḥ syāt karmaṇaḥ saṃkrameṇa vā |  
 ⏏️(prahāṇatas) 🚹⨀①🔽(ya)(praheya) 🟢⨀🤟⏯(asti) 🚻⨀⑥(karman) 🚹⨀③(saṃkrama) ⏏️(vā)  
@@ -2487,7 +2487,7 @@ of all | of dissimilar | of similar | and | of actions
 🚹⨀⑦(pratisaṃdhi) 🚻⨂⑥🆎(sa+dhātu) *️⃣🤟🚹⨀①(eka) 🔵⨀🤟▶️(utpadyate) ⏏️(tu) *️⃣🤟🚹⨀①(tad)  
 at rebirth | of those with the same component | one | arises | but | it
 
-Of all `karmans` of the same `dhātu`, both dissimilar and similar,  
+Of all `karmāṇi` of the same `dhātu`, both dissimilar and similar,  
 it arises, however, as a single one at the moment of rebirth.
 
 223.1 karmaṇaḥ karmaṇo dṛṣṭe dharma utpadyate tu saḥ |  
@@ -2521,7 +2521,7 @@ emptiness | and | not | and | annihilation | cycle of rebirth | and | not | eter
 of action | the non-perishing | and | teaching | by the Buddha | taught
 
 `Śūnyatā` (emptiness) and yet no annihilation, `saṃsāra` (cycle of rebirth) and yet nothing eternal,  
-and the non-perishing of `karman`: this is the `dharma` taught by the Buddha.
+and the non-perishing of `karman`: this is the `dharma` (teaching) taught by the Buddha.
 
 226.1 karma nôtpadyate kasmān niḥsvabhāvaṃ yatas tataḥ |  
 🚻⨀①(karman) ⏏️(na) 🔵⨀🤟▶️(utpadyate) ⏏️(kasmāt) 🚻⨀①(niḥsvabhāva) ⏏️(yatas) ⏏️(tatas)  
@@ -2542,7 +2542,7 @@ action | by intrinsic nature | if | were | eternal | would be | without doubt
 🚻⨀①🔽(ta)🆎(na+kṛta) ⏏️(ca) 🟢⨀🤟⏯(bhavati) 🚻⨀①(karman) 🔵⨀🤟▶️(kriyate) ⏏️(na) ⏏️(hi) 🚻⨀①(śāśvata)  
 not done | and | would be | action | is done | not | for | the eternal
 
-If `karman` existed by intrinsic nature, it would without doubt be eternal;  
+If `karman` existed by `svabhāva`, it would without doubt be eternal;  
 and `karman` would be not done, for what is eternal is not done.
 
 228.1 akṛtābhyāgamabhayaṃ syāt karmâkṛtakaṃ yadi |  
@@ -2564,7 +2564,7 @@ conventions | are contradicted | all | indeed | no | doubt
 🚹⨂⑥🆎(puṇya+pāpa+kṛt) ⏏️(na) ⏏️(eva) 🚹⨀①(pravibhāga) ⏏️(ca) 🔵⨀🤟▶️(yujyate)  
 of the doers of merit and evil | not | indeed | differentiation | and | is fitting
 
-All `vyavahāras` (conventions) indeed are contradicted, no doubt,  
+All `vyavahārāḥ` (conventions) indeed are contradicted, no doubt,  
 and the distinction between those who do merit and those who do evil is not fitting at all.
 
 230.1 tad vipakvavipākaṃ ca punar eva vipakṣyati |  
@@ -2576,7 +2576,7 @@ that | whose ripening has ripened | and | again | indeed | will ripen
 action | fixed | because | therefore | having intrinsic nature | if
 
 And that whose ripening has already ripened will ripen yet again,  
-since `karman` is fixed, if it has intrinsic nature.
+since `karman` is fixed, if it has `svabhāva`.
 
 231.1 karma kleśātmakaṃ cêdaṃ te ca kleśā na tattvataḥ |  
 🚻⨀①(karman) 🚻⨀①🆎(kleśa+ātmaka) ⏏️(ca) *️⃣🤟🚻⨀①(idam) *️⃣🤟🚹⨂①(tad) ⏏️(ca) 🚹⨂①(kleśa) ⏏️(na) ⏏️(tattvatas)  
@@ -2586,8 +2586,8 @@ action | having the nature of defilement | and | this | those | and | defilement
 ⏏️(na) ⏏️(cet) *️⃣🤟🚹⨂①(tad) ⏏️(tattvatas) 🚹⨂①(kleśa) 🚻⨀①(karman) 🟢⨀🤟⏯(asti) ⏏️(tattvatas) ⏏️(katham)  
 not | if | those | in reality | defilements | action | would be | in reality | how
 
-And this `karman` has the nature of the `kleśas` (defilements), and those `kleśas` do not exist in reality;  
-if those `kleśas` do not exist in reality, how could `karman` exist in reality?
+And this `karman` has the nature of the `kleśāḥ` (defilements), and those `kleśāḥ` do not exist in `tattva` (reality);  
+if those `kleśāḥ` do not exist in `tattva`, how could `karman` exist in `tattva`?
 
 232.1 karma kleśāś ca dehānāṃ pratyayāḥ samudāhṛtāḥ |  
 🚻⨀①(karman) 🚹⨂①(kleśa) ⏏️(ca) 🚹⨂⑥(deha) 🚹⨂①(pratyaya) 🚹⨂①🔽(ta)(samudāhṛta)  
@@ -2597,8 +2597,8 @@ action | defilements | and | of bodies | causes | declared
 🚻⨀①(karman) 🚹⨂①(kleśa) ⏏️(ca) *️⃣🤟🚹⨂①(tad) 🚹⨂①(śūnya) ⏏️(yadi) 🚹⨂⑦(deha) *️⃣🤟🚺⨀①(kim) 🚺⨀①(kathā)  
 action | defilements | and | those | empty | if | about bodies | what | talk
 
-`Karman` and the `kleśas` are declared to be the causes of bodies;  
-if that `karman` and those `kleśas` are empty, what is there to say about bodies?
+`Karman` and the `kleśāḥ` are declared to be the causes of bodies;  
+if that `karman` and those `kleśāḥ` are empty, what is there to say about bodies?
 
 233.1 avidyānivṛto jantus tṛṣṇāsaṃyojanaś ca yaḥ |  
 🚹⨀①🔽(ta)🆎(avidyā+nivṛta) 🚹⨀①(jantu) 🚹⨀①🆎(tṛṣṇā+saṃyojana) ⏏️(ca) *️⃣🤟🚹⨀①(yad)  
@@ -2663,7 +2663,7 @@ defilements | actions | bodies | and | agents | and | fruits | and
 🚹⨂①🆎(gandharva+nagara+ākāra) 🚹⨂①🆎(marīci+svapna+saṃnibha)  
 having the form of a city of gandharvas | resembling a mirage and a dream
 
-`Kleśas`, `karmans` and bodies, agents and fruits  
+`Kleśāḥ`, `karmāṇi` and bodies, agents and fruits  
 have the form of a city of gandharvas and resemble a mirage and a dream.
 
 ## The eighteenth chapter, named the Examination of Self and Dharmas
@@ -2676,8 +2676,8 @@ self | collections | if | were | partaking of rise and fall | would be
 🚹⨂⑤(skandha) *️⃣🤟🚹⨀①(anya) ⏏️(yadi) 🟢⨀🤟⏯(bhavati) 🟢⨀🤟⏯(bhavati) 🚹⨀①🆎(na+skandha+lakṣaṇa)  
 from the collections | other | if | were | would be | not having the characteristic of the collections
 
-If the self were the `skandhas` (collections), it would partake of rising and falling;  
-if it were other than the `skandhas`, it would not have the characteristic of the `skandhas`.
+If the self were the `skandhāḥ` (collections), it would partake of rising and falling;  
+if it were other than the `skandhāḥ`, it would not have the characteristic of the `skandhāḥ`.
 
 240.1 ātmany asati câtmīyaṃ kuta eva bhaviṣyati |  
 🚹⨀⑦(ātman) 🚹⨀⑦🔽(at)🆎(na+sat) ⏏️(ca) 🚻⨀①(ātmīya) ⏏️(kutas) ⏏️(eva) 🟢⨀🤟⏭(bhavati)  
@@ -2720,7 +2720,7 @@ from the exhaustion of action and defilement | release | actions and defilements
 *️⃣🤟🚹⨂①(tad) 🚹⨀⑤(prapañca) 🚹⨀①(prapañca) ⏏️(tu) 🚺⨀⑦(śūnyatā) 🔵⨀🤟▶️(nirudhyate)  
 those | from proliferation | proliferation | but | in emptiness | ceases
 
-Release comes from the exhaustion of `karman` (action) and `kleśas` (defilements); `karman` and `kleśas` come from imagining;  
+Release comes from the exhaustion of `karman` (action) and `kleśāḥ` (defilements); `karman` and `kleśāḥ` come from imagining;  
 those come from `prapañca` (proliferation); but `prapañca` ceases in `śūnyatā` (emptiness).
 
 244.1 ātmêty api prajñapitam anātmêty api deśitam |  
@@ -2743,7 +2743,7 @@ stopped | what is to be expressed | stopped | range of the mind
 unarisen | unceased | for | extinguishment | like | nature of phenomena
 
 What is to be named has ceased; the field of the mind has ceased;  
-for the nature of `dharmas` (phenomena), like `nirvāṇa` (extinguishment), is unarisen and unceased.
+for the nature of `dharmāḥ` (phenomena), like `nirvāṇa` (extinguishment), is unarisen and unceased.
 
 246.1 sarvaṃ tathyaṃ na vā tathyaṃ tathyaṃ câtathyam eva ca |  
 *️⃣🤟🚻⨀①(sarva) 🚻⨀①(tathya) ⏏️(na) ⏏️(vā) 🚻⨀①(tathya) 🚻⨀①(tathya) ⏏️(ca) 🚻⨀①🆎(na+tathya) ⏏️(eva) ⏏️(ca)  
@@ -2764,7 +2764,7 @@ not having another as cause | peaceful | by proliferations | not proliferated
 🚻⨀①(nirvikalpa) 🚻⨀①🆎(na+nānārtha) *️⃣🤟🚻⨀①(etad) 🚻⨀⑥🔽(tva)(tattva) 🚻⨀①(lakṣaṇa)  
 free from conceptualisation | not of diverse meanings | this | of reality | characteristic
 
-Not reliant on another, calm, not proliferated by `prapañcas`,  
+Not reliant on another, calm, not proliferated by `prapañcāḥ`,  
 without imagining, not diverse things: this is the characteristic of `tattva` (reality).
 
 248.1 pratītya yad yad bhavati na hi tāvat tad eva tat |  
@@ -2798,7 +2798,7 @@ of the fully awakened ones | in the non-arising | of the śrāvaka | moreover | 
 knowledge | of the pratyekabuddha | from non-conjunction | proceeds
 
 When the fully awakened ones do not arise and when, again, the disciples have perished,  
-the knowledge of the solitary Buddhas proceeds without conjunction.
+the knowledge of the solitary Buddhas proceeds without association.
 
 ## The nineteenth chapter, named the Examination of Time
 
@@ -3354,7 +3354,7 @@ not | if | ceasing | and | being born | and | is found
 together | and | dies | in which | in those | in collections | is born
 
 If the one ceasing and the one being born are not found together,  
-then one is born in those same `skandhas` (collections) in which one dies.
+then one is born in those same `skandhāḥ` (collections) in which one dies.
 
 301.1 evaṃ triṣv api kāleṣu na yuktā bhavasaṃtatiḥ |  
 ⏏️(evam) 🚹⨂⑦(tri) ⏏️(api) 🚹⨂⑦(kāla) ⏏️(na) 🚺⨀①🔽(ta)(yukta) 🚺⨀①🆎(bhava+saṃtati)  
@@ -3377,8 +3377,8 @@ collections | not | not | other | than the collections | not | in this one | col
 🚹⨀①(tathāgata) 🚹⨀①(skandhavat) ⏏️(na) *️⃣🤟🚹⨀①(katama) ⏏️(nu) 🚹⨀①(tathāgata)  
 Tathāgata | possessing collections | not | which | now | Tathāgata  
 
-He is not the `skandhas` (collections), nor other than the `skandhas`; the `skandhas` are not in him, nor he in them;  
-the Tathāgata does not possess the `skandhas`. Which, then, is the Tathāgata?
+He is not the `skandhāḥ` (collections), nor other than the `skandhāḥ`; the `skandhāḥ` are not in him, nor he in them;  
+the `tathāgata` (thus-gone one) does not possess the `skandhāḥ`. Which, then, is the `tathāgata`?
 
 303.1 buddhaḥ skandhān upādāya yadi nâsti svabhāvataḥ |  
 🚹⨀①(buddha) 🚹⨂②(skandha) 🔽(ya)(upādadāti) ⏏️(yadi) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(svabhāvatas)  
@@ -3388,8 +3388,8 @@ Buddha | collections | having taken up | if | not | exists | by intrinsic nature
 ⏏️(svabhāvatas) ⏏️(ca) *️⃣🤟🚹⨀①(yad) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(kutas) *️⃣🤟🚹⨀①(tad) ⏏️(parabhāvatas)  
 by intrinsic nature | and | who | not | exists | whence | he | by extrinsic nature
 
-If the Buddha, taking up the `skandhas`, does not exist by intrinsic nature,  
-and how can one who does not exist by intrinsic nature exist by `parabhāva` (extrinsic nature)?
+If the Buddha, taking up the `skandhāḥ`, does not exist by `svabhāva` (intrinsic nature),  
+and how can one who does not exist by `svabhāva` exist by `parabhāva` (extrinsic nature)?
 
 304.1 pratītya parabhāvaṃ yaḥ sa nâtmêty upapadyate |  
 🔽(ya)(pratyeti) 🚹⨀②🆎(para+bhāva) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀①(tad) ⏏️(na) 🚹⨀①(ātman) ⏏️(iti) 🔵⨀🤟▶️(upapadyate)  
@@ -3400,7 +3400,7 @@ depending on | extrinsic nature | who | he | not | self | thus | is possible
 who | and | not-self | he | and | how | will be | Tathāgata  
 
 It is possible that one who is contingent on `parabhāva` is not a self;  
-and how will one who is not-self be a Tathāgata?
+and how will one who is not-self be a `tathāgata`?
 
 305.1 yadi nâsti svabhāvaś ca parabhāvaḥ kathaṃ bhavet |  
 ⏏️(yadi) ⏏️(na) 🟢⨀🤟▶️(asti) 🚹⨀①🆎(sva+bhāva) ⏏️(ca) 🚹⨀①🆎(para+bhāva) ⏏️(katham) 🟢⨀🤟⏯(bhavati)  
@@ -3410,8 +3410,8 @@ if | not | exists | intrinsic nature | and | extrinsic nature | how | would be
 🚹⨁⑤🆎(sva+bhāva+para+bhāva) ⏏️(ṛte) *️⃣🤟🚹⨀①(kim) *️⃣🤟🚹⨀①(tad) 🚹⨀①(tathāgata)  
 intrinsic nature and extrinsic nature | apart from | who | that | Tathāgata  
 
-And if there is no `svabhāva` (intrinsic nature), how could there be `parabhāva`?  
-Without `svabhāva` and `parabhāva`, who is that Tathāgata?
+And if there is no `svabhāva`, how could there be `parabhāva`?  
+Without `svabhāva` and `parabhāva`, who is that `tathāgata`?
 
 306.1 skandhān yady anupādāya bhavet kaścit tathāgataḥ |  
 🚹⨂②(skandha) ⏏️(yadi) 🔽(ya)🆎(na+upādadāti) 🟢⨀🤟⏯(bhavati) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(tathāgata)  
@@ -3421,7 +3421,7 @@ collections | if | not having taken up | would be | some | Tathāgata
 *️⃣🤟🚹⨀①(tad) ⏏️(idānīm) 🟢⨀🤟⏯(upādadāti) 🔽(ya)(upādadāti) ⏏️(tatas) 🟢⨀🤟⏯(bhavati)  
 he | now | would take up | having taken up | then | would be
 
-If there were some Tathāgata without taking up the `skandhas`,  
+If there were some `tathāgata` without taking up the `skandhāḥ`,  
 he would now take them up, and then he would exist by taking them up.
 
 307.1 skandhāṃś câpy anupādāya nâsti kaścit tathāgataḥ |  
@@ -3432,7 +3432,7 @@ collections | and | too | not having taken up | not | exists | any | Tathāgata
 *️⃣🤟🚹⨀①(yad) ⏏️(ca) ⏏️(na) 🟢⨀🤟▶️(asti) 🔽(ya)🆎(na+upādadāti) *️⃣🤟🚹⨀①(tad) 🔵⨀🤟⏭(upādadāti) ⏏️(katham)  
 who | and | not | exists | not having taken up | he | will take up | how
 
-And there is no Tathāgata whatever without taking up the `skandhas`;  
+And there is no `tathāgata` whatever without taking up the `skandhāḥ`;  
 and how will one who does not exist without taking them up take them up?
 
 308.1 na bhavaty anupādattam upādānaṃ ca kiṃcana |  
@@ -3444,7 +3444,7 @@ not | is | not taken up | fuel | and | any
 not | and | exists | without fuel | in any way | Tathāgata  
 
 And there is no `upādāna` (fuel) whatever that has not been taken up,  
-and there is in no way a Tathāgata without `upādāna`.
+and there is in no way a `tathāgata` without `upādāna`.
 
 309.1 tattvānyatvena yo nâsti mṛgyamāṇaś ca pañcadhā |  
 🚻⨀③🆎(tattva+anyatva) *️⃣🤟🚹⨀①(yad) ⏏️(na) 🟢⨀🤟▶️(asti) 🚹⨀①🔽(māna)(mṛgyate) ⏏️(ca) ⏏️(pañcadhā)  
@@ -3455,7 +3455,7 @@ by identity or otherness | who | not | exists | being sought | and | in five way
 by fuel | that | how | would be designated | Tathāgata  
 
 One who, sought in five ways, does not exist as the same or as other:  
-how could that Tathāgata be designated by `upādāna`?
+how could that `tathāgata` be designated by `upādāna`?
 
 310.1 yad apîdam upādānaṃ tat svabhāvān na vidyate |  
 *️⃣🤟🚻⨀①(yad) ⏏️(api) *️⃣🤟🚻⨀①(idam) 🚻⨀①(upādāna) *️⃣🤟🚻⨀①(tad) 🚹⨀⑤🆎(sva+bhāva) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
@@ -3477,7 +3477,7 @@ thus | empty | fuel | taker of fuel | and | in every way
 would be designated | and | by the empty | how | empty | Tathāgata  
 
 Thus `upādāna` and the taker of fuel are empty in every respect;  
-and how could an empty Tathāgata be designated by what is empty?
+and how could an empty `tathāgata` be designated by what is empty?
 
 312.1 śūnyam ity apy avaktavyam aśūnyam iti vā bhavet |  
 🚻⨀①(śūnya) ⏏️(iti) ⏏️(api) 🚻⨀①🔽(tavya)🆎(na+vaktavya) 🚻⨀①🆎(na+śūnya) ⏏️(iti) ⏏️(vā) 🟢⨀🤟⏯(bhavati)  
@@ -3488,7 +3488,7 @@ empty | thus | even | not to be said | non-empty | thus | or | would be
 both | not | both | and | thus | for the purpose of designation | but | is stated
 
 Even 'empty' is not to be said, nor would 'not empty' be,  
-nor 'both', nor 'neither'; but it is said for the purpose of `prajñapti` (designation).
+nor 'both', nor 'neither'; but it is said for the purpose of `prajñapti` (informational concept).
 
 313.1 śāśvatāśāśvatādy atra kutaḥ śānte catuṣṭayam |  
 🚻⨀①🆎(śāśvata+na+śāśvata+ādi) ⏏️(atra) ⏏️(kutas) 🚹⨀⑦🔽(ta)(śānta) 🚻⨀①(catuṣṭaya)  
@@ -3509,7 +3509,7 @@ dense grasping | grasped | but | by whom | exists | thus | Tathāgata
 ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(iti) ⏏️(vā) 🚹⨀①🔽(at)(vikalpayat) *️⃣🤟🚹⨀①(tad) 🚹⨀⑥🔽(ta)(nirvṛta) 🟢⨀🤟⏯(vikalpayati)  
 not | exists | thus | or | conceptualising | he | of the extinguished one | would conceptualise
 
-But one who holds the dense grasp that the Tathāgata exists,  
+But one who holds the dense grasp that the `tathāgata` exists,  
 or who imagines that he does not exist, would imagine it of one who is extinguished.
 
 315.1 svabhāvataś ca śūnye ’smiṃś cintā naîvôpapadyate |  
@@ -3520,7 +3520,7 @@ by intrinsic nature | and | in the empty | in this one | thought | not | indeed 
 ⏏️(param) 🚹⨀⑤(nirodha) 🟢⨀🤟▶️(bhavati) 🚹⨀①(buddha) ⏏️(na) 🟢⨀🤟▶️(bhavati) ⏏️(iti) ⏏️(vā)  
 after | cessation | is | Buddha | not | is | thus | or
 
-And when he is empty by intrinsic nature, the thought is not possible at all  
+And when he is empty by `svabhāva`, the thought is not possible at all  
 that after cessation the Buddha exists or does not exist.
 
 316.1 prapañcayanti ye buddhaṃ prapañcātītam avyayam |  
@@ -3532,7 +3532,7 @@ they proliferate | who | Buddha | gone beyond proliferation | undecaying
 they | struck down by proliferation | all | not | see | Tathāgata  
 
 Those who proliferate about the Buddha, who is beyond `prapañca` (proliferation) and imperishable,  
-all of them, struck down by `prapañca`, do not see the Tathāgata.
+all of them, struck down by `prapañca`, do not see the `tathāgata`.
 
 317.1 tathāgato yatsvabhāvas tatsvabhāvam idaṃ jagat |  
 🚹⨀①(tathāgata) 🚹⨀①🆎(yat+svabhāva) 🚻⨀①🆎(tad+sva+bhāva) *️⃣🤟🚻⨀①(idam) 🚻⨀①(jagat)  
@@ -3542,8 +3542,8 @@ Tathāgata | of which intrinsic nature | of that intrinsic nature | this | world
 🚹⨀①(tathāgata) 🚹⨀①(niḥsvabhāva) 🚻⨀①(niḥsvabhāva) *️⃣🤟🚻⨀①(idam) 🚻⨀①(jagat)  
 Tathāgata | without intrinsic nature | without intrinsic nature | this | world  
 
-Whatever `svabhāva` the Tathāgata has, that `svabhāva` this world has;  
-the Tathāgata is without `svabhāva`; this world is without `svabhāva`.
+Whatever `svabhāva` the `tathāgata` has, that `svabhāva` this world has;  
+the `tathāgata` is without `svabhāva`; this world is without `svabhāva`.
 
 ## The twenty-third chapter, named the Examination of Distortion
 
@@ -3567,7 +3567,7 @@ the pleasant, the unpleasant and distortions | come to be | depending on | which
 they | by intrinsic nature | not | are found | therefore | defilements | not | in reality
 
 Those that come to be contingent on the distortions of the attractive and the unattractive  
-are not found by `svabhāva` (intrinsic nature); therefore the `kleśas` (defilements) do not exist in reality.
+are not found by `svabhāva` (intrinsic nature); therefore the `kleśāḥ` (defilements) do not exist in reality.
 
 320.1 ātmano ’stitvanāstitve na kathaṃcic ca sidhyataḥ |  
 🚹⨀⑥(ātman) 🚻⨁①🔽(tva)🆎(astitva+nāstitva) ⏏️(na) ⏏️🆎(katham+cid) ⏏️(ca) 🟢⨁🤟▶️(sidhyati)  
@@ -3578,7 +3578,7 @@ of the self | existence and non-existence | not | in any way | and | are establi
 that | without | existence and non-existence | of the defilements | are established | how
 
 And the existence and non-existence of the self are not established in any way;  
-without it, how are the existence and non-existence of the `kleśas` established?
+without it, how are the existence and non-existence of the `kleśāḥ` established?
 
 321.1 kasyacid dhi bhavantîme kleśāḥ sa ca na sidhyati |  
 *️⃣🤟🚹⨀⑥(kaścit) ⏏️(hi) 🟢⨂🤟▶️(bhavati) *️⃣🤟🚹⨂①(idam) 🚹⨂①(kleśa) *️⃣🤟🚹⨀①(tad) ⏏️(ca) ⏏️(na) 🟢⨀🤟▶️(sidhyati)  
@@ -3588,8 +3588,8 @@ of someone | for | come to be | these | defilements | he | and | not | is establ
 *️⃣🤟🚹⨀①(kaścit) ⏏️(āho) ⏏️(vinā) *️⃣🤟🚹⨀②(kaścit) 🟢⨂🤟▶️(asti) 🚹⨂①(kleśa) ⏏️(na) *️⃣🤟🚹⨀⑥(kaścit)  
 someone | or else | without | anyone | exist | defilements | not | of anyone
 
-For these `kleśas` belong to someone, and that someone is not established;  
-is there someone, or, without anyone, do the `kleśas` exist as no one's?
+For these `kleśāḥ` belong to someone, and that someone is not established;  
+is there someone, or, without anyone, do the `kleśāḥ` exist as no one's?
 
 322.1 svakāyadṛṣṭivat kleśāḥ kliṣṭe santi na pañcadhā |  
 ⏏️🆎(sva+kāya+dṛṣṭi+vat) 🚹⨂①(kleśa) 🚻⨀⑦🔽(ta)(kliṣṭa) 🟢⨂🤟▶️(asti) ⏏️(na) ⏏️(pañcadhā)  
@@ -3599,8 +3599,8 @@ like the view of one's own body | defilements | in the defiled | exist | not | i
 ⏏️🆎(sva+kāya+dṛṣṭi+vat) 🚻⨀①🔽(ta)(kliṣṭa) 🚹⨂⑦(kleśa) ⏏️(api) ⏏️(na) ⏏️(pañcadhā)  
 like the view of one's own body | the defiled | in the defilements | also | not | in five ways
 
-As with the `dṛṣṭi` (view) of one's own body, the `kleśas` are not in the defiled in the five ways;  
-as with the `dṛṣṭi` of one's own body, the defiled too is not in the `kleśas` in the five ways.
+As with the `dṛṣṭi` (view) of one's own body, the `kleśāḥ` are not in the defiled in the five ways;  
+as with the `dṛṣṭi` of one's own body, the defiled too is not in the `kleśāḥ` in the five ways.
 
 323.1 svabhāvato na vidyante śubhāśubhaviparyayāḥ |  
 ⏏️(svabhāvatas) ⏏️(na) 🔵⨂🤟▶️(vidyate) 🚹⨂①🆎(śubhāśubha+viparyaya)  
@@ -3611,7 +3611,7 @@ by intrinsic nature | not | are found | the pleasant, the unpleasant and distort
 depending on | which | defilements | the pleasant, the unpleasant and distortions
 
 The distortions of the attractive and the unattractive are not found by `svabhāva`;  
-contingent on which distortions of the attractive and the unattractive are the `kleśas`?
+contingent on which distortions of the attractive and the unattractive are the `kleśāḥ`?
 
 324.1 rūpaśabdarasasparśā gandhā dharmāś ca ṣaḍvidham |  
 🚹⨂①🆎(rūpa+śabda+rasa+sparśa) 🚹⨂①(gandha) 🚹⨂①(dharma) ⏏️(ca) 🚻⨀①(ṣaḍvidha)  
@@ -3621,7 +3621,7 @@ forms, sounds, tastes and contacts | smells | mental objects | and | sixfold
 🚻⨀①(vastu) 🚹⨀⑥(rāga) 🚹⨀⑥(doṣa) 🚹⨀⑥(moha) ⏏️(ca) 🔵⨀🤟▶️(vikalpyate)  
 object | of passion | of hatred | of delusion | and | is imagined  
 
-Forms, sounds, tastes, tangibles, smells and `dharmas` (phenomena) are imagined as the sixfold  
+Forms, sounds, tastes, tangibles, smells and `dharmāḥ` (phenomena) are imagined as the sixfold  
 object of passion, of hatred and of delusion.
 
 325.1 rūpaśabdarasasparśā gandhā dharmāś ca kevalāḥ |  
@@ -3632,7 +3632,7 @@ forms, sounds, tastes and contacts | smells | mental objects | and | mere
 🚹⨂①🆎(gandharva+nagara+ākāra) 🚹⨂①🆎(marīci+svapna+saṃnibha)  
 having the aspect of a city of gandharvas | resembling a mirage and a dream
 
-Forms, sounds, tastes, tangibles, smells and `dharmas` are merely  
+Forms, sounds, tastes, tangibles, smells and `dharmāḥ` are merely  
 of the form of a city of gandharvas, and resemble a mirage and a dream.
 
 326.1 aśubhaṃ vā śubhaṃ vâpi kutas teṣu bhaviṣyati |  
@@ -3776,7 +3776,7 @@ not | self | and | pure | permanent | and | happiness | and | if | is found
 not-self | impure | impermanent | and | not | indeed | dissatisfaction | and | is found  
 
 If self, the pure, the permanent and happiness are not found,  
-then not-self, the impure, the impermanent and `duḥkha` (dissatisfaction) are not found at all.
+then not-self, the impure, the impermanent and `duḥkha` (suffering) are not found at all.
 
 339.1 evaṃ nirudhyate ’vidyā viparyayanirodhanāt |  
 ⏏️(evam) 🔵⨀🤟▶️(nirudhyate) 🚺⨀①(avidyā) 🚻⨀⑤🆎(viparyaya+nirodhana)  
@@ -3787,7 +3787,7 @@ thus | ceases | ignorance | from the cessation of distortions
 ignorance | when ceased | what begins with mental constructions | ceases
 
 Thus `avidyā` (ignorance) ceases through the cessation of distortion;  
-when `avidyā` has ceased, `saṃskāras` (mental constructions) and the rest cease.
+when `avidyā` has ceased, `saṃskārāḥ` (mental constructions) and the rest cease.
 
 340.1 yadi bhūtāḥ svabhāvena kleśāḥ kecid dhi kasyacit |  
 ⏏️(yadi) 🚹⨂①(bhūta) 🚹⨀③🆎(sva+bhāva) 🚹⨂①(kleśa) *️⃣🤟🚹⨂①(kaścit) ⏏️(hi) *️⃣🤟🚹⨀⑥(kaścit)  
@@ -3797,7 +3797,7 @@ if | real | by intrinsic nature | defilements | some | indeed | of someone
 ⏏️(katham) ⏏️(nāma) 🔵⨂🤟⏯(prahīyate) *️⃣🤟🚹⨀①(kim) 🚹⨀②🆎(sva+bhāva) 🟢⨀🤟⏭(prajahāti)  
 how | indeed | would be given up | who | intrinsic nature | will give up  
 
-For if any `kleśas` of anyone were real by `svabhāva`,  
+For if any `kleśāḥ` of anyone were real by `svabhāva`,  
 how indeed could they be given up? Who will give up `svabhāva`?
 
 341.1 yady abhūtāḥ svabhāvena kleśāḥ kecid dhi kasyacit |  
@@ -3808,7 +3808,7 @@ if | unreal | by intrinsic nature | defilements | some | indeed | of someone
 ⏏️(katham) ⏏️(nāma) 🔵⨂🤟⏯(prahīyate) *️⃣🤟🚹⨀①(kim) 🚹⨀②🆎(na+sad+bhāva) 🟢⨀🤟⏭(prajahāti)  
 how | indeed | would be given up | who | unreal existent | will give up  
 
-For if any `kleśas` of anyone were unreal by `svabhāva`,  
+For if any `kleśāḥ` of anyone were unreal by `svabhāva`,  
 how indeed could they be given up? Who will give up what does not really exist?
 
 ## The twenty-fourth chapter, named the Examination of the Realisations
@@ -3877,7 +3877,7 @@ emptiness | real existent of the fruit | unrighteousness | righteousness | indee
 all conventional practices | and | worldly | you reject
 
 Speaking of `śūnyatā` (emptiness), you repudiate the fruit as a real existent, `adharma` (demerit) and indeed `dharma` (merit),  
-and all worldly conventions.
+and all worldly `vyavahārāḥ` (conventions).
 
 348.1 atra brūmaḥ śūnyatāyāṃ na tvaṃ vetsi prayojanam |  
 ⏏️(atra) 🟢⨂👆▶️(bravīti) 🚺⨀⑦(śūnyatā) ⏏️(na) *️⃣🤘⚧⨀①(yuṣmad) 🟢⨀🤘▶️(vetti) 🚻⨀②(prayojana)  
@@ -3899,7 +3899,7 @@ two | truths | relying on | of the Buddhas | teaching of the Dharma
 truth of the convention of the world | and | truth | and | in the ultimate sense
 
 The Buddhas' teaching of the `dharma` relies on two truths:  
-the truth of the `saṃvṛti` (convention) of the world and the truth according to the ultimate.
+the truth of the `saṃvṛti` (convention) of the world and the truth according to `paramārtha` (ultimate).
 
 350.1 ye ’nayor na vijānanti vibhāgaṃ satyayor dvayoḥ |  
 *️⃣🤟🚹⨂①(yad) *️⃣🤟🚻⨁⑥(idam) ⏏️(na) 🟢⨂🤟▶️(vijānāti) 🚹⨀②(vibhāga) 🚻⨁⑥(satya) 🚻⨁⑥(dvi)  
@@ -3920,7 +3920,7 @@ convention | without relying on | the ultimate | not | is taught
 🚹⨀②(paramārtha) 🔽(ya)🆎(na+āgacchati) 🚻⨀①(nirvāṇa) ⏏️(na) 🔵⨀🤟▶️(adhigamyate)  
 the ultimate | without reaching | extinguishment | not | is attained
 
-Without relying on `vyavahāra` (convention), the `paramārtha` (ultimate) is not taught;  
+Without relying on `vyavahāra`, the `paramārtha` is not taught;  
 without arriving at the `paramārtha`, `nirvāṇa` (extinguishment) is not attained.
 
 352.1 vināśayati durdṛṣṭā śūnyatā mandamedhasam |  
@@ -4009,7 +4009,7 @@ which | contingent coarising | emptiness | that | we declare
 that | designation | taking up | way | that | indeed | middle
 
 That which is `pratītyasamutpāda` (contingent coarising) we declare to be `śūnyatā`;  
-that is `prajñapti` (designation) in dependence; that itself is the middle way.
+that is `prajñapti` (informational concept) in dependence; that itself is the middle way.
 
 360.1 apratītyasamutpanno dharmaḥ kaścin na vidyate |  
 🚹⨀①🆎(na+pratītya+samutpanna) 🚹⨀①(dharma) *️⃣🤟🚹⨀①(kaścit) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
@@ -4041,7 +4041,7 @@ not contingently coarisen | from where | dissatisfaction | will be
 🚻⨀①(anitya) 🚻⨀①🔽(ta)(ukta) 🚻⨀①(duḥkha) ⏏️(hi) *️⃣🤟🚻⨀①(tad) 🚻⨀⑦(svābhāvya) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
 impermanent | said | dissatisfaction | for | that | in intrinsic naturedness | not | is found  
 
-Whence will there be `duḥkha` (dissatisfaction) that is not contingently coarisen?  
+Whence will there be `duḥkha` (suffering) that is not contingently coarisen?  
 For `duḥkha` is said to be impermanent, and that is not found where there is intrinsic nature.
 
 363.1 svabhāvato vidyamānaṃ kiṃ punaḥ samudeṣyate |  
@@ -4206,7 +4206,7 @@ all conventional dealings | and | worldly | you reject
 *️⃣🤟🚻⨀②(yad) 🚹⨀②🆎(pratītya+samutpāda) 🚺⨀②(śūnyatā) 🔵⨀🤘▶️(pratibādhate)  
 in that | contingent coarising | emptiness | you reject
 
-And you repudiate all worldly conventions,  
+And you repudiate all worldly `vyavahārāḥ`,  
 since you repudiate `pratītyasamutpāda`, `śūnyatā`.
 
 378.1 na kartavyaṃ bhavet kiṃcid anārabdhā bhavet kriyā |  
@@ -4240,7 +4240,7 @@ of what is not obtained | and | obtaining | action of ending dissatisfaction | a
 giving up of all defilements | and | if | not empty | not | is found
 
 The attaining of what has not been attained, the `karman` that brings `duḥkha` to a close,  
-and the giving up of all `kleśas` (defilements) are not found if it is not empty.
+and the giving up of all `kleśāḥ` (defilements) are not found if it is not empty.
 
 381.1 yaḥ pratītyasamutpādaṃ paśyatîdaṃ sa paśyati |  
 *️⃣🤟🚹⨀①(yad) 🚹⨀②🆎(pratītya+samutpāda) 🟢⨀🤟▶️(paśyati) *️⃣🤟🚻⨀②(idam) *️⃣🤟🚹⨀①(tad) 🟢⨀🤟▶️(paśyati)  
@@ -4483,7 +4483,7 @@ after | from cessation | beginning with an extreme | beginning with the eternal 
 🚻⨀②(nirvāṇa) 🚹⨀②(aparānta) ⏏️(ca) 🚹⨀②(pūrvānta) ⏏️(ca) 🚺⨂①🔽(ta)(samāśrita)  
 extinguishment | the later extreme | and | the former extreme | and | relying on
 
-The `dṛṣṭis` (views) about what is after cessation, about the finite and so on, and about the eternal and so on,  
+The `dṛṣṭayaḥ` (views) about what is after cessation, about the finite and so on, and about the eternal and so on,  
 rely on `nirvāṇa`, on the future and on the past.
 
 403.1 śūnyeṣu sarvadharmeṣu kim anantaṃ kim antavat |  
@@ -4494,7 +4494,7 @@ being empty | when all dharmas | what | infinite | what | finite
 *️⃣🤟🚻⨀①(kim) 🚻⨀①🆎(na+anta) ⏏️(ca) 🚻⨀①(antavat) ⏏️(ca) ⏏️(na) 🚻⨀①🆎(na+anta) ⏏️(na) 🚻⨀①(antavat) ⏏️(ca) *️⃣🤟🚻⨀①(kim)  
 what | infinite | and | finite | and | not | infinite | not | finite | and | what
 
-When all `dharmas` (phenomena) are empty, what is infinite? What is finite?  
+When all `dharmāḥ` (phenomena) are empty, what is infinite? What is finite?  
 What is both infinite and finite? And what is neither infinite nor finite?
 
 404.1 kiṃ tad eva kim anyat kiṃ śāśvataṃ kim aśāśvatam |  
@@ -4529,8 +4529,8 @@ for appearing again | mental constructions | obscured by ignorance | in three wa
 🔵⨀🤟▶️(abhisaṃskaroti) *️⃣🤟🚹⨂②(yad) *️⃣🤟🚻⨂③(tad) 🚺⨀②(gati) 🟢⨀🤟▶️(gacchati) 🚻⨂③(karman)  
 fashions | which | by those | a going | goes | by actions
 
-The `saṃskāras` (mental constructions) that one shrouded by `avidyā` (ignorance) constructs in three ways for appearing again:  
-by those `karmans` (actions) he goes to a destination.
+The `saṃskārāḥ` (mental constructions) that one shrouded by `avidyā` (ignorance) constructs in three ways for appearing again:  
+by those `karmāṇi` (actions) he goes to a destination.
 
 407.1 vijñānaṃ saṃniviśate saṃskārapratyayaṃ gatau |  
 🚻⨀①(vijñāna) 🔵⨀🤟▶️(saṃniviśate) 🚻⨀①🆎(saṃskāra+pratyaya) 🚺⨀⑦(gati)  
@@ -4540,7 +4540,7 @@ consciousness | settles in | with mental constructions as cause | in the going
 🚻⨀⑦🔽(ta)(saṃniviṣṭa) ⏏️(atha) 🚻⨀⑦(vijñāna) 🚻⨀①🆎(nāma+rūpa) 🔵⨀🤟▶️(niṣicyate)  
 having settled in | then | when consciousness | phenomenal objects | is infused
 
-`Vijñāna` (consciousness), having `saṃskāras` as its cause, settles into a destination;  
+`Vijñāna` (consciousness), having `saṃskārāḥ` as its cause, settles into a destination;  
 then, when `vijñāna` has settled, `nāmarūpa` (phenomenal objects) are infused.
 
 408.1 niṣikte nāmarūpe tu ṣaḍāyatanasaṃbhavaḥ |  
@@ -4551,8 +4551,8 @@ having been infused | when phenomenal objects | but | coming to be of the six se
 🚻⨀②(ṣaḍāyatana) 🔽(ya)(āgacchati) 🚹⨀①(saṃsparśa) 🔵⨀🤟▶️(saṃpravartate)  
 the six sense bases | having come to | close contact | comes about
 
-But when `nāmarūpa` have been infused, there is the coming to be of the six sense bases;  
-owing to the six sense bases, contact proceeds.
+But when `nāmarūpa` have been infused, there is the coming to be of the six `āyatanāni` (sense bases);  
+owing to the six `āyatanāni`, contact proceeds.
 
 409.1 cakṣuḥ pratītya rūpaṃ ca samanvāhāram eva ca |  
 🚻⨀②(cakṣus) 🔽(ya)(pratyeti) 🚻⨀②(rūpa) ⏏️(ca) 🚹⨀②(samanvāhāra) ⏏️(eva) ⏏️(ca)  
@@ -4606,8 +4606,8 @@ five | collections | that | and | existence | from existence | birth | proceeds
 🚻⨀①🆎(jarā+maraṇa+duḥkha+ādi) 🚹⨂①(śoka) 🚹⨂①🆎(sa+paridevana)  
 ageing and death, dissatisfaction and so on | sorrows | together with lamentations  
 
-And that `bhava` is the five `skandhas` (collections); from `bhava` `jāti` (birth) proceeds;  
-there are `jarāmaraṇa` (ageing and death), `duḥkha` (dissatisfaction) and so on, and sorrows together with lamentations.
+And that `bhava` is the five `skandhāḥ` (collections); from `bhava` `jāti` (birth) proceeds;  
+there are `jarāmaraṇa` (ageing and death), `duḥkha` (suffering) and so on, and sorrows together with lamentations.
 
 414.1 daurmanasyam upāyāsā jāter etat pravartate |  
 🚻⨀①(daurmanasya) 🚹⨂①(upāyāsa) 🚺⨀⑤(jāti) *️⃣🤟🚻⨀①(etad) 🔵⨀🤟▶️(pravartate)  
@@ -4618,7 +4618,7 @@ displeasure | despairs | from birth | this | proceeds
 of the entire | thus | of this | of the collection of dissatisfaction | coming to be  
 
 Displeasure and despairs: all this proceeds from `jāti`;  
-thus there is the coming to be of this whole collection of dissatisfaction.
+thus there is the coming to be of this whole mass of suffering.
 
 415.1 saṃsāramūlaṃ saṃskārān avidvān saṃskaroty ataḥ |  
 🚻⨀②🆎(saṃsāra+mūla) 🚹⨂②(saṃskāra) 🚹⨀①🔽(at)🆎(na+vidvas) 🟢⨀🤟▶️(saṃskaroti) ⏏️(atas)  
@@ -4628,7 +4628,7 @@ the root of the cycle of rebirth | mental constructions | the unknowing one | co
 🚹⨀①🔽(at)🆎(na+vidvas) 🚹⨀①(kāraka) ⏏️(tasmāt) ⏏️(na) 🚹⨀①🔽(at)(vidvas) 🚻⨀⑤🆎(tattva+darśana)  
 the unknowing one | agent | therefore | not | the knowing one | from the seeing of reality
 
-The unknowing one constructs `saṃskāras`, the root of `saṃsāra` (cycle of rebirth); hence  
+The unknowing one constructs `saṃskārāḥ`, the root of `saṃsāra` (cycle of rebirth); hence  
 the unknowing one is the agent; therefore the knowing one is not, because he sees `tattva` (reality).
 
 416.1 avidyāyāṃ niruddhāyāṃ saṃskārāṇām asaṃbhavaḥ |  
@@ -4639,7 +4639,7 @@ when ignorance | having ceased | of mental constructions | no coming to be
 🚺⨀⑥(avidyā) 🚹⨀①(nirodha) ⏏️(tu) 🚻⨀⑥(jñāna) *️⃣🤟🚻⨀⑥(idam) ⏏️(eva) 🚻⨀⑤(bhāvana)  
 of ignorance | cessation | but | of knowledge | of this | indeed | from the cultivation
 
-When `avidyā` has ceased, there is no coming to be of `saṃskāras`;  
+When `avidyā` has ceased, there is no coming to be of `saṃskārāḥ`;  
 but the cessation of `avidyā` is through the cultivation of this very knowledge.
 
 417.1 tasya tasya nirodhena tat tan nâbhipravartate |  
@@ -4651,7 +4651,7 @@ of this | of that | by the cessation | this | that | not | comes forth
 collection of dissatisfaction | entire | this | thus | rightly | ceases  
 
 Through the cessation of this one and that, this one and that does not proceed;  
-this whole collection of dissatisfaction thus rightly ceases.
+this whole mass of suffering thus rightly ceases.
 
 ## The twenty-seventh chapter, named the Examination of Views
 
@@ -4663,7 +4663,7 @@ I existed | past | time | not | I existed | thus | views
 *️⃣🤟🚺⨂①(yad) *️⃣🤟🚺⨂①(tad) 🚺⨂①🆎(śāśvata+loka+ādya) 🚹⨀②(pūrvānta) 🚺⨂①🔽(ta)(samupāśrita)  
 which | those | beginning with the eternal world | the former extreme | resting upon
 
-The `dṛṣṭis` (views) 'I existed in the past period' and 'I did not exist',  
+The `dṛṣṭayaḥ` (views) 'I existed in the past period' and 'I did not exist',  
 which are those beginning with 'the world is eternal', rely on the past.
 
 419.1 dṛṣṭayo na bhaviṣyāmi kim anye ’nāgate ’dhvani |  
@@ -4674,7 +4674,7 @@ views | not | I shall exist | whether | in another | in the future | in time
 🟢⨀👆⏭(bhavati) ⏏️(iti) ⏏️(ca) 🚺⨂①🆎(anta+ādya) 🚹⨀②(aparānta) 🚺⨂①🔽(ta)(samāśrita)  
 I shall exist | thus | and | beginning with an extreme | the later extreme | relying on
 
-The `dṛṣṭis` 'I shall not exist' and 'shall I exist as another in the future period?',  
+The `dṛṣṭayaḥ` 'I shall not exist' and 'shall I exist in another, future period?',  
 'the finite' and so on, rely on the future.
 
 420.1 abhūm atītam adhvānam ity etan nôpapadyate |  
@@ -4773,7 +4773,7 @@ annihilation | of actions | destruction | done | by another | action | and
 🟢⨀🤟▶️(pratisaṃvedayati) *️⃣🤟🚹⨀①(anya) 🚻⨀①🆎(evam+ādi) 🔵⨀🤟▶️(prasajyate)  
 experiences | another | such and so on | follows
 
-Annihilation, the perishing of `karmans` (actions), and a `karman` done by one  
+Annihilation, the perishing of `karmāṇi` (actions), and a `karman` done by one  
 being experienced by another: this and the like follow.
 
 429.1 nâpy abhūtvā samudbhūto doṣo hy atra prasajyate |  
@@ -4795,7 +4795,7 @@ thus | view | in the past | which | not | existed | I | existed | I
 *️⃣🤟🚻⨀①(ubhaya) ⏏️(na) *️⃣🤟🚻⨀①(ubhaya) ⏏️(ca) ⏏️(iti) ⏏️(na) *️⃣🤟🚺⨀①(etad) 🔵⨀🤟▶️(samupapadyate)  
 both | not | both | and | thus | not | this | holds good
 
-Thus the view about the past, 'I did not exist', 'I existed',  
+Thus the `dṛṣṭi` about the past, 'I did not exist', 'I existed',  
 'both' or 'neither', is not possible.
 
 431.1 adhvany anāgate kiṃ nu bhaviṣyāmîti darśanam |  
@@ -4894,7 +4894,7 @@ of the collections | this | continuity | because | of the flames of a lamp | lik
 ⏏️(tasmāt) ⏏️(na) 🚻⨀①🔽(tva)🆎(na+antavat) ⏏️(ca) ⏏️(na) 🚻⨀①🔽(tva)(antavattva) ⏏️(ca) 🔵⨀🤟▶️(yujyate)  
 therefore | not | the state of not having an end | and | not | the state of having an end | and | is fitting
 
-Since this continuum of the `skandhas` (collections) is like that of the flames of a lamp,  
+Since this continuum of the `skandhāḥ` (collections) is like that of the flames of a lamp,  
 therefore neither being infinite nor being finite is fitting.
 
 440.1 pūrve yadi ca bhajyerann utpadyeran na câpy amī |  
@@ -4905,8 +4905,8 @@ the earlier ones | if | and | would be broken up | would arise | not | and | too
 🚹⨂①(skandha) 🚹⨂②(skandha) 🔽(ya)(pratyeti) *️⃣🤟🚹⨂②(idam) ⏏️(atha) 🚹⨀①(loka) 🚹⨀①(antavat) 🟢⨀🤟⏯(bhavati)  
 collections | collections | depending on | these | then | world | finite | would come to be
 
-And if the former ones were to break up and those `skandhas` were not to arise  
-contingent on these `skandhas`, then the world would be finite.
+And if the former ones were to break up and those `skandhāḥ` were not to arise  
+contingent on these `skandhāḥ`, then the world would be finite.
 
 441.1 pūrve yadi na bhajyerann utpadyeran na câpy amī |  
 *️⃣🤟🚹⨂①(pūrva) ⏏️(yadi) ⏏️(na) 🔴⨂🤟⏯(bhajyate) 🔵⨂🤟⏯(utpadyate) ⏏️(na) ⏏️(ca) ⏏️(api) *️⃣🤟🚹⨂①(adas)  
@@ -4916,8 +4916,8 @@ the earlier ones | if | not | would be broken up | would arise | not | and | too
 🚹⨂①(skandha) 🚹⨂②(skandha) 🔽(ya)(pratyeti) *️⃣🤟🚹⨂②(idam) 🚹⨀①(loka) 🚹⨀①🆎(na+anta) 🟢⨀🤟⏯(bhavati) ⏏️(atha)  
 collections | collections | depending on | these | world | infinite | would come to be | then
 
-If the former ones were not to break up and those `skandhas` were not to arise  
-contingent on these `skandhas`, then the world would be infinite.
+If the former ones were not to break up and those `skandhāḥ` were not to arise  
+contingent on these `skandhāḥ`, then the world would be infinite.
 
 442.1 antavān ekadeśaś ced ekadeśas tv anantavān |  
 🚹⨀①(antavat) 🚹⨀①🆎(eka+deśa) ⏏️(ced) 🚹⨀①🆎(eka+deśa) ⏏️(tu) 🚹⨀①🆎(na+antavat)  
@@ -4972,7 +4972,7 @@ then | or | of all existents | because of being empty | beginning with the etern
 where | of whom | which | why | will come to be | views
 
 Or rather, because all existents are empty, where, for whom,  
-which, and why will the `dṛṣṭis` of the eternal and so on come to be?
+which, and why will the `dṛṣṭayaḥ` of the eternal and so on come to be?
 
 447.1 sarvadṛṣṭiprahāṇāya yaḥ saddharmam adeśayat |  
 🚻⨀④🆎(sarva+dṛṣṭi+prahāṇa) *️⃣🤟🚹⨀①(yad) 🚹⨀②🆎(sad+dharma) 🟢⨀🤟↩️(deśayati)  
@@ -4982,5 +4982,5 @@ for the giving up of all views | who | True Dharma | taught
 🚺⨀②(anukampā) 🔽(ya)(upādadāti) *️⃣🤟🚹⨀②(tad) 🟢⨀👆▶️(namasyati) 🚹⨀②(gautama)  
 compassion | having taken up | him | I pay homage | Gautama
 
-He who taught the true `dharma` (teaching) for the giving up of all `dṛṣṭis`,  
+He who taught the true `dharma` (teaching) for the giving up of all `dṛṣṭayaḥ`,  
 out of compassion: to him, Gautama, I bow.

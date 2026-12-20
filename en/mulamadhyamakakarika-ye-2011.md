@@ -64,7 +64,7 @@ how indeed, this being so, is a primary cause that brings it forth fitting?
 This existing `dharma` is taught as indeed without an objective support;  
 now, when a `dharma` is without an objective support, whence again an objective support?
 
-When `dharmas` are unarisen, cessation is not possible;  
+When `dharmāḥ` are unarisen, cessation is not possible;  
 hence the immediate antecedent is not fitting; and when something has ceased, what is the cause?
 
 Since the existence of existents that are without `svabhāva` is not found,  
@@ -84,80 +84,80 @@ since the fruit is non-existent, whence causes and non-causes?
 
 ## The second chapter, named the Examination of the Gone, the Not Gone and the Being Gone
 
-To begin with, the gone is not traversed; the not gone is not traversed at all;  
-the being gone, apart from the gone and the not gone, is not traversed.
+To begin with, `gata` ("gone", a metaphor for being "liberated", or one who has completed the eightfold path) is not currently `gamyamāna` ("being gone", in progress towards "gone"); `agata` ("not gone", not liberated) is not `gamyamāna` at all;  
+and `gamyamāna` itself, free from `gata` and `agata`, is not known.
 
-Where there is movement there is going; and since that movement is in the being gone,  
-not in the gone nor in the not gone, going is therefore in the being gone.
+Where there is `ceṣṭā` (exertion, a metaphor for the effort to achieve liberation), there is `gati` (a path or way); and since it is in `gamyamāna` —  
+`ceṣṭā` is neither in `gata` nor in `agata` — therefore `gati` is in `gamyamāna`.
 
-How indeed will motion of the being gone be possible,  
-when a being gone without motion is not possible at all?
+How indeed will `gamana` ("manner of going", or the process of liberation) of `gamyamāna` be possible,  
+when `gamyamāna` without `gamana` is not possible at all?
 
-For him for whom there is motion of the being gone, it follows  
-that the being gone is without going, for the being gone is traversed.
+For one who holds `gamana` of `gamyamāna`, it follows  
+that `gamyamāna` is without `gati`, for `gamyamāna` is being gone.
 
-If there is motion of the being gone, a pair of motions follows:  
-that by which it is the being gone, and again the motion that is in it.
+When there is `gamana` of `gamyamāna`, a pair of `gamanāni` follows:  
+that by which it is `gamyamāna`, and the further `gamana` here.
 
-When a pair of motions follows, two goers follow,  
-for motion is not possible when the goer is set aside.
+Two `gantṛ` (ones seeking liberation) follow when a pair of `gamanāni` follows,  
+for, setting aside a `gantṛ`, `gamana` is not possible.
 
-If motion is not possible when the goer is set aside,  
-then, when there is no motion, whence indeed will there be a goer?
+If, setting aside a `gantṛ`, `gamana` is not possible,  
+then when `gamana` does not exist, whence indeed will a `gantṛ` come to be?
 
-To begin with, a goer does not go; a non-goer does not go at all;  
-and what third one, other than a goer and a non-goer, then goes?
+To begin with, a `gantṛ` does not "go"; an `agantṛ` (one not seeking liberation) does not "go" at all.  
+Other than a `gantṛ` and an `agantṛ`, what third one, then, "goes"?
 
-To begin with, how indeed will 'a goer goes' be possible,  
-when a goer without motion is not possible at all?
+To begin with, how indeed will 'a `gantṛ` "goes"' be possible,  
+when a `gantṛ` without `gamana` is not possible at all?
 
-For him whose thesis is 'a goer goes', it follows  
-that there is a goer without motion, since he wants motion for a goer.
+For one whose thesis is 'a `gantṛ` "goes"', it follows  
+that there is a `gantṛ` without `gamana`, since one maintains `gamana` of a `gantṛ`.
 
-If a goer indeed goes, two motions follow:  
-that by which he is made manifest as 'goer', and that which he goes, being a goer.
+Two `gamanāni` follow if, moreover, a `gantṛ` proceeds:  
+that by which one is manifested as '`gantṛ`', and that which, being a `gantṛ`, one undergoes.
 
-One does not begin to go in the gone; one does not begin to go in the not gone;  
-one does not begin in the being gone. Where does one begin to go?
+In `gata` one does not begin to proceed; one does not begin to proceed in `agata`;  
+one does not begin in `gamyamāna` — where does one begin to proceed?
 
-Before the beginning of motion there is neither a being gone nor a gone,  
-where motion might be begun; and in the not gone, whence motion?
+Prior to the beginning of `gamana` neither `gamyamāna` nor `gata` exists,  
+where `gamana` could be begun; in `agata`, whence is `gamana`?
 
-What is imagined as gone, what as being gone, what as not gone,  
-when a beginning of motion is indeed not seen in any way?
+Why is `gata` conceptualised, why `gamyamāna`, why `agata`,  
+when the beginning of `gamana` is indeed not seen in any way?
 
-To begin with, a goer does not stand still; a non-goer does not stand still at all;  
-and what third one, other than a goer and a non-goer, then stands still?
+To begin with, a `gantṛ` does not stop; an `agantṛ` does not stop at all.  
+Other than a `gantṛ` and an `agantṛ`, what third one, then, stops?
 
-To begin with, how indeed will 'a goer stands still' be possible,  
-when a goer without motion is not possible at all?
+To begin with, how indeed will 'a `gantṛ` stops' be possible,  
+when a `gantṛ` without `gamana` is not possible at all?
 
-One does not come to a stand from the being gone, nor from the gone, nor even from the not gone;  
-the starting and the stopping of motion are the same as going.
+One does not stop from `gamyamāna`, nor from `gata`, nor even from `agata`;  
+`gamana`, commencement, and cessation are the same as `gati`.
 
-'The goer is the very same as the motion': this is not fitting;  
-'the goer is indeed other than the going': this again is not fitting.
+'Whatever is `gamana` is that very `gantṛ`': this is not fitting;  
+'that `gantṛ` is indeed other than `gati`': this again is not fitting.
 
-For if the goer were the very same as the motion,  
-it would follow that agent and `karman` (action) are indeed one.
+For if whatever is `gamana` were that very `gantṛ`,  
+oneness of `kartṛ` (agent) and of `karman` (action) would indeed follow.
 
-If, again, the goer is imagined as indeed other than the going,  
-there would be motion without a goer and a goer without motion.
+If, on the other hand, `gantṛ` is conceptualised as indeed other than `gati`,  
+there would be `gamana` without a `gantṛ`, and a `gantṛ` without `gamana`.
 
-The two whose establishment is found neither as one nor as different:  
-how, indeed, is the establishment of those two found?
+Those two whose establishment either by oneness or by separateness  
+is not found—how then indeed is the establishment of those two found?
 
-The going by which a goer is made manifest: that going he does not go,  
-since he does not exist before the going; for someone goes somewhere.
+By whatever `gati` a `gantṛ` is manifested, that `gati` one does not undergo,  
+because one does not exist prior to `gati`; for someone proceeds to something.
 
-He does not go a going other than that by which the goer is made manifest,  
-since two goings are not possible in a single goer.
+By whatever `gati` a `gantṛ` is manifested, one does not undergo another than that,  
+because two `gatayaḥ` are not possible in a single `gantṛ`.
 
-A really existing goer does not go the motion of three kinds;  
-nor does he, when not really existing, go the motion of three kinds.
+An existent `gantṛ` does not undergo the threefold `gamana`;  
+nor even does a non-existent `gantṛ` undergo the threefold `gamana`.
 
-One who both really exists and does not really exist does not go the motion of three kinds;  
-therefore going, goer and what is to be traversed are not found.
+One who is both existent and non-existent does not undergo the threefold `gamana`;  
+therefore `gati`, `gantṛ`, and `gantavya` (destination / goal) are not found.
 
 ## The third chapter, named the Examination of the Sense Bases
 
@@ -168,7 +168,7 @@ For that seeing does not see that very self of its own;
 how will what does not see itself see others?
 
 The example of fire is not adequate for establishing seeing;  
-together with seeing, it has been answered by the being gone, the gone and the not gone.
+together with seeing, it has been answered by `gamyamāna`, `gata` and `agata`.
 
 When there is no seeing whatever that is not seeing,  
 how, though, is this fitting: 'seeing sees'?
@@ -187,7 +187,7 @@ by seeing itself; and so one should know the hearer, what is to be heard and the
 
 ## The fourth chapter, named the Examination of the Collections
 
-Form is not perceived apart from the cause of form;  
+`Rūpa` (form) is not perceived apart from the cause of form;  
 the cause of form, too, is not seen apart from form.
 
 If form were apart from the cause of form, it follows that form  
@@ -205,7 +205,7 @@ therefore one should not imagine any imaginings about form.
 'The effect is similar to the cause' is not possible;  
 'the effect is dissimilar to the cause' is not possible.
 
-For feeling, mind and apperception, and for `saṃskāras` (mental constructions), in every respect,  
+For `vedanā` (feeling), `citta` (mind) and `saṃjñā` (apperception), and for `saṃskārāḥ` (mental constructions), in every respect,  
 indeed for all existents, the procedure is the same as for form itself.
 
 When a dispute is conducted by means of `śūnyatā` (emptiness), whoever would voice a rebuttal,  
@@ -235,7 +235,7 @@ And when an existent is not found, of what will there be a non-existent?
 And who, with a nature different from the existent and the non-existent, knows the existent and the non-existent?
 
 Therefore neither an existent nor a non-existent, neither what is characterised nor even a characteristic,  
-is space; the other five `dhātus` (components) are the same as space.
+is space; the other five `dhātavaḥ` (components) are the same as space.
 
 But those of little understanding who see the existence and the non-existence  
 of existents do not see the auspicious calming of what is to be seen.
@@ -270,7 +270,7 @@ And since separate existing is not established, existing together is not establi
 given which separate existing do you want there to be existing together?
 
 Thus passion is not established either together with the impassioned or not together;  
-like passion, all `dharmas` (phenomena) are established neither together nor not together.
+like passion, all `dharmāḥ` (phenomena) are established neither together nor not together.
 
 ## The seventh chapter, named the Examination of Arising, Enduring and Dissolution
 
@@ -314,12 +314,12 @@ How could this arising, being unarisen, produce itself?
 But if it produces when arisen, then, when it has been born, what is produced again?
 
 Neither what is arising, nor the arisen, nor the unarisen arises in any way;  
-that has been explained by the being gone, the gone and the not gone.
+that has been explained by `gamyamāna`, `gata` and `agata`.
 
 When this that is arising does not proceed to an arising,  
 how, though, is it called what is arising contingent on an arising?
 
-Whatever comes to be contingently is calm in respect of intrinsic nature;  
+Whatever comes to be contingently is calm in respect of `svabhāva` (intrinsic nature);  
 therefore what is arising is calm, and so indeed is arising.
 
 If some unarisen existent were found somewhere,  
@@ -358,8 +358,8 @@ nor is the cessation of an existent that has not endured possible either.
 For that very state does not cease by means of that very state;  
 and a different state does not cease by means of a different state.
 
-Just when the arising of all `dharmas` (phenomena) is not possible,  
-just then the cessation of all `dharmas` is not possible.
+Just when the arising of all `dharmāḥ` (phenomena) is not possible,  
+just then the cessation of all `dharmāḥ` is not possible.
 
 To begin with, the cessation of an existent that exists is not possible,  
 for an existent and a non-existent are not possible in oneness.
@@ -378,7 +378,7 @@ so is arising, so is enduring, so is dissolution declared.
 
 ## The eighth chapter, named the Examination of Action and Agent
 
-This really existing agent does not do a really existing `karman` (action);  
+This really existing agent does not do a really existing `karman` (object of action);  
 nor does a not really existing agent strive for a not really existing `karman`.
 
 What really exists has no activity, and the `karman` would be without an agent;  
@@ -457,7 +457,7 @@ about him the conceptions 'he exists' and 'he does not exist' have ceased.
 
 ## The tenth chapter, named the Examination of Fire and Firewood
 
-If firewood were fire, agent and `karman` (object) would be one;  
+If firewood were fire, agent and `karman` (object of action) would be one;  
 if fire were other than firewood, it would exist even without firewood.
 
 It would indeed be permanently alight, without a primary cause of kindling;  
@@ -494,7 +494,7 @@ There is no fire depending on firewood, nor fire not depending on firewood;
 there is no firewood depending on fire, nor firewood not depending on fire.
 
 Fire does not come from elsewhere; fire is not found in firewood;  
-likewise, as to firewood, the rest has been stated by the being gone, the gone and the not gone.
+likewise, as to firewood, the rest has been stated by `gamyamāna`, `gata` and `agata`.
 
 Again, firewood is not fire, nor is fire elsewhere than firewood;  
 fire does not possess firewood; firewood is not in it, nor is fire in firewood.
@@ -533,11 +533,11 @@ of all existents too a prior limit is not found.
 
 ## The twelfth chapter, named the Examination of Dissatisfaction
 
-Some maintain that `duḥkha` (dissatisfaction) is made by itself, made by another, made by both, or without a primary cause;  
+Some maintain that `duḥkha` (suffering) is made by itself, made by another, made by both, or without a primary cause;  
 and that it is something made is not fitting.
 
 If it were made by itself, then it would not come to be contingently;  
-for those `skandhas` (collections) come to be contingent on these `skandhas`.
+for those `skandhāḥ` (collections) come to be contingent on these `skandhāḥ`.
 
 If these were other than those, or if those were other than these,  
 `duḥkha` would be made by another: those would be made by these others.
@@ -563,7 +563,7 @@ of external existents too the fourfold manner is not found.
 ## The thirteenth chapter, named the Examination of Reality
 
 'Whatever has a deceptive nature is false', so the Bhagavān said;  
-and all `saṃskāras` (mental constructions) have a deceptive nature; therefore they are false.
+and all `saṃskārāḥ` (mental constructions) have a deceptive nature; therefore they are false.
 
 If whatever has a deceptive nature is false, what is there to be deceived?  
 But this was said by the Bhagavān to illuminate `śūnyatā` (emptiness).
@@ -583,7 +583,7 @@ or else, of what other than milk will there be the state of curd?
 If there were something not empty, there would also be something empty;  
 and there is nothing that is not empty; whence will there be the empty?
 
-`Śūnyatā` is proclaimed by the Conquerors as the way out of all `dṛṣṭis` (views);  
+`Śūnyatā` is proclaimed by the Conquerors as the way out of all `dṛṣṭayaḥ` (views);  
 but those who have the `dṛṣṭi` of `śūnyatā` they have called incurable.
 
 ## The fourteenth chapter, named the Examination of Conjunction
@@ -592,7 +592,7 @@ What is to be seen, seeing and the seer: these three, two by two
 and all together, do not indeed enter into conjunction with one another.
 
 So should passion, the impassioned and what is to be impassioned about be seen,  
-and the remaining `kleśas` (defilements) and the remaining `āyatanas` (sense bases), in the threefold way.
+and the remaining `kleśāḥ` (defilements) and the remaining `āyatanāni` (sense bases), in the threefold way.
 
 Conjunction is of one thing with another, and that otherness is not found  
 in what is to be seen and the rest; hence they do not enter into conjunction.
@@ -649,26 +649,26 @@ For 'what exists by `svabhāva` does not fail to exist' is the eternal;
 
 ## The sixteenth chapter, named the Examination of Bondage and Release
 
-If `saṃskāras` (mental constructions) wander on, they do not wander on as permanent,  
+If `saṃskārāḥ` (mental constructions) wander on, they do not wander on as permanent,  
 nor do they wander on as impermanent; for a being too this procedure is the same.
 
-If the person wanders on, then, sought in five ways among the `skandhas` (collections), `āyatanas` (sense bases) and `dhātus` (components),  
+If the person wanders on, then, sought in five ways among the `skandhāḥ` (collections), `āyatanāni` (sense bases) and `dhātavaḥ` (components),  
 he does not exist; who will wander on?
 
 Wandering on from `upādāna` (fuel) to `upādāna`, he would be without existence;  
 and, being without existence and without `upādāna`, who is he, and what will wander on?
 
-The `nirvāṇa` (extinguishment) of `saṃskāras` is not possible in any way;  
+The `nirvāṇa` (extinguishment) of `saṃskārāḥ` is not possible in any way;  
 the `nirvāṇa` of a being too is not possible in any way.
 
-`Saṃskāras`, whose nature is rising and falling, are not bound and are not released;  
+`Saṃskārāḥ`, whose nature is rising and falling, are not bound and are not released;  
 as before, a being is not bound and is not released.
 
 If `upādāna` is bondage, one who has `upādāna` is not bound;  
 one without `upādāna` is not bound; then one in what state is bound?
 
 Bondage could admittedly bind if it existed before the one to be bound,  
-and it does not; the rest has been stated through the being gone, the gone and the not gone.
+and it does not; the rest has been stated through `gamyamāna`, `gata` and `agata`.
 
 To begin with, one who is bound is not released; one who is not bound is not released at all;  
 if one who is bound were being released, binding and releasing would be simultaneous.
@@ -682,7 +682,7 @@ what `saṃsāra` is there, and what `nirvāṇa` is imagined?
 ## The seventeenth chapter, named the Examination of Action and Fruit
 
 The thought that restrains oneself and that benefits others,  
-the friendly thought: that is `dharma` (righteousness); that is the seed of fruit both hereafter and here.
+the friendly thought: that is `dharma` (merit); that is the seed of fruit both hereafter and here.
 
 `Karman` (action) was said by the supreme seer to be intention and what is done after intending;  
 of that `karman` a division of many kinds has been proclaimed.
@@ -694,7 +694,7 @@ Speech, gesture, the non-abstentions that are called non-informing,
 and likewise indeed the other non-informings, held to be abstentions;
 
 merit that follows on use, and demerit of the same kind,  
-and intention: so these seven `dharmas` are held to make `karman` manifest.
+and intention: so these seven `dharmāḥ` (phenomena) are held to make `karman` manifest.
 
 If the `karman` endures until the time of ripening, it would come to permanence;  
 if it has ceased, then, having ceased, what fruit will it produce?
@@ -724,12 +724,12 @@ The non-perishing is like a promissory note, and the `karman` is like a debt;
 it is fourfold by `dhātu` (component), and it is by nature indeterminate.
 
 It is not to be given up through giving up, or rather it is to be given up through cultivation alone;  
-therefore the fruit of `karmans` is born through the non-perishing.
+therefore the fruit of `karmāṇi` is born through the non-perishing.
 
 If it were to be given up through giving up, or through the transference of the `karman`,  
 faults would follow there, beginning with the destruction of `karman`.
 
-Of all `karmans` of the same `dhātu`, both dissimilar and similar,  
+Of all `karmāṇi` of the same `dhātu`, both dissimilar and similar,  
 it arises, however, as a single one at the moment of rebirth.
 
 But in the present life it arises for each and every `karman`,  
@@ -739,28 +739,28 @@ It ceases either by passing beyond the fruit or by death;
 there one should mark a division into the undefiled and the defiled.
 
 `Śūnyatā` (emptiness) and yet no annihilation, `saṃsāra` (cycle of rebirth) and yet nothing eternal,  
-and the non-perishing of `karman`: this is the `dharma` taught by the Buddha.
+and the non-perishing of `karman`: this is the `dharma` (teaching) taught by the Buddha.
 
 Why does `karman` not arise? Because it is without `svabhāva` (intrinsic nature);  
 and since it is unarisen, it therefore does not perish.
 
-If `karman` existed by intrinsic nature, it would without doubt be eternal;  
+If `karman` existed by `svabhāva`, it would without doubt be eternal;  
 and `karman` would be not done, for what is eternal is not done.
 
 If `karman` were not done, there would be the fear of meeting with what one has not done,  
 and the fault of not living the optimal life follows there.
 
-All `vyavahāras` (conventions) indeed are contradicted, no doubt,  
+All `vyavahārāḥ` (conventions) indeed are contradicted, no doubt,  
 and the distinction between those who do merit and those who do evil is not fitting at all.
 
 And that whose ripening has already ripened will ripen yet again,  
-since `karman` is fixed, if it has intrinsic nature.
+since `karman` is fixed, if it has `svabhāva`.
 
-And this `karman` has the nature of the `kleśas` (defilements), and those `kleśas` do not exist in reality;  
-if those `kleśas` do not exist in reality, how could `karman` exist in reality?
+And this `karman` has the nature of the `kleśāḥ` (defilements), and those `kleśāḥ` do not exist in `tattva` (reality);  
+if those `kleśāḥ` do not exist in `tattva`, how could `karman` exist in `tattva`?
 
-`Karman` and the `kleśas` are declared to be the causes of bodies;  
-if that `karman` and those `kleśas` are empty, what is there to say about bodies?
+`Karman` and the `kleśāḥ` are declared to be the causes of bodies;  
+if that `karman` and those `kleśāḥ` are empty, what is there to say about bodies?
 
 The creature who is shrouded by `avidyā` (ignorance) and has `tṛṣṇā` (craving) as his fetter,  
 he is the experiencer, and he is not other than the agent, nor is he that very one.
@@ -777,13 +777,13 @@ and that created one were in turn to create another created figure.
 So the agent has the form of a created figure, and the `karman` done by him  
 is like another created figure created by the created one.
 
-`Kleśas`, `karmans` and bodies, agents and fruits  
+`Kleśāḥ`, `karmāṇi` and bodies, agents and fruits  
 have the form of a city of gandharvas and resemble a mirage and a dream.
 
 ## The eighteenth chapter, named the Examination of Self and Dharmas
 
-If the self were the `skandhas` (collections), it would partake of rising and falling;  
-if it were other than the `skandhas`, it would not have the characteristic of the `skandhas`.
+If the self were the `skandhāḥ` (collections), it would partake of rising and falling;  
+if it were other than the `skandhāḥ`, it would not have the characteristic of the `skandhāḥ`.
 
 And when there is no self, whence indeed will there be what belongs to the self?  
 One is without 'mine' and without 'I' through the calming of self and of what belongs to the self.
@@ -794,19 +794,19 @@ he who sees one without 'mine' and without 'I' does not see.
 When 'mine' and 'I' are exhausted, both outwardly and indeed inwardly,  
 `upādāna` (fuel) ceases; from its exhaustion comes the exhaustion of birth.
 
-Release comes from the exhaustion of `karman` (action) and `kleśas` (defilements); `karman` and `kleśas` come from imagining;  
+Release comes from the exhaustion of `karman` (action) and `kleśāḥ` (defilements); `karman` and `kleśāḥ` come from imagining;  
 those come from `prapañca` (proliferation); but `prapañca` ceases in `śūnyatā` (emptiness).
 
 'Self' has been designated too, and 'not-self' has been taught too;  
 and it has also been taught by the Buddhas that there is neither any self nor any not-self.
 
 What is to be named has ceased; the field of the mind has ceased;  
-for the nature of `dharmas` (phenomena), like `nirvāṇa` (extinguishment), is unarisen and unceased.
+for the nature of `dharmāḥ` (phenomena), like `nirvāṇa` (extinguishment), is unarisen and unceased.
 
 All is true, or not true, both true and indeed not true,  
 neither not true at all nor true at all: this is the Buddha's instruction.
 
-Not reliant on another, calm, not proliferated by `prapañcas`,  
+Not reliant on another, calm, not proliferated by `prapañcāḥ`,  
 without imagining, not diverse things: this is the characteristic of `tattva` (reality).
 
 For whatever comes to be contingent on something is, to begin with, not that very thing,  
@@ -816,7 +816,7 @@ Not one thing, not diverse things, without annihilation, not eternal:
 this is that deathless teaching of the lords of the world, of the Buddhas.
 
 When the fully awakened ones do not arise and when, again, the disciples have perished,  
-the knowledge of the solitary Buddhas proceeds without conjunction.
+the knowledge of the solitary Buddhas proceeds without association.
 
 ## The nineteenth chapter, named the Examination of Time
 
@@ -972,60 +972,60 @@ If the first is born while the last is ceasing,
 the one ceasing would be one and the one being born would be another.
 
 If the one ceasing and the one being born are not found together,  
-then one is born in those same `skandhas` (collections) in which one dies.
+then one is born in those same `skandhāḥ` (collections) in which one dies.
 
 Thus the continuity of `bhava` is not fitting in any of the three times;  
 how is that which does not exist in the three times a continuity of `bhava`?
 
 ## The twenty-second chapter, named the Examination of the Tathāgata
 
-He is not the `skandhas` (collections), nor other than the `skandhas`; the `skandhas` are not in him, nor he in them;  
-the Tathāgata does not possess the `skandhas`. Which, then, is the Tathāgata?
+He is not the `skandhāḥ` (collections), nor other than the `skandhāḥ`; the `skandhāḥ` are not in him, nor he in them;  
+the `tathāgata` (thus-gone one) does not possess the `skandhāḥ`. Which, then, is the `tathāgata`?
 
-If the Buddha, taking up the `skandhas`, does not exist by intrinsic nature,  
-and how can one who does not exist by intrinsic nature exist by `parabhāva` (extrinsic nature)?
+If the Buddha, taking up the `skandhāḥ`, does not exist by `svabhāva` (intrinsic nature),  
+and how can one who does not exist by `svabhāva` exist by `parabhāva` (extrinsic nature)?
 
 It is possible that one who is contingent on `parabhāva` is not a self;  
-and how will one who is not-self be a Tathāgata?
+and how will one who is not-self be a `tathāgata`?
 
-And if there is no `svabhāva` (intrinsic nature), how could there be `parabhāva`?  
-Without `svabhāva` and `parabhāva`, who is that Tathāgata?
+And if there is no `svabhāva`, how could there be `parabhāva`?  
+Without `svabhāva` and `parabhāva`, who is that `tathāgata`?
 
-If there were some Tathāgata without taking up the `skandhas`,  
+If there were some `tathāgata` without taking up the `skandhāḥ`,  
 he would now take them up, and then he would exist by taking them up.
 
-And there is no Tathāgata whatever without taking up the `skandhas`;  
+And there is no `tathāgata` whatever without taking up the `skandhāḥ`;  
 and how will one who does not exist without taking them up take them up?
 
 And there is no `upādāna` (fuel) whatever that has not been taken up,  
-and there is in no way a Tathāgata without `upādāna`.
+and there is in no way a `tathāgata` without `upādāna`.
 
 One who, sought in five ways, does not exist as the same or as other:  
-how could that Tathāgata be designated by `upādāna`?
+how could that `tathāgata` be designated by `upādāna`?
 
 This `upādāna` too is not found by `svabhāva`;  
 and how can what does not exist by `svabhāva` exist by `parabhāva`?
 
 Thus `upādāna` and the taker of fuel are empty in every respect;  
-and how could an empty Tathāgata be designated by what is empty?
+and how could an empty `tathāgata` be designated by what is empty?
 
 Even 'empty' is not to be said, nor would 'not empty' be,  
-nor 'both', nor 'neither'; but it is said for the purpose of `prajñapti` (designation).
+nor 'both', nor 'neither'; but it is said for the purpose of `prajñapti` (informational concept).
 
 Whence the four, the eternal, the non-eternal and so on, here in the calm one?  
 And whence the four, the finite, the infinite and so on, here in the calm one?
 
-But one who holds the dense grasp that the Tathāgata exists,  
+But one who holds the dense grasp that the `tathāgata` exists,  
 or who imagines that he does not exist, would imagine it of one who is extinguished.
 
-And when he is empty by intrinsic nature, the thought is not possible at all  
+And when he is empty by `svabhāva`, the thought is not possible at all  
 that after cessation the Buddha exists or does not exist.
 
 Those who proliferate about the Buddha, who is beyond `prapañca` (proliferation) and imperishable,  
-all of them, struck down by `prapañca`, do not see the Tathāgata.
+all of them, struck down by `prapañca`, do not see the `tathāgata`.
 
-Whatever `svabhāva` the Tathāgata has, that `svabhāva` this world has;  
-the Tathāgata is without `svabhāva`; this world is without `svabhāva`.
+Whatever `svabhāva` the `tathāgata` has, that `svabhāva` this world has;  
+the `tathāgata` is without `svabhāva`; this world is without `svabhāva`.
 
 ## The twenty-third chapter, named the Examination of Distortion
 
@@ -1033,24 +1033,24 @@ Passion, hatred and delusion are said to spring from thought,
 for they come to be contingent on the distortions of the attractive and the unattractive.
 
 Those that come to be contingent on the distortions of the attractive and the unattractive  
-are not found by `svabhāva` (intrinsic nature); therefore the `kleśas` (defilements) do not exist in reality.
+are not found by `svabhāva` (intrinsic nature); therefore the `kleśāḥ` (defilements) do not exist in reality.
 
 And the existence and non-existence of the self are not established in any way;  
-without it, how are the existence and non-existence of the `kleśas` established?
+without it, how are the existence and non-existence of the `kleśāḥ` established?
 
-For these `kleśas` belong to someone, and that someone is not established;  
-is there someone, or, without anyone, do the `kleśas` exist as no one's?
+For these `kleśāḥ` belong to someone, and that someone is not established;  
+is there someone, or, without anyone, do the `kleśāḥ` exist as no one's?
 
-As with the `dṛṣṭi` (view) of one's own body, the `kleśas` are not in the defiled in the five ways;  
-as with the `dṛṣṭi` of one's own body, the defiled too is not in the `kleśas` in the five ways.
+As with the `dṛṣṭi` (view) of one's own body, the `kleśāḥ` are not in the defiled in the five ways;  
+as with the `dṛṣṭi` of one's own body, the defiled too is not in the `kleśāḥ` in the five ways.
 
 The distortions of the attractive and the unattractive are not found by `svabhāva`;  
-contingent on which distortions of the attractive and the unattractive are the `kleśas`?
+contingent on which distortions of the attractive and the unattractive are the `kleśāḥ`?
 
-Forms, sounds, tastes, tangibles, smells and `dharmas` (phenomena) are imagined as the sixfold  
+Forms, sounds, tastes, tangibles, smells and `dharmāḥ` (phenomena) are imagined as the sixfold  
 object of passion, of hatred and of delusion.
 
-Forms, sounds, tastes, tangibles, smells and `dharmas` are merely  
+Forms, sounds, tastes, tangibles, smells and `dharmāḥ` are merely  
 of the form of a city of gandharvas, and resemble a mirage and a dream.
 
 Whence will there be either the unattractive or the attractive in them,  
@@ -1090,15 +1090,15 @@ If self, the pure, the permanent and happiness are found,
 then self, the pure, the permanent and happiness are not distortions.
 
 If self, the pure, the permanent and happiness are not found,  
-then not-self, the impure, the impermanent and `duḥkha` (dissatisfaction) are not found at all.
+then not-self, the impure, the impermanent and `duḥkha` (suffering) are not found at all.
 
 Thus `avidyā` (ignorance) ceases through the cessation of distortion;  
-when `avidyā` has ceased, `saṃskāras` (mental constructions) and the rest cease.
+when `avidyā` has ceased, `saṃskārāḥ` (mental constructions) and the rest cease.
 
-For if any `kleśas` of anyone were real by `svabhāva`,  
+For if any `kleśāḥ` of anyone were real by `svabhāva`,  
 how indeed could they be given up? Who will give up `svabhāva`?
 
-For if any `kleśas` of anyone were unreal by `svabhāva`,  
+For if any `kleśāḥ` of anyone were unreal by `svabhāva`,  
 how indeed could they be given up? Who will give up what does not really exist?
 
 ## The twenty-fourth chapter, named the Examination of the Realisations
@@ -1119,18 +1119,18 @@ And when there is no `dharma` and no Saṃgha, how will there be a Buddha?
 Speaking thus, you repudiate all three jewels.
 
 Speaking of `śūnyatā` (emptiness), you repudiate the fruit as a real existent, `adharma` (demerit) and indeed `dharma` (merit),  
-and all worldly conventions.
+and all worldly `vyavahārāḥ` (conventions).
 
 Here we say: you do not know the purpose in `śūnyatā`,  
 nor `śūnyatā`, nor the meaning of `śūnyatā`; hence you are thus distressed.
 
 The Buddhas' teaching of the `dharma` relies on two truths:  
-the truth of the `saṃvṛti` (convention) of the world and the truth according to the ultimate.
+the truth of the `saṃvṛti` (convention) of the world and the truth according to `paramārtha` (ultimate).
 
 Those who do not understand the division between these two truths  
 do not understand the `tattva` (reality) in the profound teaching of the Buddha.
 
-Without relying on `vyavahāra` (convention), the `paramārtha` (ultimate) is not taught;  
+Without relying on `vyavahāra`, the `paramārtha` is not taught;  
 without arriving at the `paramārtha`, `nirvāṇa` (extinguishment) is not attained.
 
 `Śūnyatā` wrongly seen destroys one of slow wits,  
@@ -1155,7 +1155,7 @@ You repudiate effect and indeed cause, agent, instrument and activity,
 arising and cessation, and fruit.
 
 That which is `pratītyasamutpāda` (contingent coarising) we declare to be `śūnyatā`;  
-that is `prajñapti` (designation) in dependence; that itself is the middle way.
+that is `prajñapti` (informational concept) in dependence; that itself is the middle way.
 
 Since no `dharma` (phenomenon) whatever is found that is not contingently coarisen,  
 therefore no `dharma` whatever is found that is not empty either.
@@ -1163,7 +1163,7 @@ therefore no `dharma` whatever is found that is not empty either.
 If all this is not empty, there is no rising and no falling;  
 it follows for you that the four `āryasatya` are non-existent.
 
-Whence will there be `duḥkha` (dissatisfaction) that is not contingently coarisen?  
+Whence will there be `duḥkha` (suffering) that is not contingently coarisen?  
 For `duḥkha` is said to be impermanent, and that is not found where there is intrinsic nature.
 
 How will what is found by `svabhāva` originate again?  
@@ -1208,7 +1208,7 @@ and according to you a fruit occasioned by `dharma` and `adharma` is not found.
 Or if, according to you, a fruit occasioned by `dharma` and `adharma` is found,  
 how, according to you, is a fruit arisen from `dharma` and `adharma` not empty?
 
-And you repudiate all worldly conventions,  
+And you repudiate all worldly `vyavahārāḥ`,  
 since you repudiate `pratītyasamutpāda`, `śūnyatā`.
 
 There would be nothing whatever to be done, activity would be unbegun,  
@@ -1218,7 +1218,7 @@ The world will be unborn, unceased and unchanging,
 devoid of its varied states, if there is `svabhāva`.
 
 The attaining of what has not been attained, the `karman` that brings `duḥkha` to a close,  
-and the giving up of all `kleśas` (defilements) are not found if it is not empty.
+and the giving up of all `kleśāḥ` (defilements) are not found if it is not empty.
 
 He who sees `pratītyasamutpāda` sees this:  
 `duḥkha` and indeed origin, cessation and indeed the path.
@@ -1285,10 +1285,10 @@ there is nothing whatever that distinguishes `nirvāṇa` from `saṃsāra`.
 And the limit of `nirvāṇa` and the limit of wandering on:  
 no difference whatever, not even the most subtle, is found between the two.
 
-The `dṛṣṭis` (views) about what is after cessation, about the finite and so on, and about the eternal and so on,  
+The `dṛṣṭayaḥ` (views) about what is after cessation, about the finite and so on, and about the eternal and so on,  
 rely on `nirvāṇa`, on the future and on the past.
 
-When all `dharmas` (phenomena) are empty, what is infinite? What is finite?  
+When all `dharmāḥ` (phenomena) are empty, what is infinite? What is finite?  
 What is both infinite and finite? And what is neither infinite nor finite?
 
 What is that very thing? What is other? What is eternal? What is not eternal?  
@@ -1299,14 +1299,14 @@ no `dharma` whatever was taught by the Buddha anywhere to anyone.
 
 ## The twenty-sixth chapter, named the Examination of the Twelve Links
 
-The `saṃskāras` (mental constructions) that one shrouded by `avidyā` (ignorance) constructs in three ways for appearing again:  
-by those `karmans` (actions) he goes to a destination.
+The `saṃskārāḥ` (mental constructions) that one shrouded by `avidyā` (ignorance) constructs in three ways for appearing again:  
+by those `karmāṇi` (actions) he goes to a destination.
 
-`Vijñāna` (consciousness), having `saṃskāras` as its cause, settles into a destination;  
+`Vijñāna` (consciousness), having `saṃskārāḥ` as its cause, settles into a destination;  
 then, when `vijñāna` has settled, `nāmarūpa` (phenomenal objects) are infused.
 
-But when `nāmarūpa` have been infused, there is the coming to be of the six sense bases;  
-owing to the six sense bases, contact proceeds.
+But when `nāmarūpa` have been infused, there is the coming to be of the six `āyatanāni` (sense bases);  
+owing to the six `āyatanāni`, contact proceeds.
 
 Contingent on the eye, on form and indeed on attention,  
 thus contingent on `nāmarūpa`, `vijñāna` proceeds.
@@ -1320,27 +1320,27 @@ one who is craving takes up the fourfold `upādāna` (fuel).
 When there is `upādāna`, the `bhava` (existence) of the taker of fuel proceeds;  
 for if he were without `upādāna`, he would be released, and there would be no `bhava`.
 
-And that `bhava` is the five `skandhas` (collections); from `bhava` `jāti` (birth) proceeds;  
-there are `jarāmaraṇa` (ageing and death), `duḥkha` (dissatisfaction) and so on, and sorrows together with lamentations.
+And that `bhava` is the five `skandhāḥ` (collections); from `bhava` `jāti` (birth) proceeds;  
+there are `jarāmaraṇa` (ageing and death), `duḥkha` (suffering) and so on, and sorrows together with lamentations.
 
 Displeasure and despairs: all this proceeds from `jāti`;  
-thus there is the coming to be of this whole collection of dissatisfaction.
+thus there is the coming to be of this whole mass of suffering.
 
-The unknowing one constructs `saṃskāras`, the root of `saṃsāra` (cycle of rebirth); hence  
+The unknowing one constructs `saṃskārāḥ`, the root of `saṃsāra` (cycle of rebirth); hence  
 the unknowing one is the agent; therefore the knowing one is not, because he sees `tattva` (reality).
 
-When `avidyā` has ceased, there is no coming to be of `saṃskāras`;  
+When `avidyā` has ceased, there is no coming to be of `saṃskārāḥ`;  
 but the cessation of `avidyā` is through the cultivation of this very knowledge.
 
 Through the cessation of this one and that, this one and that does not proceed;  
-this whole collection of dissatisfaction thus rightly ceases.
+this whole mass of suffering thus rightly ceases.
 
 ## The twenty-seventh chapter, named the Examination of Views
 
-The `dṛṣṭis` (views) 'I existed in the past period' and 'I did not exist',  
+The `dṛṣṭayaḥ` (views) 'I existed in the past period' and 'I did not exist',  
 which are those beginning with 'the world is eternal', rely on the past.
 
-The `dṛṣṭis` 'I shall not exist' and 'shall I exist as another in the future period?',  
+The `dṛṣṭayaḥ` 'I shall not exist' and 'shall I exist in another, future period?',  
 'the finite' and so on, rely on the future.
 
 'I existed in the past period': this is not possible,  
@@ -1367,13 +1367,13 @@ for this one is not other than he who was in former births.
 For if this one were other, he would exist even with that one rejected;  
 and that one would remain just as he was, and one who has not died would be born there.
 
-Annihilation, the perishing of `karmans` (actions), and a `karman` done by one  
+Annihilation, the perishing of `karmāṇi` (actions), and a `karman` done by one  
 being experienced by another: this and the like follow.
 
 Nor has it emerged without having existed, for here a fault follows:  
 the self would either be made or have come to be without a primary cause.
 
-Thus the view about the past, 'I did not exist', 'I existed',  
+Thus the `dṛṣṭi` about the past, 'I did not exist', 'I existed',  
 'both' or 'neither', is not possible.
 
 The view 'shall I exist in the future period?'  
@@ -1400,14 +1400,14 @@ or both eternal and non-eternal, or set apart from both of these?
 If the world were finite, how could there be another world?  
 And even if the world were infinite, how could there be another world?
 
-Since this continuum of the `skandhas` (collections) is like that of the flames of a lamp,  
+Since this continuum of the `skandhāḥ` (collections) is like that of the flames of a lamp,  
 therefore neither being infinite nor being finite is fitting.
 
-And if the former ones were to break up and those `skandhas` were not to arise  
-contingent on these `skandhas`, then the world would be finite.
+And if the former ones were to break up and those `skandhāḥ` were not to arise  
+contingent on these `skandhāḥ`, then the world would be finite.
 
-If the former ones were not to break up and those `skandhas` were not to arise  
-contingent on these `skandhas`, then the world would be infinite.
+If the former ones were not to break up and those `skandhāḥ` were not to arise  
+contingent on these `skandhāḥ`, then the world would be infinite.
 
 If one part were finite but one part were infinite,  
 the world would be both finite and infinite, and that is not fitting.
@@ -1422,9 +1422,9 @@ If both the finite and the infinite were established,
 then 'neither finite nor infinite' could admittedly be established too.
 
 Or rather, because all existents are empty, where, for whom,  
-which, and why will the `dṛṣṭis` of the eternal and so on come to be?
+which, and why will the `dṛṣṭayaḥ` of the eternal and so on come to be?
 
-He who taught the true `dharma` (teaching) for the giving up of all `dṛṣṭis`,  
+He who taught the true `dharma` (teaching) for the giving up of all `dṛṣṭayaḥ`,  
 out of compassion: to him, Gautama, I bow.
 
 [^ye2011]: Ye, S. (2011). *Zhonglun song: Fan Zang Han hejiao, daodu, yizhu* [Mūlamadhyamakakārikā: Critical editions of the Sanskrit, Tibetan and Chinese versions, with reading guide and annotated translation] (Sanskrit–Tibetan–Chinese Buddhist Texts Series 1). Zhongxi Book Company.

@@ -67,12 +67,12 @@ Then āyuṣmān Śāriputra, through the power of the Buddha, said this to Āry
 3.2 evamukte āryāvalokiteśvaro bodhisattvo mahāsattvaḥ āyuṣmantaṃ śāriputrametadavocat- yaḥ kaścicchāriputra kulaputro vā kuladuhitā vā asyāṃ gambhīrāyāṃ prajñāpāramitāyāṃ caryāṃ cartukāmaḥ, tenaivaṃ vyavalokitavyam-pañca skandhāṃstāṃśca svabhāvaśūnyān samanupaśyati sma|  
 ⏏️(evam) 🚻⨀⑦🔽(ta)(ukta) 🚹⨀①(āryāvalokiteśvara) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨀②(āyuṣmat) 🚹⨀②(śāriputra) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀①(kaścit) 🚹⨀⓪(śāriputra) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) *️⃣🤟🚺⨀⑦(idam) 🚺⨀⑦(gambhīra) 🚺⨀⑦🆎(prajñā+pāramitā) 🚺⨀②(caryā) ?(cartukāmaḥ) , *️⃣🤟🚹⨀③(tad) ⏏️(evam) 🚹⨂②🆎(vyavalokita+vya+pañcan) 🚹⨂②(skandha) *️⃣🤟🚹⨂②(tad) ⏏️(ca) 🚹⨂②🆎(sva+bhāva+śūnya) 🟢⨀🤟▶️(samanupaśyati) ⏏️(sma)  
 thus | when spoken | Āryāvalokiteśvara | bodhisattva | mahāsattva | āyuṣmān | Śāriputra | this | spoke | who | any | Śāriputra | kulaputra | or | daughter of a noble family | or | in this | profound | in the perfection of wisdom | practice | desiring to practise | , | by that one | thus | to be closely examined, five | collections | them | and | empty of intrinsic nature | observes clearly | (past)  
-When this was said, Āryāvalokiteśvara, the bodhisattva, the mahāsattva, said this to āyuṣmān Śāriputra: "Śāriputra, any son of good family, or any daughter of good family, who wishes to carry out the practice in this profound prajñāpāramitā—by that one it should be observed thus: one clearly beheld the five skandhas, and beheld them as empty of intrinsic nature.
+When this was said, Āryāvalokiteśvara, the bodhisattva, the mahāsattva, said this to āyuṣmān Śāriputra: "Śāriputra, any son of good family, or any daughter of good family, who wishes to carry out the practice in this profound prajñāpāramitā—by that one it should be observed thus: one clearly beheld the five skandhas, and beheld them as śūnya of svabhāva.
 
 3.3 rūpaṃ śūnyatā, śūnyataiva rūpam|  
 🚻⨀①(rūpa) 🚺⨀①(śūnyatā) , 🚺⨀①(śūnyatā) ⏏️(eva) 🚻⨀①(rūpa)  
 form | emptiness | , | emptiness | indeed | form  
-`Rūpa` (form) is `śūnyatā` (emptiness); emptiness indeed is rūpa.
+`Rūpa` (form) is `śūnyatā` (emptiness); śūnyatā indeed is rūpa.
 
 3.4 rūpānna pṛthak śūnyatā, śūnyatāyā na pṛthag rūpam|  
 🚻⨀⑤(rūpa) ⏏️(na) ⏏️(pṛthak) 🚺⨀①(śūnyatā) , 🚺⨀⑤(śūnyatā) ⏏️(na) ⏏️(pṛthak) 🚻⨀①(rūpa)  
@@ -92,22 +92,22 @@ And likewise, `vedanā` (feeling), `saṃjñā` (apperception), `saṃskāra` (m
 4.1 evaṃ śāriputra sarvadharmāḥ śūnyatālakṣaṇā anutpannā aniruddhā amalā vimalā anūnā asaṃpūrṇāḥ|  
 ⏏️(evam) 🚹⨀⓪(śāriputra) 🚹⨂①🆎(sarva+dharma) 🚹⨂①🆎(śūnyatā+lakṣaṇa) 🚹⨂①🔽(ta)🆎(na+utpanna) 🚹⨂①🔽(ta)🆎(na+niruddha) 🚹⨂①🆎(na+mala) 🚹⨂①(vimala) 🚹⨂①🆎(na+ūna) 🚹⨂①🆎(na+saṃpūrṇa)  
 thus | Śāriputra | all phenomena | having the characteristic of emptiness | unarisen | unceased | unstained | pure | not deficient | incomplete  
-"Thus, Śāriputra, all phenomena have emptiness as their `lakṣaṇa` (characteristic): they are `anutpanna` (unarisen), `aniruddha` (unceased), `amala` (unstained), `vimala` (pure), not `ūna` (deficient), and not complete.
+"Thus, Śāriputra, all phenomena have śūnyatā as their `lakṣaṇa` (characteristic): they are `anutpanna` (unarisen), `aniruddha` (unceased), `amala` (unstained), `vimala` (pure), not `ūna` (deficient), and not complete.
 
 4.2 tasmāttarhi śāriputra śūnyatāyāṃ na rūpam, na vedanā, na saṃjñā, na saṃskārāḥ, na vijñānam, na cakṣurna śrotraṃ na ghrāṇaṃ na jihvā na kāyo na mano na rūpaṃ na śabdo na gandho na raso na spraṣṭavyaṃ na dharmaḥ|  
 ?(tasmāttarhi) 🚹⨀⓪(śāriputra) 🚺⨀⑦(śūnyatā) ⏏️(na) 🚻⨀①(rūpa) , ⏏️(na) 🚺⨀①(vedanā) , ⏏️(na) 🚺⨀①(saṃjñā) , ⏏️(na) 🚹⨂①(saṃskāra) , ⏏️(na) 🚻⨀①(vijñāna) , ⏏️(na) 🚻⨀①(cakṣus) ⏏️(na) 🚻⨀①(śrotra) ⏏️(na) 🚻⨀①(ghrāṇa) ⏏️(na) 🚺⨀①(jihvā) ⏏️(na) 🚹⨀①(kāya) ⏏️(na) 🚻⨀①(manas) ⏏️(na) 🚻⨀①(rūpa) ⏏️(na) 🚹⨀①(śabda) ⏏️(na) 🚹⨀①(gandha) ⏏️(na) 🚹⨀①(rasa) ⏏️(na) 🚻⨀①(spraṣṭavya) ⏏️(na) 🚹⨀①(dharma)  
 therefore then | Śāriputra | in emptiness | no | form | , | no | feeling | , | no | apperception | , | no | mental constructions | , | no | consciousness | , | no | eye | no | ear | no | nose | no | tongue | no | body | no | mind | no | form | no | sound | no | smell | no | taste | no | tangible object | no | phenomenon  
-Therefore then, Śāriputra, in śūnyatā there is no rūpa, no vedanā, no saṃjñā, no mental constructions, no vijñāna; no eye, no ear, no nose, no tongue, no body, no mind; no rūpa, no sound, no smell, no taste, no tangible object, no phenomenon.
+Therefore then, Śāriputra, in śūnyatā there is no rūpa, no vedanā, no saṃjñā, no saṃskāras, no vijñāna; no eye, no ear, no nose, no tongue, no body, no mind; no rūpa, no sound, no smell, no taste, no tangible object, no phenomenon.
 
 4.3 na cakṣurdhāturyāvanna manodhāturna dharmadhāturna manovijñānadhātuḥ|  
 ⏏️(na) 🚹⨀①🆎(cakṣus+dhātu) ⏏️(yāvat) ⏏️(na) 🚹⨀①🆎(manas+dhātu) ⏏️(na) 🚹⨀①🆎(dharma+dhātu) ⏏️(na) 🚹⨀①🆎(manas+vijñāna+dhātu)  
 no | component of the eye | up to | no | component of the mind | no | component of phenomena | no | component of consciousness of the mind  
-There is no `dhātu` (component) of the eye, and so forth up to no component of the mind, no component of phenomena, no component of the consciousness of the mind.
+There is no `dhātu` (component) of the eye, and so forth up to no dhātu of the mind, no dhātu of phenomena, no dhātu of the vijñāna of the mind.
 
 4.4 na vidyā nāvidyā na kṣayo yāvanna jarāmaraṇaṃ na jarāmaraṇakṣayaḥ, na duḥkhasamudayanirodhamārgā na jñānaṃ na prāptirnāprāptiḥ|  
 ⏏️(na) 🚺⨀①(vidyā) ⏏️(na) 🚺⨀①(avidyā) ⏏️(na) 🚹⨀①(kṣaya) ⏏️(yāvat) ⏏️(na) 🚻⨀①🆎(jarā+maraṇa) ⏏️(na) 🚹⨀①🆎(jarā+maraṇa+kṣaya) , ⏏️(na) 🚹⨂①🆎(duḥkha+samudaya+nirodha+mārga) ⏏️(na) 🚻⨀①(jñāna) ⏏️(na) 🚺⨀①(prāpti) ⏏️(na) 🚺⨀①🆎(na+prāpti)  
 no | knowledge | no | ignorance | no | exhaustion | up to | no | ageing and death | no | exhaustion of ageing and death | , | no | dissatisfaction, origin, cessation and path | no | knowledge | no | attainment | no | non-attainment  
-There is no knowledge, no `avidyā` (ignorance), no exhaustion, and so forth up to no `jarāmaraṇa` (ageing and death), no exhaustion of ageing and death; there is no `duḥkha` (dissatisfaction), no `samudaya` (origin), no `nirodha` (cessation), no `mārga` (path); there is no knowledge, no attainment, and no non-attainment.
+There is no knowledge, no `avidyā` (ignorance), no exhaustion, and so forth up to no `jarāmaraṇa` (ageing and death), no exhaustion of jarāmaraṇa; there is no `duḥkha` (dissatisfaction), no `samudaya` (origin), no `nirodha` (cessation), no `mārga` (path); there is no knowledge, no attainment, and no non-attainment.
 
 4.5 tasmācchāriputra aprāptitvena bodhisattvānāṃ prajñāpāramitāmāśritya viharaty acittāvaraṇaḥ|  
 ⏏️(tasmāt) 🚹⨀⓪(śāriputra) 🚻⨀③🔽(tva)🆎(na+prāpti) 🚹⨂⑥(bodhisattva) 🚺⨀②🆎(prajñā+pāramitā) 🔽(ya)(āśrayati) 🟢⨀🤟▶️(viharati) 🚹⨀①🆎(na+citta+āvaraṇa)  
@@ -117,7 +117,7 @@ Therefore, Śāriputra, because of the non-attainment of bodhisattvas, relying o
 4.6 cittāvaraṇanāstitvādatrasto viparyāsātikrānto niṣṭhanirvāṇaḥ|  
 🚻⨀⑤🆎(citta+āvaraṇa+na+astitva) 🚹⨀①🔽(ta)🆎(na+trasta) 🚹⨀①🔽(ta)🆎(viparyāsa+atikrānta) 🚹⨀①🆎(niṣṭha+nirvāṇa)  
 from the non-existence of obstruction of mind | unafraid | gone beyond distortion | final extinguishment  
-Because of the non-existence of obstruction of mind, one is unafraid, has gone beyond `viparyāsa` (distortion), and is in `niṣṭhanirvāṇa` (final extinguishment).
+Because of the non-existence of obstruction of citta, one is unafraid, has gone beyond `viparyāsa` (distortion), and is in `niṣṭhanirvāṇa` (final extinguishment).
 
 5.1 tryadhvavyavasthitāḥ sarvabuddhāḥ prajñāpāramitāmāśritya anuttarāṃ samyaksaṃbodhimabhisaṃbuddhāḥ|  
 🚹⨂①🔽(ta)🆎(tri+adhvan+vyavasthita) 🚹⨂①🆎(sarva+buddha) 🚺⨀②🆎(prajñā+pāramitā) 🔽(ya)(āśrayati) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🚹⨂①(abhisambuddha)  
@@ -127,7 +127,7 @@ abiding in the three times | all Buddhas | perfection of wisdom | having relied 
 5.2 tasmād jñātavyaḥ prajñāpāramitāmahāmantraḥ anuttaramantraḥ asamasamamantraḥ sarvaduḥkhapraśamanamantraḥ satyamamithyatvāt prajñāpāramitāyāmukto mantraḥ|  
 ⏏️(tasmāt) 🚹⨀①🔽(tavya)(jñātavya) 🚹⨀①🆎(prajñā+pāramitā+mahā+mantra) 🚹⨀①🆎(na+uttara+mantra) 🚹⨀①🆎(na+sama+sama+mantra) 🚹⨀①🆎(sarva+duḥkha+praśamana+mantra) 🚻⨀①(satya) 🚻⨀⑤🆎(na+mithyatva) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀①🔽(ta)(ukta) 🚹⨀①(mantra)  
 therefore | to be known | great incantation of the perfection of wisdom | unsurpassed incantation | incantation equal to the unequalled | incantation pacifying all dissatisfaction | truth | from non-falsity | in the perfection of wisdom | spoken | incantation  
-Therefore, the great `mantra` (incantation) of the prajñāpāramitā should be known: the unsurpassed incantation, the incantation equal to the unequalled, the incantation that pacifies all dissatisfaction—`satya` (truth), because it is not false. In the prajñāpāramitā, an incantation has been spoken.
+Therefore, the great `mantra` (incantation) of the prajñāpāramitā should be known: the unsurpassed mantra, the mantra equal to the unequalled, the mantra that pacifies all duḥkha—`satya` (truth), because it is not false. In the prajñāpāramitā, a mantra has been spoken.
 
 5.3 tadyathā- gate gate pāragate pārasaṃgate bodhi svāhā|  
 ⏏️🆎(tad+yathā) 🚺⨀⓪🔽(ta)(gata) 🚺⨀⓪🔽(ta)(gata) 🚺⨀⓪🆎(pāra+gata) 🚺⨀⓪🔽(ta)🆎(pāra+saṃgata) 🚺⨀⓪(bodhi) ⏏️(svāhā)  
@@ -167,4 +167,4 @@ Joyful in mind, āyuṣmān Śāriputra, and Āryāvalokiteśvara, the bodhisatt
 8.1 iti prajñāpāramitāhṛdayasūtraṃ samāptam|  
 ⏏️(iti) 🚻⨀①🆎(prajñā+pāramitā+hṛdaya+sūtra) 🚻⨀①🔽(ta)(samāpta)  
 thus | sūtra of the heart of the perfection of wisdom | completed  
-Thus the Sūtra of the Heart of the Perfection of Wisdom is completed.
+Thus the Sūtra of the Heart of the Prajñāpāramitā is completed.

@@ -771,8 +771,8 @@ A star, darkness, a lamp, an illusion, dew, a bubble, a dream, lightning, and a 
 
 12.10 idam avocad bhagavān āttamanā sthavirasubhūtis te ca bhikṣubhikṣuṇyupāsakopāsikāḥ sadevamānuṣāsuragandharvaś ca loko bhagavato bhāṣitam abhyanandan // //  
 *️⃣🤟🚻⨀①(idam) 🟢⨀🤟⏮(bravīti) 🚹⨀①(bhagavat) 🚹⨀①🆎(ātta+manas) 🚹⨀①🆎(sthavira+subhūti) *️⃣🤟🚹⨂①(tad) ⏏️(ca) 🚹⨂①🆎(bhikṣu+bhikṣuṇī+upāsaka+upāsikā) 🚹⨀①🆎(sa+deva+mānuṣa+asura+gandharva) ⏏️(ca) 🚹⨀①(loka) 🚹⨀⑥(bhagavat) 🚻⨀①🔽(ta)(bhāṣita) 🟢⨀🤟↩️(abhinandati)  
-this | said | the Bhagavān | with a delighted mind | the elder Subhūti | they | and | the monks, nuns, laymen and laywomen | with its gods, humans, asuras and gandharvas | and | the world | of the Bhagavān | the speech | rejoiced  
-The Bhagavān said this, and the elder Subhūti, with a delighted mind, as well as those monks, nuns, laymen, and laywomen, and the world of gods, humans, asuras, and gandharvas, rejoiced in what the Bhagavān had spoken.
+this | said | the Bhagavān | with a delighted mind | the elder Subhūti | they | and | the bhikṣus, bhikṣuṇīs, upāsakas, and upāsikās | with its gods, humans, asuras and gandharvas | and | the world | of the Bhagavān | the speech | rejoiced  
+The Bhagavān said this, and the elder Subhūti, with a delighted mind, as well as those bhikṣus, bhikṣuṇīs, upāsakas, and upāsikās, and the world of gods, humans, asuras, and gandharvas, rejoiced in what the Bhagavān had spoken.
 
 12.11 vajracchedikā prajñāpāramitā samāptāḥ // //  
 🚺⨀①🆎(vajra+chedikā) 🚺⨀①🆎(prajñā+pāramitā) 🚺⨀①🔽(ta)(samāpta)  

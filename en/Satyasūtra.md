@@ -32,13 +32,13 @@ Bhikṣavaḥ, whoever indeed rightly goes forth with `śraddhā` (confidence) f
 
 Of which four?
 
-For the knowledge of the realisation of `duḥkha` (dissatisfaction), of the `samudaya` (origin) of dissatisfaction, of the `nirodha` (cessation) of dissatisfaction, and of the realisation of the path leading to the cessation of dissatisfaction.
+For the jñāna of the āryasatya of `duḥkha` (dissatisfaction), of the `samudaya` (origin) of duḥkha, of the `nirodha` (cessation) of duḥkha, and of the āryasatya of the path leading to the nirodha of duḥkha.
 
-Therefore, then, for the comprehension of the four realisations not yet comprehended, exceedingly intense zeal, effort, perseverance, unflagging persistence, and application with `smṛti` (awareness) and clear comprehension must be made.  
+Therefore, then, for the comprehension of the four āryasatyas not yet comprehended, exceedingly intense zeal, effort, perseverance, unflagging persistence, and application with `smṛti` (awareness) and clear comprehension must be made.  
 
 Of which four?
 
-Of the realisation of dissatisfaction, of the origin of dissatisfaction, of the cessation of dissatisfaction, and of the realisation of the path leading to the cessation of dissatisfaction — thus.
+Of the āryasatya of duḥkha, of the samudaya of duḥkha, of the nirodha of duḥkha, and of the āryasatya of the path leading to the nirodha of duḥkha — thus.
 
 The Satyasūtra is concluded.
 

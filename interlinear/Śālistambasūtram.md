@@ -902,8 +902,8 @@ The four formless `skandha` (collections) arising together with consciousness, k
 
 21.8 rūpaṃ catvāri mahābhūtāni tāni copādāya rūpam |  
 🚻⨀①(rūpa) 🚻⨂①(catur) 🚻⨂①🆎(mahā+bhūta) *️⃣🤟🚻⨂②(tad) ⏏️(ca) 🔽(ya)(upādadāti) 🚻⨀①(rūpa)  
-form | four | great elements | them | and | depending on | form  
-`rūpa` (form) is the four great elements and the rūpa derived from them.
+form | four | great components | them | and | depending on | form  
+`rūpa` (form) is the four `mahābhūta` (great components) and the rūpa derived from them.
 
 21.9 tacca nāma tacca rūpamaikadhyamabhisaṃkṣipya tannāmarūpam |  
 *️⃣🤟🚻⨀②(tad) ⏏️(ca) 🚻⨀②(nāman) *️⃣🤟🚻⨀②(tad) ⏏️(ca) 🚻⨀②(rūpa) ⏏️(aikadhyam) 🔽(ya)(abhisaṃkṣipati) *️⃣🤟🚻⨀①(tad) 🚻⨀①🆎(nāma+rūpa)  

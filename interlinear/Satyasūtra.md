@@ -46,12 +46,12 @@ Of which four?
 2.4 4 duḥkham āryasatyasya duḥkhasamudayasya duḥkhanirodhasya duḥkha*n*i*r*odhagāminī pratipad āryasatyasya jñānāya /  
 🚻⨀①(duḥkha) 🚻⨀⑥🆎(ārya+satya) 🚹⨀⑥🆎(duḥkha+samudaya) 🚹⨀⑥🆎(duḥkha+nirodha) 🚺⨀①🆎(duḥkha+nirodha+gāmin) 🚺⨀①(pratipad) 🚻⨀⑥🆎(ārya+satya) 🚻⨀④(jñāna)  
 dissatisfaction | of the realisation | of the origin of dissatisfaction | of the cessation of dissatisfaction | leading to the cessation of dissatisfaction | course of practice | of the realisation | for knowledge  
-For the knowledge of the realisation of `duḥkha` (dissatisfaction), of the `samudaya` (origin) of dissatisfaction, of the `nirodha` (cessation) of dissatisfaction, and of the realisation of the path leading to the cessation of dissatisfaction.
+For the jñāna of the āryasatya of `duḥkha` (dissatisfaction), of the `samudaya` (origin) of duḥkha, of the `nirodha` (cessation) of duḥkha, and of the āryasatya of the path leading to the nirodha of duḥkha.
 
 2.5 5 tasmāt tarhi caturṇām āryasatyānām anabhisamitānām abhisamayāya atimātraṃ tīvra*ccha*ndo vyāyāmaś cotsuḍhiś cāprativāṇiś ca smṛtyā saṃprajanyena ca yogaḥ karaṇīyaḥ /  
 ⏏️(tasmāt) ⏏️(tarhi) 🚻⨂⑥(catur) 🚻⨂⑥🆎(ārya+satya) 🚻⨂⑥🔽(ta)🆎(na+abhisamita) 🚹⨀④(abhisamaya) ⏏️(atimātram) 🚹⨀①🆎(tīvra+chanda) 🚹⨀①(vyāyāma) ⏏️(ca) 🚺⨀①(utsūḍhi) ⏏️(ca) 🚺⨀①🆎(na+prativāṇi) ⏏️(ca) 🚺⨀③(smṛti) 🚻⨀③(saṃprajanya) ⏏️(ca) 🚹⨀①(yoga) 🚹⨀①🔽(anīya)(karaṇīya)  
 therefore | then | of the four | of the realisations | of the uncomprehended | for comprehension | beyond measure | keen zeal | effort | and | perseverance | and | unflagging persistence | and | with awareness | with clear comprehension | and | application | to be made  
-Therefore, then, for the comprehension of the four realisations not yet comprehended, exceedingly intense zeal, effort, perseverance, unflagging persistence, and application with `smṛti` (awareness) and clear comprehension must be made.
+Therefore, then, for the comprehension of the four āryasatyas not yet comprehended, exceedingly intense zeal, effort, perseverance, unflagging persistence, and application with `smṛti` (awareness) and clear comprehension must be made.
 
 3.1 6 katameṣāṃ caturṇām /  
 *️⃣🤟🚻⨂⑥(katama) 🚻⨂⑥(catur)  
@@ -61,7 +61,7 @@ Of which four?
 3.2 7 duḥkham ā*rya*satyasya duḥkhasamudayasya *duḥkhanirodhasya* duḥkhanirodhagāminī pratipad *ārya*satyasya i*ti* /  
 🚻⨀①(duḥkha) 🚻⨀⑥🆎(ārya+satya) 🚹⨀⑥🆎(duḥkha+samudaya) 🚹⨀⑥🆎(duḥkha+nirodha) 🚺⨀①🆎(duḥkha+nirodha+gāmin) 🚺⨀①(pratipad) 🚻⨀⑥🆎(ārya+satya) ⏏️(iti)  
 dissatisfaction | of the realisation | of the origin of dissatisfaction | of the cessation of dissatisfaction | leading to the cessation of dissatisfaction | course of practice | of the realisation | thus  
-Of the realisation of dissatisfaction, of the origin of dissatisfaction, of the cessation of dissatisfaction, and of the realisation of the path leading to the cessation of dissatisfaction — thus.
+Of the āryasatya of duḥkha, of the samudaya of duḥkha, of the nirodha of duḥkha, and of the āryasatya of the path leading to the nirodha of duḥkha — thus.
 
 3.3 8 + + .o + .ai .r. + *sa*tyasūtraṃ samāptaḥ /  
 🚻⨀①🆎(satya+sūtra) 🚹⨀①🔽(ta)(samāpta)  

@@ -25,7 +25,7 @@ keywords:
 
 **Homage to Śākyamuni, the `tathāgata` (Thus-gone), the `arhat` (Liberated One), the `samyaksaṃbuddha` (Perfectly and Completely Awake One).**
 
-Thus heard by me. At one time the Bhagavān was dwelling in Śrāvastī, in Jeta's Grove, Anāthapiṇḍada's park, together with a great assembly of monks (`bhikṣusaṃghena`), with twelve hundred and fifty monks.
+Thus heard by me. At one time the Bhagavān was dwelling in Śrāvastī, in Jeta's Grove, Anāthapiṇḍada's park, together with a great assembly of bhikṣus (`bhikṣusaṃghena`), with twelve hundred and fifty bhikṣus.
 
 Then, the Bhagavān, in the forenoon, having put on his lower robe, taking his bowl and upper robe, entered the great city of Śrāvastī for alms. Then, the Bhagavān, having wandered for alms in the great city of Śrāvastī, having returned from the alms-round after the meal, washed his feet, and the Bhagavān sat down on the prepared seat, folding his legs cross-wise, holding his body erect, establishing awareness (`smṛtim`) before him. Then many bhikṣavaḥ approached where the Bhagavān was. Having approached, they bowed their heads to the Bhagavān's feet, circumambulated the Bhagavān three times, and sat down to one side.
 
@@ -33,7 +33,7 @@ Then, the Bhagavān, in the forenoon, having put on his lower robe, taking his b
 
 Now at that time, the āyuṣmān Subhūti was present in that very assembly, seated. Then the āyuṣmān Subhūti rose from his seat, arranged his upper robe over one shoulder, placed his right knee-circle on the ground, extended his folded hands toward the Bhagavān, and said this to the Bhagavān:
 
-> Wonderful, Bhagavān, to what extent the `tathāgata`, the `arhat`, the `samyaksaṃbuddha` has favoured the `bodhisattvas` (enlightenment-beings), the `mahāsattvas` (great-beings), with the highest favour! To what extent the `tathāgata` has entrusted the `bodhisattvas` with the highest entrustment! How, Bhagavān, should one who has set out in the `bodhisattva`-way (`bodhisatvayāna`) stand? How should they train? How should they control their mind (`citta`)?
+> Wonderful, Bhagavān, to what extent the `tathāgata`, the `arhat`, the `samyaksaṃbuddha` has favoured the `bodhisattvas` (awakening-beings), the `mahāsattvas` (great-beings), with the highest favour! To what extent the `tathāgata` has entrusted the `bodhisattvas` with the highest entrustment! How, Bhagavān, should one who has set out in the `bodhisattva`-way (`bodhisatvayāna`) stand? How should they train? How should they control their mind (`citta`)?
 
 This having been said, the Bhagavān said this to the āyuṣmān Subhūti:
 
@@ -97,11 +97,11 @@ This having been said, the āyuṣmān Subhūti said this to the Bhagavān:
 
 The Bhagavān said:
 
-> Do not speak thus, Subhūti. There will be beings in the future time who, when these sutra-passages are being taught, will produce a true apperception. Furthermore, Subhūti, there will be in the future time, in the final five-hundred-year period, when the good `dharma` (teaching) is disappearing, `bodhisattvas`, `mahāsattvas` who are virtuous (`śīlavaṃto`), endowed with qualities (`guṇavaṃtaḥ`), and endowed with wisdom (`prajñāvaṃto`).
+> Do not speak thus, Subhūti. There will be beings in the future time who, when these sutra-passages are being taught, will produce a true apperception. Furthermore, Subhūti, there will be in the future time, in the final five-hundred-year period, when the good dharma is disappearing, `bodhisattvas`, `mahāsattvas` who are virtuous (`śīlavaṃto`), endowed with qualities (`guṇavaṃtaḥ`), and endowed with wisdom (`prajñāvaṃto`).
 > 
 > Moreover, Subhūti, those `bodhisattvas` will not have served only one Buddha. They will not have planted roots of goodness (`kuśalamūlā`) under only one Buddha. Furthermore, Subhūti, they will have served many Buddhas, they will have planted roots of goodness under many Buddhas. They are the ones who, when these sutra-passages are being taught, will obtain a single moment of clear tranquillity (`ekacittaprasādamātram`).
 > 
-> They are known, Subhūti, by the `tathāgata`; they are seen, Subhūti, by the `tathāgata`. All of them will produce and receive an immeasurable store of merit (`puṇyaskaṃdhaṃ`). Why is that? Because, Subhūti, for those `bodhisattvas`, an apperception of self (`ātmasaṃjñā`) will not occur, nor an apperception of a being (`satvasaṃjñā`), nor an apperception of a life-force (`jīvasaṃjñā`), nor an apperception of a person (`pudgalasaṃjñā`). Nor for those `bodhisattvas`, Subhūti, will an apperception of `dharma` (phenomenon) occur, nor an apperception of non-`dharma`. Nor will apperception (`saṃjñā`) or non-apperception (`asaṃjñā`) occur to them.
+> They are known, Subhūti, by the `tathāgata`; they are seen, Subhūti, by the `tathāgata`. All of them will produce and receive an immeasurable store of merit (`puṇyaskaṃdhaṃ`). Why is that? Because, Subhūti, for those `bodhisattvas`, an apperception of self (`ātmasaṃjñā`) will not occur, nor an apperception of a being (`satvasaṃjñā`), nor an apperception of a life-force (`jīvasaṃjñā`), nor an apperception of a person (`pudgalasaṃjñā`). Nor for those `bodhisattvas`, Subhūti, will an apperception of dharma occur, nor an apperception of non-`dharma`. Nor will apperception (`saṃjñā`) or non-apperception (`asaṃjñā`) occur to them.
 > 
 > Why is that? If, Subhūti, an apperception of `dharma` were to occur for those `bodhisattvas`, that itself would be for them a grasping at self (`ātmagrāho`), a grasping at a being, a grasping at a life-force, a grasping at a person. If an apperception of non-`dharma` were to occur, that itself would be for them a grasping at self, a grasping at a being, a grasping at a life-force, a grasping at a person.
 > 
@@ -111,7 +111,7 @@ The Bhagavān said:
 
 Furthermore, the Bhagavān said this to the āyuṣmān Subhūti:
 
-> What do you think, Subhūti? Was any `anuttarā samyaksaṃbodhiḥ` (unexcelled, perfect, complete awakening) fully awakened to by the `tathāgata`? Or was any `dharma` (teaching) taught by the `tathāgata`?
+> What do you think, Subhūti? Was any `anuttarā samyaksaṃbodhiḥ` (unexcelled, perfect, complete awakening) fully awakened to by the `tathāgata`? Or was any dharma taught by the `tathāgata`?
 
 Subhūti said:
 
@@ -161,7 +161,7 @@ The Bhagavān said:
 
 The Bhagavān said:
 
-> What do you think, Subhūti? Does it occur to an `arhat` (liberated one) 'Arhatship has been attained by me'?
+> What do you think, Subhūti? Does it occur to an arhat 'Arhatship has been attained by me'?
 
 Subhūti said:
 
@@ -219,17 +219,17 @@ Subhūti said:
 
 The Bhagavān said:
 
-> And yet, Subhūti, if someone were to fill that many world-systems with the seven precious jewels and give them as a gift, and if another were to take from this `dharmaparyāya` (method of teaching) even just a four-line verse (`gāthām`) and teach it to others — this one would produce far more merit on that account, immeasurable, incalculable.
+> And yet, Subhūti, if someone were to fill that many world-systems with the seven precious jewels and give them as a gift, and if another were to take from this dharmaparyāya even just a four-line verse (`gāthām`) and teach it to others — this one would produce far more merit on that account, immeasurable, incalculable.
 
 ## §12
 
-> Furthermore, Subhūti, whatever spot of earth where from this `dharmaparyāya` (method of teaching) even just a four-line verse is spoken or taught, that spot of earth would become a `caitya` (shrine) for the world with its gods, humans, and asuras. How much more so, Subhūti, those who will uphold this `dharmaparyāya`! They will be endowed with the highest wonder. And in that spot of earth, the Teacher dwells, or someone else who is in the position of a guru.
+> Furthermore, Subhūti, whatever spot of earth where from this dharmaparyāya even just a four-line verse is spoken or taught, that spot of earth would become a `caitya` (shrine) for the world with its gods, humans, and asuras. How much more so, Subhūti, those who will uphold this `dharmaparyāya`! They will be endowed with the highest wonder. And in that spot of earth, the Teacher dwells, or someone else who is in the position of a guru.
 
 ## §13
 
 This having been said, the āyuṣmān Subhūti said this to the Bhagavān:
 
-> What is the name of this `dharmaparyāya` (method of teaching), Bhagavān? And how should I remember it?
+> What is the name of this dharmaparyāya, Bhagavān? And how should I remember it?
 
 This having been said, the Bhagavān said this to the āyuṣmān Subhūti:
 
@@ -263,13 +263,13 @@ Subhūti said:
 
 The Bhagavān said:
 
-> And yet, Subhūti, if a woman or man were to renounce physical selves (`ātmabhāvān`) equal to the grains of sand in the Ganges river, and if another were to take from this `dharmaparyāya` (method of teaching) even a four-line verse (`gāthām`) and teach it to others — this one would produce far more merit on that account, immeasurable, incalculable.
+> And yet, Subhūti, if a woman or man were to renounce physical selves (`ātmabhāvān`) equal to the grains of sand in the Ganges river, and if another were to take from this dharmaparyāya even a four-line verse (`gāthām`) and teach it to others — this one would produce far more merit on that account, immeasurable, incalculable.
 
 ## §14
 
 Then, the āyuṣmān Subhūti, moved by the `dharma`, shed tears. Wiping away his tears, he said this to the Bhagavān:
 
-> Wonderful, Bhagavān! Supremely wonderful, *sugata*! What an extent this `dharmaparyāya` (method of teaching) has been taught by the `tathāgata`! From which, Bhagavān, knowledge (`jñānam`) has arisen in me. Never before have I heard such a `dharmaparyāya`. They will be endowed, Bhagavān, with the highest wonder, who, when this `sūtra` is being taught, will produce a true apperception (`bhūtasaṃjñām`). And this 'true apperception', Bhagavān — that is itself a non-apperception (`asaṃjñā`). Therefore the `tathāgata` speaks of '`bhūtasaṃjñām`, `bhūtasaṃjñām`'.
+> Wonderful, Bhagavān! Supremely wonderful, *sugata*! What an extent this dharmaparyāya has been taught by the `tathāgata`! From which, Bhagavān, knowledge (`jñānam`) has arisen in me. Never before have I heard such a `dharmaparyāya`. They will be endowed, Bhagavān, with the highest wonder, who, when this `sūtra` is being taught, will produce a true apperception (`bhūtasaṃjñām`). And this 'true apperception', Bhagavān — that is itself a non-apperception (`asaṃjñā`). Therefore the `tathāgata` speaks of '`bhūtasaṃjñām`, `bhūtasaṃjñām`'.
 >
 > It is no wonder to me, Bhagavān, that I understand and accept this `dharmaparyāya` as it is being taught. But those, Bhagavān, who will take up, master, and uphold this `dharmaparyāya` — they will be endowed with the highest wonder.
 > 
@@ -281,7 +281,7 @@ This having been said, the Bhagavān said this to the āyuṣmān Subhūti:
 > 
 > Furthermore, Subhūti, the `tathāgata`'s perfection of patience (`kṣāṃtipāramitā`) — that is itself a non-perfection (`apāramitā`). Why is that? When, Subhūti, the King of Kaliṅga cut my limbs and joints, at that time I had no apperception of self, or apperception of a being, or apperception of a life-force, or apperception of a person. I had neither any apperception nor non-apperception. Why is that? If, Subhūti, at that time I had had an apperception of self, an apperception of ill-will (`vyāpādasaṃjñā`) would also have been present in me at that time. I recall, Subhūti, in a past time, for five hundred births, when I was the sage 'Preacher of Patience' (`kṣāṃtivādī`), even then I had no apperception of self, no apperception of a being, no apperception of a life-force, no apperception of a person.
 > 
-> Therefore, then, Subhūti, a `bodhisattva`, a `mahāsattva`, having abandoned all apperceptions, should produce the thought of `anuttarā samyaksaṃbodhiḥ` (unexcelled, perfect, complete awakening). A thought should be produced that is not established in form. A thought should be produced that is not established in sound, smell, taste, or tangibles. A thought should be produced that is not established in `dharma`. A thought should be produced that is not established in non-`dharma`. A thought should be produced that is not established anywhere. Why is that? Because that which is established is itself the unestablished. Therefore the `tathāgata` teaches: 'A gift should be given unestablished in form.'
+> Therefore, then, Subhūti, a `bodhisattva`, a `mahāsattva`, having abandoned all apperceptions, should produce the thought of anuttarā samyaksaṃbodhiḥ. A thought should be produced that is not established in form. A thought should be produced that is not established in sound, smell, taste, or tangibles. A thought should be produced that is not established in `dharma`. A thought should be produced that is not established in non-`dharma`. A thought should be produced that is not established anywhere. Why is that? Because that which is established is itself the unestablished. Therefore the `tathāgata` teaches: 'A gift should be given unestablished in form.'
 > 
 > Furthermore, Subhūti, a `bodhisattva` should make this renunciation of a gift (`dānaparityāgaḥ`) in this way, for the sake of all beings. And the very 'apperception of a being' — that is a non-apperception. Those very 'all beings' taught by the `tathāgata` — they are non-beings. The `tathāgata` is a speaker of the real (`bhūtavādī`), Subhūti, a speaker of the true (`satyavādī`), a speaker of the thusness (`tathāvādī`), the `tathāgata` is not a speaker of the false (`vitathāvādī`).
 > 
@@ -295,7 +295,7 @@ This having been said, the Bhagavān said this to the āyuṣmān Subhūti:
 > 
 > Furthermore, Subhūti, this `dharmaparyāya` is inconceivable (`aciṃtyo`), incomparable (`atulyo`). And this `dharmaparyāya` was taught by the `tathāgata` for the sake of beings who have set out in the highest vehicle (`agrayāna`), for the sake of beings who have set out in the best vehicle (`śreṣṭhayāna`). Those who will take up this `dharmaparyāya`, uphold it, recite it, master it — they are known, Subhūti, by the `tathāgata`; they are seen, Subhūti, by the `tathāgata`. All those beings will be endowed with an immeasurable store of merit, endowed with an inconceivable, incomparable, unmeasurable, limitless store of merit. Why is that? Because, Subhūti, this `dharma` cannot be heard by those of inferior resolve (`hīnādhimuktikaiḥ`). It cannot be heard, taken up, upheld, recited, or mastered by those with a view of self (`ātmadṛṣṭikaiḥ`), or a view of a being, or a view of a life-force, or a view of a person. This is not possible.
 > 
-> Furthermore, Subhūti, whatever spot of earth where this `sūtra` will be taught, that spot of earth will become worthy of worship (`pūjanīyaḥ`). It will become worthy of reverence and circumambulation by the world with its gods, humans, and asuras. That spot of earth will become a `caitya` (shrine).
+> Furthermore, Subhūti, whatever spot of earth where this `sūtra` will be taught, that spot of earth will become worthy of worship (`pūjanīyaḥ`). It will become worthy of reverence and circumambulation by the world with its gods, humans, and asuras. That spot of earth will become a caitya.
 
 ## §16
 

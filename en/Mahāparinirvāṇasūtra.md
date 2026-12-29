@@ -68,13 +68,13 @@ The sūtra is a long prose narrative interspersed with verses following the Budd
 
 The main teachings and instructions given across the discourse are:
 
-- **Principles of non-decline and cordiality:** Addressing Varṣākāra, the Buddha states seven principles under which the Vṛjis will prosper rather than decline—meeting frequently in harmony, keeping established laws, protecting women, respecting elders, maintaining customary offerings at shrines, and supporting arhats. He then teaches the bhikṣus parallel sets of seven principles of non-decline—including harmonious assembly, upholding the training, avoiding craving, respecting senior bhikṣus, dwelling in secluded forest lodgings, supporting fellow practitioners, revering the teacher, Dharma, and focus, cultivating the seven factors of awakening, and knowing the Dharma and moderation—followed by six principles of cordiality rooted in friendly bodily, verbal, and mental action, sharing alms-food in common, and dwelling in shared virtue and liberated view.
+- **Principles of non-decline and cordiality:** Addressing Varṣākāra, the Buddha states seven principles under which the Vṛjis will prosper rather than decline—meeting frequently in harmony, keeping established laws, protecting women, respecting elders, maintaining customary offerings at shrines, and supporting arhats. He then teaches the bhikṣus parallel sets of seven principles of non-decline—including harmonious assembly, upholding the progress, avoiding craving, respecting senior bhikṣus, dwelling in secluded forest lodgings, supporting fellow practitioners, revering the teacher, Dharma, and focus, cultivating the seven factors of awakening, and knowing the Dharma and moderation—followed by six principles of cordiality rooted in friendly bodily, verbal, and mental action, sharing alms-food in common, and dwelling in shared virtue and liberated view.
 - **Core teachings on the path and practice:** Along the route, the Buddha teaches the four realisations (dissatisfaction, its origin, its cessation, and the path to its cessation) as the end of birth and appearing again; five dangers of negligence and five benefits of diligence for householders; the mutual support of virtue, focus, and wisdom leading to release from passion, hatred, and delusion; contingent coarising and the Mirror of the Dharma—verified confidence in the Buddha, Dharma, and Saṃgha together with virtue dear to the liberated—by which disciples may recognise their own attainment; being ardent, clearly comprehending, and aware across body, feelings, mind, and phenomena; and the thirty-seven qualities conducing to awakening (the four establishments of awareness, four right endeavours, four bases of psychic power, five faculties, five powers, seven factors of awakening, and the liberated eightfold path) to be mastered, retained, and recited so that the optimal life endures.
 - **Self-reliance and the Dharma as refuge:** After recovering from a severe illness at Veṇugrāmaka through energy and signless focus of mind, the Buddha tells Ānanda that he holds no "closed fist of a teacher" and does not regard the community as his to lead. Because everything constructed and contingently coarisen must break up, he instructs bhikṣus—both now and after his passing—to dwell with themselves and the Dharma as their island and refuge, practised through the four establishments of awareness.
 - **Checking claimed teachings:** The Buddha instructs bhikṣus to rely on the discourses rather than on a person. Whether a claimed teaching is said to have been heard directly from the Buddha, from a large community with elders, from learned upholders of the discourses, discipline, and summaries (*mātṛkā*), or from a single elder, its words should neither be praised nor dismissed out of hand, but checked against the discourses, the discipline, and the nature of Dharma—retaining what agrees and discarding what conflicts.
 - **Relinquishing lifespan, impermanence, and King Mahāsudarśana:** Explaining that one who has developed the four bases of psychic power can extend lifespan, the Buddha accepts Māra's reminder that the fourfold community (bhikṣus, bhikṣuṇīs, upāsakas, and upāsikās) is now well established, relinquishes his lifespan three months before his passing, and enumerates eight causes of great earthquakes. At Kuśinagarī he recounts the former splendour of Kuśāvatī under the universal monarch Mahāsudarśana—identifying himself as that former king—who relinquished royal attachments, practised the four divine abidings (goodwill, compassion, happiness for others, and equanimity), and laid down his body there before, declaring this seventh laying down of the body to be his last.
 - **The liberated eightfold path and ordination of outsiders:** Replying to the renunciant Subhadra's question about six rival teachers, the Buddha declares that only where the liberated eightfold path is found are the four grades of true wanderers found, and ordains Subhadra as his final direct disciple. He then lays down a four-month probation for outsiders seeking ordination, making exceptions for Śākya kinsmen and for fire-worshipping *jaṭilas*, whom he commends as proponents of action, deeds, primary cause, and energy.
-- **Instructions for the community after his passing:** The Buddha directs Ānanda to dispel any regret in Cunda by declaring the final alms-food equal in fruit to the meal eaten before his perfect awakening, and instructs that the unruly bhikṣu Chanda be given the highest penalty and, if remorseful, taught the instruction to Kātyāyana. He tells the bhikṣus that the half-monthly code of release will serve as their teacher and refuge, allows the united community to abolish minor rules of training, sets out respectful address and mutual care between junior and senior bhikṣus, and names four sites to be remembered and visited by followers with confidence—the places of his birth, perfect awakening, first turning of the wheel of Dharma, and final extinguishment. He also prescribes funeral honours like those of a universal monarch and the building of relic stūpas at crossroads.
+- **Instructions for the community after his passing:** The Buddha directs Ānanda to dispel any regret in Cunda by declaring the final alms-food equal in fruit to the meal eaten before his perfect awakening, and instructs that the unruly bhikṣu Chanda be given the highest penalty and, if remorseful, taught the instruction to Kātyāyana. He tells the bhikṣus that the half-monthly code of release will serve as their teacher and refuge, allows the united community to abolish minor rules of conduct, sets out respectful address and mutual care between junior and senior bhikṣus, and names four sites to be remembered and visited by followers with confidence—the places of his birth, perfect awakening, first turning of the wheel of Dharma, and final extinguishment. He also prescribes funeral honours like those of a universal monarch and the building of relic stūpas at crossroads.
 - **Final extinguishment and division of the relics:** After confirming that no bhikṣu present holds any doubt regarding the Buddha, Dharma, Saṃgha, or the four realisations, the Buddha gives his final admonition—that all mental constructions are subject to decay—and passes up and down through the four mental dispositions, the four formless sense bases, and the cessation of apperception and feeling, attaining final extinguishment from the fourth mental disposition. Śakra, Brahmā Sahāṃpati, and Aniruddha speak verses on impermanence and the release of his mind. Following Mahākāśyapa's arrival and the cremation at the Makuṭabandhana shrine, the brāhmaṇa of the Dhūmra clan prevents armed conflict among eight claimants by dividing the relics into eight shares, resulting in eight relic stūpas, an urn stūpa at Droṇagrāmaka, and an ember stūpa built by Pippalāyana at Pippalavatī.
 
 ### About this edition
@@ -164,7 +164,7 @@ May the Bhagavān Gautama speak in detail the analysed meaning of what has been 
 2.5 "I shall teach you, bhikṣus, seven principles of non-decline; listen to them, attend to them well and carefully, and I shall speak. What are the seven principles of non-decline?  
 2.6 As long as the bhikṣus hold frequent assemblies and live with frequent, numerous assemblies, growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline.  
 2.7 And as long as the bhikṣus assemble in harmony, disperse in harmony, and carry out duties of the Saṃgha in harmony, growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline.  
-2.8 And as long as the bhikṣus do not enact what has not been enacted, and do not abolish what has been enacted, and proceed having undertaken the training according to its `prajñapti` (designation), growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline.
+2.8 And as long as the bhikṣus do not enact what has not been enacted, and do not abolish what has been enacted, and proceed having undertaken the progress according to its `prajñapti` (designation), growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline.
 
 2.9 And as long as the bhikṣus do not come under the sway of `tṛṣṇā` (craving) that leads to appearing again, accompanied by delight and `rāga` (passion), delighting here and there, growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline.  
 2.10 And as long as the bhikṣus, regarding those bhikṣus who are sthaviras, of long standing, long gone forth... honour, respect, esteem, and revere them, and consider their word worth listening to, growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline.  
@@ -173,7 +173,7 @@ May the Bhagavān Gautama speak in detail the analysed meaning of what has been 
 2.13 And as long as the bhikṣus proceed having undertaken these seven principles of non-decline, and the seven principles of non-decline are seen among the bhikṣus, growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline.  
 2.14 I shall also teach another seven principles of non-decline; listen to them, attend to them well and carefully, and I shall speak. What are the seven principles of non-decline?
 
-2.15 As long as the bhikṣus honour, respect, esteem, and revere the `Śāstṛ` (teacher), and having honoured, respected, esteemed, and revered the Śāstṛ, dwell relying on him—and honour, respect, esteem, and revere the Dharma, the training, the instruction, diligence, hospitality, and `samādhi` (focus), and having honoured, respected, esteemed, and revered samādhi, dwell relying on it—growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline.  
+2.15 As long as the bhikṣus honour, respect, esteem, and revere the `Śāstṛ` (teacher), and having honoured, respected, esteemed, and revered the Śāstṛ, dwell relying on him—and honour, respect, esteem, and revere the Dharma, the progress, the instruction, diligence, hospitality, and `samādhi` (focus), and having honoured, respected, esteemed, and revered samādhi, dwell relying on it—growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline.  
 2.16 *[Only in Tibetan.]*  
 2.17 I shall also teach another seven principles of non-decline; listen to them, attend to them well and carefully, and I shall speak. What are the seven principles of non-decline?  
 2.18 As long as the bhikṣus do not delight in action, do not delight in talk, do not delight in sleep, do not delight in company... stopping halfway with a specific attainment... growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline.  
@@ -599,8 +599,8 @@ the śrāvakas of the Sugata delight in heaven.
 14.20 Therefore, Ānanda, do not grieve, do not be distressed. Why indeed is that? How could it be possible that what is born, come into being, made, `saṃskṛta` (constructed), felt, contingently coarisen, of the nature to decay, of the nature to pass away, of the nature to cease, of the nature to break up, should not disintegrate? That possibility does not exist.
 
 14.21 Already indeed, bhikṣavaḥ, it has been declared by me: with all that is cherished, beloved, dear, and agreeable, there will be being apart, being without, separation, and parting.  
-14.22 Therefore, Ānanda, now or after my passing, one should dwell with oneself as an island, with oneself as a refuge, with the Dharma as an island, with the Dharma as a refuge, with no other island, with no other refuge. For what `hetu` (primary cause) is that?  
-14.23 Whoever, Ānanda, now or after my passing, dwell with themselves as an island, with themselves as a refuge, with the Dharma as an island, with the Dharma as a refuge, with no other island, with no other refuge, they will be the foremost, namely of my śrāvakas who are desirous of training.  
+14.22 Therefore, Ānanda, now or after my passing, one should dwell with oneself as an island, with oneself as a refuge, with the Dharma as an island, with the Dharma as a refuge, with no other island, with no other refuge. Why is that?  
+14.23 Whoever, Ānanda, now or after my passing, dwell with themselves as an island, with themselves as a refuge, with the Dharma as an island, with the Dharma as a refuge, with no other island, with no other refuge, they will be the foremost, namely of my śrāvakas who are desirous of progress.  
 14.24 And how, Ānanda, does a bhikṣu become one with himself as an island, with himself as a refuge, with the Dharma as an island, with the Dharma as a refuge, with no other island, with no other refuge?
 
 14.25 Here a bhikṣu dwells observing the body in the body internally, ardent, clearly comprehending, possessing awareness, having removed covetousness and `daurmanasya` (displeasure) in the `loka` (world); externally in the body, internally and externally in the body; internally in vedanās, externally in vedanās, internally and externally in vedanās; internally in the `citta` (mind), externally in the citta, internally and externally in the citta; internally in phenomena, externally in phenomena, internally and externally in phenomena, he dwells observing phenomena in phenomena, ardent, clearly comprehending, possessing awareness, having removed covetousness and daurmanasya in the loka.
@@ -678,41 +678,41 @@ Delighting internally and focused, he broke the shell indeed like a bird saṃbh
 
 17.1 Then āyuṣmān Ānanda approached where the Bhagavān was. Having approached, he bowed with his head at the feet of the Bhagavān and stood to one side. Standing to one side, āyuṣmān Ānanda said this to the Bhagavān.
 
-17.2 "What, Bhadanta, is the `hetu` (primary cause), what is the `pratyaya` (cause) by which just now there was a great earthquake, meteors fell, the quarters blazed, and drums of the devas resounded in midair?"  
-17.3 "There are these eight hetus, eight pratyayas of a great earthquake. What are the eight?
+17.2 "What, Bhadanta, is the primary cause, what is the cause by which just now there was a great earthquake, meteors fell, the quarters blazed, and drums of the devas resounded in midair?"  
+17.3 "There are these eight primary causes, eight causes of a great earthquake. What are the eight?
 
 17.4 This great earth rests upon water; water rests upon wind; wind rests upon `ākāśa` (space). There comes a time, Ānanda, when turbulent winds blow in ākāśa and agitate the water; the agitated water shakes the earth.
 
-17.5 This is the first hetu, the first pratyaya of a great earthquake.
+17.5 This is the first primary cause, the first cause of a great earthquake.
 
 17.6 Furthermore, a bhikṣu is of great psychic power, mahānubhāva; he resolves upon a limited `saṃjñā` (apperception) of earth and a boundless saṃjñā of water, and if wishing, he shakes the earth.
 
 17.7 Or a bhikṣuṇī or a deity is of great psychic power, mahānubhāvā; she resolves upon a limited saṃjñā of earth and a boundless saṃjñā of water, and if wishing, she shakes the earth.
 
-17.8 This is the second hetu, the second pratyaya of a great earthquake.
+17.8 This is the second primary cause, the second cause of a great earthquake.
 
 17.9 Furthermore, at the time when a bodhisattva, having passed away from the Tuṣita host of devas, descends into his mother's womb, at that time there is an exceedingly great earthquake, and this entire `loka` (world) is pervaded by a vast radiance.  
 17.10 Even those loka-intervals of the loka, pitch-dark and steeped in gloom, where these sun and moon, of such great power and such great majesty, do not reach with their light, even they at that time are pervaded by a vast radiance.
 
 17.11 The `sattva` (beings) reborn there, seeing one another by that light, recognise: 'Bhavantaḥ, other beings too have been reborn here! Bhavantaḥ, other beings too have been reborn here!'
 
-17.12 This is the third hetu, the third pratyaya of a great earthquake.  
+17.12 This is the third primary cause, the third cause of a great earthquake.  
 17.13 Furthermore, at the time when a bodhisattva emerges from his mother's womb, at that time there is an exceedingly great earthquake, as before, and so forth up to: 'Bhavantaḥ, other beings too have been reborn here!'  
-17.14 This is the fourth hetu, the fourth pratyaya of a great earthquake.
+17.14 This is the fourth primary cause, the fourth cause of a great earthquake.
 
 17.15 Furthermore, at the time when a bodhisattva attains unsurpassed `samyaksaṃbodhi` (perfect awakening), at that time there is an exceedingly great earthquake, as before.
 
-17.16 This is the fifth hetu, the fifth pratyaya of a great earthquake.  
+17.16 This is the fifth primary cause, the fifth cause of a great earthquake.  
 17.17 Furthermore, Ānanda, at the time when the Tathāgata turns the lawful wheel of the Dharma, of three revolutions and twelve aspects, at that time there is an exceedingly great earthquake, as before.  
-17.18 This is the sixth hetu, the sixth pratyaya of a great earthquake.
+17.18 This is the sixth primary cause, the sixth cause of a great earthquake.
 
 17.19 Furthermore, at the time when the Tathāgata, having stabilised the `saṃskāras` (mental constructions) of life, relinquishes the saṃskāras of lifespan, at that time there is an exceedingly great earthquake, meteors fall, the quarters blaze, and drums of the devas resound in midair.
 
-17.20 This is the seventh hetu, the seventh pratyaya of a great earthquake.
+17.20 This is the seventh primary cause, the seventh cause of a great earthquake.
 
 17.21 Furthermore, not long from now, the final `nirvāṇa` (extinguishment) of the Tathāgata will take place in the `dhātu` (component) of nirvāṇa without remainder. At that time there is an exceedingly great earthquake, meteors fall, the quarters blaze, and drums of the devas resound in midair.
 
-17.22 This is the eighth hetu, the eighth pratyaya of a great earthquake."
+17.22 This is the eighth primary cause, the eighth cause of a great earthquake."
 
 ## Section 18: Ānanda's Request
 
@@ -762,8 +762,8 @@ Having approached, he sat down right on the prepared seat in front of the commun
 20.4 Passing beyond the vicinity of Vaiśālī, the Bhagavān looked back to the right with his whole body, with the elephant's look.  
 20.5 Āyuṣmān Ānanda saw the Bhagavān looking back to the right with his whole body, with the elephant's look, and having seen him, said this to the Bhagavān.
 
-20.6 "Not without a `hetu` (primary cause), not without a `pratyaya` (cause), Bhadanta, do Tathāgatas, arhats, Samyaksaṃbuddhas look back with the elephant's look. What, Bhadanta, is the hetu, what is the pratyaya of the elephant's look?"  
-20.7 "So it is, Ānanda, so it is, Ānanda. Not without a hetu, not without a pratyaya do Tathāgatas, arhats, Samyaksaṃbuddhas look back to the right with their whole body, with the elephant's look.  
+20.6 "Not without a primary cause, not without a cause, Bhadanta, do Tathāgatas, arhats, Samyaksaṃbuddhas look back with the elephant's look. What, Bhadanta, is the primary cause, what is the cause of the elephant's look?"  
+20.7 "So it is, Ānanda, so it is, Ānanda. Not without a primary cause, not without a cause do Tathāgatas, arhats, Samyaksaṃbuddhas look back to the right with their whole body, with the elephant's look.  
 20.8 This, Ānanda, is the Tathāgata's last sight of Vaiśālī; no more will the fully awakened one come here to Vaiśālī. He will go for final extinguishment to the twin śāla grove, the park of the Mallas."  
 20.9 Then a certain bhikṣu on that occasion spoke this `gāthā` (verse).
 
@@ -799,18 +799,18 @@ And the two villages Vṛji and Malla, and likewise Bhoganagaraka.
 22.2 Then in the evening, āyuṣmān Ānanda arose from seclusion and approached where the Bhagavān was. Having approached, he bowed with his head at the feet of the Bhagavān and stood to one side.  
 22.3 Standing to one side, āyuṣmān Ānanda said this to the Bhagavān.
 
-22.4 "What, Bhadanta, is the `hetu` (primary cause), what is the `pratyaya` (cause) by which just now there was a great earthquake, meteors fell, the quarters blazed, and drums of the devas resounded in midair?"
+22.4 "What, Bhadanta, is the primary cause, what is the cause by which just now there was a great earthquake, meteors fell, the quarters blazed, and drums of the devas resounded in midair?"
 
-22.5 "There are these three hetus, Ānanda, three pratyayas of a great earthquake.  
+22.5 "There are these three primary causes, Ānanda, three causes of a great earthquake.  
 22.6 What are the three?  
 22.7 This great earth rests upon water, as before, and so forth up to shake the earth.  
-22.8 This is the first hetu, the first pratyaya of a great earthquake.  
+22.8 This is the first primary cause, the first cause of a great earthquake.  
 22.9 Furthermore, a bhikṣu is of great psychic power, as before, and so forth up to shakes the earth.  
 22.10 *[Tibetan only.]*  
-22.11 This is the second hetu, the second pratyaya of a great earthquake.  
+22.11 This is the second primary cause, the second cause of a great earthquake.  
 22.12 Furthermore, not long from now, the final `nirvāṇa` (extinguishment) of the Tathāgata will take place in the `dhātu` (component) of nirvāṇa without remainder. At that time there is an exceedingly great earthquake, meteors fall, the quarters blaze, and drums of the devas resound in midair.
 
-22.13 This is the third hetu, the third pratyaya of a great earthquake."
+22.13 This is the third primary cause, the third cause of a great earthquake."
 
 ## Section 23: The Eight Assemblies
 
@@ -1135,9 +1135,9 @@ There the Bhagavān addressed āyuṣmān Ānanda.
 
 Āyuṣmān Ānanda gave the Bhagavān the new pair of golden-yellow fine cloths after having had them cut with a knife. When put on, it appeared as if stripped of its radiance by the radiance of the Bhagavān's skin-complexion.
 
-Then āyuṣmān Ānanda said this to the Bhagavān: "Bhadanta, for more than twenty years I have attended upon the Bhagavān, and I do not recall the manifestation of such a radiance of skin-complexion. What, Bhadanta, is the `hetu` (primary cause), what is the `pratyaya` (cause) for the manifestation of this sort of radiance of skin-complexion?"
+Then āyuṣmān Ānanda said this to the Bhagavān: "Bhadanta, for more than twenty years I have attended upon the Bhagavān, and I do not recall the manifestation of such a radiance of skin-complexion. What, Bhadanta, is the primary cause, what is the cause for the manifestation of this sort of radiance of skin-complexion?"
 
-" It is so, Ānanda. It is so, Ānanda. There are these two hetus, two pratyayas for the manifestation of this sort of radiance of skin-complexion. Which two? On the night in which a bodhisattva fully awakens to unsurpassed `samyaksaṃbodhi` (perfect awakening), and on the night in which a Tathāgata will attain complete `nirvāṇa` (extinguishment) in the `dhātu` (component) of nirvāṇa without remainder. These are the two hetus, the two pratyayas for the manifestation of this sort of radiance of skin-complexion."
+" It is so, Ānanda. It is so, Ānanda. There are these two primary causes, two causes for the manifestation of this sort of radiance of skin-complexion. Which two? On the night in which a bodhisattva fully awakens to unsurpassed `samyaksaṃbodhi` (perfect awakening), and on the night in which a Tathāgata will attain complete `nirvāṇa` (extinguishment) in the `dhātu` (component) of nirvāṇa without remainder. These are the two primary causes, the two causes for the manifestation of this sort of radiance of skin-complexion."
 
 There the Bhagavān addressed āyuṣmān Ānanda.
 
@@ -1239,7 +1239,7 @@ having become arhats, they will attain complete extinguishment.
 
 ## Section 32: Lying Between the Twin Śāla Trees
 
-There the Bhagavān addressed āyuṣmān Ānanda: "Come, Ānanda, let us go to where Kuśinagarī is." "So be it, Bhadanta," āyuṣmān Ānanda assented to the Bhagavān. The foremost Mallas of Kuśinagarī and five hundred Mallas, seated and assembled in a certain assembly hall, heard: "The Bhagavān, wandering on tour in due order in the Malla districts, has arrived at Pāpā and is staying in Pāpā in the Jalukā forest grove. Pāpīyaka Mallas have honoured him with supreme honour, revered him with supreme reverence, and esteemed him with supreme esteem. In return he has benefited them with the foremost, excellent, unsurpassed gift of the teaching... the Bhagavān, surrounded by the community of bhikṣus and preceded by the community of bhikṣus, will come to Kuśinagarī, in our village `kṣetra` (field). ...for the `hetu` (primary cause) of our own welfare, all Kuśi... we should raise parasols, banners, and flags, and arrange festivals... and afterwards it would indeed be best for all of us to go out to meet him."
+There the Bhagavān addressed āyuṣmān Ānanda: "Come, Ānanda, let us go to where Kuśinagarī is." "So be it, Bhadanta," āyuṣmān Ānanda assented to the Bhagavān. The foremost Mallas of Kuśinagarī and five hundred Mallas, seated and assembled in a certain assembly hall, heard: "The Bhagavān, wandering on tour in due order in the Malla districts, has arrived at Pāpā and is staying in Pāpā in the Jalukā forest grove. Pāpīyaka Mallas have honoured him with supreme honour, revered him with supreme reverence, and esteemed him with supreme esteem. In return he has benefited them with the foremost, excellent, unsurpassed gift of the teaching... the Bhagavān, surrounded by the community of bhikṣus and preceded by the community of bhikṣus, will come to Kuśinagarī, in our village `kṣetra` (field). ...for the sake of our own welfare, all Kuśi... we should raise parasols, banners, and flags, and arrange festivals... and afterwards it would indeed be best for all of us to go out to meet him."
 
 Then all of them... rejoicing... cleared it, and having made it well settled and well swept, decorated it with all ornaments and adornments, and with exquisite perfumes, garlands, flowers, and incense... and raised parasols, banners, and flags; and they set out along the `mārga` (path) by which the Bhagavān was coming forth in order to go out to meet him.
 
@@ -1332,7 +1332,7 @@ He said thus: 'I wish to turn the great earth upside down, Bhadanta.' I said thu
 
 I said thus to him: 'When turning the great earth upside down, Maudgalyāyana, what apperception will you have?'... 'I shall have the apperception of extreme lightness, just as a strong man turning over a plantain leaf has the apperception of extreme lightness... I shall have the apperception of extreme lightness.'
 
-I said thus to him: 'Enough, Maudgalyāyana, enough, Maudgalyāyana... ... to turn the great earth upside down. For what hetu?... living things, Maudgalyāyana... would meet their time. For what hetu? Even this exquisite earthy dhātu of essence in the great earth, Maudgalyāyana, would not long... therefore these beings, living things, and breathing things, out of greed for the taste of food, would fall into extreme calamity and, being cut off, would meet their time.' ...to turn the earth upside down. With such power of supernatural feat, Vāsiṣṭhas, is the bhikṣu Maudgalyāyana endowed.
+I said thus to him: 'Enough, Maudgalyāyana, enough, Maudgalyāyana... ... to turn the great earth upside down. Why is that?... living things, Maudgalyāyana... would meet their time. Why is that? Even this exquisite earthy dhātu of essence in the great earth, Maudgalyāyana, would not long... therefore these beings, living things, and breathing things, out of greed for the taste of food, would fall into extreme calamity and, being cut off, would meet their time.' ...to turn the earth upside down. With such power of supernatural feat, Vāsiṣṭhas, is the bhikṣu Maudgalyāyana endowed.
 
 As far indeed, Vāsiṣṭhas, as the Vairocana suns revolve and illuminate the directions, as before, and so forth up to this is called a great three-thousandfold lokadhātu.
 
@@ -1384,7 +1384,7 @@ and so forth up to 'there will be the disappearance.'"
 
 There the Bhagavān addressed āyuṣmān Ānanda.
 
-"Do not grieve, Ānanda, do not despair. For what hetu? The Tathāgata has been attended upon by you, Ānanda, with friendly bodily `karman` (action), beneficial, bringing `sukha` (happiness), non-dual, and measureless; with friendly verbal karman, and with friendly mental karman, beneficial, bringing happiness, non-dual, and measureless.
+"Do not grieve, Ānanda, do not despair. Why is that? The Tathāgata has been attended upon by you, Ānanda, with friendly bodily `karman` (action), beneficial, bringing `sukha` (happiness), non-dual, and measureless; with friendly verbal karman, and with friendly mental karman, beneficial, bringing happiness, non-dual, and measureless.
 
 For those Tathāgatas, arhats, Samyaksaṃbuddhas in the past time, similar attendance upon those Buddhas, Bhagavāns will be performed, just as by you for me now. And for those Tathāgatas, arhats, Samyaksaṃbuddhas who will be in the future time, for those Buddhas, Bhagavāns too, similar attendance will be performed, just as by you for me now.
 
@@ -1406,7 +1406,7 @@ Then āyuṣmān Ānanda, gladdened by the Bhagavān, said this to the Bhagavān
 
 "There exist, Bhadanta, such great cities as Śrāvastī, Sāketa, Campā, Bārāṇasī, Vaiśālī, and Rājagṛha. Why does the Bhagavān, abandoning such great cities, think that complete extinguishment should be attained in this wretched little town, this jungle hamlet, this fortified outpost, this branch town, this stub of a town?"
 
-"Do not, Ānanda, consider Kuśinagarī a wretched little town, or a jungle hamlet, a fortified outpost, or a branch town, or a stub of a town. For what `hetu` (primary cause)?"
+"Do not, Ānanda, consider Kuśinagarī a wretched little town, or a jungle hamlet, a fortified outpost, or a branch town, or a stub of a town. Why is that?"
 
 ## Section 34: Kuśāvatī and King Mahāsudarśana
 
@@ -1710,15 +1710,15 @@ Seven hundred years after my final extinguishment, Ānanda, the teaching will ha
 Thus thus of Kuśinagarī Mallas āyuṣmān Ānanda having assented with sons and wives with female slaves and male slaves workers and servants with friends, ministers, kinsmen, and blood relatives from Kuśinagarī having gone out where Yamakaśālavana there approached Having approached and paid homage with their heads at the feet of Bhagavān, they sat down to one side.  
 38.2 Bhagavān instructed, roused, inspired, and gladdened the Kauśināgara Mallas, who were seated on one side, with a talk on the Dharma.  
 38.3 Then the Kauśināgara Mallas, having risen from their seats, arranged their upper robe over one shoulder, and bowed with palms joined towards where Bhagavān was, spoke thus to Bhagavān:  
-38.4 "Here we Kauśināgara Mallas, Bhadanta, go to Buddha for refuge, and to the Dharma, and to the community of bhikṣus. From today onwards, for as long as life lasts, we will accept the training-precepts."  
+38.4 "Here we Kauśināgara Mallas, Bhadanta, go to Buddha for refuge, and to the Dharma, and to the community of bhikṣus. From today onwards, for as long as life lasts, we will accept the precepts."  
 38.5 Then this thought occurred to āyuṣmān Ānanda:  
-38.6 "If I have the Kauśināgara Mallas accept the upāsaka training-precepts from Bhagavān one by one, midnight will pass with the training-precepts untaken.
+38.6 "If I have the Kauśināgara Mallas accept the upāsaka precepts from Bhagavān one by one, midnight will pass with the precepts untaken.
 
-What if I have the Kauśināgara Mallas accept the upāsaka training-precepts from Bhagavān all at once: 'The Kauśināgara Malla so-and-so by name, together with his sons and wives, together with his female and male slaves, workers, and servants, together with his friends, companions, kinsmen, and blood relatives, goes to Buddha for refuge, and to the Dharma and the community'?"  
+What if I have the Kauśināgara Mallas accept the upāsaka precepts from Bhagavān all at once: 'The Kauśināgara Malla so-and-so by name, together with his sons and wives, together with his female and male slaves, workers, and servants, together with his friends, companions, kinsmen, and blood relatives, goes to Buddha for refuge, and to the Dharma and the community'?"  
 38.7 Then āyuṣmān Ānanda spoke thus to Bhagavān:  
-38.8 "Bhadanta, the Kauśināgara Malla so-and-so by name, together with his sons and wives, together with his female and male slaves, workers, and servants, together with his friends, companions, kinsmen, and blood relatives, goes to Buddha for refuge, and to the Dharma, and to the community. He wishes to accept the training-precepts." Thus indeed the first watch of the night passed.
+38.8 "Bhadanta, the Kauśināgara Malla so-and-so by name, together with his sons and wives, together with his female and male slaves, workers, and servants, together with his friends, companions, kinsmen, and blood relatives, goes to Buddha for refuge, and to the Dharma, and to the community. He wishes to accept the precepts." Thus indeed the first watch of the night passed.
 
-And moreover, before the middle watch had passed, āyuṣmān Ānanda had those respective Kauśināgara Mallas accept the training-precepts from Bhagavān.  
+And moreover, before the middle watch had passed, āyuṣmān Ānanda had those respective Kauśināgara Mallas accept the precepts from Bhagavān.  
 38.9 Then the Kauśināgara Mallas, having rejoiced in and approved of what was spoken by Bhagavān, and having paid homage with their heads at the feet of Bhagavān, departed from Bhagavān's presence. 103.1.
 
 ## Section 39: Tibetan–Chinese Special Text
@@ -1833,7 +1833,7 @@ for outside of here there is indeed no śramaṇa.
 
 41.1 Indeed, bhikṣus, it might occur to you after my passing: "Our `Śāstṛ` (teacher) has attained final extinguishment; now we have no Śāstṛ or refuge."
 
-41.2 Indeed, it should not be seen thus. Whatever code of `mokṣa` (release) has been recited by me to you every half-month, from this day onward that is your Śāstṛ and that is your refuge. Bhikṣus, let the assembly, united in harmony, abolish in due time the minor and lesser rules of training; that conduces to living in `sparśa` (contact) with `sukha` (happiness).
+41.2 Indeed, it should not be seen thus. Whatever code of `mokṣa` (release) has been recited by me to you every half-month, from this day onward that is your Śāstṛ and that is your refuge. Bhikṣus, let the assembly, united in harmony, abolish in due time the minor and lesser rules of conduct; that conduces to living in `sparśa` (contact) with `sukha` (happiness).
 
 41.3 Therefore, from this day onward, a junior bhikṣu should not address a senior bhikṣu by name or by clan, except as Bhadanta or āyuṣmān.
 
@@ -1875,7 +1875,7 @@ for outside of here there is indeed no śramaṇa.
 
 42.9 Then the Bhagavān, uncovering his upper robe to one side from his own body, addressed the bhikṣus.
 
-42.10 "Look upon the body of the Tathāgata, bhikṣus; look closely upon the body of the Tathāgata, bhikṣus. From what `hetu` (primary cause) is that? Because Tathāgatas, arhats, Samyaksaṃbuddhas are rare to see, like a blossom on an on an udumbara tree tree.
+42.10 "Look upon the body of the Tathāgata, bhikṣus; look closely upon the body of the Tathāgata, bhikṣus. Why is that? Because Tathāgatas, arhats, Samyaksaṃbuddhas are rare to see, like a blossom on an on an udumbara tree tree.
 
 42.11 Come, bhikṣus, be silent: all `saṃskāra` (mental construction) are subject to decay."
 
@@ -1991,13 +1991,13 @@ Like the `nirvāṇa` (extinguishment) of a lamp indeed was the release of his m
 
 47.9 Then āyuṣmān `Aniruddha` (unceased) said this to āyuṣmān Ānanda.
 
-47.10 "āyuṣmān Ānanda, the Mallas of Kuśinagarī will not be able to lift the palanquin of the Bhagavān. From what `hetu` (primary cause) is that? It is the intention of the deities."  
+47.10 "āyuṣmān Ānanda, the Mallas of Kuśinagarī will not be able to lift the palanquin of the Bhagavān. Why is that? It is the intention of the deities."  
 47.11 "And what, Bhadantāniruddha, is the intention of the deities?"  
 47.12 "The intention of the deities is: 'Let the Malla women and Malla girls spread a canopy of cloth for the Bhagavān. Let the Malla men and Malla youths lift the palanquin of the Bhagavān. Honouring, revering, respecting, and worshipping the body of the Bhagavān with perfumes, garlands, flowers, incense, and music, having brought it into Kuśinagarī by the western city gate, having carried it through the very middle, and having taken it out by the eastern city gate, we will cremate it at the Makuṭabandhana shrine of the Mallas.'"
 
 47.13 "So be it, Bhadantāniruddha, as is the intention of the deities."  
 47.14 Then āyuṣmān Ānanda said this to the Mallas of Kuśinagarī:  
-47.15 "Vāsiṣṭhas, you will not be able to take up the palanquin of the Bhagavān. From what hetu is that? It is the intention of the deities."
+47.15 "Vāsiṣṭhas, you will not be able to take up the palanquin of the Bhagavān. Why is that? It is the intention of the deities."
 
 47.16 "And what, Bhadantānanda, is the intention of the deities?"  
 47.17 "The intention of the deities is: 'Let the Malla women and Malla girls spread a canopy of cloth for the Bhagavān, and let the Malla men and Malla youths lift the palanquin of the Bhagavān. Honouring, revering, respecting, and worshipping the body of the Bhagavān with perfumes, garlands, flowers, incense, and music, having brought it into Kuśinagarī by the western city gate, having carried it through the very middle, and having taken it out by the eastern city gate, we will cremate it at the Makuṭabandhana shrine of the Mallas.'"
@@ -2046,12 +2046,12 @@ Like the `nirvāṇa` (extinguishment) of a lamp indeed was the release of his m
 
 49.1 Then the Mallas of Kuśinagarī, having wrapped the body of the Bhagavān in carded cotton, having wrapped it in five hundred pairs of cloths, having placed it in an iron trough filled with oil, having covered it with another iron trough, and having built a pyre of all kinds of fragrant wood, wished to kindle it, but were not able to kindle it.  
 49.2 Then āyuṣmān `Aniruddha` (unceased) said this to āyuṣmān Ānanda:  
-49.3 "The Mallas of Kuśinagarī will not be able to kindle the pyre of the Bhagavān. From what `hetu` (primary cause) is that? It is the intention of the deities."  
+49.3 "The Mallas of Kuśinagarī will not be able to kindle the pyre of the Bhagavān. Why is that? It is the intention of the deities."  
 49.4 "And what, Bhadantāniruddha, is the intention of the deities?"  
 49.5 "The intention of the deities is: 'āyuṣmān Mahākāśyapa, with a retinue of five hundred, is travelling along the road between Pāpā and Kuśinagarī, wishing to pay homage to the intact body of the Bhagavān.'"  
 49.6 "So be it, Bhadantāniruddha, as is the intention of the deities."  
 49.7 Then āyuṣmān Ānanda said this to the Mallas of Kuśinagarī:  
-49.8 "Vāsiṣṭhas, you will not be able to kindle the pyre of the Bhagavān. From what hetu is that? It is the intention of the deities."  
+49.8 "Vāsiṣṭhas, you will not be able to kindle the pyre of the Bhagavān. Why is that? It is the intention of the deities."  
 49.9 "And what, Bhadantānanda, is the intention of the deities?"
 
 49.10 "The intention of the deities is: 'āyuṣmān Mahākāśyapa, with a retinue of five hundred, is travelling along the road between Pāpā and Kuśinagarī, wishing to pay homage to the intact body of the Bhagavān.'"  

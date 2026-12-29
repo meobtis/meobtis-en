@@ -78,13 +78,13 @@ not one thing and not diverse things, without coming and without going out:
 The fully awakened one who taught `pratītyasamutpāda` (contingent coarising), the auspicious calming of `prapañca` (proliferation),  
 him I honour, the best of speakers.
 
-Neither from themselves nor even from another, neither from both nor even without a primary cause,  
+Neither from themselves nor even from another, neither from both nor even without a `hetu` (primary cause),  
 are any existents whatever ever found arisen anywhere.
 
 For the `svabhāva` (intrinsic nature) of existents is not found in the causes and so on;  
 when `svabhāva` is not found, `parabhāva` (extrinsic nature) is not found.
 
-There are four causes: the primary cause, the objective support, the immediate antecedent,  
+There are four causes: the `hetu`, the objective support, the immediate antecedent,  
 and likewise indeed the dominant cause; there is no fifth cause.
 
 Activity does not possess causes, nor is activity without causes;  
@@ -97,7 +97,7 @@ A cause is not fitting at all for a thing that does not exist, nor indeed for on
 of what that does not exist is it the cause, and for what exists, what is the use of a cause?
 
 When no `dharma` (phenomenon) is brought forth, whether existing, not existing, or both existing and not existing,  
-how indeed, this being so, is a primary cause that brings it forth fitting?
+how indeed, this being so, is a `hetu` that brings it forth fitting?
 
 This existing `dharma` is taught as indeed without an objective support;  
 now, when a `dharma` is without an objective support, whence again an objective support?
@@ -229,7 +229,7 @@ by seeing itself; and so one should know the hearer, what is to be heard and the
 the cause of form, too, is not seen apart from form.
 
 If form were apart from the cause of form, it follows that form  
-is without a primary cause; and there is no thing whatever anywhere that is without a primary cause.
+is without a `hetu` (primary cause); and there is no thing whatever anywhere that is without a `hetu`.
 
 But if there were a cause of form apart from form,  
 there would be a cause without an effect; and there is no cause without an effect.
@@ -423,9 +423,9 @@ What really exists has no activity, and the `karman` would be without an agent;
 what really exists has no activity, and the agent would be without `karman`.
 
 If a not really existing agent does a not really existing `karman`,  
-the `karman` would be without a primary cause, and the agent would be without a primary cause.
+the `karman` would be without a `hetu` (primary cause), and the agent would be without a `hetu`.
 
-When there is no primary cause, effect and cause are not found;  
+When there is no `hetu`, effect and cause are not found;  
 when those are non-existent, activity, agent and instrument are not found.
 
 `dharma` (merit) and `adharma` (demerit) are not found when there is no coming to be of activity and the rest;  
@@ -498,10 +498,10 @@ about him the conceptions 'he exists' and 'he does not exist' have ceased.
 If firewood were fire, agent and `karman` (object of action) would be one;  
 if fire were other than firewood, it would exist even without firewood.
 
-It would indeed be permanently alight, without a primary cause of kindling;  
+It would indeed be permanently alight, without a `hetu` (primary cause) of kindling;  
 starting it again would be pointless, and, this being so, it would be without `karman`.
 
-Because it does not depend on another, it is without a primary cause of kindling;  
+Because it does not depend on another, it is without a `hetu` of kindling;  
 and when it is permanently alight, it follows that starting it again is pointless.
 
 If on this point it is thought that what is being kindled is the firewood,  
@@ -555,10 +555,10 @@ If `jāti` (birth) were first and `jarāmaraṇa` (ageing and death) afterwards,
 `jāti` would be without `jarāmaraṇa`, and one who has not died would be born.
 
 If `jāti` were afterwards and `jarāmaraṇa` at first,  
-how could there be `jarāmaraṇa`, without a primary cause, of one who is unborn?
+how could there be `jarāmaraṇa`, without a `hetu` (primary cause), of one who is unborn?
 
 Nor indeed is `jāti` together with `jarāmaraṇa` fitting:  
-one who is being born would be dying, and both would be without a primary cause.
+one who is being born would be dying, and both would be without a `hetu`.
 
 Where these sequences of earlier, later and simultaneous do not hold,  
 why do they proliferate about that `jāti` and that `jarāmaraṇa`?
@@ -571,7 +571,7 @@ of all existents too a prior limit is not found.
 
 ## The twelfth chapter, named the Examination of Dissatisfaction
 
-Some maintain that `duḥkha` (suffering) is made by itself, made by another, made by both, or without a primary cause;  
+Some maintain that `duḥkha` (suffering) is made by itself, made by another, made by both, or without a `hetu` (primary cause);  
 and that it is something made is not fitting.
 
 If it were made by itself, then it would not come to be contingently;  
@@ -593,7 +593,7 @@ To begin with, `duḥkha` is not self-made, for it is not made by that very thin
 if the other is not made by itself, how could `duḥkha` be made by another?
 
 `Duḥkha` would be made by both if it were made by each one;  
-whence `duḥkha` without a primary cause, not made by another and not made by itself?
+whence `duḥkha` without a `hetu`, not made by another and not made by itself?
 
 For it is not only of `duḥkha` that the fourfold manner is not found;  
 of external existents too the fourfold manner is not found.
@@ -652,8 +652,8 @@ what is being conjoined, the conjoined and the conjoiner are not found.
 
 ## The fifteenth chapter, named the Examination of the Existent and the Non-existent
 
-The coming to be of `svabhāva` (intrinsic nature) through causes and primary causes is not fitting;  
-a `svabhāva` that has come to be from primary causes and causes would be made.
+The coming to be of `svabhāva` (intrinsic nature) through causes and `hetus` (primary causes) is not fitting;  
+a `svabhāva` that has come to be from `hetus` and causes would be made.
 
 How, again, will there be a `svabhāva` that is by name 'made'?  
 For `svabhāva` is not fabricated and does not depend on another.
@@ -878,53 +878,53 @@ And there is no existent whatever; whence will there be time?
 
 ## The twentieth chapter, named the Examination of Primary Cause and Fruit
 
-If the fruit is born from the assemblage of the primary cause and the causes,  
+If the fruit is born from the assemblage of the `hetu` (primary cause) and the causes,  
 and it exists in the assemblage, how is it born from the assemblage?
 
-If the fruit is born from the assemblage of the primary cause and the causes,  
+If the fruit is born from the assemblage of the `hetu` and the causes,  
 and it does not exist in the assemblage, how is it born from the assemblage?
 
-If the fruit exists in the assemblage of the primary cause and the causes,  
+If the fruit exists in the assemblage of the `hetu` and the causes,  
 surely it would be grasped in the assemblage; and it is not grasped in the assemblage.
 
-If the fruit does not exist in the assemblage of the primary cause and the causes,  
-the primary causes and the causes would be the same as what are not primary causes and causes.
+If the fruit does not exist in the assemblage of the `hetu` and the causes,  
+the `hetus` and the causes would be the same as what are not `hetus` and causes.
 
-And if the primary cause ceases after giving the primary cause to the fruit,  
-the primary cause would have a double self: the one given and the one that has ceased.
+And if the `hetu` ceases after giving the `hetu` to the fruit,  
+the `hetu` would have a double self: the one given and the one that has ceased.
 
-And if the primary cause ceases without giving the primary cause to the fruit,  
-that fruit, born when the primary cause has ceased, would be without a primary cause.
+And if the `hetu` ceases without giving the `hetu` to the fruit,  
+that fruit, born when the `hetu` has ceased, would be without a `hetu`.
 
 If, again, the fruit appeared indeed together with the assemblage,  
 it follows that the producer and what is produced are of one time.
 
 And if the fruit appeared indeed before the assemblage,  
-the fruit, apart from primary cause and causes, would be without a primary cause.
+the fruit, apart from `hetu` and causes, would be without a `hetu`.
 
-If, when the primary cause has ceased, the fruit were the transference of the primary cause,  
-it follows that a primary cause born before is born again.
+If, when the `hetu` has ceased, the fruit were the transference of the `hetu`,  
+it follows that a `hetu` born before is born again.
 
 How could one that has ceased and gone to rest produce an arisen fruit?  
-And how could a primary cause, even while it endures, produce it when enveloped by the fruit?
+And how could a `hetu`, even while it endures, produce it when enveloped by the fruit?
 
 But if it is not enveloped by the fruit, which fruit would it produce?  
-For a primary cause does not produce a fruit either without having seen it or having seen it.
+For a `hetu` does not produce a fruit either without having seen it or having seen it.
 
-For a meeting of a past fruit with a past primary cause,  
+For a meeting of a past fruit with a past `hetu`,  
 or with an unborn one, or with a born one, is never found.
 
-For a meeting of an unborn fruit with an unborn primary cause,  
+For a meeting of an unborn fruit with an unborn `hetu`,  
 or with a past one, or with a born one, is never found.
 
-For a meeting of a born fruit with a born primary cause,  
+For a meeting of a born fruit with a born `hetu`,  
 or with an unborn one, or with a perished one, is never found.
 
-When there is no meeting, how does a primary cause produce a fruit?  
-Or when there is a meeting, how does a primary cause produce a fruit?
+When there is no meeting, how does a `hetu` produce a fruit?  
+Or when there is a meeting, how does a `hetu` produce a fruit?
 
-If the primary cause is empty of the fruit, how does it produce the fruit?  
-If the primary cause is not empty of the fruit, how does it produce the fruit?
+If the `hetu` is empty of the fruit, how does it produce the fruit?  
+If the `hetu` is not empty of the fruit, how does it produce the fruit?
 
 A fruit that is not empty will not arise; one that is not empty will not cease;  
 being not empty, it will be unceased and unarisen.
@@ -932,19 +932,19 @@ being not empty, it will be unceased and unarisen.
 How will the empty arise? How will the empty cease?  
 It follows that the empty too is unceased and unarisen.
 
-For the oneness of primary cause and fruit is never possible;  
-for the otherness of primary cause and fruit is never possible.
+For the oneness of `hetu` and fruit is never possible;  
+for the otherness of `hetu` and fruit is never possible.
 
-If fruit and primary cause were one, the producer and the produced would be identical;  
-if fruit and primary cause were separate, a primary cause would be equal to what is not a primary cause.
+If fruit and `hetu` were one, the producer and the produced would be identical;  
+if fruit and `hetu` were separate, a `hetu` would be equal to what is not a `hetu`.
 
-How will a primary cause produce a fruit that really exists by `svabhāva` (intrinsic nature)?  
-How will a primary cause produce a fruit that does not really exist by `svabhāva`?
+How will a `hetu` produce a fruit that really exists by `svabhāva` (intrinsic nature)?  
+How will a `hetu` produce a fruit that does not really exist by `svabhāva`?
 
-And what is not producing cannot possibly be a primary cause;  
-and when being a primary cause is not possible, of what will there be a fruit?
+And what is not producing cannot possibly be a `hetu`;  
+and when being a `hetu` is not possible, of what will there be a fruit?
 
-And this assemblage of causes and primary causes, which does not produce itself by itself:  
+And this assemblage of causes and `hetus`, which does not produce itself by itself:  
 how does it produce a fruit?
 
 There is no fruit made by an assemblage, and therefore none made by a non-assemblage;  
@@ -995,10 +995,10 @@ For one who has accepted an existent, the view of the eternal and of annihilatio
 follows, for that existent would be either permanent or impermanent.
 
 For one who has accepted an existent there is neither annihilation at all nor the eternal,  
-for that `bhava` (existence) is the continuum of the rising and falling of fruit and primary cause.
+for that `bhava` (existence) is the continuum of the rising and falling of fruit and `hetu` (primary cause).
 
-If that `bhava` is the continuum of the rising and falling of fruit and primary cause,  
-then, since what has fallen does not arise again, the annihilation of the primary cause follows.
+If that `bhava` is the continuum of the rising and falling of fruit and `hetu`,  
+then, since what has fallen does not arise again, the annihilation of the `hetu` follows.
 
 And for what is a real existent by `svabhāva` (intrinsic nature), not being a real existent is not fitting;  
 and at the time of `nirvāṇa` (extinguishment) there is annihilation, through the calming of the continuity of `bhava`.
@@ -1187,7 +1187,7 @@ You, casting your own faults upon us,
 have forgotten the very horse on which you are indeed mounted.
 
 If you regard existents as really existent through `svabhāva` (intrinsic nature),  
-then, this being so, you see existents as without primary causes and causes.
+then, this being so, you see existents as without `hetus` (primary causes) and causes.
 
 You repudiate effect and indeed cause, agent, instrument and activity,  
 arising and cessation, and fruit.
@@ -1409,7 +1409,7 @@ Annihilation, the perishing of `karmāṇi` (actions), and a `karman` done by on
 being experienced by another: this and the like follow.
 
 Nor has it emerged without having existed, for here a fault follows:  
-the self would either be made or have come to be without a primary cause.
+the self would either be made or have come to be without a `hetu` (primary cause).
 
 Thus the `dṛṣṭi` about the past, 'I did not exist', 'I existed',  
 'both' or 'neither', is not possible.

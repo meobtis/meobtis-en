@@ -770,7 +770,7 @@ When three years had passed, and so forth up to when six years had passed, the d
 
 Then those bhikṣus, some by their own power and some by the power of the deities, came straight from there indeed to the royal city Bandhumatī. This is the natural order here; therefore this is said.
 
-... the training declared by the seer, to hear... bhikṣus... 1.... like elephants... scorched by thirst... 2.
+... the progress declared by the seer, to hear... bhikṣus... 1.... like elephants... scorched by thirst... 2.
 
 ### 16. The Recitation of the Pratimokṣasūtra
 
@@ -784,7 +784,7 @@ Nor is one who harms others a śramaṇa."
 
 This is the natural order here; therefore this is said.
 
-Vipaśyin spoke the sūtra of the training precepts... accomplished.
+Vipaśyin spoke the sūtra of the precepts... accomplished.
 
 ### III. How Did the Devatā Preach?
 
@@ -840,4 +840,4 @@ Or might draw back what was stretched out.
 
 Just so indeed the hero, the sage supreme among two-footed beings, then approached the hosts of Abṛha devas. 1. Which... ... then approached the hosts of Atapa devas. 2. Just as water resting... rolls off and is not stained by it, just so indeed the hero, the sage supreme among two-footed beings, then approached the hosts of Sudṛśa devas. 3. Together with the Abṛhas and together with the Atapas, surrounded by the Sudṛśa deities, he of endless radiance indeed approached the hosts of Sudarśana devas blazing with splendour. 4. Followed by the Śuddhādhivāsas, surrounded by thousands of deities, of endless radiance, bearing the hundred `lakṣaṇa` (characteristics) of `puṇya` (merit), the Jina approached the Akaniṣṭha realm. 5. Seers of the Dharma, skilled in the fixed order of the Dharma, the śrāvakas of Vipaśyin, foremost of Buddhas, approached the Tathāgata with palms joined, just as indeed the risen sun on a cloudless day. 6. Having assembled, the śrāvakas of the Buddha Śikhin, who had understood the Dharma and themselves arrived at the `phala` (fruit), approached the Tathāgata with palms joined, like the moon risen on the fifteenth night. 7. Those śrāvakas of Viśvabhuj..., having abandoned the five hindrances of the mind, approached the Tathāgata with palms joined, like a fire blazing at night in a forest. 8. Free from `rāga` (passion), those śrāvakas of Krakasunda, having dispelled desire for sensual pleasures and aversion.
 
-Approached the Tathāgata with palms joined, as deities approach Śaṃkara, lord of beings. 9. And those śrāvakas of the Jina Kanakamuni, having cultivated the `mārga` (path) here for the attainment of the deathless, approached the Tathāgata with palms joined, like renowned Vaiśravaṇa... 10.... reflecting on many `hetus` (primary cause), approached the Tathāgata with palms joined... 11. The Tathāgata, calmed... went to the devas, endowed with supreme and vast supernormal power; then we śrāvakas came,... firm and steady bonds... 12. Indeed these five best abodes are inhabited here by pure seers of reality; we have approached the Jina of purified `śīla` (virtue)... 13. For this guide is one of the seven, abandoning the flood, unattached in sensual `bhavas` (existences); thus indeed the devas of the Akaniṣṭha host... 14. For thus a bhikṣu who endures discontent and delight... should resort to a lodging and seat, and dwell there heedful here, bhava... 15.
+Approached the Tathāgata with palms joined, as deities approach Śaṃkara, lord of beings. 9. And those śrāvakas of the Jina Kanakamuni, having cultivated the `mārga` (path) here for the attainment of the deathless, approached the Tathāgata with palms joined, like renowned Vaiśravaṇa... 10.... reflecting on many `hetus` (primary causes), approached the Tathāgata with palms joined... 11. The Tathāgata, calmed... went to the devas, endowed with supreme and vast supernormal power; then we śrāvakas came,... firm and steady bonds... 12. Indeed these five best abodes are inhabited here by pure seers of reality; we have approached the Jina of purified `śīla` (virtue)... 13. For this guide is one of the seven, abandoning the flood, unattached in sensual `bhavas` (existences); thus indeed the devas of the Akaniṣṭha host... 14. For thus a bhikṣu who endures discontent and delight... should resort to a lodging and seat, and dwell there heedful here, bhava... 15.

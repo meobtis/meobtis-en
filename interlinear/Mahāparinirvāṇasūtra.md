@@ -68,13 +68,13 @@ The sūtra is a long prose narrative interspersed with verses following the Budd
 
 The main teachings and instructions given across the discourse are:
 
-- **Principles of non-decline and cordiality:** Addressing Varṣākāra, the Buddha states seven principles under which the Vṛjis will prosper rather than decline—meeting frequently in harmony, keeping established laws, protecting women, respecting elders, maintaining customary offerings at shrines, and supporting arhats. He then teaches the bhikṣus parallel sets of seven principles of non-decline—including harmonious assembly, upholding the training, avoiding craving, respecting senior bhikṣus, dwelling in secluded forest lodgings, supporting fellow practitioners, revering the teacher, Dharma, and focus, cultivating the seven factors of awakening, and knowing the Dharma and moderation—followed by six principles of cordiality rooted in friendly bodily, verbal, and mental action, sharing alms-food in common, and dwelling in shared virtue and liberated view.
+- **Principles of non-decline and cordiality:** Addressing Varṣākāra, the Buddha states seven principles under which the Vṛjis will prosper rather than decline—meeting frequently in harmony, keeping established laws, protecting women, respecting elders, maintaining customary offerings at shrines, and supporting arhats. He then teaches the bhikṣus parallel sets of seven principles of non-decline—including harmonious assembly, upholding the progress, avoiding craving, respecting senior bhikṣus, dwelling in secluded forest lodgings, supporting fellow practitioners, revering the teacher, Dharma, and focus, cultivating the seven factors of awakening, and knowing the Dharma and moderation—followed by six principles of cordiality rooted in friendly bodily, verbal, and mental action, sharing alms-food in common, and dwelling in shared virtue and liberated view.
 - **Core teachings on the path and practice:** Along the route, the Buddha teaches the four realisations (dissatisfaction, its origin, its cessation, and the path to its cessation) as the end of birth and appearing again; five dangers of negligence and five benefits of diligence for householders; the mutual support of virtue, focus, and wisdom leading to release from passion, hatred, and delusion; contingent coarising and the Mirror of the Dharma—verified confidence in the Buddha, Dharma, and Saṃgha together with virtue dear to the liberated—by which disciples may recognise their own attainment; being ardent, clearly comprehending, and aware across body, feelings, mind, and phenomena; and the thirty-seven qualities conducing to awakening (the four establishments of awareness, four right endeavours, four bases of psychic power, five faculties, five powers, seven factors of awakening, and the liberated eightfold path) to be mastered, retained, and recited so that the optimal life endures.
 - **Self-reliance and the Dharma as refuge:** After recovering from a severe illness at Veṇugrāmaka through energy and signless focus of mind, the Buddha tells Ānanda that he holds no "closed fist of a teacher" and does not regard the community as his to lead. Because everything constructed and contingently coarisen must break up, he instructs bhikṣus—both now and after his passing—to dwell with themselves and the Dharma as their island and refuge, practised through the four establishments of awareness.
 - **Checking claimed teachings:** The Buddha instructs bhikṣus to rely on the discourses rather than on a person. Whether a claimed teaching is said to have been heard directly from the Buddha, from a large community with elders, from learned upholders of the discourses, discipline, and summaries (*mātṛkā*), or from a single elder, its words should neither be praised nor dismissed out of hand, but checked against the discourses, the discipline, and the nature of Dharma—retaining what agrees and discarding what conflicts.
 - **Relinquishing lifespan, impermanence, and King Mahāsudarśana:** Explaining that one who has developed the four bases of psychic power can extend lifespan, the Buddha accepts Māra's reminder that the fourfold community (bhikṣus, bhikṣuṇīs, upāsakas, and upāsikās) is now well established, relinquishes his lifespan three months before his passing, and enumerates eight causes of great earthquakes. At Kuśinagarī he recounts the former splendour of Kuśāvatī under the universal monarch Mahāsudarśana—identifying himself as that former king—who relinquished royal attachments, practised the four divine abidings (goodwill, compassion, happiness for others, and equanimity), and laid down his body there before, declaring this seventh laying down of the body to be his last.
 - **The liberated eightfold path and ordination of outsiders:** Replying to the renunciant Subhadra's question about six rival teachers, the Buddha declares that only where the liberated eightfold path is found are the four grades of true wanderers found, and ordains Subhadra as his final direct disciple. He then lays down a four-month probation for outsiders seeking ordination, making exceptions for Śākya kinsmen and for fire-worshipping *jaṭilas*, whom he commends as proponents of action, deeds, primary cause, and energy.
-- **Instructions for the community after his passing:** The Buddha directs Ānanda to dispel any regret in Cunda by declaring the final alms-food equal in fruit to the meal eaten before his perfect awakening, and instructs that the unruly bhikṣu Chanda be given the highest penalty and, if remorseful, taught the instruction to Kātyāyana. He tells the bhikṣus that the half-monthly code of release will serve as their teacher and refuge, allows the united community to abolish minor rules of training, sets out respectful address and mutual care between junior and senior bhikṣus, and names four sites to be remembered and visited by followers with confidence—the places of his birth, perfect awakening, first turning of the wheel of Dharma, and final extinguishment. He also prescribes funeral honours like those of a universal monarch and the building of relic stūpas at crossroads.
+- **Instructions for the community after his passing:** The Buddha directs Ānanda to dispel any regret in Cunda by declaring the final alms-food equal in fruit to the meal eaten before his perfect awakening, and instructs that the unruly bhikṣu Chanda be given the highest penalty and, if remorseful, taught the instruction to Kātyāyana. He tells the bhikṣus that the half-monthly code of release will serve as their teacher and refuge, allows the united community to abolish minor rules of conduct, sets out respectful address and mutual care between junior and senior bhikṣus, and names four sites to be remembered and visited by followers with confidence—the places of his birth, perfect awakening, first turning of the wheel of Dharma, and final extinguishment. He also prescribes funeral honours like those of a universal monarch and the building of relic stūpas at crossroads.
 - **Final extinguishment and division of the relics:** After confirming that no bhikṣu present holds any doubt regarding the Buddha, Dharma, Saṃgha, or the four realisations, the Buddha gives his final admonition—that all mental constructions are subject to decay—and passes up and down through the four mental dispositions, the four formless sense bases, and the cessation of apperception and feeling, attaining final extinguishment from the fourth mental disposition. Śakra, Brahmā Sahāṃpati, and Aniruddha speak verses on impermanence and the release of his mind. Following Mahākāśyapa's arrival and the cremation at the Makuṭabandhana shrine, the brāhmaṇa of the Dhūmra clan prevents armed conflict among eight claimants by dividing the relics into eight shares, resulting in eight relic stūpas, an urn stūpa at Droṇagrāmaka, and an ember stūpa built by Pippalāyana at Pippalavatī.
 
 ### About this edition
@@ -472,7 +472,7 @@ as long as | and | bhikṣus | harmonious | they will assemble | harmonious | th
 19.5 2.8 yāvac ca bhikṣavo 'praṇihitaṃ na praṇidhāsyanti praṇihitaṃ ca na samucchetsyanti yathāprajñaptikāṃ śikṣāṃ samādāya vartiṣyante vṛddhir eva bhikṣūṇāṃ pratikāṃkṣitavyā kuśalānāṃ dharmāṇāṃ na parihāṇiḥ ||  
 ⏏️(yāvat) ⏏️(ca) 🚹⨂①(bhikṣu) 🚻⨀②(apraṇihita) ⏏️(na) 🟢⨂🤟⏭(praṇidadhāti) 🚻⨀②🔽(ta)(praṇihita) ⏏️(ca) ⏏️(na) 🟢⨂🤟⏭(samucchinatti) 🚺⨀②🔽(ka)🆎(yathā+prajñapti) 🚺⨀②(śikṣā) 🔽(ya)(samādadāti) 🔵⨂🤟⏭(vartate) 🚺⨀①(vṛddhi) ⏏️(eva) 🚹⨂⑥(bhikṣu) 🚺⨀①(pratikāṅkṣitavya) 🚹⨂⑥(kuśala) 🚹⨂⑥(dharma) ⏏️(na) 🚺⨀①(parihāṇi)  
 as long as | and | bhikṣus | what has not been laid down | not | they will lay down | what has been laid down | and | not | they will abolish | according to the designation | training | having undertaken | they will conduct themselves | growth | indeed | of the bhikṣus | to be expected | of wholesome | of qualities | not | decline  
-2.8 And as long as the bhikṣus do not enact what has not been enacted, and do not abolish what has been enacted, and proceed having undertaken the training according to its `prajñapti` (designation), growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline.
+2.8 And as long as the bhikṣus do not enact what has not been enacted, and do not abolish what has been enacted, and proceed having undertaken the progress according to its `prajñapti` (designation), growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline.
 
 20.1 2.9 yāvac ca bhikṣavas tṛṣṇāyāḥ paunarbhavikyā nandirāgasahagatāyās tatra tatrābhinandinyā vaśaṃ na gacchanti vṛddhir eva bhikṣūṇāṃ pratikāṃkṣitavyā kuśalānāṃ dharmāṇāṃ na parihāṇiḥ ||  
 ⏏️(yāvat) ⏏️(ca) 🚹⨂①(bhikṣu) 🚺⨀⑥(tṛṣṇā) 🚺⨀⑥(paunarbhavika) 🚺⨀⑥🆎(nandi+rāga+saha+gata) ⏏️(tatra) ⏏️(tatra) 🚺⨀⑥(abhinandin) 🚹⨀②(vaśa) ⏏️(na) 🟢⨂🤟▶️(gacchati) 🚺⨀①(vṛddhi) ⏏️(eva) 🚹⨂⑥(bhikṣu) 🚺⨀①(pratikāṅkṣitavya) 🚹⨂⑥(kuśala) 🚹⨂⑥(dharma) ⏏️(na) 🚺⨀①(parihāṇi)  
@@ -517,7 +517,7 @@ What are the seven principles of non-decline?
 21.1 2.15 yāvac ca bhikṣavaḥ śāstāraṃ satkariṣyanti gurukariṣyanti mānayiṣyanti pūjayiṣyanti śāstāraṃ satkṛtvā gurukṛtvā mānayitvā pūjayitvopaśritya vihariṣyanti dharmaṃ śikṣām anuśāsanam apramādaṃ pratisaṃstaraṃ samādhiṃ satkariṣyanti gurukariṣyanti mānayiṣyanti pūjayiṣyanti samādhiṃ satkṛtvā gurukṛtvā mānayitvā pūjayitvopaśritya vihariṣyanti vṛddhir eva bhikṣūṇāṃ pratikāṃkṣitavyā kuśalānāṃ dharmāṇāṃ na parihāṇiḥ ||  
 ⏏️(yāvat) ⏏️(ca) 🚹⨂①(bhikṣu) 🚹⨀②🆎(śās+tāra) 🚺⨀⓪🔽(at)🆎(sat+kirat) 🚹⨀⑦🆎(guruka+riṣi+anta) 🟢⨂🤟⏭(mānayati) 🟢⨂🤟⏭(pūjayati) 🚹⨀②🆎(śās+tāra) 🔽(tvā)🆎(sat+karoti) 🔽(tvā)🆎(guru+karoti) 🔽(tvā)(mānayati) 🔽(tvā)(pūjayati) 🔽(ya)(upaśrayati) 🟢⨂🤟⏭(viharati) 🚹⨀②(dharma) 🚺⨀②(śikṣā) 🚻⨀②(anuśāsana) 🚹⨀②🆎(na+pramāda) 🚻⨀②(pratisaṃstara) 🚹⨀②(samādhi) 🚺⨀⓪🔽(at)🆎(sat+kirat) 🚹⨀⑦🆎(guruka+riṣi+anta) 🟢⨂🤟⏭(mānayati) 🟢⨂🤟⏭(pūjayati) 🚹⨀②(samādhi) 🔽(tvā)🆎(sat+karoti) 🔽(tvā)🆎(guru+karoti) 🔽(tvā)(mānayati) 🔽(tvā)(pūjayati) 🔽(ya)(upaśrayati) 🟢⨂🤟⏭(viharati) 🚺⨀①(vṛddhi) ⏏️(eva) 🚹⨂⑥(bhikṣu) 🚺⨀①(pratikāṅkṣitavya) 🚹⨂⑥(kuśala) 🚹⨂⑥(dharma) ⏏️(na) 🚺⨀①(parihāṇi)  
 as long as | and | bhikṣus | the teacher | will honour | will revere | will esteem | will venerate | the teacher | having honoured | having revered | having esteemed | having venerated | having relied on | will dwell | the dharma | training | instruction | diligence | hospitality | focus | will honour | will revere | will esteem | will venerate | focus | having honoured | having revered | having esteemed | having venerated | having relied on | will dwell | growth | indeed | of bhikṣus | to be expected | of wholesome | of dharmas | not | decline  
-2.15 As long as the bhikṣus honour, respect, esteem, and revere the `Śāstṛ` (teacher), and having honoured, respected, esteemed, and revered the Śāstṛ, dwell relying on him—and honour, respect, esteem, and revere the Dharma, the training, the instruction, diligence, hospitality, and `samādhi` (focus), and having honoured, respected, esteemed, and revered samādhi, dwell relying on it—growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline.
+2.15 As long as the bhikṣus honour, respect, esteem, and revere the `Śāstṛ` (teacher), and having honoured, respected, esteemed, and revered the Śāstṛ, dwell relying on him—and honour, respect, esteem, and revere the Dharma, the progress, the instruction, diligence, hospitality, and `samādhi` (focus), and having honoured, respected, esteemed, and revered samādhi, dwell relying on it—growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline.
 
 21.2 2.16 Nur im Tib.  
 🚹⨀①(nu) ⏏️(i) 🚹⨀①(tip)  
@@ -2295,12 +2295,12 @@ therefore | Ānanda, now | of me | or | after passing away | by those with self 
 7.3 tat kasmād dhetoḥ ||  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from primary cause  
-For what `hetu` (primary cause) is that?
+Why is that?
 
 7.4 14.23 ye kecid ānandaitarhi mama vātyayād ātmadvīpā ātmaśaraṇā dharmadvīpā dharmaśaraṇā ananyadvīpā ananyaśaraṇās te 'graṃ bhaviṣyanti yaduta mama śrāvakāṇāṃ śikṣākāmānāṃ ||  
 *️⃣🤟🚹⨂①(yad) *️⃣🤟🚹⨂①(kaścit) 🚻⨀⓪🆎(ānanda+etarhi) *️⃣👆⚧⨀⑥(asmad) ⏏️(vā) 🚹⨀⑤🔽(ya)(ātyaya) 🚹⨂①🆎(ātman+dvīpa) 🚹⨂①🆎(ātman+śaraṇa) 🚹⨂①🆎(dharma+dvīpa) 🚹⨂①🆎(dharma+śaraṇa) 🚹⨂①🆎(na+anya+dvīpa) 🚹⨂①🆎(na+anya+śaraṇa) *️⃣🤟🚹⨂①(tad) 🚻⨀①(agra) 🟢⨂🤟⏭(bhavati) 🚹⨀⓪(yaduta) *️⃣👆⚧⨀⑥(asmad) 🚹⨂⑥(śrāvaka) 🚹⨂⑥🆎(śikṣā+kāma)  
 who | whoever | Ānanda, now | of me | or | after passing away | having self as island | having self as refuge | having Dharma as island | having Dharma as refuge | having no other as island | having no other as refuge | they | foremost | will be | namely | of me | of śrāvaka | of those desirous of training  
-14.23 Whoever, Ānanda, now or after my passing, dwell with themselves as an island, with themselves as a refuge, with the Dharma as an island, with the Dharma as a refuge, with no other island, with no other refuge, they will be the foremost, namely of my śrāvakas who are desirous of training.
+14.23 Whoever, Ānanda, now or after my passing, dwell with themselves as an island, with themselves as a refuge, with the Dharma as an island, with the Dharma as a refuge, with no other island, with no other refuge, they will be the foremost, namely of my śrāvakas who are desirous of progress.
 
 7.5 14.24 kathaṃ cānanda bhikṣur ātmadvīpo bhavaty ātmaśaraṇo dharmadvīpo dharmaśaraṇo 'nanyadvīpo 'nanyaśaraṇaḥ ||  
 ⏏️(katham) ⏏️(ca) 🟢⨀🤟🔄(andati) 🚹⨀①(bhikṣu) 🚹⨀①🆎(ātman+dvīpa) 🟢⨀🤟▶️(bhavati) 🚹⨀①🆎(ātman+śaraṇa) 🚹⨀①🆎(dharma+dvīpa) 🚹⨀①🆎(dharma+śaraṇa) 🚹⨀①🆎(na+anya+dvīpa) 🚹⨀①🆎(na+anya+śaraṇa)  
@@ -2623,12 +2623,12 @@ Standing to one side, āyuṣmān Ānanda said this to the Bhagavān.
 37.1 17.2 ko bhadanta hetuḥ kaḥ pratyayo yenaitarhy abhūn mahāpṛthivīcāla ulkāpātā diśodāhā antarīkṣe devadundubhayo 'bhinadanti ||  
 *️⃣🤟🚹⨀①(kim) 🚹⨀⓪(bhadanta) 🚹⨀①(hetu) *️⃣🤟🚹⨀①(kim) 🚹⨀①(pratyaya) *️⃣🤟🚹⨀③(yad) ⏏️(etarhi) 🟢⨀🤟⏮(bhavati) 🚹⨀⓪🆎(mahā+pṛthivī+cāla) 🚹⨂①🆎(ulkā+pāta) 🚹⨂①🆎(diśas+dāha) 🚻⨀⑦(antarīkṣa) 🚹⨂①🆎(deva+dundubhi) 🟢⨂🤟▶️(abhinadati)  
 what | bhadanta | primary cause | what | cause | by which | now | occurred | great earthquake | falls of meteors | blazings of the quarters | in the sky | drums of the gods | resound  
-17.2 "What, Bhadanta, is the `hetu` (primary cause), what is the `pratyaya` (cause) by which just now there was a great earthquake, meteors fell, the quarters blazed, and drums of the devas resounded in midair?"
+17.2 "What, Bhadanta, is the primary cause, what is the cause by which just now there was a great earthquake, meteors fell, the quarters blazed, and drums of the devas resounded in midair?"
 
 37.2 17.3 aṣṭāv ime hetavo 'ṣṭau pratyayā mahataḥ pṛthivīcālasya ||  
 🚹⨂①(aṣṭan) *️⃣🤟🚹⨂①(idam) 🚹⨂①(hetu) 🚹⨂①(aṣṭan) 🚹⨂①(pratyaya) 🚹⨀⑥(mahat) 🚹⨀⑥🆎(pṛthivī+cāla)  
 eight | these | primary causes | eight | causes | of a great | of an earthquake  
-17.3 "There are these eight hetus, eight pratyayas of a great earthquake.
+17.3 "There are these eight primary causes, eight causes of a great earthquake.
 
 37.3 katame 'ṣṭau ||  
 *️⃣🤟🚹⨂①(katama) 🚹⨂①(aṣṭan)  
@@ -2658,7 +2658,7 @@ the agitated water shakes the earth.
 39.1 17.5 ayaṃ prathamo hetuḥ prathamaḥ pratyayo mahataḥ pṛthivīcālasya ||  
 *️⃣🤟🚹⨀①(idam) 🚹⨀①(prathama) 🚹⨀①(hetu) 🚹⨀①(prathama) 🚹⨀①(pratyaya) 🚹⨀⑥(mahat) 🚹⨀⑥🆎(pṛthivī+cāla)  
 this | first | primary cause | first | cause | of a great | of an earthquake  
-17.5 This is the first hetu, the first pratyaya of a great earthquake.
+17.5 This is the first primary cause, the first cause of a great earthquake.
 
 40.1 17.6 punar aparaṃ bhikṣur maharddhiko bhavati mahānubhāvaḥ sa parīttāṃ pṛthivīsaṃjñām adhitiṣṭhaty apramāṇāṃ cāpsaṃjñāṃ sa ākāṃkṣamāṇaḥ pṛthivīṃ cālayati ||  
 ⏏️(punar) ⏏️(aparam) 🚹⨀①(bhikṣu) 🚹⨀①🆎(maha+ṛddhika) 🟢⨀🤟▶️(bhavati) 🚹⨀①(mahānubhāva) *️⃣🤟🚹⨀①(tad) 🚺⨀②🔽(ta)(parītta) 🚺⨀②🆎(pṛthivī+saṃjñā) 🟢⨀🤟▶️(adhitiṣṭhati) 🚺⨀②🔽(māna)🆎(na+pramāṇa) ⏏️(ca) 🚺⨀②🆎(ap+saṃjña) *️⃣🤟🚹⨀①(tad) 🚹⨀①🔽(māna)(ākāṅkṣamāṇa) 🚺⨀②(pṛthivī) 🟢⨀🤟▶️(cālayati)  
@@ -2673,7 +2673,7 @@ bhikṣuṇī | deity | or | of great psychic power | is | of mahānubhāvā | s
 42.1 17.8 ayaṃ dvitīyo hetur dvitīyaḥ pratyayo mahataḥ pṛthivīcālasya ||  
 *️⃣🤟🚹⨀①(idam) 🚹⨀①(dvitīya) 🚹⨀①(hetu) 🚹⨀①(dvitīya) 🚹⨀①(pratyaya) 🚹⨀⑥(mahat) 🚹⨀⑥🆎(pṛthivī+cāla)  
 this | second | primary cause | second | cause | of a great | of an earthquake  
-17.8 This is the second hetu, the second pratyaya of a great earthquake.
+17.8 This is the second primary cause, the second cause of a great earthquake.
 
 43.1 17.9 punar aparaṃ yasmin samaye bodhisatvas tuṣitād devanikāyāc cyutvā mātuḥ kukṣāv avakrāmaty atyarthaṃ tasmin samaye mahāpṛthivīcālaś ca bhavati sarvaś cāyaṃ loka udāreṇāvabhāsena sphuṭo bhavanti ||  
 ⏏️(punar) ⏏️(aparam) *️⃣🤟🚹⨀⑦(yad) 🚹⨀⑦(samaya) 🚹⨀①(bodhisattva) 🚹⨀⑤(tuṣita) 🚹⨀⑤🆎(deva+nikāya) 🔽(tvā)(cyavate) 🚺⨀⑥(mātṛ) 🚹⨀⑦(kukṣi) 🟢⨀🤟▶️(avakrāmati) ⏏️(atyartham) *️⃣🤟🚹⨀⑦(tad) 🚹⨀⑦(samaya) 🚹⨀①🆎(mahā+pṛthivī+cāla) ⏏️(ca) 🟢⨀🤟▶️(bhavati) *️⃣🤟🚹⨀①(sarva) 🚹⨀②(cāya) 🚹⨀①(loka) 🚹⨀③(udāra) 🚹⨀③(avabhāsa) 🚹⨀①(sphuṭa) 🟢⨂🤟▶️(bhavati)  
@@ -2703,7 +2703,7 @@ Bhavantaḥ, other beings too have been reborn here!'
 45.1 17.12 ayaṃ tṛtīyo hetus tṛtīyaḥ pratyayo mahataḥ pṛthivīcālasya ||  
 *️⃣🤟🚹⨀①(idam) 🚹⨀①(tṛtīya) 🚹⨀①(hetu) 🚹⨀①(tṛtīya) 🚹⨀①(pratyaya) 🚹⨀⑥(mahat) 🚹⨀⑥🆎(pṛthivī+cāla)  
 this | third | primary cause | third | cause | of great | of shaking of the earth  
-17.12 This is the third hetu, the third pratyaya of a great earthquake.
+17.12 This is the third primary cause, the third cause of a great earthquake.
 
 45.2 17.13 punar aparaṃ yasmin samaye bodhisatvo mātuḥ kukṣer niṣkrāmaty atyarthaṃ tasmin samaye mahāpṛthivīcālaś ca bhavati pūrvavad yāvad anye 'pi bhavantaḥ satvā ihopapannāḥ ||  
 ⏏️(punar) ⏏️(aparam) *️⃣🤟🚹⨀⑦(yad) 🚹⨀⑦(samaya) 🚹⨀①(bodhisattva) 🚺⨀⑥(mātṛ) 🚹⨀⑤(kukṣi) 🟢⨀🤟▶️(niṣkrāmati) ⏏️(atyartham) *️⃣🤟🚹⨀⑦(tad) 🚹⨀⑦(samaya) 🚹⨀①🆎(mahā+pṛthivī+cāla) ⏏️(ca) 🟢⨀🤟▶️(bhavati) ⏏️(pūrvavat) ⏏️(yāvat) *️⃣🤟🚹⨂①(anya) ⏏️(api) 🚹⨂⓪(bhavat) 🚹⨀①(satvan) ⏏️(iha) 🚹⨂①🔽(ta)(upapanna)  
@@ -2713,7 +2713,7 @@ again | moreover | at which | at the time | bodhisattva | of the mother | from t
 45.3 17.14 ayaṃ caturtho hetuś caturthaḥ pratyayo mahataḥ pṛthivīcālasya ||  
 *️⃣🤟🚹⨀①(idam) 🚹⨀①(caturtha) 🚹⨀①(hetu) 🚹⨀①(caturtha) 🚹⨀①(pratyaya) 🚹⨀⑥(mahat) 🚹⨀⑥🆎(pṛthivī+cāla)  
 this | fourth | primary cause | fourth | cause | of great | of shaking of the earth  
-17.14 This is the fourth hetu, the fourth pratyaya of a great earthquake.
+17.14 This is the fourth primary cause, the fourth cause of a great earthquake.
 
 46.1 17.15 punar aparaṃ yasmin samaye bodhisatvo 'nuttarāṃ samyaksaṃbodhim adhigacchaty atyarthaṃ tasmin samaye mahāpṛthivīcālaś ca bhavati pūrvavat ||  
 ⏏️(punar) ⏏️(aparam) *️⃣🤟🚹⨀⑦(yad) 🚹⨀⑦(samaya) 🚹⨀①(bodhisattva) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🟢⨀🤟▶️(adhigacchati) ⏏️(atyartham) *️⃣🤟🚹⨀⑦(tad) 🚹⨀⑦(samaya) 🚹⨀①🆎(mahā+pṛthivī+cāla) ⏏️(ca) 🟢⨀🤟▶️(bhavati) ⏏️(pūrvavat)  
@@ -2723,7 +2723,7 @@ again | moreover | at which | at the time | bodhisattva | unsurpassed | perfect 
 47.1 17.16 ayaṃ pañcamo hetuḥ pañcamaḥ pratyayo mahataḥ pṛthivīcālasya ||  
 *️⃣🤟🚹⨀①(idam) 🚹⨀①(pañcama) 🚹⨀①(hetu) 🚹⨀①(pañcama) 🚹⨀①(pratyaya) 🚹⨀⑥(mahat) 🚹⨀⑥🆎(pṛthivī+cāla)  
 this | fifth | primary cause | fifth | cause | of great | of shaking of the earth  
-17.16 This is the fifth hetu, the fifth pratyaya of a great earthquake.
+17.16 This is the fifth primary cause, the fifth cause of a great earthquake.
 
 47.2 17.17 punar aparam ānanda yasmin samaye tathāgatas triparivartaṃ dvādaśākāraṃ dhārmyaṃ dharmacakraṃ pravartayaty atyarthaṃ tasmin samaye mahāpṛthivīcālaś ca bhavati pūrvavat ||  
 ⏏️(punar) ⏏️(aparam) 🚹⨀⓪(ānanda) *️⃣🤟🚹⨀⑦(yad) 🚹⨀⑦(samaya) 🚹⨀①(tathāgata) 🚻⨀②🆎(tri+parivarta) 🚻⨀②(dvādaśākāra) 🚻⨀②(dhārmya) 🚻⨀②🆎(dharma+cakra) 🟢⨀🤟▶️(pravartayati) ⏏️(atyartham) *️⃣🤟🚹⨀⑦(tad) 🚹⨀⑦(samaya) 🚹⨀①🆎(mahā+pṛthivī+cāla) ⏏️(ca) 🟢⨀🤟▶️(bhavati) ⏏️(pūrvavat)  
@@ -2733,7 +2733,7 @@ again | moreover | Ānanda | at which | at the time | Tathāgata | of three turn
 47.3 17.18 ayaṃ ṣaṣṭho hetuḥ ṣaṣṭhaḥ pratyayo mahataḥ pṛthivīcālasya ||  
 *️⃣🤟🚹⨀①(idam) 🚹⨀①(ṣaṣṭha) 🚹⨀①(hetu) 🚹⨀①(ṣaṣṭha) 🚹⨀①(pratyaya) 🚹⨀⑥(mahat) 🚹⨀⑥🆎(pṛthivī+cāla)  
 this | sixth | primary cause | sixth | cause | of great | of shaking of the earth  
-17.18 This is the sixth hetu, the sixth pratyaya of a great earthquake.
+17.18 This is the sixth primary cause, the sixth cause of a great earthquake.
 
 48.1 17.19 punar aparaṃ yasmin samaye tathāgato jīvitasaṃskārān adhiṣṭhāyāyuḥsaṃskārān utsṛjaty atyarthaṃ tasmin samaye mahāpṛthivīcālo bhavaty ulkāpātā diśodāhā antarīkṣe devadundubhayo 'bhinadanti ||  
 ⏏️(punar) ⏏️(aparam) *️⃣🤟🚹⨀⑦(yad) 🚹⨀⑦(samaya) 🚹⨀①(tathāgata) 🚹⨂②🆎(jīvita+saṃskāra) 🔽(ya)(adhitiṣṭhati) 🚹⨂②🆎(āyu+saṃskāra) 🟢⨀🤟▶️(utsṛjati) ⏏️(atyartham) *️⃣🤟🚹⨀⑦(tad) 🚹⨀⑦(samaya) 🚹⨀①🆎(mahā+pṛthivī+cāla) 🟢⨀🤟▶️(bhavati) 🚹⨂①🆎(ulkā+pāta) 🚹⨂①🆎(diśas+dāha) 🚻⨀⑦(antarīkṣa) 🚹⨂①🆎(deva+dundubhi) 🟢⨂🤟▶️(abhinadati)  
@@ -2743,7 +2743,7 @@ again | moreover | at which | at the time | Tathāgata | mental constructions of
 49.1 17.20 ayaṃ saptamo hetuḥ saptamaḥ pratyayo mahataḥ pṛthivīcālasya ||  
 *️⃣🤟🚹⨀①(idam) 🚹⨀①(saptama) 🚹⨀①(hetu) 🚹⨀①(saptama) 🚹⨀①(pratyaya) 🚹⨀⑥(mahat) 🚹⨀⑥🆎(pṛthivī+cāla)  
 this | seventh | primary cause | seventh | cause | of great | of shaking of the earth  
-17.20 This is the seventh hetu, the seventh pratyaya of a great earthquake.
+17.20 This is the seventh primary cause, the seventh cause of a great earthquake.
 
 50.1 17.21 punar aparaṃ na cirasyedānīṃ tathāgatasyānupadhiśeṣe nirvāṇadhātau parinirvāṇaṃ bhaviṣyati ||  
 ⏏️(punar) ⏏️(aparam) ⏏️(na) 🚻⨀⑥(cira) ⏏️(idānīm) 🚹⨀⑥(tathāgata) 🚹⨀⑦🆎(na+upadhi+śeṣa) 🚹⨀⑦🆎(nirvāṇa+dhātu) 🚻⨀①(parinirvāṇa) 🟢⨀🤟⏭(bhavati)  
@@ -2758,7 +2758,7 @@ At that time there is an exceedingly great earthquake, meteors fall, the quarter
 51.1 17.22 ayam aṣṭamo hetur aṣṭamaḥ pratyayo mahataḥ pṛthivīcālasya ||  
 *️⃣🤟🚹⨀①(idam) 🚹⨀①(aṣṭama) 🚹⨀①(hetu) 🚹⨀①(aṣṭama) 🚹⨀①(pratyaya) 🚹⨀⑥(mahat) 🚹⨀⑥🆎(pṛthivī+cāla)  
 this | eighth | primary cause | eighth | cause | of great | of shaking of the earth  
-17.22 This is the eighth hetu, the eighth pratyaya of a great earthquake."
+17.22 This is the eighth primary cause, the eighth cause of a great earthquake."
 
 ## Section 18: Ānanda's Request
 
@@ -2934,12 +2934,12 @@ saw | āyuṣmān | Ānanda | Bhagavān | to the right | with whole body | with 
 69.1 20.6 nāhetv apratyayaṃ bhadanta tathāgatā arhantaḥ samyaksaṃbuddhā nāgāvalokitam avalokayanti ||  
 ⏏️(na) 🚹⨁②🆎(na+hetu) 🚻⨀②🆎(na+pratyaya) 🚹⨀⓪(bhadanta) 🚹⨂①(tathāgata) 🚹⨂①(arhat) 🚹⨂①(samyaksaṃbuddha) 🚻⨀②(nāgāvalokita) 🟢⨂🤟▶️(avalokayati)  
 not | without primary cause | without cause | bhadanta | Tathāgatas | arhats | Samyaksaṃbuddhas | look of elephant | look  
-20.6 "Not without a `hetu` (primary cause), not without a `pratyaya` (cause), Bhadanta, do Tathāgatas, arhats, Samyaksaṃbuddhas look back with the elephant's look.
+20.6 "Not without a primary cause, not without a cause, Bhadanta, do Tathāgatas, arhats, Samyaksaṃbuddhas look back with the elephant's look.
 
 69.2 ko bhadanta hetuḥ kaḥ pratyayo nāgāvalokitasya ||  
 *️⃣🤟🚹⨀①(kim) 🚹⨀⓪(bhadanta) 🚹⨀①(hetu) *️⃣🤟🚹⨀①(kim) 🚹⨀①(pratyaya) 🚻⨀⑥(nāgāvalokita)  
 what | bhadanta | primary cause | what | cause | of look of elephant  
-What, Bhadanta, is the hetu, what is the pratyaya of the elephant's look?"
+What, Bhadanta, is the primary cause, what is the cause of the elephant's look?"
 
 69.3 20.7 evam etad ānandaivam etad ānanda ||  
 ⏏️(evam) *️⃣🤟🚻⨀①(etad) 🚺⨀①(ānandā) ⏏️(evam) *️⃣🤟🚻⨀①(etad) 🚹⨀⓪(ānanda)  
@@ -2949,7 +2949,7 @@ thus | this | Ānanda | thus | this | Ānanda
 69.4 nāhetv apratyayaṃ tathāgatā arhantaḥ samyaksaṃbuddhā dakṣiṇena sarvakāyena nāgāvalokitenāvalokayanti ||  
 ⏏️(na) 🚹⨁②🆎(na+hetu) 🚻⨀②🆎(na+pratyaya) 🚹⨂①(tathāgata) 🚹⨂①(arhat) 🚹⨂①(samyaksaṃbuddha) ⏏️(dakṣiṇena) 🚹⨀③🆎(sarva+kāya) 🚻⨀③(nāgāvalokita) 🟢⨂🤟▶️(avalokayati)  
 not | without primary cause | without cause | Tathāgatas | arhats | Samyaksaṃbuddhas | to the right | with whole body | with look of elephant | look  
-Not without a hetu, not without a pratyaya do Tathāgatas, arhats, Samyaksaṃbuddhas look back to the right with their whole body, with the elephant's look.
+Not without a primary cause, not without a cause do Tathāgatas, arhats, Samyaksaṃbuddhas look back to the right with their whole body, with the elephant's look.
 
 69.5 20.8 idam ānanda tathāgatasya vaiśālyāḥ paścimaṃ darśanaṃ na bhūya iha saṃbuddho vaiśālīm āgamiṣyati ||  
 *️⃣🤟🚻⨀①(idam) 🚹⨀⓪(ānanda) 🚹⨀⑥(tathāgata) 🚺⨀⑥(vaiśālī) 🚻⨀①(paścima) 🚻⨀①(darśana) ⏏️(na) ⏏️(bhūyas) ⏏️(iha) 🚹⨀①🔽(ta)(saṃbuddha) 🚺⨀②(vaiśālī) 🟢⨀🤟⏭(āgacchati)  
@@ -3094,12 +3094,12 @@ standing to one side | āyuṣmān | Ānanda | Bhagavān | this | said
 79.1 22.4 ko bhadanta hetuḥ kaḥ pratyayo yenaitarhy abhūd mahāpṛthivīcāla ulkāpātā diśodāhā antarīkṣe devadundubhayo 'bhinadanti ||  
 *️⃣🤟🚹⨀①(kim) 🚹⨀⓪(bhadanta) 🚹⨀①(hetu) *️⃣🤟🚹⨀①(kim) 🚹⨀①(pratyaya) *️⃣🤟🚹⨀③(yad) ⏏️(etarhi) 🟢⨀🤟⏮(bhavati) 🚹⨀⓪🆎(mahā+pṛthivī+cāla) 🚹⨂①🆎(ulkā+pāta) 🚹⨂①🆎(diśas+dāha) 🚻⨀⑦(antarīkṣa) 🚹⨂①🆎(deva+dundubhi) 🟢⨂🤟▶️(abhinadati)  
 what | bhadanta | primary cause | what | cause | by which | now | occurred | great shaking of earth | falls of meteors | burnings of directions | in sky | drums of gods | resound  
-22.4 "What, Bhadanta, is the `hetu` (primary cause), what is the `pratyaya` (cause) by which just now there was a great earthquake, meteors fell, the quarters blazed, and drums of the devas resounded in midair?"
+22.4 "What, Bhadanta, is the primary cause, what is the cause by which just now there was a great earthquake, meteors fell, the quarters blazed, and drums of the devas resounded in midair?"
 
 80.1 22.5 traya ime ānanda hetavas trayaḥ pratyayā mahataḥ pṛthivīcālasya ||  
 🚹⨂①(tri) *️⃣🤟🚹⨂①(idam) 🚹⨀⓪(ānanda) 🚹⨂①(hetu) 🚹⨂①(tri) 🚹⨂①(pratyaya) 🚹⨀⑥(mahat) 🚹⨀⑥🆎(pṛthivī+cāla)  
 three | these | Ānanda | primary causes | three | causes | of great | of shaking of earth  
-22.5 "There are these three hetus, Ānanda, three pratyayas of a great earthquake.
+22.5 "There are these three primary causes, Ānanda, three causes of a great earthquake.
 
 80.2 22.6 katame trayaḥ ||  
 *️⃣🤟🚹⨂①(katama) 🚹⨂①(tri)  
@@ -3114,7 +3114,7 @@ this | great earth | on waters | established | as before | up to | shake
 80.4 22.8 ayaṃ prathamo hetuḥ prathamaḥ pratyayo mahataḥ pṛthivīcālasya ||  
 *️⃣🤟🚹⨀①(idam) 🚹⨀①(prathama) 🚹⨀①(hetu) 🚹⨀①(prathama) 🚹⨀①(pratyaya) 🚹⨀⑥(mahat) 🚹⨀⑥🆎(pṛthivī+cāla)  
 this | first | primary cause | first | cause | of great | of shaking of earth  
-22.8 This is the first hetu, the first pratyaya of a great earthquake.
+22.8 This is the first primary cause, the first cause of a great earthquake.
 
 80.5 22.9 punar aparaṃ bhikṣur maharddhiko bhavati pūrvavad yāvac cālayati ||  
 ⏏️(punar) ⏏️(aparam) 🚹⨀①(bhikṣu) 🚹⨀①🆎(maha+ṛddhika) 🟢⨀🤟▶️(bhavati) ⏏️(pūrvavat) ⏏️(yāvat) 🟢⨀🤟▶️(cālayati)  
@@ -3124,7 +3124,7 @@ again | further | bhikṣu | of great power | becomes | as before | up to | shak
 80.6 22.10 ⟨Nur Tibetisch.⟩ 22.11 ayaṃ dvitīyo hetur dvitīyaḥ pratyayo mahataḥ pṛthivīcālasya ||  
 *️⃣🤟🚹⨀①(idam) 🚹⨀①(dvitīya) 🚹⨀①(hetu) 🚹⨀①(dvitīya) 🚹⨀①(pratyaya) 🚹⨀⑥(mahat) 🚹⨀⑥🆎(pṛthivī+cāla)  
 this | second | primary cause | second | cause | of great | of shaking of earth  
-22.10 ⟨Nur Tibetisch.⟩ 22.11 This is the second hetu, the second pratyaya of a great earthquake.
+22.10 ⟨Nur Tibetisch.⟩ 22.11 This is the second primary cause, the second cause of a great earthquake.
 
 80.7 22.12 punar aparaṃ na cirasyedānīṃ tathāgatasyānupadhiśeṣe nirvāṇadhātau parinirvāṇaṃ bhaviṣyati ||  
 ⏏️(punar) ⏏️(aparam) ⏏️(na) 🚻⨀⑥(cira) ⏏️(idānīm) 🚹⨀⑥(tathāgata) 🚹⨀⑦🆎(na+upadhi+śeṣa) 🚹⨀⑦🆎(nirvāṇa+dhātu) 🚻⨀①(parinirvāṇa) 🟢⨀🤟⏭(bhavati)  
@@ -3139,7 +3139,7 @@ At that time there is an exceedingly great earthquake, meteors fall, the quarter
 81.1 22.13 ayaṃ tṛtīyo hetus tṛtīyaḥ pratyayo mahataḥ pṛthivīcālasya ||  
 *️⃣🤟🚹⨀①(idam) 🚹⨀①(tṛtīya) 🚹⨀①(hetu) 🚹⨀①(tṛtīya) 🚹⨀①(pratyaya) 🚹⨀⑥(mahat) 🚹⨀⑥🆎(pṛthivī+cāla)  
 this | third | primary cause | third | cause | of great | of shaking of earth  
-22.13 This is the third hetu, the third pratyaya of a great earthquake."
+22.13 This is the third primary cause, the third cause of a great earthquake."
 
 ## Section 23: The Eight Assemblies
 
@@ -4565,7 +4565,7 @@ I | bhadanta | twenty | years | with | more | Bhagavān | attend on | not | know
 20.3 ko bhadanta hetuḥ kaḥ pratyayo 'syaivaṃvidhasya chavivarṇāvabhāsasya prādurbhāvāya ||  
 *️⃣🤟🚹⨀①(kim) 🚹⨀⓪(bhadanta) 🚹⨀①(hetu) *️⃣🤟🚹⨀①(kim) 🚹⨀①(pratyaya) *️⃣🤟🚹⨀⑥(idam) 🚹⨀⑥(evaṃvidha) 🚹⨀⑥🆎(chavi+varṇa+avabhāsa) 🚹⨀④🆎(prādur+bhāva)  
 what | bhadanta | primary cause | what | cause | of this | of such | of radiance of skin and colour | for manifestation  
-What, Bhadanta, is the `hetu` (primary cause), what is the `pratyaya` (cause) for the manifestation of this sort of radiance of skin-complexion?"
+What, Bhadanta, is the primary cause, what is the cause for the manifestation of this sort of radiance of skin-complexion?"
 
 21.1 28.56 evam etad ānanda ||  
 ⏏️(evam) *️⃣🤟🚻⨀①(etad) 🚹⨀⓪(ānanda)  
@@ -4580,7 +4580,7 @@ It is so, Ānanda. It is so, Ānanda.
 21.3 dvāv imau hetū dvau pratyayāv asyaivaṃvidhasya cchavivarṇāvabhāsasya prādurbhāvāya ||  
 🚹⨁①(dvi) *️⃣🤟🚹⨁①(idam) 🚹⨁①(hetu) 🚹⨁①(dvi) 🚹⨁①(pratyaya) *️⃣🤟🚹⨀⑥(idam) 🚹⨀⑥(evaṃvidha) ?(cchavivarṇāvabhāsasya) 🚹⨀④🆎(prādur+bhāva)  
 two | these | primary causes | two | causes | of this | of such | of radiance of skin and colour | for manifestation  
-There are these two hetus, two pratyayas for the manifestation of this sort of radiance of skin-complexion.
+There are these two primary causes, two causes for the manifestation of this sort of radiance of skin-complexion.
 
 21.4 28.57 katamau dvau ||  
 *️⃣🤟🚹⨁①(katama) 🚹⨁①(dvi)  
@@ -4595,7 +4595,7 @@ On the night in which a bodhisattva fully awakens to unsurpassed `samyaksaṃbod
 21.6 28.59 imau dvau hetū dvau pratyayāv evaṃvidhasya cchavivarṇāvabhāsasya prādurbhāvāya ||  
 *️⃣🤟🚹⨁①(idam) 🚹⨁①(dvi) 🚹⨁①(hetu) 🚹⨁①(dvi) 🚹⨁①(pratyaya) 🚹⨀⑥(evaṃvidha) ?(cchavivarṇāvabhāsasya) 🚹⨀④🆎(prādur+bhāva)  
 these | two | primary causes | two | causes | of such | of radiance of skin and colour | for manifestation  
-These are the two hetus, the two pratyayas for the manifestation of this sort of radiance of skin-complexion."
+These are the two primary causes, the two causes for the manifestation of this sort of radiance of skin-complexion."
 
 ## Section 29: Crossing the Hiraṇyavatī and Cunda's Offering
 
@@ -5029,7 +5029,7 @@ the Bhagavān, surrounded by the community of bhikṣus and preceded by the comm
 61.9 31.3 ST.II + + + + + + + + + + + + + + +ātmahitahetoḥ sarvān kuśi + + + + + + śo + + + suhi + + + + + + + + + + + + + + + + + + + + + + + + + + + + + chatradhvajapatākāṃś cāropayema mahāṃś ca prasthāpayema + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + tataḥ paścāt sarveṣāṃ pratyudgamanam eva śreyaḥ syāt ||  
 ?(ST) ?(II) 🚹⨀⑤🆎(ātmahita+hetu) *️⃣🤟🚹⨂②(sarva) 🚹⨀⓪(kuśi) 🚹⨀①(śa) 🟢⨀🤘⏹(sauti) ?(chatradhvajapatākāṃś) ⏏️(ca) 🟢⨂👆⏯(āropayati) 🚹⨂②(maha) ⏏️(ca) 🟢⨂👆⏯(prasthāpayati) ⏏️(tatas) ⏏️(paścāt) *️⃣🤟🚹⨂⑥(sarva) 🚻⨀①(pratyudgamana) ⏏️(eva) 🚻⨀①(śreyas) 🟢⨀🤟⏯(asti)  
 ST | II | for the primary cause of our own welfare | all | Kuśi- | fragment | fragment | parasols, banners, and flags | and | we should raise | festivals | and | we should arrange | then | afterwards | of all | going out to meet | indeed | better | would be  
-...for the `hetu` (primary cause) of our own welfare, all Kuśi... we should raise parasols, banners, and flags, and arrange festivals... and afterwards it would indeed be best for all of us to go out to meet him."
+...for the sake of our own welfare, all Kuśi... we should raise parasols, banners, and flags, and arrange festivals... and afterwards it would indeed be best for all of us to go out to meet him."
 
 62.1 31.4 ST.II tatas te sarve + + + saṃmodamānā e + + + + + + + + + + + + + + viśodhayaṃti susannāṃ susaṃmṛṣṭāṃ kṛtvā sarvālaṅkāravibhūṣaṇair vibhūṣayanti praṇītaiś ca gandhair mālyaiḥ puṣpair dhūpaiḥ + + + + + + chatradhvajapatākāṃś cāropayanti yena ca mārgeṇa bhagavāṃ niryāti tam a + + pratyudgaṃtuṃ prakrāntāḥ ||  
 ?(ST) ?(II) ⏏️(tatas) *️⃣🤟🚹⨂①(tad) *️⃣🤟🚹⨂①(sarva) 🚹⨂①🔽(māna)(saṃmodamāna) 🚹⨀⓪(e) 🟢⨂🤟▶️(viśodhayati) 🚺⨀②(susanna) 🚺⨀②🔽(ta)🆎(susam+riṣṭa) 🔽(tvā)(karoti) 🚻⨂③🆎(sarva+alaṃ+kāra+vibhūṣaṇa) 🟢⨂🤟▶️(vibhūṣayati) 🚻⨂③(praṇīta) ⏏️(ca) 🚻⨂③(gandha) 🚻⨂③(mālya) 🚹⨂③(puṣpa) 🚹⨂③(dhūpa) ?(chatradhvajapatākāṃś) ⏏️(ca) 🟢⨂🤟▶️(āropayati) *️⃣🤟🚹⨀③(yad) ⏏️(ca) 🚹⨀③(mārga) *️⃣🤟🚹⨁①🆎(bhaga+yuṣmad) 🟢⨀🤟▶️(niryāti) *️⃣🤟🚹⨀②(tad) 🚹⨀⓪(a) 🔽(tum)(pratyudgacchati) 🚹⨂①🔽(ta)(prakrānta)  
@@ -5841,7 +5841,7 @@ to turn the great earth upside down.
 104.5 tat kasmād dhetoḥ + + + bhūtā + maudgalyāyan.  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu) 🚹⨂①🔽(ta)(bhūta) 🚹⨂①(maudgalya) 🚹⨀①🔽(at)🆎(na+yat)  
 that | from what | from primary cause | creatures | Maudgalyā- | -yana  
-For what hetu?... living things, Maudgalyāyana...
+Why is that?... living things, Maudgalyāyana...
 
 104.6 + + + + + + + + + + + + + + + + + + + + kālaṃ kuryuḥ ||  
 🚹⨀②(kāla) 🟢⨂🤟⏯(karoti)  
@@ -5851,7 +5851,7 @@ would meet their time.
 104.7 tat kasmād dhetoḥ ||  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from primary cause  
-For what hetu?
+Why is that?
 
 104.8 eṣo 'pi maudgalyāyana mahāpḥthivyāṃ pārthivaḥ praṇīto rasadhātur nacir + + + + + + + + + + + + + + + + + + + + + + .y.  
 *️⃣🤟🚹⨀①(etad) ⏏️(api) 🚹⨀⓪(maudgalyāyana) ?(mahāpḥthivyāṃ) 🚹⨀①(pārthiva) 🚹⨀①(praṇīta) 🚹⨀①🆎(rasa+dhātu) ?(nacir) 🚹⨀①(y)  
@@ -6148,7 +6148,7 @@ do not | you | Ānanda | grieve | do not | despair
 127.2 tat kasmād dhetoḥ ||  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from primary cause  
-For what `hetu` (primary cause)?
+Why is that?
 
 127.3 32.22 tathāgata upasthitas ta ānanda maitreṇa kāyakarmaṇā hitena sukhenādvayenāpramāṇena ||  
 🚹⨀①(tathāgata) 🚹⨀①🔽(ta)(upasthita) *️⃣🤘⚧⨀④(yuṣmad) 🚹⨀⓪(ānanda) 🚻⨀③(maitra) 🚻⨀③🆎(kāya+karman) 🚻⨀③(hita) 🚻⨀③(sukha) 🚻⨀③🆎(na+dvaya) 🚻⨀③🔽(māna)🆎(na+pramāṇa)  
@@ -6325,7 +6325,7 @@ do not | you | Ānanda | Kuśinagarī | petty town | consider | jungle town | or
 137.2 tat kasmād dhetoḥ ||  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from primary cause  
-For what `hetu` (primary cause)?"
+Why is that?"
 
 ## Section 34: Kuśāvatī and King Mahāsudarśana
 
@@ -7799,7 +7799,7 @@ these | we | bhadanta | of Kuśinagarī | Mallas | Buddha | refuge | go | Dharma
 100.6 adyāgreṇa yāvajjīvaṃ śikṣāpadāni pratigrahīṣyāmaḥ ||  
 ⏏️(adyāgreṇa) 🚻⨀②(yāvajjīva) 🚻⨂②🆎(śikṣā+pada) 🟢⨂👆⏭(pratigṛhṇāti)  
 from today onwards | for life | training precepts | will undertake  
-From today onwards, for as long as life lasts, we will accept the training-precepts."
+From today onwards, for as long as life lasts, we will accept the precepts."
 
 100.7 38.5 athāyuṣmata ānandasyaitad abhavat ||  
 ⏏️(atha) 🚹⨀⑥(āyuṣmat) 🚻⨀⑥🆎(na+na+nanda) *️⃣🤟🚻⨀①(etad) 🟢⨀🤟↩️(bhavati)  
@@ -7809,12 +7809,12 @@ then | of āyuṣmān | of Ānanda | this | occurred
 100.8 38.6 saced ahaṃ kauśināgarān mallān ekaikaṃ bhagavato 'ntike upāsakaśikṣāpadāni pratigrāhayiṣyāmy ardharātry agṛhītaśikṣāpadā prasariṣyati ||  
 ⏏️(saced) *️⃣👆⚧⨀①(asmad) ?(kauśināgarān) 🚹⨂②(malla) ⏏️(ekaikam) 🚹⨀⑥(bhagavat) 🚻⨀⑦(antika) 🚻⨂②🆎(upāsaka+śikṣā+pada) 🟢⨀👆⏭(pratigrāhayati) 🚻⨀①🆎(ardha+rātri) 🚺⨀①🆎(na+gṛhīta+śikṣā+pada) 🟢⨀🤟⏭(prasarati)  
 if | I | of Kuśinagarī | Mallas | one by one | of Bhagavān | in the presence | lay-disciple training precepts | will cause to undertake | midnight | with training precepts not undertaken | will pass  
-38.6 "If I have the Kauśināgara Mallas accept the upāsaka training-precepts from Bhagavān one by one, midnight will pass with the training-precepts untaken.
+38.6 "If I have the Kauśināgara Mallas accept the upāsaka precepts from Bhagavān one by one, midnight will pass with the precepts untaken.
 
 101.1 yannv ahaṃ kauśināgarān mallān bhagavato 'ntika upāsakaśikṣāpadāni yugapat pratigrāhayeyam ||  
 ?(yannv) *️⃣👆⚧⨀①(asmad) ?(kauśināgarān) 🚹⨂②(malla) 🚹⨀⑥(bhagavat) 🚹⨀①(antika) 🚻⨂②🆎(upāsaka+śikṣā+pada) 🚹⨀①🆎(yuga+pat) 🟢⨀👆⏯(pratigrāhayati)  
 what if | I | of Kuśinagarī | Mallas | of Bhagavān | in the presence | lay-disciple training precepts | all at once | might cause to undertake  
-What if I have the Kauśināgara Mallas accept the upāsaka training-precepts from Bhagavān all at once:
+What if I have the Kauśināgara Mallas accept the upāsaka precepts from Bhagavān all at once:
 
 101.2 evaṃnāmā kauśināgaro mallaḥ saputradāraḥ sadāsīdāsakarmakarapauruṣeyaḥ samitrāmātyajñātisālohito buddhaṃ śaraṇaṃ gacchati dharmaṃ saṃghañ ca ||  
 🚹⨀①(evaṃnāman) ?(kauśināgaro) 🚹⨀①(malla) 🚹⨀①🆎(sa+putra+dāra) ⏏️(sadā) 🟢⨀🤘⏹(āsīdati) 🚹⨀①🆎(asan+karmakara+pauruṣeya) 🚹⨀①🆎(sa+mitra+amātya+jñāti+sālohita) 🚹⨀②(buddha) 🚻⨀②(śaraṇa) 🟢⨀🤟▶️(gacchati) 🚹⨀②(dharma) 🚹⨀①🆎(sam+ghaṇṭ) ⏏️(ca)  
@@ -7834,7 +7834,7 @@ of such a name | bhadanta | of Kuśinagarī | Malla | with sons and wife | with 
 101.5 śikṣāpadāni pratigrahītum icchati ||  
 🚻⨂②🆎(śikṣā+pada) 🔽(tum)(pratigṛhṇāti) 🟢⨀🤟▶️(icchati)  
 training precepts | to undertake | wishes  
-He wishes to accept the training-precepts."
+He wishes to accept the precepts."
 
 101.6 evam eva rātryāḥ prathamo yāmaḥ ||  
 ⏏️(evam) ⏏️(eva) 🚺⨀⑥(rātri) 🚹⨀①(prathama) 🚹⨀①(yāma)  
@@ -7844,7 +7844,7 @@ Thus indeed the first watch of the night passed.
 102.1 atha ca punar āyuṣmān ānando 'natikrānte madhyame yāme tāṃs tāṅ kauśināgarān mallān bhagavato 'ntike śikṣāpadāni pratyajigrahat ||  
 ⏏️(atha) ⏏️(ca) ⏏️(punar) 🚹⨀①(āyuṣmat) 🟢⨀🤘↩️(ānandati) 🚹⨀⑦🔽(ta)🆎(na+atikrānta) 🚹⨀⑦(madhyama) 🚹⨀⑦(yāma) *️⃣🤟🚹⨂②(tad) ?(tāṅ) ?(kauśināgarān) 🚹⨂②(malla) 🚹⨀⑥(bhagavat) 🚻⨀⑦(antika) 🚻⨂②🆎(śikṣā+pada) 🟢⨀🤟⏮(pratigrāhayati)  
 then | and | moreover | āyuṣmān | Ānanda | while not yet passed | in the middle | in the watch | those | various | of Kuśinagarī | Mallas | of Bhagavān | in the presence | training precepts | caused to undertake  
-And moreover, before the middle watch had passed, āyuṣmān Ānanda had those respective Kauśināgara Mallas accept the training-precepts from Bhagavān.
+And moreover, before the middle watch had passed, āyuṣmān Ānanda had those respective Kauśināgara Mallas accept the precepts from Bhagavān.
 
 102.2 38.9 atha kauśināgarā mallā bhagavato bhāṣitam abhinandyānumodya bhagavatpādau śirasā vanditvā bhagavato 'ntikāt prakrāntāḥ ||  
 ⏏️(atha) ?(kauśināgarā) 🚹⨂①(malla) 🚹⨀⑥(bhagavat) 🚻⨀②(bhāṣita) 🔽(ya)(abhinandati) 🔽(ya)(anumodate) 🚹⨁②🆎(bhagavat+pāda) 🚻⨀③(śiras) 🔽(tvā)(vandate) 🚹⨀⑥(bhagavat) 🚻⨀⑤(antika) 🚹⨂①🔽(ta)(prakrānta)  
@@ -8314,7 +8314,7 @@ Whatever code of `mokṣa` (release) has been recited by me to you every half-mo
 2.3 yāni bhikṣavaḥ kṣudrānukṣudrāṇi śikṣāpadāni tāni kālena saṃghaḥ samagrībhūtaḥ samuddharatu tat sukhasparśavihārāya saṃvartate ||  
 *️⃣🤟🚻⨂①(yad) 🚹⨂⓪(bhikṣu) 🚻⨂①(kṣudrānukṣudra) 🚻⨂①🆎(śikṣā+pada) *️⃣🤟🚻⨂②(tad) ⏏️(kālena) 🚹⨀①(saṃgha) 🚹⨀①🆎(samagra+bhūta) 🟢⨀🤟⏹(samuddharati) *️⃣🤟🚻⨀①(tad) 🚹⨀④🆎(sukha+sparśa+vihāra) 🔵⨀🤟▶️(saṃvartate)  
 which | bhikṣavaḥ | small and minor | rules of training | those | in time | community | become harmonious | let it abolish | that | for dwelling in happiness of contact | conduces  
-Bhikṣus, let the assembly, united in harmony, abolish in due time the minor and lesser rules of training; that conduces to living in `sparśa` (contact) with `sukha` (happiness).
+Bhikṣus, let the assembly, united in harmony, abolish in due time the minor and lesser rules of conduct; that conduces to living in `sparśa` (contact) with `sukha` (happiness).
 
 3.1 41.3 tasmāt tarhi cādyāgreṇa navatarakeṇa bhikṣuṇā vṛddhatarako bhikṣur na nāmavādena na gotravādena samudācaritavyo 'nyatra bhadanteti vāyuṣmad vā ||  
 ⏏️(tasmāt) ⏏️(tarhi) ⏏️(ca) ⏏️(adyāgreṇa) 🚹⨀③🆎(navata+raka) 🚹⨀③(bhikṣu) 🚹⨀①🆎(vṛt+hata+raka) 🚹⨀①(bhikṣu) ⏏️(na) 🚺⨀②(na) 🚹⨀③🆎(na+vāda) ⏏️(na) 🚹⨀③🆎(gotra+vāda) 🚹⨀①🔽(tavya)(samudācaritavya) ⏏️(anyatra) 🚹⨂⓪(bhadanta) ⏏️(iti) ⏏️(vā) *️⃣🤟🚻⨀⓪🆎(na+yuṣmad) ⏏️(vā)  
@@ -8531,7 +8531,7 @@ look closely upon the body of the Tathāgata, bhikṣus.
 20.3 tat kasmād dhetoḥ ||  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from primary cause  
-From what `hetu` (primary cause) is that?
+Why is that?
 
 20.4 durlabhadarśanā yasmāt tathāgatā arhantaḥ samyaksaṃbuddhās tadyathoduṃbare puṣpam ||  
 🚹⨂①(durlabhadarśana) ⏏️(yasmāt) 🚹⨂①(tathāgata) 🚹⨂①(arhat) 🚹⨂①(samyaksaṃbuddha) ⏏️🆎(tad+yathā) 🚹⨀⑦(udumbara) 🚹⨀②(puṣpa)  
@@ -9163,7 +9163,7 @@ not | they will be able | āyuṣmann | Ānanda | of Kuśinagarī | Mallas | of 
 60.2 tat kasmād dhetoḥ ||  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from primary cause  
-From what `hetu` (primary cause) is that?
+Why is that?
 
 60.3 devatānām abhiprāyaḥ ||  
 🚺⨂⑥🔽(tā)(devatā) 🚹⨀①(abhiprāya)  
@@ -9213,7 +9213,7 @@ not | you will be able | vāsiṣṭha (also written vāśiṣṭha) relating or
 61.4 tat kasmād dhetoḥ ||  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from primary cause  
-From what hetu is that?
+Why is that?
 
 61.5 devatānām abhiprāyaḥ ||  
 🚺⨂⑥🔽(tā)(devatā) 🚹⨀①(abhiprāya)  
@@ -9462,7 +9462,7 @@ not | will be able | of Kuśinagarī | Mallas | of Bhagavān | pyre | to ignite
 80.4 tat kasmād dhetoḥ ||  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from primary cause  
-From what `hetu` (primary cause) is that?
+Why is that?
 
 80.5 devatānām abhiprāyaḥ ||  
 🚺⨂⑥🔽(tā)(devatā) 🚹⨀①(abhiprāya)  
@@ -9502,7 +9502,7 @@ not | you will be able | vāsiṣṭha (also written vāśiṣṭha) relating or
 80.12 tad kasmād dhetoḥ ||  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from primary cause  
-From what hetu is that?
+Why is that?
 
 80.13 devatānām abhiprāyaḥ ||  
 🚺⨂⑥🔽(tā)(devatā) 🚹⨀①(abhiprāya)  

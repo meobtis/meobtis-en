@@ -190,7 +190,7 @@ It is as follows: '`gate` (gone one), `gate` (gone one), `pāragate` (one gone b
 5.4 evaṃ śāriputra gambhīrāyāṃ prajñāpāramitāyāṃ caryāyāṃ śikṣitavyaṃ bodhisattvena||  
 ⏏️(evam) 🚹⨀⓪(śāriputra) 🚺⨀⑦(gambhīra) 🚺⨀⑦🆎(prajñā+pāramitā) 🚺⨀⑦(caryā) 🚻⨀①🔽(tavya)(śikṣitavya) 🚹⨀③(bodhisattva)  
 thus | Śāriputra | profound | in the perfection of wisdom | in the practice | should be trained | by a bodhisattva  
-Thus, Śāriputra, training should be undertaken by a bodhisattva in the contemplation of the profound prajñāpāramitā."
+Thus, Śāriputra, progress should be undertaken by a bodhisattva in the contemplation of the profound prajñāpāramitā."
 
 6.1 atha khalu bhagavān tasmātsamādhervyutthāya āryāvalokiteśvarasya bodhisattvasya sādhukāramadāt- sādhu sādhu kulaputra|  
 ⏏️(atha) ⏏️(khalu) 🚹⨀①(bhagavat) ?(tasmātsamādhervyutthāya) 🚹⨀⑥(āryāvalokiteśvara) 🚹⨀⑥(bodhisattva) 🚻⨀②🆎(sādhu+kāra) 🟢⨀🤟⏮(dadāti) ⏏️(sādhu) ⏏️(sādhu) 🚹⨀⓪🆎(kula+putra)  

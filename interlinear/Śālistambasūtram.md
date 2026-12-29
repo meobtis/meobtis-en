@@ -337,7 +337,7 @@ There, who is the Buddha, the Bhagavān?
 7.2 yaḥ sarvadharmāvabodhādbuddha ucyate, sa āryaprajñānetraḥ dharmakāyasamanvitaḥ śaikṣāśaikṣadharmānimān paśyati ||  
 *️⃣🤟🚹⨀①(yad) 🚹⨀⑤🆎(sarva+dharma+avabodha) 🚹⨀①(buddha) 🔵⨀🤟▶️(ucyate) , *️⃣🤟🚹⨀①(tad) 🚹⨀①🆎(ārya+prajñā+netra) 🚹⨀①🔽(ta)🆎(dharma+kāya+samanvita) 🚹⨂②🆎(śaikṣa+na+śaikṣa+dharma) *️⃣🤟🚹⨂②(idam) 🟢⨀🤟▶️(paśyati)  
 who | from awakening to all dharmas | Buddha | is called | , | he | having the eye of liberated wisdom | endowed with the body of dharma | dharmas of trainees and non-trainees | these | sees  
-He who is called Buddha from awakening to all phenomena—possessing the eye of liberated `prajñā` (wisdom) and endowed with the body of the Dharma—sees these phenomena of one in training and one beyond training.
+He who is called Buddha from awakening to all phenomena—possessing the eye of liberated `prajñā` (wisdom) and endowed with the body of the Dharma—sees these phenomena of one in progress and one beyond progress.
 
 8.1 tatra kathaṃ pratītyasamutpādaṃ paśyati ?  
 ⏏️(tatra) ⏏️(katham) 🚹⨀②🆎(pratītya+samutpāda) 🟢⨀🤟▶️(paśyati)  

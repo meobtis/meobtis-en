@@ -105,7 +105,7 @@ At that time you should recollect me by my qualities. Thus, indeed, that Bhagav�
 
 For you who recollect me by my qualities at that time, whatever fear, or trepidation, or hair standing on end will arise, that will be dispelled.
 
-From what `hetu` (primary cause) is that? For that Śakra, lord of the devas, is with `rāga` (passion), with `dveṣa` (hatred), and with `moha` (delusion), not freed from `jāti` (birth), ageing, illness, death, sorrow, lamentation, `duḥkha` (dissatisfaction), `daurmanasya` (displeasure), and `upāyāsa` (despair), not freed from duḥkha, so I say.
+Why is that? For that Śakra, lord of the devas, is with `rāga` (passion), with `dveṣa` (hatred), and with `moha` (delusion), not freed from `jāti` (birth), ageing, illness, death, sorrow, lamentation, `duḥkha` (dissatisfaction), `daurmanasya` (displeasure), and `upāyāsa` (despair), not freed from duḥkha, so I say.
 
 Fearful, trembling, easily frightened, and prone to flee, he sometimes even feels fear, even trembles, even takes fright, and even flees.
 

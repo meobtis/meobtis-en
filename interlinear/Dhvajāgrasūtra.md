@@ -169,7 +169,7 @@ For you who recollect me by my qualities at that time, whatever fear, or trepida
 13.1 tat kasmād dhetoḥ /  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from a primary cause  
-From what `hetu` (primary cause) is that?
+Why is that?
 
 13.2 sa hi śakro devendraḥ sarāgaḥ sadveṣaḥ samoha aparimukto jātijarāvyādhimaraṇaśokaparidevaduḥkhadaurmanasyopāyāsebhyaḥ aparimukto duḥkhād iti vadāmi /  
 *️⃣🤟🚹⨀①(tad) ⏏️(hi) 🚹⨀①(śakra) 🚹⨀①(devendra) 🚹⨀①🆎(sa+rāga) 🚹⨀①🆎(sa+dveṣa) 🚹⨀①🆎(sa+moha) 🚹⨀①🔽(ta)🆎(na+parimukta) 🚹⨂⑤🆎(jāti+jarā+vyādhi+maraṇa+śoka+parideva+duḥkha+daurmanasya+upāyāsa) 🚹⨀①🔽(ta)🆎(na+parimukta) 🚻⨀⑤(duḥkha) ⏏️(iti) 🟢⨀👆▶️(vadati)  

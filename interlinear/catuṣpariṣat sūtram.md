@@ -194,12 +194,12 @@ With the purified celestial eye that surpasses the human, he sees `sattva` (bein
 2.19 itīme bhavantaḥ sattvāḥ kāyaduścaritena samanvāgatā vāṅmanoduścaritena samanvāgatā āryāṇām apavādakā mithyādṛṣṭayo mithyādṛṣṭikarmadharmasamādānahetostaddhetostatpratyayaṃ kāyasya bhedāt paraṃ maraṇād apāyadurgativinipātam narakeṣūpapadyante |  
 ⏏️(iti) *️⃣🤟🚹⨂①(idam) 🚹⨂①(bhavat) 🚹⨂①(sattva) 🚻⨀③🔽(ta)🆎(kāya+duścarita) 🚹⨂①🔽(ta)(samanvāgata) 🚻⨀③🆎(vāc+manas+duścarita) 🚹⨂①🔽(ta)(samanvāgata) 🚹⨂⑥(ārya) 🚹⨂①(apavādaka) 🚹⨂①🆎(mithyā+dṛṣṭi) 🚹⨀⑤🆎(mithyā+dṛṣṭi+karman+dharma+samādāna+hetu) 🚹⨀⑤🆎(tad+hetu) ⏏️(tatpratyayam) 🚹⨀⑥(kāya) 🚹⨀⑤(bheda) ⏏️(param) 🚻⨀⑤(maraṇa) 🚹⨀②🆎(apāya+durgati+vinipāta) 🚹⨂⑦(naraka) 🔵⨂🤟▶️(upapadyate)  
 thus | these | worthy | beings | with bodily misconduct | endowed | with misconduct of speech and mind | endowed | of the ārya | revilers | holders of wrong view | because of the primary cause of undertaking the actions and observances of wrong view | because of that primary cause | with that cause | of the body | from breakup | after | from death | state of loss, bad destination, downfall | in hells | re-arise  
-Thus: these worthy sattvas endowed with misconduct of body, endowed with misconduct of speech and mind, revilers of the `āryas` (liberated ones), holders of wrong `dṛṣṭi` (view), because of the `hetu` (primary cause) of undertaking `karman` (actions) and observances of wrong dṛṣṭi, with that as hetu and with that as cause, upon the breakup of the body, after death, rearise in a place of deprivation, a bad destination, a downfall, in the hells.
+Thus: these worthy sattvas endowed with misconduct of body, endowed with misconduct of speech and mind, revilers of the `āryas` (liberated ones), holders of wrong `dṛṣṭi` (view), because of undertaking `karman` (actions) and observances of wrong dṛṣṭi, with that as primary cause and with that as cause, upon the breakup of the body, after death, rearise in a place of deprivation, a bad destination, a downfall, in the hells.
 
 2.20 ime vā punarbhavantaḥ sattvāḥ kāyasucaritena samanvāgatā vāṅmanaḥsucaritena samanvāgatā āryāṇām anapavādakāḥ samyagdṛṣṭayaḥ samyagdṛṣṭikarmadharmasamādānahetostaddhetostatpratyayaṃ kāyasya bhedāt sugatau svargaloke deveṣūpapadyante |  
 *️⃣🤟🚹⨂①(idam) ⏏️(vā) ⏏️(punar) 🚹⨂①(bhavat) 🚹⨂①(sattva) 🚻⨀③🆎(kāya+sucarita) 🚹⨂①🔽(ta)(samanvāgata) 🚻⨀③🆎(vāc+manas+sucarita) 🚹⨂①🔽(ta)(samanvāgata) 🚹⨂⑥(ārya) 🚹⨂①🆎(na+apavādaka) 🚹⨂①🆎(samyak+dṛṣṭi) 🚹⨀⑤🆎(samyak+dṛṣṭi+karman+dharma+samādāna+hetu) 🚹⨀⑤🆎(tad+hetu) ⏏️(tatpratyayam) 🚹⨀⑥(kāya) 🚹⨀⑤(bheda) 🚺⨀⑦(sugati) 🚹⨀⑦🆎(svarga+loka) 🚹⨂⑦(deva) 🔵⨂🤟▶️(upapadyate)  
 these | or | on the other hand | worthy | beings | with bodily good conduct | endowed | with good conduct of speech and mind | endowed | of the ārya | not reviling | holders of right view | because of the primary cause of undertaking the actions and observances of right view | because of that primary cause | with that cause | of the body | from breakup | in a good destination | in the heavenly world | among the devas | re-arise  
-Or again, these worthy sattvas endowed with good conduct of body, endowed with good conduct of speech and mind, not revilers of the āryas, holders of `samyagdṛṣṭi` (right view), because of the hetu of undertaking karmans and observances of right dṛṣṭi, with that as hetu and with that as cause, upon the breakup of the body, rearise in a good destination, in the heavenly loka, among the devas.
+Or again, these worthy sattvas endowed with good conduct of body, endowed with good conduct of speech and mind, not revilers of the āryas, holders of `samyagdṛṣṭi` (right view), because of undertaking karmans and observances of right dṛṣṭi, with that as primary cause and with that as cause, upon the breakup of the body, rearise in a good destination, in the heavenly loka, among the devas.
 
 2.21 iti bodhisattvo bhagavān urubilvāyāṃ viharaṃ nadyā nairaṃjanāyāstire bodhimūle sātatyakārī nipako bodhipakṣikeṣu dharmeṣu bhāvanāyogama anuyukto viharaṃ rātryā madhyame yāme divyacakṣurjñānaṃ pratyanubhavati|  
 ⏏️(iti) 🚹⨀①(bodhisattva) 🚹⨀①(bhagavat) 🚺⨀⑦(urubilvā) 🚹⨀①🔽(at)(viharat) 🚺⨀⑥(nadī) 🚺⨀⑥(nairañjanā) 🚻⨀⑦(tīra) 🚻⨀⑦🆎(bodhi+mūla) 🚹⨀①🆎(sātatya+kārin) 🚹⨀①(nipaka) 🚹⨂⑦🆎(bodhi+pakṣika) 🚹⨂⑦(dharma) 🚹⨀②🆎(bhāvanā+yoga) 🚹⨀①🔽(ta)(anuyukta) 🚹⨀①🔽(at)(viharat) 🚺⨀⑥(rātri) 🚹⨀⑦(madhyama) 🚹⨀⑦(yāma) 🚻⨀②🆎(divya+cakṣus+jñāna) 🟢⨀🤟▶️(pratyanubhavati)  
@@ -505,7 +505,7 @@ If the two merchants Tripusa and Bhallika were to offer him a morsel of food fir
 16.4 yanv ahaṃ svayam evautsukyam āpadyeyaṃ piṇḍapātapratipādanahetor iti |  
 ?(yanv) *️⃣👆⚧⨀①(asmad) ⏏️(svayam) ⏏️(eva) 🚻⨀②(autsukya) 🟢⨀🤟⏮(āpnoti) *️⃣🤟🚺⨀①(yad) *️⃣🤟🚺⨀①(idam) 🚹⨀⑤🆎(piṇḍa+pāta+pratipādana+hetu) ⏏️(iti)  
 what if | I | myself | indeed | eagerness | should enter | — | — | for the primary cause of offering alms-food | thus  
-What if I myself indeed were to exert myself for the `hetu` (primary cause) of offering `piṇḍapāta` (alms-food)?"
+What if I myself indeed were to exert myself for the sake of offering `piṇḍapāta` (alms-food)?"
 
 ### 2.5
 
@@ -541,7 +541,7 @@ Then this thought occurred to the two merchants Tripusa and Bhallika: "Surely th
 19.2 yatredānīm devatā apy autsukyam āpadyante tasya tathāgatasyārhataḥ samyaksaṃbuddhasya piṇḍapātapratipādanahetor=  
 ⏏️(yatra) ⏏️(idānīm) 🚺⨂①🔽(tā)(devatā) ⏏️(api) 🚻⨀②(autsukya) 🔵⨂🤟▶️(āpadyate) *️⃣🤟🚹⨀⑥(tad) 🚹⨀⑥(tathāgata) 🚹⨀⑥(arhat) 🚹⨀⑥(samyaksaṃbuddha) 🚹⨀⑤🆎(piṇḍa+pāta+pratipādana+hetu)  
 where | now | deities | even | eagerness | enter | of that | of the Tathāgata | of the arhataḥ | of the Samyaksaṃbuddha | for the primary cause of offering alms-food  
-when even deities now exert themselves for the hetu of offering piṇḍapāta to that Tathāgata, arhat, Samyaksaṃbuddha."
+when even deities now exert themselves for the sake of offering piṇḍapāta to that Tathāgata, arhat, Samyaksaṃbuddha."
 
 ### 2.8
 
@@ -1829,7 +1829,7 @@ Then the Bhagavān addressed the group of five bhikṣus: "Do not, bhikṣus, ad
 124.1 tat kasmād dhetor yaḥ kaścid bhikṣavaḥ tathāgatam atyarthaṃ nāmavādena gotravādenāyuṣmadvādena samudācarati tat tasya bhavati mohapuruṣasya dīrgharātram anarthāyāhitāya duḥkhāya |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀①(kaścit) 🚹⨂⓪(bhikṣu) 🚹⨀②(tathāgata) ⏏️(atyartham) 🚺⨀②(na) 🚹⨀③🆎(na+vāda) 🚹⨀③🆎(gotra+vāda) 🚹⨀③🆎(āyuṣmat+vāda) 🟢⨀🤟▶️(samudācarati) *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(tad) 🟢⨀🤟▶️(bhavati) 🚹⨀⑥🆎(moha+puruṣa) ⏏️(dīrgharātram) 🚹⨀④🆎(na+artha) 🚻⨀④🔽(ta)🆎(na+hita) 🚻⨀④(duḥkha)  
 that | from what | from primary cause | who | anyone | bhikṣavaḥ | Tathāgata | excessively | by name | address | by clan address | by āyuṣmān address | addresses | that | of that | becomes | of the man of delusion | for a long time | for harm | for disadvantage | for dissatisfaction  
-"For what `hetu` (primary cause)? Whoever, bhikṣus, repeatedly addresses the Tathāgata by name, by clan, and with the term āyuṣman, that is for the harm, disadvantage, and `duḥkha` (dissatisfaction) of that deluded man for a long time."
+"Why is that? Whoever, bhikṣus, repeatedly addresses the Tathāgata by name, by clan, and with the term āyuṣman, that is for the harm, disadvantage, and `duḥkha` (dissatisfaction) of that deluded man for a long time."
 
 ### 11.11
 
@@ -2714,7 +2714,7 @@ Then the Bhagavān spoke thus to the foremost guild-master, the householder.
 226.1 kiṃ manyase gṛhapate yenedānīm aśaikṣeṇa jñānena aśaikṣeṇa darśanena catvāry āryasatyāny abhisamitāni duḥkhaṃ samudayo nirodho mārgaḥ api nu sa punar api gṛhī gṛham adhyāvaset samnidhikāraparibhogena vā kāmāṃ paribhuṃjīta |  
 *️⃣🤟🚻⨀②(kim) 🔵⨀🤘▶️(manyate) 🚹⨀⓪🆎(gṛha+pati) *️⃣🤟🚹⨀③(yad) ⏏️(idānīm) 🚹⨀③🆎(na+śaikṣa) 🚻⨀③(jñāna) 🚹⨀③🆎(na+śaikṣa) 🚻⨀③(darśana) 🚺⨀③(catū) 🚹⨀⑦(ṛ) 🚻⨂①🆎(ārya+satya) 🚻⨂①🔽(ta)(abhisamita) 🚻⨀①(duḥkha) 🚹⨀①(samudaya) 🚹⨀①(nirodha) 🚹⨀①(mārga) ⏏️(api) ⏏️(nu) *️⃣🤟🚹⨀①(tad) ⏏️(punar) ⏏️(api) 🚹⨀①(gṛhin) 🚻⨀②(gṛha) 🟢⨀🤟⏯(adhyāvasati) 🚹⨀③🆎(samnidhi+kāra+paribhoga) ⏏️(vā) ⏏️(kām) 🟢⨀🤟⏯(paribhunakti)  
 what | do you think | gṛhapati (= Pali gahapati), lit. householder, in ˚tiratna, as one of the 7 ‘jewels’ of a cakravartin: LV | by whom | now | with beyond-training | with knowledge | with beyond-training | with vision | four | four | realisations | comprehended | dissatisfaction | origin | cessation | path | even | now | he | again | also | householder | household | would dwell in | with enjoyment of stored things | or | sensual pleasures | would enjoy  
-"What do you think, gṛhapate: one by whom the four āryasatyas—duḥkha, samudaya, nirodha, and mārga—have now been comprehended with the `jñāna` (wisdom) of one beyond training and the vision of one beyond training, could he again dwell in a house as a householder or enjoy sensual pleasures by hoarding provisions?"
+"What do you think, gṛhapate: one by whom the four āryasatyas—duḥkha, samudaya, nirodha, and mārga—have now been comprehended with the `jñāna` (wisdom) of one beyond progress and the vision of one beyond progress, could he again dwell in a house as a householder or enjoy sensual pleasures by hoarding provisions?"
 
 ### 17.21
 
@@ -2728,14 +2728,14 @@ no | bhadanta
 228.1 yathā khalu tvayā gṛhapate śaikṣeṇa jñānena śaikṣeṇa darśanena catvāry āryasatyāny abhisamitāni duḥkhaṃ samudayo nirodho mārga evam eva yaśena kumāreṇa aśaikṣeṇa jñānena aśaikṣeṇa darśanena catvāry āryasatyāny abhisamitāni duḥkhaṃ samudayo nirodho mārgaḥ |  
 ⏏️(yathā) ⏏️(khalu) *️⃣🤘⚧⨀③(yuṣmad) 🚹⨀⓪🆎(gṛha+pati) 🚻⨀③(śaikṣa) 🚻⨀③(jñāna) 🚻⨀③(śaikṣa) 🚻⨀③(darśana) 🚺⨀③(catū) 🚹⨀⑦(ṛ) 🚻⨂①🆎(ārya+satya) 🚻⨂①🔽(ta)(abhisamita) 🚻⨀①(duḥkha) 🚹⨀①(samudaya) 🚹⨀①(nirodha) 🚹⨀①(mārga) ⏏️(evam) ⏏️(eva) 🚹⨀③(yaśa) 🚹⨀③(kumāra) 🚹⨀③🆎(na+śaikṣa) 🚻⨀③(jñāna) 🚹⨀③🆎(na+śaikṣa) 🚻⨀③(darśana) 🚺⨀③(catū) 🚹⨀⑦(ṛ) 🚻⨂①🆎(ārya+satya) 🚻⨂①🔽(ta)(abhisamita) 🚻⨀①(duḥkha) 🚹⨀①(samudaya) 🚹⨀①(nirodha) 🚹⨀①(mārga)  
 just as | indeed | by you | gṛhapati (= Pali gahapati), lit. householder, in ˚tiratna, as one of the 7 ‘jewels’ of a cakravartin: LV | with a trainee's | with knowledge | with a trainee's | with vision | four | four | realisations | comprehended | dissatisfaction | origin | cessation | path | thus | just so | by Yaśa | by the youth | with beyond-training | with knowledge | with beyond-training | with vision | four | four | realisations | comprehended | dissatisfaction | origin | cessation | path  
-"Just as, gṛhapate, by you the four āryasatyas—duḥkha, samudaya, nirodha, and mārga—have been comprehended with the jñāna of a trainee and the vision of a trainee, even so by young Yaśa the four āryasatyas—duḥkha, samudaya, nirodha, and mārga—have been comprehended with the jñāna of one beyond training and the vision of one beyond training."
+"Just as, gṛhapate, by you the four āryasatyas—duḥkha, samudaya, nirodha, and mārga—have been comprehended with the jñāna of a trainee and the vision of a trainee, even so by young Yaśa the four āryasatyas—duḥkha, samudaya, nirodha, and mārga—have been comprehended with the jñāna of one beyond progress and the vision of one beyond progress."
 
 ### 17.23
 
 229.1 lābhā bhadanta yaśena kumāreṇa sulabdhā yenāśaikṣeṇa jñānenāśaikṣeṇa darśanena catvāry āryasatyāny abhisamitāni duḥkhaṃ samudayo nirodho mārgah |  
 🚹⨂①(lābha) 🚹⨀⓪(bhadanta) 🚹⨀③(yaśa) 🚹⨀③(kumāra) 🚹⨂①🔽(ta)🆎(sulabdha+ta) *️⃣🤟🚹⨀③(yad) 🚹⨀③🆎(na+śaikṣa) 🚻⨀③(jñāna) 🚹⨀③🆎(na+śaikṣa) 🚻⨀③(darśana) 🚺⨀③(catū) 🚹⨀⑦(ṛ) 🚻⨂①🆎(ārya+satya) 🚻⨂①🔽(ta)(abhisamita) 🚻⨀①(duḥkha) 🚹⨀①(samudaya) 🚹⨀①(nirodha) ?(mārgah)  
 gains | bhadanta | by Yaśa | by the youth | well gained | by whom | with beyond-training | with knowledge | with beyond-training | with vision | four | four | realisations | comprehended | dissatisfaction | origin | cessation | path  
-"It is a gain, Bhadanta, well gained by young Yaśa, by whom the four āryasatyas—duḥkha, samudaya, nirodha, and path—have been comprehended with the jñāna of one beyond training and the vision of one beyond training.
+"It is a gain, Bhadanta, well gained by young Yaśa, by whom the four āryasatyas—duḥkha, samudaya, nirodha, and path—have been comprehended with the jñāna of one beyond progress and the vision of one beyond progress.
 
 ### 17.24
 

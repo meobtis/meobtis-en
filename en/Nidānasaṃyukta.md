@@ -341,17 +341,17 @@ A bhikṣu who teaches the Dharma for disenchantment with, dispassion towards, a
 
 7.1 Bhikṣus, a foolish, unlearned ordinary person might become disenchanted with, become dispassionate towards, and be liberated from the body made of the four great primaries.
 
-7.2 From what `hetu` (primary cause) is that? Bhikṣus, there are seen of this body made of the four great primaries both accumulation and diminution, both taking up and laying down.
+7.2 Why is that? Bhikṣus, there are seen of this body made of the four great primaries both accumulation and diminution, both taking up and laying down.
 
 7.3 But as for what is called `citta` (mind), or intellect, or `vijñāna` (consciousness), from that a foolish, unlearned ordinary person is not able to become disenchanted, or to become dispassionate, or to be liberated.
 
-7.4 From what hetu is that? For a long time this has been cherished, guarded, held as mine, adopted, and appropriated by a foolish, unlearned ordinary person as, "This is mine; this I am; this is my `ātman` (self)."
+7.4 Why is that? For a long time this has been cherished, guarded, held as mine, adopted, and appropriated by a foolish, unlearned ordinary person as, "This is mine; this I am; this is my `ātman` (self)."
 
 Therefore, from that a foolish, unlearned ordinary person is not able to become disenchanted, or to become dispassionate, or to be liberated.
 
 7.5 Bhikṣus, it would indeed be better for a foolish, unlearned ordinary person to adopt this very body made of the four great primaries as self, rather than vijñāna.
 
-7.6 From what hetu is that? The body made of the four great primaries is seen remaining even for ten years, twenty, thirty, forty, fifty, or a hundred years, or even somewhat longer, remaining and being carried about.
+7.6 Why is that? The body made of the four great primaries is seen remaining even for ten years, twenty, thirty, forty, fifty, or a hundred years, or even somewhat longer, remaining and being carried about.
 
 7.7 But as for what is called citta, or intellect, or vijñāna, with the passing of those various nights and days, with the passing of moments, instants, and short spans, it proceeds in many and various ways.
 
@@ -468,7 +468,7 @@ what is the source of this duḥkha, what is its origin, what is its birth, and 
 
 10.12 What do you think, bhikṣavaḥ? A bhikṣavo whose avidyā has faded away and in whom `vidyā` (knowledge) has arisen — would he indeed again construct abhisaṃskāras of puṇya having avidyā as their pratyaya? Would he construct abhisaṃskāras of demerit too, or imperturbable abhisaṃskāras, having avidyā as their pratyaya?
 
-10.13 "No, Bhadanta. From what `hetu` (primary cause) is that? Because, when the avidyā of a learned `āryaśrāvaka` (disciple of the liberated) has faded away and vidyā has arisen, for him, from the nirodha of avidyā comes the nirodha of saṃskāras. From the nirodha of saṃskāras comes the nirodha of vijñāna, as before, and so forth up to: there is nirodha."
+10.13 "No, Bhadanta. Why is that? Because, when the avidyā of a learned `āryaśrāvaka` (disciple of the liberated) has faded away and vidyā has arisen, for him, from the nirodha of avidyā comes the nirodha of saṃskāras. From the nirodha of saṃskāras comes the nirodha of vijñāna, as before, and so forth up to: there is nirodha."
 
 10.14 "Good, good, bhikṣavaḥ. Both I say thus and you should know clearly thus: how from the `utpāda` (arising) of each respective phenomenon each respective phenomenon arises, and from the nirodha of each respective phenomenon each respective phenomenon ceases, becomes completely calmed, becomes cool, and subsides."
 
@@ -488,11 +488,11 @@ Namely, `saṃskāras` (mental constructions) have `avidyā` (ignorance) as thei
 
 11.3 When a talk of such a kind is being spoken, doubt arises and uncertainty arises. Apperceiving as attained what has not been attained, apperceiving as realised what has not been realised, apperceiving as directly witnessed what has not been directly witnessed, dissatisfied, displeased, and remorseful, he is afflicted and falls into distress.
 
-11.4 From what `hetu` (primary cause) is that? This state is deep, namely specific causality, `pratītyasamutpāda` (contingent coarising). And this state too is even harder to see, namely the relinquishment of all acquisitions, the exhaustion of `tṛṣṇā` (craving), dispassion, nirodha, `nirvāṇa` (extinguishment).
+11.4 Why is that? This state is deep, namely specific causality, `pratītyasamutpāda` (contingent coarising). And this state too is even harder to see, namely the relinquishment of all acquisitions, the exhaustion of `tṛṣṇā` (craving), dispassion, nirodha, `nirvāṇa` (extinguishment).
 
 11.5 There is this pair: both the constructed and the unconstructed. Therein, of the `saṃskṛta` (constructed), utpāda is discerned, passing away too, and alteration while `sthiti` (enduring) too. Of the `asaṃskṛta` (unconstructed), indeed neither utpāda is discerned, nor passing away, nor alteration while sthiti.
 
-11.6 For thus, bhikṣavaḥ, saṃskāras are `duḥkha` (dissatisfaction). nirvāṇa is peaceful. From the samudaya of the hetu comes the samudaya of duḥkha. From the nirodha of the hetu comes the nirodha of duḥkha. The cut-off course does not roll on. Without reconnection, it ceases. This indeed is the end of duḥkha.
+11.6 For thus, bhikṣavaḥ, saṃskāras are `duḥkha` (dissatisfaction). nirvāṇa is peaceful. From the samudaya of the `hetu` (primary cause) comes the samudaya of duḥkha. From the nirodha of the hetu comes the nirodha of duḥkha. The cut-off course does not roll on. Without reconnection, it ceases. This indeed is the end of duḥkha.
 
 11.7 Therein, bhikṣavaḥ, who is completely extinguished, other than that whatever is duḥkha has ceased, has become completely calmed, has become cool, and has subsided? Peaceful is this state, namely the relinquishment of all acquisitions, the exhaustion of tṛṣṇā, dispassion, nirodha, nirvāṇa.
 
@@ -516,11 +516,11 @@ Namely, `saṃskāras` (mental constructions) have `avidyā` (ignorance) as thei
 
 12.9 That avidyā by which hindered, and that tṛṣṇā by which bound, this body with consciousness has arisen for the fool, an unlearned ordinary person — for him, that avidyā has not been given up and that tṛṣṇā has not been completely exhausted. From the non-giving-up of that avidyā and the non-exhaustion of that tṛṣṇā, upon the breaking up of the body, after death, he goes on to a body. Going on to a body, he is not freed from `jāti` (birth), ageing, illness, death, sorrow, lamentation, duḥkha, `daurmanasya` (displeasure), and `upāyāsa` (despair). He is not freed from duḥkha, so I say.
 
-12.10 From what `hetu` (primary cause) is that? The fool did not previously follow the pursuit of brahmacarya for the complete destruction of duḥkha, for making an end of duḥkha. Therefore, upon the breaking up of the body, after death, he goes on to a body. Going on to a body, he is not freed, as before, and so forth up to: from duḥkha, so I say.
+12.10 Why is that? The fool did not previously follow the pursuit of brahmacarya for the complete destruction of duḥkha, for making an end of duḥkha. Therefore, upon the breaking up of the body, after death, he goes on to a body. Going on to a body, he is not freed, as before, and so forth up to: from duḥkha, so I say.
 
 12.11 Now, that avidyā by which hindered, and that tṛṣṇā by which bound, a body with consciousness has arisen for the wise person — for him, that avidyā has been given up and that tṛṣṇā has been completely exhausted. From the giving up of that avidyā and the complete exhaustion of that tṛṣṇā, upon the breaking up of the body, after death, he does not go on to a body. Not going on to a body, he is freed from jāti, ageing, illness, death, sorrow, lamentation, duḥkha, daurmanasya, and upāyāsa. He is freed from duḥkha, so I say.
 
-12.12 From what hetu is that? The wise person previously followed the pursuit of brahmacarya for the complete destruction of duḥkha, for making an end of duḥkha. Therefore, upon the breaking up of the body, after death, he does not go on to a body. Not going on to a body, he is freed, as before, and so forth up to: from duḥkha, so I say.
+12.12 Why is that? The wise person previously followed the pursuit of brahmacarya for the complete destruction of duḥkha, for making an end of duḥkha. Therefore, upon the breaking up of the body, after death, he does not go on to a body. Not going on to a body, he is freed, as before, and so forth up to: from duḥkha, so I say.
 
 12.13 This, bhikṣavaḥ, is the distinction, this is the disparity, and this is the difference between the fool and the wise person with respect to living brahmacarya in my presence.
 
@@ -540,7 +540,7 @@ Namely, `saṃskāras` (mental constructions) have `avidyā` (ignorance) as thei
 
 13.7 And when both the samudaya of the loka and the nirodha of the loka have been well seen, well known, well cultivated, and well penetrated with right `prajñā` (wisdom) as they really are by a learned āryaśrāvaka, this one is called a śrāvaka of the liberated. He is called one who has come to this `saddharma` (True Dharma), one who has arrived at this Saddharma, one who understands the Saddharma, one who has attained a firm foothold and attained a deep foothold. Endowed with the `jñāna` (wisdom) of a trainee, with the vision of a trainee, and with prajñā that perceives the rise and passing away of the loka — liberated, leading out, and penetrating — acting accordingly, he goes forth to the complete destruction of duḥkha, to making an end of duḥkha.
 
-13.8 From what hetu is that? For indeed, both the samudaya of the loka and the nirodha of the loka have been well seen, well known, and well penetrated with right prajñā as they really are by a learned āryaśrāvaka.
+13.8 Why is that? For indeed, both the samudaya of the loka and the nirodha of the loka have been well seen, well known, and well penetrated with right prajñā as they really are by a learned āryaśrāvaka.
 
 ## Sūtra 14: Contingent Upon
 
@@ -566,7 +566,7 @@ Namely, `saṃskāras` (mental constructions) have `avidyā` (ignorance) as thei
 
 14.12 Whatever various `dṛṣṭis` (views) of certain `śramaṇabrāhmaṇa` (religious practitioners) there are widely in the world, such as those connected with doctrines of `ātman` (self), connected with doctrines of a sattva, connected with doctrines of a `jīva` (life-force), and connected with doctrines of auspicious omens and rites, at that time those are for him given up, completely understood, with their roots cut off, like the crown of a palm tree, incapable of coming to be again, and not subject to utpāda in the future.
 
-14.13 From what `hetu` (primary cause) is that? For both pratītyasamutpāda and contingently coarisen phenomena have been well seen, well cultivated, well known, and well penetrated with right prajñā as they really are by a learned āryaśrāvaka.
+14.13 Why is that? For both pratītyasamutpāda and contingently coarisen phenomena have been well seen, well cultivated, well known, and well penetrated with right prajñā as they really are by a learned āryaśrāvaka.
 
 ## Sūtra 15: Emptiness
 
@@ -693,7 +693,7 @@ Namely, with `avidyā` (ignorance) as `pratyaya` (cause) there are `saṃskāra`
 
 19.6 To this degree, Kātyāyana, there is samyagdṛṣṭi. To this degree the Tathāgata proclaims samyagdṛṣṭi when proclaiming it.
 
-19.7 From what `hetu` (primary cause) is that? For one who sees the origin of the loka as it actually is with right `prajñā` (wisdom), Kātyāyana, whatever non-existence there is in the loka does not exist. For one who sees the `nirodha` (cessation) of the loka as it actually is with right prajñā, whatever existence there is in the loka does not exist.
+19.7 Why is that? For one who sees the origin of the loka as it actually is with right `prajñā` (wisdom), Kātyāyana, whatever non-existence there is in the loka does not exist. For one who sees the `nirodha` (cessation) of the loka as it actually is with right prajñā, whatever existence there is in the loka does not exist.
 
 19.8 Thus, without approaching either of these two `antas` (extremes), the Tathāgata teaches the Dharma by the middle way.
 
@@ -797,7 +797,7 @@ Namely, with `avidyā` (ignorance) as `pratyaya` (cause) there are `saṃskāra`
 
 22.13 Truly, āyuṣmān Bhūmika, in answering thus you have not misrepresented the Bhagavān and you do not overstep. You speak what was spoken by the Bhagavān and speak in accordance with the Dharma, you declare what accords with the Dharma, and no legitimate ground for reproach, following from your statement, could come to you from another.
 
-22.14 From what hetu is that? Sukha and duḥkha have been declared by the Bhagavān to be contingently coarisen, āyuṣmān Bhūmika.
+22.14 Why is that? Sukha and duḥkha have been declared by the Bhagavān to be contingently coarisen, āyuṣmān Bhūmika.
 
 22.15a In that regard, āyuṣmān Bhūmika, those `śramaṇabrāhmaṇa` (religious practitioners) who declare sukha and duḥkha to be made by oneself—that too is contingently coarisen. That, alas, it will be contingently coarisen: this situation does not exist.
 
@@ -817,7 +817,7 @@ Namely, with `avidyā` (ignorance) as `pratyaya` (cause) there are `saṃskāra`
 
 22.21 There, whichever religious practitioners declare sukha and duḥkha to be made by oneself, I approach them. Having approached, I speak thus: "Is it really true that bhavats declare sukha and duḥkha to be made by oneself?" Asked by me, they acknowledge, "So it is." I speak to them thus: "That is so, Bhadanta, it is spoken thus. Yet what bhavats obstinately seize upon, adhere to, and declare here— 'This alone is `satya` (truth), anything else is `moha` (delusion)' this I do not approve of here."
 
-22.22 From what hetu is that? Bhavats, sukha and duḥkha have been declared by me to have arisen otherwise. They ask me, "How have sukha and duḥkha been declared by the Bhagavān Gautama to have arisen?" I speak to them thus: "Happiness and dissatisfaction have been declared by me to be contingently coarisen."
+22.22 Why is that? Bhavats, sukha and duḥkha have been declared by me to have arisen otherwise. They ask me, "How have sukha and duḥkha been declared by the Bhagavān Gautama to have arisen?" I speak to them thus: "Happiness and dissatisfaction have been declared by me to be contingently coarisen."
 
 22.23 In the same way, those who declare sukha and dissatisfaction to be made by another, both made by oneself and made by another, or arisen without self-making, without other-making, and without a hetu—I approach them, as before, and so forth.
 
@@ -1041,7 +1041,7 @@ Disrespect, difficulty in being spoken to, and bad friendship. Without abandonin
 
 Shamelessness, lack of fear of blame, and heedlessness. Without abandoning these three phenomena, one is incapable of abandoning disrespect, difficulty in being spoken to, and bad friendship.
 
-25.13 From what `hetu` (primary cause) is that? One who is shameless and without fear of blame becomes heedless. Being heedless, he becomes disrespectful. Being disrespectful, he comes to have bad friends. Having bad friends, he becomes... and comes to have a fault-finding citta. Having a fault-finding citta, he becomes lacking in confidence. Lacking in confidence, he becomes... Being..., he... becomes lacking in virtue. He is fond of restlessness. He... muddled smṛti, lack of clear comprehension, and distraction... becomes sluggish of citta. Being sluggish of citta, he settles into uncertainty and the dṛṣṭi of an existing body, and adheres to śīla and observances. Not having crossed over doubt, he comes to be accompanied by rāga, dveṣa, and moha. Not free from rāga, dveṣa, and moha, he is incapable of escaping illness, ageing, and death.
+25.13 Why is that? One who is shameless and without fear of blame becomes heedless. Being heedless, he becomes disrespectful. Being disrespectful, he comes to have bad friends. Having bad friends, he becomes... and comes to have a fault-finding citta. Having a fault-finding citta, he becomes lacking in confidence. Lacking in confidence, he becomes... Being..., he... becomes lacking in virtue. He is fond of restlessness. He... muddled smṛti, lack of clear comprehension, and distraction... becomes sluggish of citta. Being sluggish of citta, he settles into uncertainty and the dṛṣṭi of an existing body, and adheres to śīla and observances. Not having crossed over doubt, he comes to be accompanied by rāga, dveṣa, and moha. Not free from rāga, dveṣa, and moha, he is incapable of escaping illness, ageing, and death.
 
 25.14 But having abandoned three phenomena, one is capable of abandoning illness, ageing, and death. Which three?
 

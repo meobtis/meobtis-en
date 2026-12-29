@@ -235,7 +235,7 @@ II.29 Having said this, Brahmā Sanatkumāra bowed his head in homage at my feet
 
 II.30 Then the four mahārājas, of surpassing radiance, when the night was far spent, approached where I was. Having approached, they bowed their heads in homage at my feet, and, each taking his place in his own direction, stood to one side. Standing to one side—as before, and so forth up to—.
 
-II.31 Having said this, the four mahārājas bowed their heads in homage at my feet, circumambulated me three times to the right, and indeed vanished right there. Learn, bhikṣus, the Nagaropama exposition; retain it, teach it, recite it, master it, and attend to it. For what `hetu` (primary cause)? Connected with benefit, connected with the Dharma, belonging to the beginning of `brahmacarya` (optimal life), the Nagaropama exposition conduces to `abhijñā` (experiential understanding), to full awakening, and to `nirvāṇa` (extinguishment).
+II.31 Having said this, the four mahārājas bowed their heads in homage at my feet, circumambulated me three times to the right, and indeed vanished right there. Learn, bhikṣus, the Nagaropama exposition; retain it, teach it, recite it, master it, and attend to it. Why is that? Connected with benefit, connected with the Dharma, belonging to the beginning of `brahmacarya` (optimal life), the Nagaropama exposition conduces to `abhijñā` (experiential understanding), to full awakening, and to `nirvāṇa` (extinguishment).
 
 II.32 And moreover, by a son of good family who has gone forth out of `śraddhā` (confidence), having gone forth out of śraddhā from home into homelessness, the Nagaropama exposition should be well and thoroughly learned, retained, taught, recited, studied, mastered, and attended to." This he said.
 

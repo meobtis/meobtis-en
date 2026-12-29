@@ -95,7 +95,7 @@ Then āyuṣmān Śāriputra, through the power of the Buddha, said this to Āry
 > `gate gate pāragate pārasaṃgate bodhi svāhā`  
 > Gone, gone, gone beyond, gone completely beyond, awakening, `svāhā`
 
-"Thus, Śāriputra, training should be undertaken by a bodhisattva in the contemplation of the profound prajñāpāramitā."
+"Thus, Śāriputra, progress should be undertaken by a bodhisattva in the contemplation of the profound prajñāpāramitā."
 
 Then indeed, the Bhagavān, having risen from that focus, gave approval to Āryāvalokiteśvara, the bodhisattva: "Well said, well said, kulaputra. It is so, kulaputra; it is so: the contemplation of the profound prajñāpāramitā should be carried out just as it has been taught by you. It is rejoiced in by the Tathāgatas, the arhats."
 

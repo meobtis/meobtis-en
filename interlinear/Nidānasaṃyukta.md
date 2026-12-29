@@ -2499,7 +2499,7 @@ foolish | bhikṣavo | unlearned | an ordinary person | from one made of the fou
 126.1 7.2 tat kasmād dhetoḥ |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from primary cause  
-7.2 From what `hetu` (primary cause) is that?
+7.2 Why is that?
 
 126.2 dṛśyate bhikṣavo 'sya caturmahābhautikasya kāyasya ācayo 'py apacayo 'py ādānam api nikṣepaṇam api |  
 🔵⨀🤟▶️(dṛśyate) 🚹⨂⓪(bhikṣu) *️⃣🤟🚹⨀⑥(idam) 🚹⨀⑥🆎(catur+mahā+bhautika) 🚹⨀⑥(kāya) 🚹⨀①(ācaya) ⏏️(api) 🚹⨀①(apacaya) ⏏️(api) 🚻⨀①(ādāna) ⏏️(api) 🚻⨀①(nikṣepaṇa) ⏏️(api)  
@@ -2514,7 +2514,7 @@ what | however | this | is called | mind | thus | or | intellect | thus | or | c
 128.1 7.4 tat kasmād dhetoḥ |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from primary cause  
-7.4 From what hetu is that?
+7.4 Why is that?
 
 128.2 dīrgharātram etad bālenāśrutavatā pṛthagjanena kelāyitaṃ gopāyitaṃ mamāyitam upagatam upādattam etan mama |  
 ⏏️(dīrgharātram) *️⃣🤟🚻⨀①(etad) 🚺⨀①🔽(ta)🆎(bāla+ina+na+śruta+vata) 🚹⨀③(pṛthagjana) 🚹⨂①(kela) 🚻⨀①🔽(ta)(ayita) 🚻⨀①🔽(ta)(gopāyita) *️⃣👆⚧⨀⑥(asmad) 🚻⨀①🔽(ta)(ayita) 🚻⨀①🔽(ta)(upagata) 🚻⨀①🔽(ta)(upādatta) *️⃣🤟🚻⨀①(etad) *️⃣👆⚧⨀⑥(asmad)  
@@ -2544,7 +2544,7 @@ better | bhikṣavo | by the foolish, unlearned | by an ordinary person | this |
 131.1 7.6 tat kasmād dhetoḥ |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from a primary cause  
-7.6 From what hetu is that?
+7.6 Why is that?
 
 131.2 dṛśyate caturmahābhautikaḥ kāyo daśāpi varṣāṇi tiṣṭhamāno viṃśati triṃśac catvāriṃśat pañcāśad varṣaśatam kiñcid vā bhūyo 'pi tiṣṭhamānaḥ parihriyamāṇaḥ |  
 🔵⨀🤟▶️(dṛśyate) 🚹⨀①🆎(catur+mahā+bhautika) 🚹⨀①(kāya) 🚻⨂②(daśan) ⏏️(api) 🟢⨀👆⏹(varṣati) 🚹⨀①🔽(māna)(tiṣṭhamāna) 🚺⨀⓪(viṃśati) 🚺⨀①(triṃśat) 🚺⨀①(catvāriṃśat) 🚺⨀①(pañcāśat) 🚻⨀②🆎(varṣa+śata) 🚻⨀②(kiṃcid) ⏏️(vā) ⏏️(bhūyas) ⏏️(api) 🚹⨀①🔽(māna)(tiṣṭhamāna) 🚹⨀①🔽(māna)(pariharamāṇa)  
@@ -3316,7 +3316,7 @@ no | bhadanta
 46.2 tat kasmād dhetoḥ |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from a primary cause  
-From what `hetu` (primary cause) is that?
+Why is that?
 
 46.3 yataś ca śrutavata āryaśrāvakasyāvidyā viraktā vidyotpannā tasyāvidyānirodhāt saṃskāranirodhaḥ |  
 ⏏️(yatas) ⏏️(ca) 🚹⨀⑥(śrutavat) 🚹⨀⑥🆎(ārya+śrāvaka) 🚺⨀①(avidyā) 🚺⨀①🔽(ta)(virakta) 🚺⨀①🔽(ta)🆎(vidyā+utpanna) *️⃣🤟🚹⨀⑥(tad) 🚹⨀⑤🆎(avidyā+nirodha) 🚹⨀①🆎(saṃskāra+nirodha)  
@@ -3428,7 +3428,7 @@ thus | in such a | in a discourse | while being spoken | comes to be | doubt | c
 55.1 11.4 tat kasmād dhetoḥ |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from a primary cause  
-11.4 From what `hetu` (primary cause) is that?
+11.4 Why is that?
 
 55.2 gaṃbhīram idaṃ sthānaṃ yad uta idaṃpratyayatā pratītyasamutpādaḥ |  
 🚻⨀①(gambhīra) *️⃣🤟🚻⨀①(idam) 🚻⨀①(sthāna) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚺⨀①🔽(tā)🆎(idam+pratyaya) 🚹⨀①🆎(pratītya+samutpāda)  
@@ -3468,7 +3468,7 @@ nirvāṇa is peaceful.
 57.3 hetusamudayād duḥkhasamudayaḥ |  
 🚹⨀⑤🆎(hetu+samudaya) 🚹⨀①🆎(duḥkha+samudaya)  
 from the origin of the primary cause | origin of dissatisfaction  
-From the samudaya of the hetu comes the samudaya of duḥkha.
+From the samudaya of the `hetu` (primary cause) comes the samudaya of duḥkha.
 
 57.4 hetunirodhād duḥkhanirodhaḥ |  
 🚹⨀⑤🆎(hetu+nirodha) 🚹⨀①🆎(duḥkha+nirodha)  
@@ -3620,7 +3620,7 @@ He is not freed from duḥkha, so I say.
 68.1 12.10 tat kasmād dhetoḥ |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from a primary cause  
-12.10 From what `hetu` (primary cause) is that?
+12.10 Why is that?
 
 68.2 nācārṣīd bālaḥ pūrve brahmacaryeṣaṇāṃ samyagduḥkhakṣayāya duḥkhasyāntakriyāyai |  
 ?(nācārṣīd) 🚹⨀①(bāla) *️⃣🤟🚻⨀⑦(pūrva) 🚻⨂⑥🆎(brahma+carya+īṣā) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā)  
@@ -3660,7 +3660,7 @@ He is freed from duḥkha, so I say.
 70.1 12.12 tat kasmād dhetoḥ |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from a primary cause  
-12.12 From what hetu is that?
+12.12 Why is that?
 
 70.2 acārṣīt paṇḍitaḥ pūrve brahmacaryeṣaṇāṃ samyagduḥkhakṣayāya duḥkhasyāntakriyāyai |  
 ?(acārṣīt) 🚹⨀①(paṇḍita) *️⃣🤟🚻⨀⑦(pūrva) 🚻⨂⑥🆎(brahma+carya+īṣā) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā)  
@@ -3787,7 +3787,7 @@ He is called one who has come to this `saddharma` (True Dharma), one who has arr
 79.1 13.8 tat kasmād dhetoḥ |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from a primary cause  
-13.8 From what hetu is that?
+13.8 Why is that?
 
 79.2 tathā hi śrutavatāryaśrāvakeṇa lokasamudayaś ca lokanirodhaś ca yathābhūtaṃ samyakprajñayā sudṛṣṭaḥ suviditaḥ supratividdhaḥ //  
 ⏏️(tathā) ⏏️(hi) 🚹⨀③🆎(śrutavat+ārya+śrāvaka) 🚹⨀①🆎(loka+samudaya) ⏏️(ca) 🚹⨀①🆎(loka+nirodha) ⏏️(ca) ⏏️(yathābhūtam) 🚺⨀③🆎(samyak+prajñā) 🚹⨀①(sudṛṣṭa) 🚹⨀①(suvid) ⏏️(itas) 🚹⨀①(supratividdha)  
@@ -3959,7 +3959,7 @@ whatever | those | of certain | of religious practitioners | variously in the wo
 91.1 14.13 tat kasmād dhetoḥ |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from a primary cause  
-14.13 From what `hetu` (primary cause) is that?
+14.13 Why is that?
 
 91.2 tathā hi śrutavatāryaśrāvakeṇa pratītyasamutpādaś ca pratītyasamutpannāś ca dharmā yathābhūtaṃ samyakprajñayā sudṛṣṭāḥ sujuṣṭāḥ suviditāḥ supratividdhāḥ //  
 ⏏️(tathā) ⏏️(hi) 🚹⨀③🆎(śrutavat+ārya+śrāvaka) 🚹⨀①🆎(pratītya+samutpāda) ⏏️(ca) 🚹⨀②🆎(pratīti+as) 🚹⨂①🔽(ta)(utpanna) ⏏️(ca) 🚹⨂①(dharma) ⏏️(yathābhūtam) 🚺⨀③🆎(samyak+prajñā) 🚹⨂①(sudṛṣṭa) 🚹⨂①(sujuṣṭa) 🚹⨂①(suvidita) 🚹⨂①(supratividdha)  
@@ -4670,7 +4670,7 @@ To this degree the Tathāgata proclaims samyagdṛṣṭi when proclaiming it.
 20.1 19.7 tat kasmād dhetoḥ |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from primary cause  
-19.7 From what `hetu` (primary cause) is that?
+19.7 Why is that?
 
 20.2 lokasamudayaṃ kātyāyana yathābhūtaṃ samyakprajñayā paśyato yā loke nāstitā sā na bhavati |  
 🚻⨀②🆎(loka+sa+mud) 🚹⨀②(aya) 🚹⨀⓪(kātyāyana) ⏏️(yathābhūtam) 🚺⨀③🆎(samyak+prajñā) 🚹⨀⑥🔽(at)(paśyat) *️⃣🤟🚺⨀①(yad) 🚹⨀⑦(loka) 🚺⨀①🔽(tā)(nāstitā) *️⃣🤟🚺⨀①(tad) ⏏️(na) 🟢⨀🤟▶️(bhavati)  
@@ -5186,7 +5186,7 @@ and no legitimate ground for reproach, following from your statement, could come
 69.1 22.14 tat kasmād dhetoḥ |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from primary cause  
-22.14 From what hetu is that?
+22.14 Why is that?
 
 69.2 pratītyasamutpannam āyuṣman bhūmika bhagavatā sukhaduḥkhaṃ prajñaptam |  
 🚹⨀②🆎(pratīti+as) 🚻⨀①🔽(ta)(utpanna) 🚹⨀⓪(āyuṣmat) 🚹⨀⓪(bhūmika) 🚹⨀③(bhagavat) 🚻⨀①🆎(sukha+duḥkha) 🚻⨀①(prajñapta)  
@@ -5361,7 +5361,7 @@ this I do not approve of here."
 79.1 22.22 tat kasmād dhetoḥ |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from primary cause  
-22.22 From what hetu is that?
+22.22 Why is that?
 
 79.2 anyathāsamutpannaṃ mayā bhavantaḥ sukhaduḥkhaṃ prajñaptam |  
 ⏏️(anyathā) 🚻⨀①🔽(ta)(āsamutpanna) *️⃣👆⚧⨀③(asmad) 🚹⨂⓪(bhavat) 🚻⨀①🆎(sukha+duḥkha) 🚻⨀①(prajñapta)  
@@ -6694,7 +6694,7 @@ Without abandoning these three phenomena, one is incapable of abandoning disresp
 187.1 25.13 tat kasmād dhetoḥ |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from primary cause  
-25.13 From what `hetu` (primary cause) is that?
+25.13 Why is that?
 
 187.2 ahrīmān anapatrāpī pramatto bhavati |  
 🚺⨀①🆎(na+hrī) *️⃣🤟🚹⨂②(idam) 🚹⨀①🆎(na+apatrāpin) 🚹⨀①🔽(ta)(pramatta) 🟢⨀🤟▶️(bhavati)  

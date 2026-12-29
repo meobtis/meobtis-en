@@ -102,7 +102,7 @@ not | from itself | not | also | from another | not | from both | not | also | f
 🚹⨂①🔽(ta)(utpanna) ⏏️(jātu) 🔵⨂🤟▶️(vidyate) 🚹⨂①(bhāva) ⏏️(kvacana) *️⃣🤟🚹⨂①(kaścana)  
 arisen | ever | are found | existents | anywhere | any
 
-Neither from themselves nor even from another, neither from both nor even without a primary cause,  
+Neither from themselves nor even from another, neither from both nor even without a `hetu` (primary cause),  
 are any existents whatever ever found arisen anywhere.
 
 4.1 na hi svabhāvo bhāvānāṃ pratyayādiṣu vidyate |  
@@ -124,7 +124,7 @@ four | causes | primary cause | objective support | the immediate antecedent
 ⏏️(tathā) ⏏️(eva) 🚻⨀①(ādhipateya) ⏏️(ca) 🚹⨀①(pratyaya) ⏏️(na) 🟢⨀🤟▶️(asti) 🚹⨀①(pañcama)  
 likewise | just | dominance | and | cause | not | exists | fifth
 
-There are four causes: the primary cause, the objective support, the immediate antecedent,  
+There are four causes: the `hetu`, the objective support, the immediate antecedent,  
 and likewise indeed the dominant cause; there is no fifth cause.
 
 6.1 kriyā na pratyayavatī nâpratyayavatī kriyā |  
@@ -169,7 +169,7 @@ not | existing | not | non-existing | not | existing and non-existing | phenomen
 how | producing | primary cause | thus | being | for | is fitting
 
 When no `dharma` (phenomenon) is brought forth, whether existing, not existing, or both existing and not existing,  
-how indeed, this being so, is a primary cause that brings it forth fitting?
+how indeed, this being so, is a `hetu` that brings it forth fitting?
 
 10.1 anārambaṇa evâyaṃ san dharma upadiśyate |  
 🚹⨀①🆎(na+ārambaṇa) ⏏️(eva) *️⃣🤟🚹⨀①(idam) 🚹⨀①🔽(at)(sat) 🚹⨀①(dharma) 🔵⨀🤟▶️(upadiśyate)  
@@ -637,7 +637,7 @@ separated from the cause of form | with form | form | follows
 without a primary cause | not | and | exists | thing | any | without a primary cause | anywhere  
 
 If form were apart from the cause of form, it follows that form  
-is without a primary cause; and there is no thing whatever anywhere that is without a primary cause.
+is without a `hetu` (primary cause); and there is no thing whatever anywhere that is without a `hetu`.
 
 52.1 rūpeṇa tu vinirmuktaṃ yadi syād rūpakāraṇam |  
 🚻⨀③(rūpa) ⏏️(tu) 🚻⨀①(vinirmukta) ⏏️(yadi) 🟢⨀🤟⏯(asti) 🚻⨀①🆎(rūpa+kāraṇa)  
@@ -1327,7 +1327,7 @@ performs | if | not really existing | not really existing | action | agent
 without a primary cause | would be | action | agent | and | without a primary cause | would be  
 
 If a not really existing agent does a not really existing `karman`,  
-the `karman` would be without a primary cause, and the agent would be without a primary cause.
+the `karman` would be without a `hetu` (primary cause), and the agent would be without a `hetu`.
 
 114.1 hetāv asati kāryaṃ ca kāraṇaṃ ca na vidyate |  
 🚹⨀⑦(hetu) 🚹⨀⑦🔽(at)🆎(na+sat) 🚻⨀①(kārya) ⏏️(ca) 🚻⨀①(kāraṇa) ⏏️(ca) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
@@ -1337,7 +1337,7 @@ with the primary cause | not existing | effect | and | cause | and | not | is fo
 🚹⨀⑦🆎(tad+abhāva) 🚺⨀①(kriyā) 🚹⨀①(kartṛ) 🚻⨀①(karaṇa) ⏏️(ca) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
 with that non-existent | activity | agent | instrument | and | not | is found
 
-When there is no primary cause, effect and cause are not found;  
+When there is no `hetu`, effect and cause are not found;  
 when those are non-existent, activity, agent and instrument are not found.
 
 115.1 dharmādharmau na vidyete kriyādīnām asaṃbhave |  
@@ -1594,7 +1594,7 @@ permanently ablaze | indeed | would be | not having igniting as primary cause
 🚻⨀①🆎(punar+ārambha+vaiyarthya) ⏏️(evam) ⏏️(ca) 🚹⨀①🆎(na+karmaka) 🚻⨀⑦🔽(at)(sat)  
 futility of starting again | thus | and | having no action | being so
 
-It would indeed be permanently alight, without a primary cause of kindling;  
+It would indeed be permanently alight, without a `hetu` (primary cause) of kindling;  
 starting it again would be pointless, and, this being so, it would be without `karman`.
 
 138.1 paratra nirapekṣatvād apradīpanahetukaḥ |  
@@ -1605,7 +1605,7 @@ on another | because of not relying | not having igniting as primary cause
 🚻⨀①🆎(punar+ārambha+vaiyarthya) 🚹⨀⑦🔽(ta)🆎(nitya+dīpta) 🔵⨀🤟▶️(prasajyate)  
 futility of starting again | in the permanently burning | follows
 
-Because it does not depend on another, it is without a primary cause of kindling;  
+Because it does not depend on another, it is without a `hetu` of kindling;  
 and when it is permanently alight, it follows that starting it again is pointless.
 
 139.1 tatraîtat syād idhyamānam indhanaṃ bhavatîti cet |  
@@ -1795,7 +1795,7 @@ afterwards | birth | if | would be | ageing and death | at first
 without primary cause | of one unborn | would be | ageing and death | how
 
 If `jāti` were afterwards and `jarāmaraṇa` at first,  
-how could there be `jarāmaraṇa`, without a primary cause, of one who is unborn?
+how could there be `jarāmaraṇa`, without a `hetu` (primary cause), of one who is unborn?
 
 156.1 na jarāmaraṇaṃ caîva jātiś ca saha yujyate |  
 ⏏️(na) 🚻⨀①🆎(jarā+maraṇa) ⏏️(ca) ⏏️(eva) 🚺⨀①(jāti) ⏏️(ca) ⏏️(saha) 🔵⨀🤟▶️(yujyate)  
@@ -1806,7 +1806,7 @@ not | ageing and death | and | indeed | birth | and | together | is fitting
 would die | one being born | and | would be | and | the state of being without primary cause | of both
 
 Nor indeed is `jāti` together with `jarāmaraṇa` fitting:  
-one who is being born would be dying, and both would be without a primary cause.
+one who is being born would be dying, and both would be without a `hetu`.
 
 157.1 yatra na prabhavanty ete pūrvāparasahakramāḥ |  
 ⏏️(yatra) ⏏️(na) 🟢⨂🤟▶️(prabhavati) *️⃣🤟🚹⨂①(etad) 🚹⨂①🆎(pūrvāpara+saha+krama)  
@@ -1851,7 +1851,7 @@ by itself | made | made by another | by the two | made | without primary cause
 🚻⨀①(duḥkha) ⏏️(iti) *️⃣🤟🚹⨀①(eka) 🟢⨂🤟▶️(icchati) *️⃣🤟🚻⨀①(tad) ⏏️(ca) 🚻⨀①(kārya) ⏏️(na) 🔵⨀🤟▶️(yujyate)  
 dissatisfaction | thus | some | maintain | that | and | effect | not | is fitting  
 
-Some maintain that `duḥkha` (suffering) is made by itself, made by another, made by both, or without a primary cause;  
+Some maintain that `duḥkha` (suffering) is made by itself, made by another, made by both, or without a `hetu` (primary cause);  
 and that it is something made is not fitting.
 
 161.1 svayaṃ kṛtaṃ yadi bhavet pratītya na tato bhavet |  
@@ -1929,7 +1929,7 @@ would be | by both | made | dissatisfaction | were | made by each one | if
 not made by another and not made by itself | dissatisfaction | arising from no primary cause | whence  
 
 `Duḥkha` would be made by both if it were made by each one;  
-whence `duḥkha` without a primary cause, not made by another and not made by itself?
+whence `duḥkha` without a `hetu`, not made by another and not made by itself?
 
 168.1 na kevalaṃ hi duḥkhasya cāturvidhyaṃ na vidyate |  
 ⏏️(na) ⏏️(kevalam) ⏏️(hi) 🚻⨀⑥(duḥkha) 🚻⨀①(cāturvidhya) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
@@ -2132,8 +2132,8 @@ not | coming to be | of intrinsic nature | fitting | by causes and primary cause
 🚹⨀①🆎(hetu+pratyaya+sambhūta) 🚹⨀①🆎(sva+bhāva) 🚹⨀①(kṛtaka) 🟢⨀🤟⏯(bhavati)  
 come to be from primary causes and causes | intrinsic nature | fabricated | would be
 
-The coming to be of `svabhāva` (intrinsic nature) through causes and primary causes is not fitting;  
-a `svabhāva` that has come to be from primary causes and causes would be made.
+The coming to be of `svabhāva` (intrinsic nature) through causes and `hetus` (primary causes) is not fitting;  
+a `svabhāva` that has come to be from `hetus` and causes would be made.
 
 186.1 svabhāvaḥ kṛtako nāma bhaviṣyati punaḥ katham |  
 🚹⨀①🆎(sva+bhāva) 🚹⨀①(kṛtaka) ⏏️(nāma) 🟢⨀🤟⏭(bhavati) ⏏️(punar) ⏏️(katham)  
@@ -2934,7 +2934,7 @@ of the primary cause | and | of the causes | and | from the assemblage | is born
 🚻⨀①(phala) 🟢⨀🤟▶️(asti) ⏏️(ca) 🚺⨀⑦(sāmagrī) 🚺⨀⑤(sāmagrī) 🔵⨀🤟▶️(jāyate) ⏏️(katham)  
 fruit | exists | and | in the assemblage | from the assemblage | is born | how
 
-If the fruit is born from the assemblage of the primary cause and the causes,  
+If the fruit is born from the assemblage of the `hetu` (primary cause) and the causes,  
 and it exists in the assemblage, how is it born from the assemblage?
 
 258.1 hetoś ca pratyayānāṃ ca sāmagryā jāyate yadi |  
@@ -2945,7 +2945,7 @@ of the primary cause | and | of the causes | and | from the assemblage | is born
 🚻⨀①(phala) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(ca) 🚺⨀⑦(sāmagrī) 🚺⨀⑤(sāmagrī) 🔵⨀🤟▶️(jāyate) ⏏️(katham)  
 fruit | not | exists | and | in the assemblage | from the assemblage | is born | how
 
-If the fruit is born from the assemblage of the primary cause and the causes,  
+If the fruit is born from the assemblage of the `hetu` and the causes,  
 and it does not exist in the assemblage, how is it born from the assemblage?
 
 259.1 hetoś ca pratyayānāṃ ca sāmagryām asti cet phalam |  
@@ -2956,7 +2956,7 @@ of the primary cause | and | of the causes | and | in the assemblage | exists | 
 🔴⨀🤟⏯(gṛhyate) ⏏️(nanu) 🚺⨀⑦(sāmagrī) 🚺⨀⑦(sāmagrī) ⏏️(ca) ⏏️(na) 🔵⨀🤟▶️(gṛhyate)  
 would be grasped | surely | in the assemblage | in the assemblage | and | not | is grasped
 
-If the fruit exists in the assemblage of the primary cause and the causes,  
+If the fruit exists in the assemblage of the `hetu` and the causes,  
 surely it would be grasped in the assemblage; and it is not grasped in the assemblage.
 
 260.1 hetoś ca pratyayānāṃ ca sāmagryāṃ nâsti cet phalam |  
@@ -2967,8 +2967,8 @@ of the primary cause | and | of the causes | and | in the assemblage | not | exi
 🚹⨂①(hetu) 🚹⨂①(pratyaya) ⏏️(ca) 🟢⨂🤟⏯(asti) 🚹⨂③🆎(na+hetu+pratyaya) 🚹⨂①(sama)  
 primary causes | causes | and | would be | with what are not primary causes and causes | equal
 
-If the fruit does not exist in the assemblage of the primary cause and the causes,  
-the primary causes and the causes would be the same as what are not primary causes and causes.
+If the fruit does not exist in the assemblage of the `hetu` and the causes,  
+the `hetus` and the causes would be the same as what are not `hetus` and causes.
 
 261.1 hetuṃ phalasya dattvā ca yadi hetur nirudhyate |  
 🚹⨀②(hetu) 🚻⨀⑥(phala) 🔽(tvā)(dadāti) ⏏️(ca) ⏏️(yadi) 🚹⨀①(hetu) 🔵⨀🤟▶️(nirudhyate)  
@@ -2978,8 +2978,8 @@ primary cause | to the fruit | having given | and | if | primary cause | ceases
 *️⃣🤟🚻⨀①(yad) 🚻⨀①🔽(ta)(datta) *️⃣🤟🚻⨀①(yad) 🚻⨀①🔽(ta)(niruddha) ⏏️(ca) 🚹⨀⑥(hetu) 🚻⨀①🆎(ātman+dvaya) 🟢⨀🤟⏯(bhavati)  
 what | given | what | ceased | and | of the primary cause | pair of selves | would be
 
-And if the primary cause ceases after giving the primary cause to the fruit,  
-the primary cause would have a double self: the one given and the one that has ceased.
+And if the `hetu` ceases after giving the `hetu` to the fruit,  
+the `hetu` would have a double self: the one given and the one that has ceased.
 
 262.1 hetuṃ phalasyâdattvā ca yadi hetur nirudhyate |  
 🚹⨀②(hetu) 🚻⨀⑥(phala) 🔽(tvā)🆎(na+dadāti) ⏏️(ca) ⏏️(yadi) 🚹⨀①(hetu) 🔵⨀🤟▶️(nirudhyate)  
@@ -2989,8 +2989,8 @@ primary cause | to the fruit | not having given | and | if | primary cause | cea
 🚹⨀⑦(hetu) 🚹⨀⑦🔽(ta)(niruddha) 🚻⨀①🔽(ta)(jāta) *️⃣🤟🚻⨀①(tad) 🚻⨀①(phala) 🚻⨀①(āhetuka) 🟢⨀🤟⏯(bhavati)  
 when the primary cause | has ceased | born | that | fruit | without a primary cause | would be
 
-And if the primary cause ceases without giving the primary cause to the fruit,  
-that fruit, born when the primary cause has ceased, would be without a primary cause.
+And if the `hetu` ceases without giving the `hetu` to the fruit,  
+that fruit, born when the `hetu` has ceased, would be without a `hetu`.
 
 263.1 phalaṃ sahaîva sāmagryā yadi prādurbhavet punaḥ |  
 🚻⨀①(phala) ⏏️(saha) ⏏️(eva) 🚺⨀③(sāmagrī) ⏏️(yadi) 🟢⨀🤟⏯(prādurbhavati) ⏏️(punar)  
@@ -3012,7 +3012,7 @@ earlier | indeed | and | than the assemblage | fruit | were to appear | if
 freed from primary cause and causes | fruit | without a primary cause | would be
 
 And if the fruit appeared indeed before the assemblage,  
-the fruit, apart from primary cause and causes, would be without a primary cause.
+the fruit, apart from `hetu` and causes, would be without a `hetu`.
 
 265.1 niruddhe cet phalaṃ hetau hetoḥ saṃkramaṇaṃ bhavet |  
 🚹⨀⑦🔽(ta)(niruddha) ⏏️(cet) 🚻⨀①(phala) 🚹⨀⑦(hetu) 🚹⨀⑥(hetu) 🚻⨀①(saṃkramaṇa) 🟢⨀🤟⏯(bhavati)  
@@ -3022,8 +3022,8 @@ has ceased | if | fruit | when the primary cause | of the primary cause | transf
 🚹⨀⑥🔽(ta)🆎(pūrva+jāta) 🚹⨀⑥(hetu) ⏏️(ca) 🚻⨀①🆎(punar+janman) 🔵⨀🤟▶️(prasajyate)  
 of the previously born | of the primary cause | and | birth again | follows
 
-If, when the primary cause has ceased, the fruit were the transference of the primary cause,  
-it follows that a primary cause born before is born again.
+If, when the `hetu` has ceased, the fruit were the transference of the `hetu`,  
+it follows that a `hetu` born before is born again.
 
 266.1 janayet phalam utpannaṃ niruddho ’staṃgataḥ katham |  
 🟢⨀🤟⏯(janayati) 🚻⨀②(phala) 🚻⨀②🔽(ta)(utpanna) 🚹⨀①🔽(ta)(niruddha) 🚹⨀①🔽(ta)🆎(asta+gata) ⏏️(katham)  
@@ -3034,7 +3034,7 @@ could produce | fruit | arisen | ceased | gone to its setting | how
 primary cause | remaining | even | how | by the fruit | could produce | enveloped
 
 How could one that has ceased and gone to rest produce an arisen fruit?  
-And how could a primary cause, even while it endures, produce it when enveloped by the fruit?
+And how could a `hetu`, even while it endures, produce it when enveloped by the fruit?
 
 267.1 athâvṛtaḥ phalenâsau katamaj janayet phalam |  
 ⏏️(atha) 🚹⨀①🔽(ta)🆎(na+vṛta) 🚻⨀③(phala) *️⃣🤟🚹⨀①(adas) *️⃣🤟🚻⨀②(katama) 🟢⨀🤟⏯(janayati) 🚻⨀②(phala)  
@@ -3045,7 +3045,7 @@ then | not enveloped | by the fruit | that | which | could produce | fruit
 not | for | not having seen | and | having seen | and | primary cause | produces | fruit
 
 But if it is not enveloped by the fruit, which fruit would it produce?  
-For a primary cause does not produce a fruit either without having seen it or having seen it.
+For a `hetu` does not produce a fruit either without having seen it or having seen it.
 
 268.1 nâtītasya hy atītena phalasya saha hetunā |  
 ⏏️(na) 🚻⨀⑥(atīta) ⏏️(hi) 🚹⨀③(atīta) 🚻⨀⑥(phala) ⏏️(saha) 🚹⨀③(hetu)  
@@ -3055,7 +3055,7 @@ not | past | for | past | of a fruit | together | with a primary cause
 ⏏️(na) 🚹⨀③🔽(ta)🆎(na+jāta) ⏏️(na) 🚹⨀③🔽(ta)(jāta) 🚺⨀①(saṃgati) ⏏️(jātu) 🔵⨀🤟▶️(vidyate)  
 not | with an unborn one | not | with a born one | meeting | ever | is found
 
-For a meeting of a past fruit with a past primary cause,  
+For a meeting of a past fruit with a past `hetu`,  
 or with an unborn one, or with a born one, is never found.
 
 269.1 nâjātasya hy ajātena phalasya saha hetunā |  
@@ -3066,7 +3066,7 @@ not | unborn | for | unborn | of a fruit | together | with a primary cause
 ⏏️(na) 🚹⨀③(atīta) ⏏️(na) 🚹⨀③🔽(ta)(jāta) 🚺⨀①(saṃgati) ⏏️(jātu) 🔵⨀🤟▶️(vidyate)  
 not | with a past one | not | with a born one | meeting | ever | is found
 
-For a meeting of an unborn fruit with an unborn primary cause,  
+For a meeting of an unborn fruit with an unborn `hetu`,  
 or with a past one, or with a born one, is never found.
 
 270.1 na jātasya hi jātena phalasya saha hetunā |  
@@ -3077,7 +3077,7 @@ not | born | for | born | of a fruit | together | with a primary cause
 ⏏️(na) 🚹⨀③🔽(ta)🆎(na+jāta) ⏏️(na) 🚹⨀③🔽(ta)(naṣṭa) 🚺⨀①(saṃgati) ⏏️(jātu) 🔵⨀🤟▶️(vidyate)  
 not | with an unborn one | not | with a perished one | meeting | ever | is found
 
-For a meeting of a born fruit with a born primary cause,  
+For a meeting of a born fruit with a born `hetu`,  
 or with an unborn one, or with a perished one, is never found.
 
 271.1 asatyāṃ saṃgatau hetuḥ kathaṃ janayate phalam |  
@@ -3088,8 +3088,8 @@ not existing | when the meeting | primary cause | how | produces | fruit
 🚺⨀⑦(satī) ⏏️(vā) 🚺⨀⑦(saṃgati) 🚹⨀①(hetu) ⏏️(katham) 🟢⨀🤟▶️(janayati) 🚻⨀②(phala)  
 existing | or | when the meeting | primary cause | how | produces | fruit
 
-When there is no meeting, how does a primary cause produce a fruit?  
-Or when there is a meeting, how does a primary cause produce a fruit?
+When there is no meeting, how does a `hetu` produce a fruit?  
+Or when there is a meeting, how does a `hetu` produce a fruit?
 
 272.1 hetuḥ phalena śūnyaś cet kathaṃ janayate phalam |  
 🚹⨀①(hetu) 🚻⨀③(phala) 🚹⨀①(śūnya) ⏏️(cet) ⏏️(katham) 🟢⨀🤟▶️(janayati) 🚻⨀②(phala)  
@@ -3099,8 +3099,8 @@ primary cause | of the fruit | empty | if | how | produces | fruit
 🚹⨀①(hetu) 🚻⨀③(phala) 🚹⨀①🆎(na+śūnya) ⏏️(cet) ⏏️(katham) 🟢⨀🤟▶️(janayati) 🚻⨀②(phala)  
 primary cause | of the fruit | not empty | if | how | produces | fruit
 
-If the primary cause is empty of the fruit, how does it produce the fruit?  
-If the primary cause is not empty of the fruit, how does it produce the fruit?
+If the `hetu` is empty of the fruit, how does it produce the fruit?  
+If the `hetu` is not empty of the fruit, how does it produce the fruit?
 
 273.1 phalaṃ nôtpatsyate ’śūnyam aśūnyaṃ na nirotsyate |  
 🚻⨀①(phala) ⏏️(na) 🔵⨀🤟⏭(utpadyate) 🚻⨀①🆎(na+śūnya) 🚻⨀①🆎(na+śūnya) ⏏️(na) 🔵⨀🤟⏭(nirudhyate)  
@@ -3132,8 +3132,8 @@ of the primary cause | of the fruit | and | oneness | not | indeed | ever | is p
 🚹⨀⑥(hetu) 🚻⨀⑥(phala) ⏏️(ca) 🚻⨀①🔽(tva)(anyatva) ⏏️(na) ⏏️(hi) ⏏️(jātu) 🔵⨀🤟▶️(upapadyate)  
 of the primary cause | of the fruit | and | otherness | not | indeed | ever | is possible
 
-For the oneness of primary cause and fruit is never possible;  
-for the otherness of primary cause and fruit is never possible.
+For the oneness of `hetu` and fruit is never possible;  
+for the otherness of `hetu` and fruit is never possible.
 
 276.1 ekatve phalahetvoḥ syād aikyaṃ janakajanyayoḥ |  
 🚻⨀⑦(ekatva) 🚹⨁⑥🆎(phala+hetu) 🟢⨀🤟⏯(asti) 🚻⨀①(aikya) 🚹⨁⑥🆎(janaka+janya)  
@@ -3143,8 +3143,8 @@ in the oneness | of fruit and primary cause | there would be | identity | of pro
 🚻⨀⑦🔽(tva)(pṛthaktva) 🚹⨁⑥🆎(phala+hetu) 🟢⨀🤟⏯(asti) 🚹⨀①(tulya) 🚹⨀①(hetu) 🚹⨀③🆎(na+hetu)  
 in separateness | of fruit and primary cause | would be | equal | primary cause | with what is not a primary cause
 
-If fruit and primary cause were one, the producer and the produced would be identical;  
-if fruit and primary cause were separate, a primary cause would be equal to what is not a primary cause.
+If fruit and `hetu` were one, the producer and the produced would be identical;  
+if fruit and `hetu` were separate, a `hetu` would be equal to what is not a `hetu`.
 
 277.1 phalaṃ svabhāvasadbhūtaṃ kiṃ hetur janayiṣyati |  
 🚻⨀①(phala) 🚻⨀①🆎(sva+bhāva+sad+bhūta) *️⃣🤟🚻⨀②(kim) 🚹⨀①(hetu) 🟢⨀🤟⏭(janayati)  
@@ -3154,8 +3154,8 @@ fruit | really existing by intrinsic nature | what | primary cause | will produc
 🚻⨀①(phala) 🚻⨀①🔽(ta)🆎(sva+bhāva+na+sat+bhūta) *️⃣🤟🚻⨀②(kim) 🚹⨀①(hetu) 🟢⨀🤟⏭(janayati)  
 fruit | not really existing by intrinsic nature | what | primary cause | will produce
 
-How will a primary cause produce a fruit that really exists by `svabhāva` (intrinsic nature)?  
-How will a primary cause produce a fruit that does not really exist by `svabhāva`?
+How will a `hetu` produce a fruit that really exists by `svabhāva` (intrinsic nature)?  
+How will a `hetu` produce a fruit that does not really exist by `svabhāva`?
 
 278.1 na câjanayamānasya hetutvam upapadyate |  
 ⏏️(na) ⏏️(ca) 🚹⨀⑥🔽(māna)🆎(na+janayamāna) 🚻⨀①🔽(tva)(hetutva) 🔵⨀🤟▶️(upapadyate)  
@@ -3165,8 +3165,8 @@ not | and | of one not producing | state of being a primary cause | is possible
 🚺⨀⑦🆎(hetutva+na+upapatti) ⏏️(ca) 🚻⨀①(phala) *️⃣🤟🚹⨀⑥(kim) 🟢⨀🤟⏭(bhavati)  
 in the untenability of the state of being a primary cause | and | fruit | of what | will be
 
-And what is not producing cannot possibly be a primary cause;  
-and when being a primary cause is not possible, of what will there be a fruit?
+And what is not producing cannot possibly be a `hetu`;  
+and when being a `hetu` is not possible, of what will there be a fruit?
 
 279.1 na ca pratyayahetūnām iyam ātmānam ātmanā |  
 ⏏️(na) ⏏️(ca) 🚹⨂⑥🆎(pratyaya+hetu) *️⃣🤟🚺⨀①(idam) 🚹⨀②(ātman) 🚹⨀③(ātman)  
@@ -3176,7 +3176,7 @@ not | and | of causes and primary causes | this | its own self | by its own self
 *️⃣🤟🚺⨀①(yad) 🚺⨀①(sāmagrī) 🟢⨀🤟▶️(janayati) ⏏️(katham) 🟢⨀🤟▶️(janayati) 🚻⨀②(phala)  
 which | assemblage | produces | how | produces | fruit
 
-And this assemblage of causes and primary causes, which does not produce itself by itself:  
+And this assemblage of causes and `hetus`, which does not produce itself by itself:  
 how does it produce a fruit?
 
 280.1 na sāmagrīkṛtaṃ tasmān nâsāmagrīkṛtaṃ phalam |  
@@ -3355,7 +3355,7 @@ existent | of one who has accepted | not | indeed | annihilation | not | eternal
 continuum of rising and decay | of fruit and primary cause | existence | that | for
 
 For one who has accepted an existent there is neither annihilation at all nor the eternal,  
-for that `bhava` (existence) is the continuum of the rising and falling of fruit and primary cause.
+for that `bhava` (existence) is the continuum of the rising and falling of fruit and `hetu` (primary cause).
 
 296.1 udayavyayasaṃtānaḥ phalahetvor bhavaḥ sa cet |  
 🚹⨀①🆎(udaya+vyaya+saṃtāna) 🚹⨁⑥🆎(phala+hetu) 🚹⨀①(bhava) *️⃣🤟🚹⨀①(tad) ⏏️(cet)  
@@ -3365,8 +3365,8 @@ continuum of rising and decay | of fruit and primary cause | existence | that | 
 🚹⨀⑥(vyaya) 🚺⨀⑤🆎(na+punar+utpatti) 🚹⨀①🆎(hetu+uccheda) 🔵⨀🤟▶️(prasajyate)  
 of decay | from not arising again | annihilation of the primary cause | follows
 
-If that `bhava` is the continuum of the rising and falling of fruit and primary cause,  
-then, since what has fallen does not arise again, the annihilation of the primary cause follows.
+If that `bhava` is the continuum of the rising and falling of fruit and `hetu`,  
+then, since what has fallen does not arise again, the annihilation of the `hetu` follows.
 
 297.1 sadbhāvasya svabhāvena nâsadbhāvaś ca yujyate |  
 🚹⨀⑥🆎(sad+bhāva) 🚹⨀③🆎(sva+bhāva) ⏏️(na) 🚹⨀①🆎(na+sad+bhāva) ⏏️(ca) 🔵⨀🤟▶️(yujyate)  
@@ -4043,7 +4043,7 @@ from intrinsic nature | if | of existents | real existent | you see
 without primary cause or cause | existents | you | thus | being | you see
 
 If you regard existents as really existent through `svabhāva` (intrinsic nature),  
-then, this being so, you see existents as without primary causes and causes.
+then, this being so, you see existents as without `hetus` (primary causes) and causes.
 
 358.1 kāryaṃ ca kāraṇaṃ caîva kartāraṃ karaṇaṃ kriyām |  
 🚻⨀②(kārya) ⏏️(ca) 🚻⨀②(kāraṇa) ⏏️(ca) ⏏️(eva) 🚹⨀②(kartṛ) 🚻⨀②(karaṇa) 🚺⨀②(kriyā)  
@@ -4841,7 +4841,7 @@ not | also | not having existed | sprung up | fault | for | here | follows
 fabricated | or | would be | self | come to be | or | also | without a primary cause  
 
 Nor has it emerged without having existed, for here a fault follows:  
-the self would either be made or have come to be without a primary cause.
+the self would either be made or have come to be without a `hetu` (primary cause).
 
 430.1 evaṃ dṛṣtir atīte yā nâbhūm aham abhūm aham |  
 ⏏️(evam) 🚺⨀①(dṛṣṭi) 🚹⨀⑦🔽(ta)(atīta) *️⃣🤟🚺⨀①(yad) ⏏️(na) 🟢⨀👆⏮(bhavati) *️⃣👆⚧⨀①(asmad) 🟢⨀👆⏮(bhavati) *️⃣👆⚧⨀①(asmad)  

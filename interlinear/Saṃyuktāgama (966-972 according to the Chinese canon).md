@@ -158,7 +158,7 @@ and no ground for censure from another would come upon you in accordance with th
 4.1 966.7 tat kasmād dhetoḥ.  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⑤(hetu)  
 that | from what | from primary cause  
-966.7 "From what `hetu` (primary cause) is that?
+966.7 "Why is that?
 
 4.2 pūrvaṃ pūrṇika .........  
 ⏏️(pūrvam) 🚹⨀⓪(pūrṇika)  

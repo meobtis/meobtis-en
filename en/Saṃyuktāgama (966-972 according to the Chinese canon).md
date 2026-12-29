@@ -106,7 +106,7 @@ Complete English translation of all seven *Parivrājakasaṃyukta* discourses (c
 
 966.6 "Truly, Pūrṇika, answering thus, you do not misrepresent me, nor do you transgress; you speak what was spoken by me, and you speak the Dharma, and you answer in accordance with the Dharma; and no ground for censure from another would come upon you in accordance with the Dharma as a counter-argument to your statement."
 
-966.7 "From what `hetu` (primary cause) is that? Formerly, Pūrṇika,... through non-comprehension, having become like a tangled skein, like a knotted ball of thread, like matted muñja and balbaja grass, caught up in coming and going, they run on and transmigrate from this `loka` (world) to the next loka and from the next loka to this loka, and do not pass beyond the `saṃsāra` (cycle of rebirth)."
+966.7 "Why is that? Formerly, Pūrṇika,... through non-comprehension, having become like a tangled skein, like a knotted ball of thread, like matted muñja and balbaja grass, caught up in coming and going, they run on and transmigrate from this `loka` (world) to the next loka and from the next loka to this loka, and do not pass beyond the `saṃsāra` (cycle of rebirth)."
 
 966.8 "With regard to false conceits, Pūrṇika,... would go without remainder to complete disappearance, exhaustion, and extinction, for the benefit, welfare, and `sukha` (happiness) of all beings for a long time."
 

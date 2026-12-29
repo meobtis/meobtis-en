@@ -108,7 +108,7 @@ Thus the bodhisattva Bhagavān, dwelling at Uruvilvā on the bank of the river N
 
 Then the bodhisattva Bhagavān, dwelling at Uruvilvā, as before, and so forth up to, dwells devoted.
 
-In the middle watch of the night, he directs his citta to the knowledge of the direct realisation of the knowledge of the celestial eye. With the purified celestial eye that surpasses the human, he sees `sattva` (beings) passing away and rearising, fair and ugly, inferior and superior, going to a good destination and to a bad destination too; he understands as they really are sattvas faring according to their actions. Thus: these worthy sattvas endowed with misconduct of body, endowed with misconduct of speech and mind, revilers of the `āryas` (liberated ones), holders of wrong `dṛṣṭi` (view), because of the `hetu` (primary cause) of undertaking `karman` (actions) and observances of wrong dṛṣṭi, with that as hetu and with that as cause, upon the breakup of the body, after death, rearise in a place of deprivation, a bad destination, a downfall, in the hells. Or again, these worthy sattvas endowed with good conduct of body, endowed with good conduct of speech and mind, not revilers of the āryas, holders of `samyagdṛṣṭi` (right view), because of the hetu of undertaking karmans and observances of right dṛṣṭi, with that as hetu and with that as cause, upon the breakup of the body, rearise in a good destination, in the heavenly loka, among the devas.
+In the middle watch of the night, he directs his citta to the knowledge of the direct realisation of the knowledge of the celestial eye. With the purified celestial eye that surpasses the human, he sees `sattva` (beings) passing away and rearising, fair and ugly, inferior and superior, going to a good destination and to a bad destination too; he understands as they really are sattvas faring according to their actions. Thus: these worthy sattvas endowed with misconduct of body, endowed with misconduct of speech and mind, revilers of the `āryas` (liberated ones), holders of wrong `dṛṣṭi` (view), because of undertaking `karman` (actions) and observances of wrong dṛṣṭi, with that as primary cause and with that as cause, upon the breakup of the body, after death, rearise in a place of deprivation, a bad destination, a downfall, in the hells. Or again, these worthy sattvas endowed with good conduct of body, endowed with good conduct of speech and mind, not revilers of the āryas, holders of `samyagdṛṣṭi` (right view), because of undertaking karmans and observances of right dṛṣṭi, with that as primary cause and with that as cause, upon the breakup of the body, rearise in a good destination, in the heavenly loka, among the devas.
 
 Thus the bodhisattva Bhagavān, dwelling at Urubilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to cultivation in the qualities pertaining to bodhi, experiences the jñāna of the celestial eye in the middle watch of the night.
 
@@ -217,7 +217,7 @@ Then this thought occurred to a certain deity who had been a former friend, comp
 
 ### 2.4
 
-"This Buddha, the Bhagavān, is dwelling at Urubilvā, on the bank of the river Nairaṃjanā, at the foot of the tree of `bodhi` (awakening), recently fully awakened, experiencing the joy and sukha of liberation. The Buddha, the Bhagavān, is spending seven days in a single cross-legged posture; he has not been offered a morsel of food by anyone. If the two merchants Tripusa and Bhallika were to offer him a morsel of food first of all, that would be for the benefit, welfare, and sukha of the two merchants Tripusa and Bhallika for a long time. What if I myself indeed were to exert myself for the `hetu` (primary cause) of offering `piṇḍapāta` (alms-food)?"
+"This Buddha, the Bhagavān, is dwelling at Urubilvā, on the bank of the river Nairaṃjanā, at the foot of the tree of `bodhi` (awakening), recently fully awakened, experiencing the joy and sukha of liberation. The Buddha, the Bhagavān, is spending seven days in a single cross-legged posture; he has not been offered a morsel of food by anyone. If the two merchants Tripusa and Bhallika were to offer him a morsel of food first of all, that would be for the benefit, welfare, and sukha of the two merchants Tripusa and Bhallika for a long time. What if I myself indeed were to exert myself for the sake of offering `piṇḍapāta` (alms-food)?"
 
 ### 2.5
 
@@ -229,7 +229,7 @@ Then that deity, having suffused the entire caravan of carts with a lofty radian
 
 ### 2.7
 
-Then this thought occurred to the two merchants Tripusa and Bhallika: "Surely this Buddha cannot be inferior, nor can the proclamation of the Dharma be inferior, when even deities now exert themselves for the hetu of offering piṇḍapāta to that Tathāgata, arhat, Samyaksaṃbuddha."
+Then this thought occurred to the two merchants Tripusa and Bhallika: "Surely this Buddha cannot be inferior, nor can the proclamation of the Dharma be inferior, when even deities now exert themselves for the sake of offering piṇḍapāta to that Tathāgata, arhat, Samyaksaṃbuddha."
 
 ### 2.8
 
@@ -728,7 +728,7 @@ Then the Bhagavān addressed the group of five bhikṣus: "Do not, bhikṣus, ad
 
 ### 11.10
 
-"For what `hetu` (primary cause)? Whoever, bhikṣus, repeatedly addresses the Tathāgata by name, by clan, and with the term āyuṣman, that is for the harm, disadvantage, and `duḥkha` (dissatisfaction) of that deluded man for a long time."
+"Why is that? Whoever, bhikṣus, repeatedly addresses the Tathāgata by name, by clan, and with the term āyuṣman, that is for the harm, disadvantage, and `duḥkha` (dissatisfaction) of that deluded man for a long time."
 
 ### 11.11
 
@@ -1149,7 +1149,7 @@ Then the Bhagavān spoke thus to the foremost guild-master, the householder.
 
 ### 17.20
 
-"What do you think, gṛhapate: one by whom the four āryasatyas—duḥkha, samudaya, nirodha, and mārga—have now been comprehended with the `jñāna` (wisdom) of one beyond training and the vision of one beyond training, could he again dwell in a house as a householder or enjoy sensual pleasures by hoarding provisions?"
+"What do you think, gṛhapate: one by whom the four āryasatyas—duḥkha, samudaya, nirodha, and mārga—have now been comprehended with the `jñāna` (wisdom) of one beyond progress and the vision of one beyond progress, could he again dwell in a house as a householder or enjoy sensual pleasures by hoarding provisions?"
 
 ### 17.21
 
@@ -1157,11 +1157,11 @@ Then the Bhagavān spoke thus to the foremost guild-master, the householder.
 
 ### 17.22
 
-"Just as, gṛhapate, by you the four āryasatyas—duḥkha, samudaya, nirodha, and mārga—have been comprehended with the jñāna of a trainee and the vision of a trainee, even so by young Yaśa the four āryasatyas—duḥkha, samudaya, nirodha, and mārga—have been comprehended with the jñāna of one beyond training and the vision of one beyond training."
+"Just as, gṛhapate, by you the four āryasatyas—duḥkha, samudaya, nirodha, and mārga—have been comprehended with the jñāna of a trainee and the vision of a trainee, even so by young Yaśa the four āryasatyas—duḥkha, samudaya, nirodha, and mārga—have been comprehended with the jñāna of one beyond progress and the vision of one beyond progress."
 
 ### 17.23
 
-"It is a gain, Bhadanta, well gained by young Yaśa, by whom the four āryasatyas—duḥkha, samudaya, nirodha, and path—have been comprehended with the jñāna of one beyond training and the vision of one beyond training.
+"It is a gain, Bhadanta, well gained by young Yaśa, by whom the four āryasatyas—duḥkha, samudaya, nirodha, and path—have been comprehended with the jñāna of one beyond progress and the vision of one beyond progress.
 
 ### 17.24
 

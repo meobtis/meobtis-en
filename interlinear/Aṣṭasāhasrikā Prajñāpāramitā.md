@@ -67,7 +67,7 @@ Modern historians of Buddhism have also looked closely at the *Aṣṭasāhasrik
 
 The *Aṣṭasāhasrikā Prajñāpāramitā* is arranged in thirty-two chapters and set at Rājagṛha on Mount Gṛdhakūṭa, where the Bhagavān is staying with a community of twelve hundred and fifty bhikṣus—all arhats apart from Ānanda—alongside bodhisattvas, bhikṣuṇīs, lay followers, and assemblies of devas. At the Bhagavān's prompting, Subhūti expounds the perfection of wisdom (*prajñāpāramitā*) through the power of the Buddha, and the discourse unfolds mainly as conversations involving the Bhagavān, Subhūti, Śāriputra, Pūrṇa Maitrāyaṇīputra, Maitreya, Ānanda, and Śakra, Indra of the devas.
 
-- **Emptiness, non-apprehension, and the five collections:** Subhūti explains that neither a bodhisattva nor the perfection of wisdom is apprehended as a real phenomenon, and that terms such as "Buddha", "bodhisattva", and "perfection of wisdom" are mere designations. A bodhisattva training in the perfection of wisdom does not take a stand in the five collections (*skandha*—form, feeling, apperception, mental constructions, and consciousness), the sense bases, the components (*dhātu*), or the stages of awakening, nor in ideas of their arising, cessation, or emptiness. The mind of awakening is described as no-mind and luminous by nature, and all phenomena—including beings, Buddhas, and extinguishment (*nirvāṇa*)—lack intrinsic nature (*svabhāva*), are unarisen and pure by nature, and are like an illusion or a dream.
+- **Emptiness, non-apprehension, and the five collections:** Subhūti explains that neither a bodhisattva nor the perfection of wisdom is apprehended as a real phenomenon, and that terms such as "Buddha", "bodhisattva", and "perfection of wisdom" are mere designations. A bodhisattva progressing in the perfection of wisdom does not take a stand in the five collections (*skandha*—form, feeling, apperception, mental constructions, and consciousness), the sense bases, the components (*dhātu*), or the stages of awakening, nor in ideas of their arising, cessation, or emptiness. The mind of awakening is described as no-mind and luminous by nature, and all phenomena—including beings, Buddhas, and extinguishment (*nirvāṇa*)—lack intrinsic nature (*svabhāva*), are unarisen and pure by nature, and are like an illusion or a dream.
 - **The great armour, the six perfections, and skill in means:** A bodhisattva puts on the "great armour" by resolving to lead immeasurable beings to final extinguishment while recognising that no being is actually apprehended or led to extinguishment. The perfection of wisdom acts as the forerunner and container of the other five perfections—generosity, virtue, patience, vigour, and mental disposition (*dhyāna*). Supported by skill in means and compassion for all beings, a bodhisattva develops mastery in emptiness, the signless, and the wishless without prematurely exiting onto the levels of a śrāvaka or pratyekabuddha before completing the qualities of a Buddha.
 - **Rejoicing, dedication, and avoiding signs:** Maitreya and Subhūti discuss rejoicing in the roots of wholesome merit of past, present, and future Buddhas and beings and dedicating that merit to unsurpassed perfect awakening. They teach that dedication must be carried out without turning the mind, merit, or awakening into a fixed sign (*nimitta*), since apprehending signs leads to distortion of apperception, mind, and view. Using the simile of a burning oil lamp, the Bhagavān explains that awakening comes about neither through the first arising of mind alone nor through the final one alone, nor apart from their sequence—illustrating contingent coarising (*pratītyasamutpāda*), which is elsewhere contemplated as free from extremes and without arising or ceasing.
 - **Suchness and the mother of the Buddhas:** Subhūti and the Bhagavān teach that the suchness (*tathatā*) of the Tathāgata, of all phenomena, and of a bodhisattva is one undivided, unchanging suchness that neither increases nor decreases. The perfection of wisdom is called the mother and begetter of all past, present, and future Buddhas, the inexhaustible treasury of the Dharma, and the teacher that shows the world—identified with the five collections—as lacking intrinsic nature and neither breaking up nor crumbling away.
@@ -128,12 +128,12 @@ Then indeed āyuṣmān Subhūti, knowing with his mind indeed, through the powe
 5.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the `hetu` (primary cause) of that?
+Why is that?
 
 5.3 yo hi tathāgatena dharmo deśitaḥ, tatra dharmadeśanāyāṃ śikṣamāṇās te tāṃ dharmatāṃ sākṣātkurvanti dhārayanti, tāṃ dharmatāṃ sākṣātkṛtya dhārayitvā yad yad eva bhāṣante, yad yad eva deśayanti, yad yad eva upadiśanti, yad yad evodīrayanti, yad yad eva prakāśayanti, yad yad eva saṃprakāśayanti, sarvaṃ taddharmatayā aviruddham |  
 *️⃣🤟🚹⨀①(yad) ⏏️(hi) 🚹⨀③(tathāgata) 🚹⨀①(dharma) 🚹⨀①🔽(ta)(deśita) ⏏️(tatra) 🚺⨀⑦🆎(dharma+deśanā) 🚹⨂①🔽(māna)(śikṣamāṇa) *️⃣🤟🚹⨂①(tad) *️⃣🤟🚺⨀②(tad) 🚺⨀②🔽(tā)(dharmatā) 🚹⨀⑤(sākṣātkṛ) 🚻⨀①(vanti) 🟢⨂🤟▶️(dhārayati) *️⃣🤟🚺⨀②(tad) 🚺⨀②🔽(tā)(dharmatā) 🚹⨀⓪🆎(sākṣātkṛ+tya) 🔽(tvā)(dhārayati) *️⃣🤟🚻⨀②(yad) *️⃣🤟🚻⨀②(yad) ⏏️(eva) 🔵⨂🤟▶️(bhāṣate) *️⃣🤟🚻⨀②(yad) *️⃣🤟🚻⨀②(yad) ⏏️(eva) 🟢⨂🤟▶️(deśayati) *️⃣🤟🚻⨀②(yad) *️⃣🤟🚻⨀②(yad) ⏏️(eva) 🟢⨂🤟▶️(upadiśati) *️⃣🤟🚻⨀②(yad) *️⃣🤟🚻⨀②(yad) ⏏️(eva) 🟢⨂🤟▶️(udīrayati) *️⃣🤟🚻⨀②(yad) *️⃣🤟🚻⨀②(yad) ⏏️(eva) 🟢⨂🤟▶️(prakāśayati) *️⃣🤟🚻⨀②(yad) *️⃣🤟🚻⨀②(yad) ⏏️(eva) 🟢⨂🤟▶️(saṃprakāśayati) *️⃣🤟🚻⨀①(sarva) 🚺⨀③🔽(tā)🆎(tad+dharma) 🚻⨀①🔽(ta)🆎(na+viruddha)  
 which | for | by the Tathāgata | teaching | taught | in that | in the teaching of the dharma | training | they | that | nature of dharmas | realise | do | uphold | that | nature of dharmas | having realised | having upheld | whatever | whatever | indeed | speak | whatever | whatever | indeed | teach | whatever | whatever | indeed | instruct | whatever | whatever | indeed | utter | whatever | whatever | indeed | expound | whatever | whatever | indeed | fully expound | all | with that nature of dharmas | unopposed  
-For, whatever Dharma has been taught by the Tathāgata, training in that teaching of the Dharma, they directly realise and uphold that nature of phenomena; having directly realised and upheld that nature of phenomena, whatever indeed they speak, whatever indeed they teach, whatever indeed they instruct, whatever indeed they utter, whatever indeed they reveal, and whatever indeed they thoroughly reveal, all of it is unopposed to that nature of phenomena.
+For, whatever Dharma has been taught by the Tathāgata, progressing in that teaching of the Dharma, they directly realise and uphold that nature of phenomena; having directly realised and upheld that nature of phenomena, whatever indeed they speak, whatever indeed they teach, whatever indeed they instruct, whatever indeed they utter, whatever indeed they reveal, and whatever indeed they thoroughly reveal, all of it is unopposed to that nature of phenomena.
 
 5.4 tathāgatadharmadeśanāyā eva āyuṣman śāriputra eṣa niṣyandaḥ yat te kulaputropadiśantas tāṃ dharmatāṃ dharmatayā na virodhayanti ||  
 ⏏️(tathā) 🚺⨀⑥🆎(na+gata+dharma+deśanā) ⏏️(eva) 🚹⨀⓪(āyuṣmat) 🚻⨀⓪🆎(śāri+putra) *️⃣🤟🚹⨀①(etad) 🚹⨀①(niṣyanda) *️⃣🤟🚻⨀①(yad) *️⃣🤟🚹⨂①(tad) 🚹⨂①🆎(kula+putra) 🚹⨂①🔽(at)(upadiśat) *️⃣🤟🚺⨀②(tad) 🚺⨀②🔽(tā)(dharmatā) 🚺⨀③🔽(tā)(dharmatā) ⏏️(na) 🟢⨂🤟▶️(virodhayati)  
@@ -188,12 +188,12 @@ If he stands thus, this indeed is his admonition and instruction."
 7.1 punar aparaṃ bhagavan bodhisattvena mahāsattvena prajñāpāramitāyāṃ caratā prajñāpāramitāyāṃ bhāvayatā evaṃ śikṣitavyaṃ yathā asau śikṣyamāṇas tenāpi bodhicittena na manyeta |  
 ⏏️(punar) *️⃣🤟🚻⨀②🆎(na+para) 🚹⨀⓪(bhagavat) 🚹⨀③(bodhisattva) 🚹⨀③(mahāsattva) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀③🔽(at)(carat) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀③🔽(at)(bhāvayat) ⏏️(evam) 🚻⨀①🔽(tavya)(śikṣitavya) ⏏️(yathā) *️⃣🤟🚹⨀①(adas) 🚹⨀①🔽(māna)(śikṣamāṇa) *️⃣🤟🚻⨀③(tad) ⏏️(api) 🚻⨀③🆎(bodhi+citta) ⏏️(na) 🟢⨀🤟⏯(manyate)  
 again | further | Bhagavan | by a bodhisattva | by a mahāsattva | in perfection of wisdom | by one practising | in perfection of wisdom | by one cultivating | thus | to be trained | so that | he | training | with that | even | with the mind of awakening | not | should conceive  
-"Furthermore, Bhagavān, a bodhisattva, mahāsattva coursing in the prajñāpāramitā and cultivating the prajñāpāramitā should train in such a way that, while training, he does not conceive pride even by that mind of awakening.
+"Furthermore, Bhagavān, a bodhisattva, mahāsattva coursing in the prajñāpāramitā and cultivating the prajñāpāramitā should train in such a way that, while progressing, he does not conceive pride even by that mind of awakening.
 
 7.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 7.3 tathā hi - tac cittam acittam |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚻⨀①(tad) 🚻⨀①(citta) 🚻⨀①🔽(ta)🆎(na+citta)  
@@ -283,7 +283,7 @@ here | indeed | in perfection of wisdom | by one endowed with skill in means | f
 12.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 12.3 ihaiva hi prajñāpāramitāyāṃ vistareṇa sarvabodhisattvadharmopadiṣṭāḥ, yatra bodhisattvena mahāsattvena śikṣitavyaṃ yogam āpattavyam |  
 ⏏️(iha) ⏏️(eva) ⏏️(hi) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀③(vistara) 🚹⨂①🔽(ta)🆎(sarva+bodhisattva+dharma+upadiṣṭa) ⏏️(yatra) 🚹⨀③(bodhisattva) 🚹⨀③(mahāsattva) 🚻⨀①🔽(tavya)(śikṣitavya) 🚹⨀②(yoga) 🚻⨀①🔽(tavya)(āpattavya)  
@@ -303,7 +303,7 @@ In this very prajñāpāramitā indeed, endowed with skill in means, one should 
 12.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 12.7 ihaiva hi prajñāpāramitāyāṃ vistareṇa sarvabuddhadharmā upadiṣṭāḥ, yatra bodhisattvena mahāsattvena śikṣitavyaṃ yogam āpattavyam ||  
 ⏏️(iha) ⏏️(eva) ⏏️(hi) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀③(vistara) 🚹⨂①🆎(sarva+buddha+dharma) 🚹⨂①🔽(ta)(upadiṣṭa) ⏏️(yatra) 🚹⨀③(bodhisattva) 🚹⨀③(mahāsattva) 🚻⨀①🔽(tavya)(śikṣitavya) 🚹⨀②(yoga) 🚻⨀①🔽(tavya)(āpattavya)  
@@ -333,7 +333,7 @@ Yet indeed furthermore, Bhagavān, even that name is neither fixed nor unfixed, 
 14.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 14.2 avidyamānatvena tasya nāmadheyasya |  
 🚻⨀③🆎(na+vidyamānatva) *️⃣🤟🚻⨀⑥(tad) 🚻⨀⑥🆎(nāma+dheya)  
@@ -363,7 +363,7 @@ Furthermore, Bhagavān, a bodhisattva, mahāsattva coursing in the prajñāpāra
 15.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 15.2 saced rūpe tiṣṭhati, rūpābhisaṃskāre carati, na carati prajñāpāramitāyām |  
 ⏏️(saced) 🚻⨀⑦(rūpa) 🟢⨀🤟▶️(tiṣṭhati) 🚹⨀⑦🆎(rūpa+abhisaṃskāra) 🟢⨀🤟▶️(carati) ⏏️(na) 🟢⨀🤟▶️(carati) 🚺⨀⑦🆎(prajñā+pāramitā)  
@@ -383,7 +383,7 @@ If he takes a stand in vijñāna, he courses in the abhisaṃskāra of vijñāna
 15.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 15.6 na hi abhisaṃskāre caran prajñāpāramitāṃ parigṛhṇāti, nāpi prajñāpāramitāyāṃ yogam āpadyate, nāpi prajñāpāramitāṃ paripūrayate |  
 ⏏️(na) ⏏️(hi) 🚹⨀⑦(abhisaṃskāra) 🚹⨀①🔽(at)(carat) 🚺⨀②🆎(prajñā+pāramitā) 🟢⨀🤟▶️(parigṛhṇāti) ⏏️(na) ⏏️(api) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀②(yoga) 🔵⨀🤟▶️(āpadyate) ⏏️(na) ⏏️(api) 🚺⨀②🆎(prajñā+pāramitā) 🔵⨀🤟▶️(paripūrayati)  
@@ -398,7 +398,7 @@ Not completing the prajñāpāramitā, he will not go forth to all-knowingness, 
 15.8 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 15.9 rūpaṃ hi aparigṛhītaṃ prajñāpāramitāyām |  
 🚻⨀①(rūpa) ⏏️(hi) 🚻⨀①🔽(ta)🆎(na+parigṛhīta) 🚺⨀⑦🆎(prajñā+pāramitā)  
@@ -673,7 +673,7 @@ The bodhisattva, mahāsattva who trains in this, he will go forth to all-knowing
 22.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 22.5 ajātā hy anirjātā hy āyuṣman śāriputra sarvadharmāḥ |  
 🚹⨂①🔽(ta)🆎(na+jāta) ⏏️(hi) 🚹⨂①🆎(na+nirjāta) ⏏️(hi) 🚹⨀⓪(āyuṣmat) 🚹⨀⓪(śāriputra) 🚹⨂①🆎(sarva+dharma)  
@@ -848,7 +848,7 @@ For, while coursing, he does not approach 'I course', does not approach 'I do no
 26.4 tat kasya hetor nopaiti?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu) ⏏️(na) 🟢⨀🤟▶️(upaiti)  
 that | of what | of primary cause | not | approaches  
-What is the hetu that he does not approach them?
+Why does he not approach them?
 
 26.5 sarvadharmā hy anupagatā anupāttāḥ |  
 🚹⨀①🆎(sarva+dharman) ⏏️(hi) 🚹⨂①🆎(na+upagacchati) 🚹⨂①🔽(ta)🆎(na+upātta)  
@@ -893,7 +893,7 @@ Subhūti said: "Indeed not so, āyuṣmān Śāriputra.
 28.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 28.5 tam api hi sa kulaputraḥ samādhiṃ na jānāti, na saṃjānīte |  
 *️⃣🤟🚹⨀②(tad) ⏏️(api) ⏏️(hi) *️⃣🤟🚹⨀①(tad) 🚹⨀①🆎(kula+putra) 🚹⨀②(samādhi) ⏏️(na) 🟢⨀🤟▶️(jānāti) ⏏️(na) 🔵⨀🤟▶️(saṃjānāti)  
@@ -913,7 +913,7 @@ For that son of good family does not even know that samādhi, nor does he apperc
 28.8 tat kasya hetor na jānāti na saṃjānīte?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu) ⏏️(na) 🟢⨀🤟▶️(jānāti) ⏏️(na) 🔵⨀🤟▶️(saṃjānāti)  
 that | of what | of primary cause | not | knows | not | recognises  
-What is the hetu that he does not know it and does not apperceive it?
+Why does he not know it and not apperceive it?
 
 28.9 avidyamānatvena tasya samādhes taṃ samādhiṃ na jānāti na saṃjānīte |  
 🚻⨀③🆎(na+vidyamānatva) *️⃣🤟🚹⨀⑥(tad) 🚹⨀⑥(samādhi) *️⃣🤟🚹⨀②(tad) 🚹⨀②(samādhi) ⏏️(na) 🟢⨀🤟▶️(jānāti) ⏏️(na) 🔵⨀🤟▶️(saṃjānāti)  
@@ -943,37 +943,37 @@ And thus should a bodhisattva, mahāsattva train herein.
 28.14 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 28.15 evaṃ hi śikṣamāṇo bodhisattvo mahāsattvaḥ prajñāpāramitāyāṃ śikṣate ||  
 ⏏️(evam) ⏏️(hi) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀⑦🆎(prajñā+pāramitā) 🔵⨀🤟▶️(śikṣate)  
 thus | for | training | bodhisattva | mahāsattva | in the perfection of wisdom | trains  
-For training thus indeed, a bodhisattva, mahāsattva trains in the prajñāpāramitā."
+For progressing thus indeed, a bodhisattva, mahāsattva trains in the prajñāpāramitā."
 
 29.1 atha khalv āyuṣmān śāriputro bhagavantam etad avocat - evaṃ śikṣamāṇo bhagavan bodhisattvo mahāsattvaḥ prajñāpāramitāyāṃ śikṣate?  
 ⏏️(atha) ⏏️(khalu) 🚹⨀①(āyuṣmat) 🚹⨀①(śāriputra) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(bhagavat) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀⑦🆎(prajñā+pāramitā) 🔵⨀🤟▶️(śikṣate)  
 then | indeed | āyuṣmān | Śāriputra | Bhagavān | this | said | thus | training | Bhagavan | bodhisattva | mahāsattva | in the perfection of wisdom | trains  
-Then indeed āyuṣmān Śāriputra said this to the Bhagavān: "Training thus, Bhagavān, does a bodhisattva, mahāsattva train in the prajñāpāramitā?"
+Then indeed āyuṣmān Śāriputra said this to the Bhagavān: "Progressing thus, Bhagavān, does a bodhisattva, mahāsattva train in the prajñāpāramitā?"
 
 29.2 evam ukte bhagavān āyuṣmantaṃ śāriputram etad avocat - evaṃ śikṣamāṇaḥ śāriputra bodhisattvo mahāsattvaḥ prajñāpāramitāyāṃ śikṣate ||  
 ⏏️(evam) 🚻⨀⑦🔽(ta)(ukta) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚻⨀①🆎(śāri+putra) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(śāriputra) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀⑦🆎(prajñā+pāramitā) 🔵⨀🤟▶️(śikṣate)  
 thus | when spoken | Bhagavān | āyuṣmān | Śāriputra | this | said | thus | training | Śāriputra | bodhisattva | mahāsattva | in the perfection of wisdom | trains  
-When this had been said, the Bhagavān said this to āyuṣmān Śāriputra: "Training thus, Śāriputra, a bodhisattva, mahāsattva trains in the prajñāpāramitā."
+When this had been said, the Bhagavān said this to āyuṣmān Śāriputra: "Progressing thus, Śāriputra, a bodhisattva, mahāsattva trains in the prajñāpāramitā."
 
 30.1 evam ukte āyuṣmān śāriputro bhagavantam etad avocat - evaṃ śikṣamāṇo bhagavan bodhisattvo mahāsattvaḥ katamasmin dharme śikṣate?  
 ⏏️(evam) 🚻⨀⑦🔽(ta)(ukta) 🚹⨀①(āyuṣmat) 🚹⨀①(śāriputra) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(bhagavat) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) *️⃣🤟🚹⨀⑦(katama) 🚹⨀⑦(dharma) 🔵⨀🤟▶️(śikṣate)  
 thus | when spoken | āyuṣmān | Śāriputra | Bhagavān | this | said | thus | training | Bhagavan | bodhisattva | mahāsattva | in which | in a phenomenon | trains  
-When this had been said, āyuṣmān Śāriputra said this to the Bhagavān: "Training thus, Bhagavān, in which phenomenon does a bodhisattva, mahāsattva train?"
+When this had been said, āyuṣmān Śāriputra said this to the Bhagavān: "Progressing thus, Bhagavān, in which phenomenon does a bodhisattva, mahāsattva train?"
 
 30.2 evam ukte bhagavān āyuṣmantaṃ śāriputram etad avocat evaṃ śikṣamāṇaḥ śāriputra bodhisattvo mahāsattvo na kasmiṃścid dharme śikṣate |  
 ⏏️(evam) 🚻⨀⑦🔽(ta)(ukta) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚻⨀①🆎(śāri+putra) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(śāriputra) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) ⏏️(na) *️⃣🤟🚹⨀⑦(kaścit) 🚹⨀⑦(dharma) 🔵⨀🤟▶️(śikṣate)  
 thus | when spoken | Bhagavān | āyuṣmān | Śāriputra | this | said | thus | training | Śāriputra | bodhisattva | mahāsattva | not | in any | in a phenomenon | trains  
-When this had been said, the Bhagavān said this to āyuṣmān Śāriputra: "Training thus, Śāriputra, a bodhisattva, mahāsattva does not train in any phenomenon whatsoever.
+When this had been said, the Bhagavān said this to āyuṣmān Śāriputra: "Progressing thus, Śāriputra, a bodhisattva, mahāsattva does not train in any phenomenon whatsoever.
 
 30.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 30.4 na hi te śāriputra dharmās tathā saṃvidyante yathā bālapṛthagjanā aśrutavanto 'bhiniviṣṭāḥ |  
 ⏏️(na) ⏏️(hi) *️⃣🤟🚹⨂①(tad) 🚹⨀⓪(śāriputra) 🚹⨂①(dharma) ⏏️(tathā) 🔵⨂🤟▶️(saṃvidyate) ⏏️(yathā) 🚹⨂①🆎(bāla+pṛthagjana) 🚹⨂①🔽(tavat)🆎(na+śrutavat) 🚹⨂①🔽(ta)(abhiniviṣṭa)  
@@ -1053,22 +1053,22 @@ Bodhisattvas, mahāsattvas, on the other hand, Śāriputra, are indeed not fixat
 32.1 evam ukte āyuṣmān śāriputro bhagavantam etad avocat - evaṃ śikṣamāṇo bhagavan bodhisattvo mahāsattvaḥ sarvajñatāyāṃ śikṣate?  
 ⏏️(evam) 🚻⨀⑦🔽(ta)(ukta) 🚹⨀①(āyuṣmat) 🚹⨀①(śāriputra) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(bhagavat) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀⑦🔽(tā)(sarvajñatā) 🔵⨀🤟▶️(śikṣate)  
 thus | when spoken | āyuṣmān | Śāriputra | Bhagavān | this | said | thus | training | Bhagavan | bodhisattva | mahāsattva | in being All Knowing | trains  
-When this had been said, āyuṣmān Śāriputra said this to the Bhagavān: "Training thus, Bhagavān, does a bodhisattva, mahāsattva train in all-knowingness?"
+When this had been said, āyuṣmān Śāriputra said this to the Bhagavān: "Progressing thus, Bhagavān, does a bodhisattva, mahāsattva train in all-knowingness?"
 
 32.2 bhagavān āha - evaṃ śikṣamāṇaḥ śāriputra bodhisattvo mahāsattvaḥ sarvajñatāyām api na śikṣate |  
 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha) ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(śāriputra) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀⑦🔽(tā)(sarvajñatā) ⏏️(api) ⏏️(na) 🔵⨀🤟▶️(śikṣate)  
 Bhagavān | said | thus | training | Śāriputra | bodhisattva | mahāsattva | in being All Knowing | even | not | trains  
-The Bhagavān said: "Training thus, Śāriputra, a bodhisattva, mahāsattva does not even train in all-knowingness.
+The Bhagavān said: "Progressing thus, Śāriputra, a bodhisattva, mahāsattva does not even train in all-knowingness.
 
 32.3 evaṃ śikṣamāṇaḥ śāriputra bodhisattvo mahāsattvaḥ sarvadharmeṣu śikṣate |  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(śāriputra) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨂⑦🆎(sarva+dharma) 🔵⨀🤟▶️(śikṣate)  
 thus | training | Śāriputra | bodhisattva | mahāsattva | in all phenomena | trains  
-Training thus, Śāriputra, a bodhisattva, mahāsattva trains in all phenomena.
+Progressing thus, Śāriputra, a bodhisattva, mahāsattva trains in all phenomena.
 
 32.4 evaṃ śikṣamāṇaḥ śāriputra bodhisattvo mahāsattvaḥ sarvajñatāyāṃ śikṣate, sarvajñatāyā āsannībhavati, sarvajñatāyāṃ niryāsyati ||  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(śāriputra) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀⑦🔽(tā)(sarvajñatā) 🔵⨀🤟▶️(śikṣate) 🚺⨀⑥🔽(tā)(sarvajñatā) 🚻⨀①🆎(āsanna+bhavati) 🚺⨀⑦🔽(tā)(sarvajñatā) 🟢⨀🤟⏭(niryāti)  
 thus | training | Śāriputra | bodhisattva | mahāsattva | in being All Knowing | trains | to being All Knowing | approaches | in being All Knowing | will go forth  
-Training thus, Śāriputra, a bodhisattva, mahāsattva trains in all-knowingness, draws near to all-knowingness, and will go forth to all-knowingness."
+Progressing thus, Śāriputra, a bodhisattva, mahāsattva trains in all-knowingness, draws near to all-knowingness, and will go forth to all-knowingness."
 
 33.1 atha khalv āyuṣmān subhūtir bhagavantam etad avocat - yo bhagavan evaṃ paripṛcchet - kim ayaṃ māyāpuruṣāḥ sarvajñatāyāṃ śikṣiṣyate, sarvajñatāyā āsannībhaviṣyati, sarvajñatāyāṃ niryāsyatīti?  
 ⏏️(atha) ⏏️(khalu) 🚹⨀①(āyuṣmat) 🚹⨀①(subhūti) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) *️⃣🤟🚹⨀①(yad) 🚹⨀⓪(bhagavat) ⏏️(evam) 🟢⨀🤟⏯(paripṛcchati) ⏏️(kim) *️⃣🤟🚹⨀①(idam) 🚹⨂①🆎(māyā+puruṣa) 🚺⨀⑦🔽(tā)(sarvajñatā) 🔵⨀🤟⏭(śikṣate) 🚺⨀⑥🔽(tā)(sarvajñatā) 🚻⨀⑦🆎(āsanna+bhaviṣyat) 🚺⨀⑦🔽(tā)(sarvajñatā) 🟢⨀🤟⏭(niryāti) ⏏️(iti)  
@@ -1158,12 +1158,12 @@ When this had been said, āyuṣmān Subhūti said this to the Bhagavān: "So it
 34.3 tena hi bhagavan bodhisattvena mahāsattvena prajñapāramitāyāṃ śikṣamāṇena māyāpuruṣeṇeva śikṣitavyaṃ bhavaty anuttarāyāṃ samyaksaṃbodhau |  
 *️⃣🤟🚻⨀③(tad) ⏏️(hi) 🚹⨀⓪(bhagavat) 🚹⨀③(bodhisattva) 🚹⨀③(mahāsattva) 🚺⨀⑦🆎(prajña+pāra+mita) 🚹⨀③🔽(māna)(śikṣamāṇa) 🚹⨀③🆎(māyā+puruṣa) ⏏️(eva) 🚻⨀①🔽(tavya)(śikṣitavya) 🟢⨀🤟▶️(bhavati) 🚺⨀⑦🆎(na+uttara) 🚺⨀⑦🆎(samyak+saṃbodhi)  
 by that | indeed | Bhagavan | by a bodhisattva | by a mahāsattva | in the perfection of wisdom | training | by a man of illusion | indeed | to be trained | becomes | in unsurpassed | in perfect awakening  
-Therefore indeed, Bhagavān, a bodhisattva, mahāsattva training in the perfection of wisdom must train as an illusory man indeed in unsurpassed samyaksaṃbodhi.
+Therefore indeed, Bhagavān, a bodhisattva, mahāsattva progressing in the perfection of wisdom must train as an illusory man indeed in unsurpassed samyaksaṃbodhi.
 
 34.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 34.5 sa eva hi bhagavan māyāpuruṣo dhārayitavyo yad uta pañcopādānaskandhāḥ |  
 *️⃣🤟🚹⨀①(tad) ⏏️(eva) ⏏️(hi) 🚹⨀⓪(bhagavat) 🚹⨀①🆎(māyā+puruṣa) 🚹⨀①🔽(tavya)(dhārayitavya) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚹⨂①🆎(pañca+upādāna+skandha)  
@@ -1173,7 +1173,7 @@ For, Bhagavān, that very illusory man is to be borne in mind, namely the five c
 34.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 34.7 tathā hi bhagavan māyopamaṃ rūpamuktaṃ bhagavatā |  
 ⏏️(tathā) ⏏️(hi) 🚹⨀⓪(bhagavat) 🚻⨀①🆎(māyā+upama) 🚻⨀①🔽(ta)🆎(rūpa+mukta) 🚹⨀③(bhagavat)  
@@ -1268,7 +1268,7 @@ When this had been said, the Bhagavān said this to āyuṣmān Subhūti: "The w
 37.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 37.5 sarvadharmāṇāṃ hi subhūte bodhisattvo mahāsattvo 'saktatāyāṃ śikṣate |  
 🚹⨂⑥🆎(sarva+dharma) ⏏️(hi) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀⑦🔽(tā)(asaktatā) 🔵⨀🤟▶️(śikṣate)  
@@ -1333,7 +1333,7 @@ Even regarding that citta of `bodhi` (awakening), Bhagavān — the citta of All
 40.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 40.4 tathā hi tatsarvajñatācittam anāsravam aparyāpannaṃ tat, yad api tatsarvajñatācittam anāsravam aparyāpannam |  
 ⏏️(tathā) ⏏️(hi) 🚻⨀①🆎(tad+sarvajñatā+citta) 🚻⨀①🆎(na+āsrava) 🚻⨀①🆎(na+pari+āpanna) *️⃣🤟🚻⨀①(tad) *️⃣🤟🚻⨀①(yad) ⏏️(api) 🚻⨀①🆎(tad+sarvajñatā+citta) 🚻⨀①🆎(na+āsrava) 🚻⨀①🆎(na+pari+āpanna)  
@@ -1438,7 +1438,7 @@ and yet there is not any sattva who has attained complete extinguishment, nor an
 44.7 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 44.8 dharmataiṣā subhūte dharmāṇāṃ māyādharmatām upādāya syāt |  
 ⏏️(dharmatas) *️⃣🤟🚺⨀①(etad) 🚹⨀⓪(subhūti) 🚹⨂⑥(dharma) 🚺⨀②🔽(tā)🆎(māyā+dharma) 🔽(ya)(upādadāti) 🟢⨀🤟⏯(asti)  
@@ -1498,7 +1498,7 @@ Truly, this bodhisattva, this mahāsattva, is to be known as armoured in non-arm
 46.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 46.5 akṛtā hi subhūte sarvajñatā avikṛtā anabhisaṃskṛtā |  
 🚺⨀①🔽(ta)🆎(na+kṛta) ⏏️(hi) 🚹⨀⓪(subhūti) 🚺⨀①🔽(tā)(sarvajñatā) 🚺⨀①🔽(ta)🆎(na+vikṛta) 🚺⨀①🆎(na+abhisaṃskṛta)  
@@ -1518,7 +1518,7 @@ When this had been said, āyuṣmān Subhūti said this to the Bhagavān: So it 
 47.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 47.3 tathā hi bhagavan rūpam abaddham amuktam |  
 ⏏️(tathā) ⏏️(hi) 🚹⨀⓪(bhagavat) 🚻⨀①(rūpa) 🚻⨀①🔽(ta)🆎(na+baddha) 🚻⨀①🔽(ta)🆎(na+mukta)  
@@ -1643,7 +1643,7 @@ Whatever is the suchness of vijñāna of an illusory man, āyuṣmān Pūrṇa, 
 49.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 49.7 asadbhūtatvād abaddhā amuktā, viviktatvād abaddhā amuktā, anutpannatvād abaddhā amuktā |  
 🚻⨀⑤🔽(tva)🆎(na+sadbhūta) 🚺⨀①🔽(ta)🆎(na+baddha) 🚺⨀①🔽(ta)🆎(na+mukta) 🚻⨀⑤🔽(tva)(viviktatva) 🚺⨀①🔽(ta)🆎(na+baddha) 🚺⨀①🔽(ta)🆎(na+mukta) 🚻⨀⑤🔽(tva)🆎(na+utpanna) 🚺⨀①🔽(ta)🆎(na+baddha) 🚺⨀①🔽(ta)🆎(na+mukta)  
@@ -1778,7 +1778,7 @@ Nor has anyone gone forth by that great vehicle, nor will anyone go forth, nor i
 51.9 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 51.10 yaś ca niryāyāt, yena ca niryāyāt, ubhāv etau dharmau na vidyete nopalabhyete |  
 *️⃣🤟🚹⨀①(yad) ⏏️(ca) 🟢⨀🤟⏯(niryāti) *️⃣🤟🚻⨀③(yad) ⏏️(ca) 🟢⨀🤟⏯(niryāti) *️⃣🤟🚹⨁①(ubha) *️⃣🤟🚹⨁①(etad) 🚹⨁①(dharma) ⏏️(na) 🔵⨁🤟▶️(vidyate) ⏏️(na) 🔽(ya)(upalabhate) *️⃣🤟🚹⨂①(etad)  
@@ -1888,7 +1888,7 @@ Moreover indeed, Bhagavān, a bodhisattva does not obtain from the prior limit, 
 54.3 tat kasya hetor nopaiti?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu) ⏏️(na) 🟢⨀🤟▶️(upaiti)  
 that | of what | of primary cause | not | approaches  
-Because of what hetu does he not obtain?
+Why does he not obtain?
 
 54.4 rūpāparyantatayā hi bodhisattvāparyantatā veditavyā, evaṃ vedanāsaṃjñāsaṃskārāḥ |  
 🚺⨀③🔽(tā)🆎(rūpa+na+paryanta) ⏏️(hi) 🚹⨂①(bodhisattva) 🚺⨀①🔽(tā)🆎(na+paryanta) 🚺⨀①🔽(tavya)(veditavya) ⏏️(evam) 🚹⨂①🆎(vedanā+saṃjñā+saṃskāra)  
@@ -2023,7 +2023,7 @@ this bodhisattva, this mahāsattva, contemplates the prajñāpāramitā.
 57.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 57.4 yasmin hi samaye bhagavan bodhisattvo mahāsattvaḥ imān dharmān prajñāpāramitāyāṃ vyupaparīkṣate, tasmin samaye na rūpam upaiti, na rūpam upagacchati, na rūpasyotpādaṃ samanupaśyati, na rūpasya nirodhaṃ samanupaśyati |  
 *️⃣🤟🚹⨀⑦(yad) ⏏️(hi) 🚹⨀⑦(samaya) 🚹⨀⓪(bhagavat) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) *️⃣🤟🚹⨂②(idam) 🚹⨂②(dharma) 🚺⨀⑦🆎(prajñā+pāramitā) 🔵⨀🤟▶️(vyupaparīkṣate) *️⃣🤟🚹⨀⑦(tad) 🚹⨀⑦(samaya) ⏏️(na) 🚻⨀②(rūpa) 🟢⨀🤟▶️(upaiti) ⏏️(na) 🚻⨀②(rūpa) 🟢⨀🤟▶️(upagacchati) ⏏️(na) 🚻⨀⑥(rūpa) 🚹⨀②(utpāda) 🟢⨀🤟▶️(samanupaśyati) ⏏️(na) 🚻⨀⑥(rūpa) 🚹⨀②(nirodha) 🟢⨀🤟▶️(samanupaśyati)  
@@ -2043,7 +2043,7 @@ He does not approach vijñāna, he does not go up to vijñāna, he does not beho
 57.7 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 57.8 tathā hi yo rūpasyānutpādo na tad rūpam |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨀①(yad) 🚻⨀⑥(rūpa) 🚹⨀①🆎(na+utpāda) ⏏️(na) *️⃣🤟🚻⨀①(tad) 🚻⨀①(rūpa)  
@@ -2113,7 +2113,7 @@ He does not approach vijñāna, he does not go up to vijñāna, he does not beho
 59.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 59.4 tathā hi yo rūpasyānutpādo na tadrūpam |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨀①(yad) 🚻⨀⑥(rūpa) 🚹⨀①🆎(na+utpāda) ⏏️(na) 🚻⨀①🆎(tad+rūpa)  
@@ -2188,7 +2188,7 @@ When this had been said, āyuṣmān Subhūti said this to āyuṣmān Śāriput
 60.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 60.6 na hi āyuṣman śāriputra duṣkarasaṃjñāṃ janayitvā śakyo 'prameyāṇām asaṃkhyeyānāṃ sattvānām arthaḥ kartum |  
 ⏏️(na) ⏏️(hi) 🚹⨀⓪(āyuṣmat) 🚹⨀⓪(śāriputra) 🚺⨀②🆎(duṣkara+saṃjña) 🔽(tvā)(janayati) 🚹⨀①🔽(ya)(śakya) 🚹⨂⑥🔽(ya)🆎(na+prameya) 🚹⨂⑥🔽(ya)🆎(na+saṃkhyeya) 🚹⨂⑥(sattva) 🚹⨀⑤(arth) 🔽(tum)(karoti)  
@@ -2383,7 +2383,7 @@ When this had been said, āyuṣmān Śāriputra said this to āyuṣmān Subhū
 66.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 66.3 tathā hy āyuṣmān subhūtiḥ sthaviro yato yata eva paripraśnīkriyate, tatastata eva niḥsarati, dharmatāyāś ca na calati, tāṃ ca dharmatāṃ na virodhayati |  
 ⏏️(tathā) ⏏️(hi) 🚹⨀①(āyuṣmat) 🚹⨀①(subhūti) 🚹⨀①(sthavira) ⏏️(yatas) ⏏️(yatas) ⏏️(eva) 🚹⨀①🆎(paripraśnī+kriya+ta) ⏏️(tatas) ⏏️(tatas) ⏏️(eva) 🟢⨀🤟▶️(nissarati) 🚺⨀⑤🔽(tā)(dharmatā) ⏏️(ca) ⏏️(na) 🟢⨀🤟▶️(calati) *️⃣🤟🚺⨀②(tad) ⏏️(ca) 🚺⨀②🔽(tā)(dharmatā) ⏏️(na) 🟢⨀🤟▶️(virodhayati)  
@@ -2403,7 +2403,7 @@ From whatever quarter they are questioned, from that very quarter they emerge, a
 66.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 66.7 yathāpi nāmāniśritattvāt sarvadharmāṇām |  
 ⏏️(yathāpi) ?(nāmāniśritattvāt) 🚹⨂⑥🆎(sarva+dharma)  
@@ -2458,7 +2458,7 @@ then, this sattva so, all sattvas too will be not separated from the dwelling of
 68.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 68.7 sarvasattvā api hy avirahitā manasikāreṇa viharanti ||  
 🚹⨂①🆎(sarva+sattva) ⏏️(api) ⏏️(hi) 🚹⨂①🔽(ta)🆎(na+virahita) 🚹⨀③🆎(manasi+kāra) 🟢⨂🤟▶️(viharati)  
@@ -2483,7 +2483,7 @@ Yet indeed the very meaning has been grasped by āyuṣmān Śāriputra through 
 69.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 69.5 sattvāsvabhāvatayā āyuṣman śāriputra manasikārāsvabhāvatā veditavyā |  
 🚹⨂①(sattva) *️⃣🤟🚺⨂⑦(idam) 🚺⨀③🔽(tā)(abhāvatā) 🚹⨀⓪(āyuṣmat) 🚹⨀⓪(śāriputra) 🚺⨀①🔽(tā)🆎(manasi+kārā+sva+bhāva) 🚺⨀①🔽(tavya)(veditavya)  
@@ -2585,7 +2585,7 @@ But those who have entered the certainty of rightness are not capable of generat
 74.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the `hetu` (primary cause) of that?
+"Why is that?
 
 74.2 baddhasīmāno hi te saṃsārasrotasaḥ |  
 🚹⨂①🆎(baddha+sīman) ⏏️(hi) *️⃣🤟🚹⨂①(tad) 🚻⨀⑥🆎(saṃsāra+srotas)  
@@ -2625,7 +2625,7 @@ When this had been said, āyuṣmān Subhūti said this to Bhagavān: "Bhagavān
 75.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 75.4 paurvakāṇāṃ hi bhagavaṃs tathāgatānām arhatāṃ samyaksaṃbuddhānām antike 'smadarthe bhagavān yathā brahmacaryaṃ bodhāya caran pūrvaṃ bodhisattvabhūta eva san, yaiḥ śrāvakair avavadito 'nuśiṣṭaś ca pāramitāsu, tatra bhagavatā caratā anuttaraṃ jñānam utpāditam |  
 🚹⨂⑥🔽(ka)🆎(paurva+ka) ⏏️(hi) 🚹⨀⓪(bhagavat) 🚹⨂⑥(tathāgata) 🚹⨂⑥(arhat) 🚹⨂⑥(samyaksaṃbuddha) 🚻⨀⑦(antika) *️⃣👆⚧⨂⑤(asmad) 🚻⨀⑦(artha) 🚹⨀①(bhagavat) ⏏️(yathā) 🚻⨀②🆎(brahma+carya) 🚹⨀④(bodha) 🚹⨀①🔽(at)(carat) ⏏️(pūrvam) 🚹⨀①🔽(ta)🆎(bodhisattva+bhūta) ⏏️(eva) 🚹⨀①🔽(at)(sat) *️⃣🤟🚹⨂③(yad) 🚹⨂③(śrāvaka) 🚹⨀①(avavadita) 🚹⨀①(anuśiṣṭa) ⏏️(ca) 🚺⨂⑦(pāramitā) ⏏️(tatra) 🚹⨀③(bhagavat) 🚹⨀③🔽(at)(carat) 🚻⨀①🆎(na+uttara) 🚻⨀①(jñāna) 🚻⨀①🔽(ta)(utpādita)  
@@ -2640,7 +2640,7 @@ even so, Bhagavān, we too should embrace and attend upon bodhisattvas, mahāsat
 75.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 75.7 asmābhir api hi bhagavan bodhisattvā mahāsattvā anuparigṛhītā anuparivāritāś ca, saṃparigṛhītāḥ saṃparivāritāś ca kṣipram anuttarāṃ samyaksaṃbodhim abhisaṃbudhyante ||  
 *️⃣👆⚧⨂③(asmad) ⏏️(api) ⏏️(hi) 🚹⨀⓪(bhagavat) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) 🚹⨂①🔽(ta)(anuparigṛhīta) 🚹⨂①(anuparivārita) ⏏️(ca) 🚹⨂①🔽(ta)(saṃparigṛhīta) 🚹⨂①(samparivārita) ⏏️(ca) ⏏️(kṣipram) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔵⨂🤟▶️(abhisaṃbudhyate)  
@@ -2985,7 +2985,7 @@ Then indeed āyuṣmān Subhūti, having known in his own mind the thought in th
 82.4 tat kasya hetor?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 82.5 apratiṣṭhitamānaso hi tathāgato 'rhan samyaksaṃbuddhaḥ |  
 🚹⨀①🆎(na+pratiṣṭhita+mānasa) ⏏️(hi) 🚹⨀①(tathāgata) 🚹⨀①(arhat) 🚹⨀①(samyaksaṃbuddha)  
@@ -3010,7 +3010,7 @@ Thinking, 'Just as the standing of a Tathāgata is, so shall I stand, and so sha
 83.3 evaṃ hi śikṣamāṇo bodhisattvo mahāsattvo viharaty anena prajñāpāramitāvihāreṇāvirahitaś cānena manasikāreṇeti ||  
 ⏏️(evam) ⏏️(hi) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🟢⨀🤟▶️(viharati) *️⃣🤟🚹⨀③(idam) 🚹⨀③🆎(prajñā+pāramitā+vihāra) 🚹⨀①🔽(ta)🆎(na+virahita) 🚹⨀③(cāna) 🚹⨀③🆎(manasi+kāra) ⏏️(iti)  
 thus | for | training | bodhisattva | mahāsattva | abides | by this | by the abiding of the perfection of wisdom | not separated | and from this | from mental attention | thus  
-For training thus, a bodhisattva, a mahāsattva, dwells in this dwelling of the perfection of wisdom and is not separated from this attention."
+For progressing thus, a bodhisattva, a mahāsattva, dwells in this dwelling of the perfection of wisdom and is not separated from this attention."
 
 84.1 atha khalu tatra parṣadi keṣāṃcid devaputrāṇām etad abhūt - yāni tāni yakṣāṇāṃ yakṣabhāṣitāni yakṣarutāni yakṣapadāni yakṣamantritāni yakṣapravyāhṛtāni, tāni vijñāyante jalpyamānāni |  
 ⏏️(atha) ⏏️(khalu) ⏏️(tatra) 🚺⨀⑦(parṣad) *️⃣🤟🚹⨂⑥(kaścit) 🚹⨂⑥🆎(deva+putra) *️⃣🤟🚻⨀①(etad) 🟢⨀🤟⏮(bhavati) *️⃣🤟🚻⨂①(yad) *️⃣🤟🚻⨂①(tad) 🚹⨂⑥(yakṣa) 🚻⨂①🔽(ta)🆎(yakṣa+bhāṣita) 🚻⨂①🔽(ta)🆎(yakṣa+ruta) 🚻⨂①🆎(yakṣa+pada) 🚻⨂①🔽(ta)🆎(yakṣa+mantrita) 🚻⨂①🔽(ta)🆎(yakṣa+pravyāhṛta) *️⃣🤟🚻⨂①(tad) 🔵⨂🤟▶️(vijñāyate) 🚻⨂①🔽(māna)(jalpyamānān)  
@@ -3085,7 +3085,7 @@ Then indeed āyuṣmān Subhūti, having known in his own mind the thought in th
 86.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 86.4 tathā hi te naiva śroṣyanti na ca sākṣātkariṣyanti ||  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨂①(tad) ⏏️(na) ⏏️(eva) 🟢⨂🤟⏭(śṛṇoti) ⏏️(na) ⏏️(ca) ⏏️(sa) 🚹⨀⑦🆎(akṣa+atka+riṣi+anta)  
@@ -3205,7 +3205,7 @@ Then indeed āyuṣmān Subhūti, the sthavira, said this to those sthavira: "Th
 90.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 90.3 tathā hi - atra na kaścid dharmaḥ sūcyate, na kaścid dharmaḥ paridīpyate, na kaścid dharmaḥ prajñapyate |  
 ⏏️(tathā) ⏏️(hi) ⏏️(atra) ⏏️(na) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(dharma) 🔵⨀🤟▶️(sūcyate) ⏏️(na) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(dharma) 🔵⨀🤟▶️(paridīpyate) ⏏️(na) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(dharma) 🔵⨀🤟▶️(prajñapyate)  
@@ -3250,7 +3250,7 @@ Then indeed Śakra, Indra of devas, having known in his own mind the thought in 
 92.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 92.3 na hi manonirjātāni kānicit puṣpāṇi, nāpi vṛkṣagulmalatānirjātāni |  
 ⏏️(na) ⏏️(hi) 🚻⨂①🆎(manas+nirjāta) *️⃣🤟🚻⨂①(kaścit) 🚺⨀①(pur) 🚻⨀①(pāṇin) ⏏️(na) ⏏️(api) 🚻⨂①🆎(vṛkṣa+gulma+latā+nirjāta)  
@@ -3300,7 +3300,7 @@ Thus should a bodhisattva, a mahāsattva, train herein.
 93.7 evaṃ śikṣamāṇaḥ kauśika bodhisattvo mahāsattvo na srotaāpattiphale śikṣate, na sakṛdāgāmiphale, nānāgāmiphale, nāhartve śikṣate, na pratyekabuddhatve śikṣate, na buddhatve śikṣate |  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(kauśika) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) ⏏️(na) 🚻⨀⑦🆎(srota+āpatti+phala) 🔵⨀🤟▶️(śikṣate) ⏏️(na) 🚻⨀⑦(sakṛdāgāmiphala) 🚻⨀⑦🆎(nāna+āgāmin+phala) ⏏️(na) 🚻⨀⑦🔽(tva)(ahartva) 🔵⨀🤟▶️(śikṣate) ⏏️(na) 🚻⨀⑦🔽(tva)(pratyekabuddhatva) 🔵⨀🤟▶️(śikṣate) ⏏️(na) 🚻⨀⑦🔽(tva)(buddhatva) 🔵⨀🤟▶️(śikṣate)  
 thus | training | Kauśika | bodhisattva | mahāsattva | not | in the fruit of stream-entry | trains | not | in the fruit of a once-returner | not in the fruit of a non-returner | not | in the liberated state | trains | not | in the state of a pratyekabuddha | trains | not | in the state of a Buddha | trains  
-Training thus, Kauśika, a bodhisattva, a mahāsattva, does not train in the phala of stream-entry, nor in the phala of a once-returner, nor in the phala of a non-returner; he does not train in the liberated state, he does not train in the state of a pratyekabuddha, and he does not train in the state of a Buddha.
+Progressing thus, Kauśika, a bodhisattva, a mahāsattva, does not train in the phala of stream-entry, nor in the phala of a once-returner, nor in the phala of a non-returner; he does not train in the liberated state, he does not train in the state of a pratyekabuddha, and he does not train in the state of a Buddha.
 
 94.1 yo nāsu bhūmiṣu śikṣate, sa buddhatve sarvajñatve vā śikṣate |  
 *️⃣🤟🚹⨀①(yad) 🚺⨂⑦(na) 🚺⨂⑦(bhūmi) 🔵⨀🤟▶️(śikṣate) *️⃣🤟🚹⨀①(tad) 🚻⨀⑦🔽(tva)(buddhatva) 🚺⨀⓪🔽(tva)(sarvajñatva) ⏏️(vā) 🔵⨀🤟▶️(śikṣate)  
@@ -3360,7 +3360,7 @@ He who does not train for the acquisition of any phenomenon at all, nor for its 
 95.3 evaṃ śikṣamāṇo bodhisattvo mahāsattvaḥ sarvajñatāyāṃ śikṣate, sarvajñatāyāṃ niryāsyati ||  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀⑦🔽(tā)(sarvajñatā) 🔵⨀🤟▶️(śikṣate) 🚺⨀⑦🔽(tā)(sarvajñatā) 🟢⨀🤟⏭(niryāti)  
 thus | training | bodhisattva | mahāsattva | in the state of being All Knowing | trains | to the state of being All Knowing | will go forth  
-Training thus, a bodhisattva, a mahāsattva, trains in all-knowingness and will go forth to all-knowingness."
+Progressing thus, a bodhisattva, a mahāsattva, trains in all-knowingness and will go forth to all-knowingness."
 
 96.1 atha khalv āyuṣmān śāriputra āyuṣmantaṃ subhūtim etad avocat - ya āyuṣman subhūte bodhisattvo mahāsattvo na kasyacid dharmasya parigrahāya śikṣate, notpādāya nāntardhānāsya śikṣate, sa na sarvajñatāyā api parigrahāya śikṣate, notpādāya nāntardhānāya śikṣate |  
 ⏏️(atha) ⏏️(khalu) 🚹⨀①(āyuṣmat) 🚻⨀⓪🆎(śāri+putra) 🚹⨀②(āyuṣmat) 🚹⨀②(subhūti) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) *️⃣🤟🚹⨀①(yad) 🚹⨀⓪(āyuṣmat) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) ⏏️(na) *️⃣🤟🚹⨀⑥(kaścit) 🚹⨀⑥(dharma) 🚻⨀④(parigraha) 🔵⨀🤟▶️(śikṣate) ⏏️(na) 🚹⨀④(utpāda) ⏏️(na) 🚹⨂①🆎(antar+dhāna) *️⃣🤟🚹⨀⑥(idam) 🔵⨀🤟▶️(śikṣate) *️⃣🤟🚹⨀①(tad) ⏏️(na) 🚺⨀⑥🔽(tā)(sarvajñatā) ⏏️(api) 🚻⨀④(parigraha) 🔵⨀🤟▶️(śikṣate) ⏏️(na) 🚹⨀④(utpāda) ⏏️(na) 🚻⨀④🆎(antar+dhāna) 🔵⨀🤟▶️(śikṣate)  
@@ -3370,7 +3370,7 @@ Then indeed āyuṣmān Śāriputra said this to āyuṣmān Subhūti: "Āyuṣm
 96.2 evaṃ śikṣamāṇa āyuṣmān subhūte bodhisattvo mahāsattvaḥ sarvajñatāyāṃ śikṣate, sarvajñatāyāṃ niryāsyati ||  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀①(āyuṣmat) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀⑦🔽(tā)(sarvajñatā) 🔵⨀🤟▶️(śikṣate) 🚺⨀⑦🔽(tā)(sarvajñatā) 🟢⨀🤟⏭(niryāti)  
 thus | training | āyuṣmān | Subhūti | bodhisattva | mahāsattva | in the state of being All Knowing | trains | to the state of being All Knowing | will go forth  
-Training thus, āyuṣmān Subhūti, a bodhisattva, a mahāsattva, trains in all-knowingness and will go forth to all-knowingness."
+Progressing thus, āyuṣmān Subhūti, a bodhisattva, a mahāsattva, trains in all-knowingness and will go forth to all-knowingness."
 
 97.1 āyuṣmān subhūtir āha - evam etad āyuṣman śāriputra, evam etat |  
 🚹⨀①(āyuṣmat) 🚹⨀①(subhūti) 🟢⨀🤟🔄(āha) ⏏️(evam) *️⃣🤟🚻⨀①(etad) 🚹⨀⓪(āyuṣmat) 🚹⨀⓪(śāriputra) ⏏️(evam) *️⃣🤟🚻⨀①(etad)  
@@ -3390,7 +3390,7 @@ Even for the acquisition of all the qualities of a Buddha he does not train, nor
 97.4 evaṃ cāyuṣman śāriputra śikṣamāṇo bodhisattvo mahāsattvaḥ sarvajñatāyāṃ śikṣate, sarvajñatāyāṃ niryāsyati ||  
 ⏏️(evam) ⏏️(ca) 🚹⨀⓪(āyuṣmat) 🚹⨀⓪(śāriputra) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀⑦🔽(tā)(sarvajñatā) 🔵⨀🤟▶️(śikṣate) 🚺⨀⑦🔽(tā)(sarvajñatā) 🟢⨀🤟⏭(niryāti)  
 thus | and | āyuṣman | Śāriputra | training | bodhisattva | mahāsattva | in the state of being All Knowing | trains | to the state of being All Knowing | will go forth  
-And training thus, āyuṣmān Śāriputra, a bodhisattva, a mahāsattva, trains in all-knowingness and will go forth to all-knowingness."
+And progressing thus, āyuṣmān Śāriputra, a bodhisattva, a mahāsattva, trains in all-knowingness and will go forth to all-knowingness."
 
 98.1 atha khalu śakro devānām indra āyuṣmantaṃ śāriputram etad avocat - prajñāpāramitā ārya śāriputra bodhisattvena mahāsattvena kuto gaveṣitavyāḥ?  
 ⏏️(atha) ⏏️(khalu) 🚹⨀①(śakra) 🚹⨂⑥(deva) 🚹⨀①(indra) 🚹⨀②(āyuṣmat) 🚻⨀①🆎(śāri+putra) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) 🚺⨀①🆎(prajñā+pāramitā) 🚹⨀⓪(ārya) 🚹⨀⓪(śāriputra) 🚹⨀③(bodhisattva) 🚹⨀③(mahāsattva) ⏏️(kutas) 🚺⨀⑤🆎(gaveṣita+vī)  
@@ -3455,7 +3455,7 @@ Likewise, it should not be sought from vedanā, nor from saṃjñā, nor from sa
 99.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 99.6 tathā hi na rūpaṃ prajñāpāramitā, nāpy anyatra rūpāt prajñāpāramitā |  
 ⏏️(tathā) ⏏️(hi) ⏏️(na) 🚻⨀①(rūpa) 🚺⨀①🆎(prajñā+pāramitā) ⏏️(na) ⏏️(api) ⏏️(anyatra) 🚻⨀⑤(rūpa) 🚺⨀①🆎(prajñā+pāramitā)  
@@ -3520,7 +3520,7 @@ This, Kauśika, is an infinite perfection, namely the prajñāpāramitā.
 100.10 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 100.11 rūpamahattayā hi kauśika mahāpāramiteyaṃ yad uta prajñāpāramitā |  
 🚺⨀③🔽(tā)🆎(rūpa+mahat) ⏏️(hi) 🚹⨀⓪(kauśika) 🚻⨀①🆎(mahā+pāra) ⏏️(itas) *️⃣🤟🚺⨀①(idam) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚺⨀①🆎(prajñā+pāramitā)  
@@ -3630,7 +3630,7 @@ Furthermore, Kauśika, because all phenomena are infinite and boundless, and nei
 103.7 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 103.8 rūpasya hi kauśika nānto na madhyaṃ na paryavasānam upalabhyate |  
 🚻⨀⑥(rūpa) ⏏️(hi) 🚹⨀⓪(kauśika) 🚹⨀①(nānta) ⏏️(na) 🚻⨀①(madhya) ⏏️(na) 🚻⨀①(paryavasāna) 🔵⨀🤟▶️(upalambhyate)  
@@ -3660,7 +3660,7 @@ again | further | Kauśika | being | endless | boundless
 104.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 104.3 na hi sattvasyānto vā madhyaṃ vā paryavasānaṃ vopalabhyate |  
 ⏏️(na) ⏏️(hi) 🚹⨀⑥(sattva) ⏏️(antaḥ) ⏏️(vā) 🚻⨀①(madhya) ⏏️(vā) 🚻⨀①(paryavasāna) ⏏️(vā) 🔵⨀🤟▶️(upalambhyate)  
@@ -3745,7 +3745,7 @@ If, Kauśika, a Tathāgata, an arhan, a Samyaksaṃbuddha, remaining for even as
 106.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 106.5 ādiśuddhatvād ādipariśuddhatvāt sattvasya |  
 🚻⨀⑤🔽(tva)🆎(ādi+śuddha) 🚻⨀⑤🔽(tva)🆎(ādi+pariśuddha) 🚹⨀⑥(sattva)  
@@ -3902,7 +3902,7 @@ Those intentions of theirs, who wish to contend, wish to dispute, and wish to op
 118.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the `hetu` (primary cause) of that?
+Why is that?
 
 118.6 evaṃ hy etat kauśika bhavati - ya imāṃ prajñāpāramitāṃ kulaputro vā kuladuhitā vodgrahīṣyati dhārayiṣyati vācayiṣyati paryavāpsyati pravartayiṣyati deśayiṣyati upadekṣyati uddekṣyati svādhyāsyati, tasyaivaṃ tāny utpannotpannāny adhikaraṇāni punar evāntardhāsyanti, na sthāsyanti |  
 ⏏️(evam) ⏏️(hi) *️⃣🤟🚻⨀①(etad) 🚹⨀⓪(kauśika) 🟢⨀🤟▶️(bhavati) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚺⨀②(idam) 🚺⨀②🆎(prajñā+pāramitā) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) 🟢⨀🤟⏭(udgṛhṇāti) 🟢⨀🤟⏭(dhārayati) 🟢⨀🤟⏭(vācayati) 🟢⨀🤟⏭(paryavāpnoti) 🟢⨀🤟⏭(pravartayati) 🟢⨀🤟⏭(deśayati) 🟢⨀🤟⏭(upadiśati) 🟢⨀🤟⏭(uddiśati) *️⃣🤟🚹⨀①(sva) 🟢⨀🤟▶️(adhyāsyati) *️⃣🤟🚹⨀⑥(tad) ⏏️(evam) *️⃣🤟🚻⨂①(tad) 🚻⨂①🔽(ta)🆎(utpanna+utpanna) 🚻⨂①(adhikaraṇa) ⏏️(punar) ⏏️(eva) ⏏️(antar) 🟢⨂🤟⏭(dadhāti) ⏏️(na) 🟢⨂🤟⏭(tiṣṭhati)  
@@ -3932,7 +3932,7 @@ Suppose there a venomous snake, a hungry animal wanting food and seeking food, w
 119.5 sa āśīviṣastaṃ prāṇakajātaṃ gandhenānubadhnīyād anugacched āhārahetor bhakṣayitukāmaḥ |  
 *️⃣🤟🚹⨀①(tad) 🚹⨀①🆎(āśī+viṣa) *️⃣🤟🚹⨀②(tad) 🚹⨀②🔽(ta)🆎(prāṇaka+jāta) 🚻⨀③(gandha) 🟢⨀🤟⏯(anubadhnāti) 🟢⨀🤟⏯(anugacchati) 🚹⨀⑤🆎(āhāra+hetu) 🚹⨀①🆎(bha+kṣayi+tuka+āma)  
 that | venomous serpent | that | kind of small living creature | by scent | would track | would follow | for the primary cause of food | wishing to eat  
-That venomous snake would track and follow that small animal by its scent, wishing to eat it, with food as its hetu.
+That venomous snake would track and follow that small animal by its scent, wishing to eat it, for the sake of food.
 
 119.6 atha sa prāṇakajāto yena sā madhī nāmauṣadhī tenopasaṃkramet, tenopasaṃkramya tiṣṭhet |  
 ⏏️(atha) *️⃣🤟🚹⨀①(tad) 🚺⨀①🆎(prāṇa+kaja) ⏏️(atas) ⏏️(yena) *️⃣🤟🚺⨀①(tad) ?(madhī) 🚺⨀①🆎(nāma+auṣadhī) ⏏️(tena) 🟢⨀🤟⏯(upasaṃkrāmati) ⏏️(tena) 🔽(ya)(upasaṃkrāmati) 🟢⨀🤟⏯(tiṣṭhati)  
@@ -3947,7 +3947,7 @@ then | that | venomous serpent | of that | of the medicinal herb | by the scent 
 120.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 120.3 tathā hi tasyā oṣadhyā bhaiṣajyaguṇaḥ sa tādṛśo yas tasyāśīviṣasya tad viṣam abhibhavati |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚺⨀⑥(tad) 🚺⨀⑥(oṣadhī) 🚹⨀①🆎(bhaiṣajya+guṇa) *️⃣🤟🚹⨀①(tad) 🚹⨀①(tādṛśa) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀⑥(tad) 🚹⨀⑥🆎(āśī+viṣa) *️⃣🤟🚻⨀②(tad) 🚻⨀②(viṣa) 🟢⨀🤟▶️(abhibhavati)  
@@ -3972,7 +3972,7 @@ from wherever | from wherever | indeed | will arise | there | there | indeed | w
 121.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 121.3 prajñāpāramitā hi rāgādīnāṃ yāvan nirvāṇagrāhasyopaśamayitrī, na vivardhiketi |  
 🚺⨀①🆎(prajñā+pāramitā) ⏏️(hi) 🚹⨂⑥🆎(rāga+ādi) ⏏️(yāvat) ?(nirvāṇagrāhasyopaśamayitrī) ⏏️(na) 🚺⨀①🔽(ika)(vivardhika) ⏏️(iti)  
@@ -3997,7 +3997,7 @@ again | furthermore | Kauśika | who | kulaputra | or | daughter of good family 
 122.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 122.3 tathā hi taṃ prajñāpāramitā paridamayati, prajñāpāramitā pariṇamayati, na krodhaṃ vardhayati, na mānaṃ vardhayati |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨀②(tad) 🚺⨀①🆎(prajñā+pāramitā) 🟢⨀🤟▶️(paridamayati) 🚺⨀①🆎(prajñā+pāramitā) 🟢⨀🤟▶️(pariṇamayati) ⏏️(na) 🚹⨀②(krodha) 🟢⨀🤟▶️(vardhayati) ⏏️(na) 🚹⨀②(māna) 🟢⨀🤟▶️(vardhayati)  
@@ -4062,7 +4062,7 @@ Furthermore, Kauśika, if someone there were to hurl at them a weapon, or a stic
 125.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 125.4 mahāvidyeyaṃ kauśika yad uta prajñāpāramitā |  
 🚺⨀①🆎(mahā+vidyā) *️⃣🤟🚺⨀①(idam) 🚹⨀⓪(kauśika) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚺⨀①🆎(prajñā+pāramitā)  
@@ -4097,17 +4097,17 @@ This is vidyā equal to the unequalled, Kauśika, namely the prajñāpāramitā.
 125.10 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 125.11 atra hi kauśika vidyāyāṃ śikṣamāṇaḥ kulaputro vā kuladuhitā vā nātmavyābādhāya cetayate, na paravyābādhāya cetayate, nobhayavyābādhāya cetayate |  
 ⏏️(atra) ⏏️(hi) 🚹⨀⓪(kauśika) 🚺⨀⑦(vidyā) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) ⏏️(na) 🚹⨀④🆎(ātman+vyābādha) 🔵⨀🤟▶️(cetayati) ⏏️(na) 🚹⨀④🆎(para+vyābādha) 🔵⨀🤟▶️(cetayati) ⏏️(na) 🚹⨀④🆎(ubhaya+vyābādha) 🔵⨀🤟▶️(cetayati)  
 in this | for | Kauśika | in knowledge | training | kulaputra | or | daughter of good family | or | not | for harm to self | intends | not | for harm to others | intends | not | for harm to both | intends  
-For, Kauśika, a son of a good family or daughter of a good family training in this vidyā intends neither harm to `ātman` (self), nor harm to others, nor harm to both."
+For, Kauśika, a son of a good family or daughter of a good family progressing in this vidyā intends neither harm to `ātman` (self), nor harm to others, nor harm to both."
 
 126.1 atra hi kauśika vidyāyāṃ śikṣamāṇo bodhisattvo mahāsattvo 'nuttarāṃ samyaksaṃbodhim abhisaṃbhotsyate, sarvajñajñānaṃ ca pratilapsyate |  
 ⏏️(atra) ⏏️(hi) 🚹⨀⓪(kauśika) 🚺⨀⑦(vidyā) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔵⨀🤟⏭(abhisaṃbudhyate) 🚻⨀②🆎(sarva+jña+jñāna) ⏏️(ca) 🔵⨀🤟⏭(pratilabhate)  
 in this | for | Kauśika | in knowledge | training | bodhisattva | mahāsattva | unsurpassed | perfect awakening | will fully awaken to | knowledge of the All Knowing | and | will obtain  
-"For, Kauśika, a bodhisattva, mahāsattva, training in this knowledge will fully awaken to unsurpassed samyaksaṃbodhi and will attain the knowledge of the `sarvajña` (All Knowing).
+"For, Kauśika, a bodhisattva, mahāsattva, progressing in this knowledge will fully awaken to unsurpassed samyaksaṃbodhi and will attain the knowledge of the `sarvajña` (All Knowing).
 
 126.2 tena so 'nuttarāṃ samyaksaṃbodhim abhisaṃbudhya sarvasattvānāṃ cittāni vyavalokayiṣyati |  
 *️⃣🤟🚻⨀③(tad) *️⃣🤟🚹⨀①(tad) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔽(ya)(abhisaṃbudhyate) 🚹⨂⑥🆎(sarva+sattva) 🚻⨂②(citta) 🟢⨀🤟⏭(vyavalokayati)  
@@ -4117,12 +4117,12 @@ Therefore, having fully awakened to unsurpassed samyaksaṃbodhi, they will surv
 126.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 126.4 atra hi kauśika vidyāyāṃ śikṣamāṇasya bodhisattvasya mahāsattvasya na tat kiṃcid asti, yan na prāptaṃ vā na jñātaṃ vā na sākṣātkṛtaṃ vā syāt |  
 ⏏️(atra) ⏏️(hi) 🚹⨀⓪(kauśika) 🚺⨀⑦(vidyā) 🚹⨀⑥🔽(māna)(śikṣamāṇa) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) ⏏️(na) *️⃣🤟🚻⨀①(tad) *️⃣🤟🚻⨀①(kaścit) 🟢⨀🤟▶️(asti) 🚹⨀①🔽(at)(yat) ⏏️(na) 🚻⨀①🔽(ta)(prāpta) ⏏️(vā) ⏏️(na) 🚻⨀①🔽(ta)(jñāta) ⏏️(vā) ⏏️(na) 🚻⨀①(sākṣātkṛta) ⏏️(vā) 🟢⨀🤟⏯(asti)  
 in this | for | Kauśika | in knowledge | of one training | of a bodhisattva | of a mahāsattva | not | that | anything | exists | which | not | attained | or | not | known | or | not | realised directly | or | would be  
-For, Kauśika, for a bodhisattva, mahāsattva, training in this vidyā, there is nothing at all that would not be attained, or not known, or not directly experienced.
+For, Kauśika, for a bodhisattva, mahāsattva, progressing in this vidyā, there is nothing at all that would not be attained, or not known, or not directly experienced.
 
 126.5 tasmāt sarvajñajñānam ity ucyate |  
 ⏏️(tasmāt) 🚻⨀①🆎(sarva+jña+jñāna) ⏏️(iti) 🔵⨀🤟▶️(ucyate)  
@@ -4152,7 +4152,7 @@ again | furthermore | Kauśika | just as | even | namely | who | gone to the sea
 128.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 128.3 tatra hi atītānāgatapratyutpannās tathāgatā arhantaḥ samyaksaṃbuddhā abhisaṃbuddhā abhisaṃbhotsyante abhisaṃbudhyante ca, ye sarvasattvānām abhayamavairamanutrāsaṃ prabhāvayanti prakāśayanti |  
 ⏏️(tatra) ⏏️(hi) 🚹⨂①🔽(ta)🆎(atīta+na+āgata+pratyutpanna) 🚹⨂①(tathāgata) 🚹⨂①(arhat) 🚹⨂①(samyaksaṃbuddha) 🚹⨂①(abhisambuddha) 🔵⨂🤟⏭(abhisaṃbudhyate) 🔵⨂🤟▶️(abhisaṃbudhyate) ⏏️(ca) *️⃣🤟🚹⨂①(yad) 🚹⨂⑥🆎(sarva+sattva) 🚻⨀②🆎(na+bhaya) 🚹⨀②🆎(na+vaira+manu+trāsa) 🟢⨂🤟▶️(prabhāvayati) 🟢⨂🤟▶️(prakāśayati)  
@@ -4167,7 +4167,7 @@ Just so indeed, Kauśika, wherever a son of a good family or daughter of a good 
 129.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 129.2 anayaiva hi kauśika prajñāpāramitayā pṛthivīpradeśaḥ sattvānāṃ caityabhūtaḥ kṛto vandanīyo mānanīyaḥ pūjanīyo 'rcanīyo 'pacāyanīyaḥ satkaraṇīyo gurukaraṇīyaḥ, trāṇaṃ śaraṇaṃ layanaṃ parāyaṇaṃ kṛto bhaviṣyati tatropagatānāṃ sattvānām |  
 *️⃣🤟🚺⨀③(idam) ⏏️(eva) ⏏️(hi) 🚹⨀⓪(kauśika) 🚺⨀③🆎(prajñā+pāramitā) 🚹⨀①🆎(pṛthivī+pradeśa) 🚹⨂⑥(sattva) 🚹⨀①🔽(ta)🆎(caitya+bhūta) 🚹⨀①🔽(ta)(kṛta) 🚹⨀①🔽(anīya)(vandanīya) 🚹⨀①🔽(anīya)(mānanīya) 🚹⨀①🔽(anīya)(pūjanīya) 🚹⨀①🔽(anīya)(arcanīya) 🚹⨀①🔽(anīya)(apacāyanīya) 🚹⨀①🔽(anīya)🆎(sat+karaṇīya) 🚹⨀①🔽(anīya)🆎(guru+karaṇīya) 🚻⨀①(trāṇa) 🚻⨀①(śaraṇa) 🚻⨀①(layana) 🚻⨀①(parāyaṇa) 🚹⨀①🔽(ta)(kṛta) 🟢⨀🤟⏭(bhavati) ⏏️(tatra) 🚹⨂⑥🔽(ta)(upagata) 🚹⨂⑥(sattva)  
@@ -4207,12 +4207,12 @@ Answer as it seems right to you.
 132.4 tat kiṃ manyase kauśika yo 'yaṃ tathāgatasyārhataḥ samyaksaṃbuddhasya sarvajñatātmabhāvo 'bhinirvartitaḥ, sa katamasyāṃ pratipadi śikṣamāṇena tathāgatenārhatā samyaksaṃbuddhenānuttarā samyaksaṃbodhiḥ sarvajñatā pratilabdhā abhisaṃbuddhā?  
 *️⃣🤟🚻⨀②(tad) *️⃣🤟🚻⨀②(kim) 🔵⨀🤘▶️(manyate) 🚹⨀⓪(kauśika) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀①(idam) 🚹⨀⑥(tathāgata) 🚹⨀⑥(arhat) 🚹⨀⑥(samyaksaṃbuddha) 🚺⨀①🔽(tā)(sarvajñatā) 🚹⨀①(ātmabhāva) 🚹⨀①🔽(ta)(abhinirvartita) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚺⨀⑦(katama) 🚺⨀⑦(pratipad) 🚹⨀③🔽(māna)(śikṣamāṇa) 🚹⨀③(tathāgata) 🚹⨀③(arhat) 🚹⨀③(samyaksaṃbuddha) 🚺⨀①🆎(na+uttara) 🚺⨀①🆎(samyak+saṃbodhi) 🚺⨀①🔽(tā)(sarvajñatā) 🚺⨀①🔽(ta)(pratilabdha) 🚺⨀①(abhisambuddha)  
 then | what | you think | Kauśika | which | this | of the Tathāgata | of the arhataḥ | of the Samyaksaṃbuddha | omniscience | bodily form | brought forth | that | in which | in practice | by the one training | by the Tathāgata | by the arhat | by the Samyaksaṃbuddha | unsurpassed | perfect awakening | omniscience | attained | fully awakened  
-What do you think, Kauśika? As for this `ātmabhāva` (bodily form) of the state of being Sarvajña of the Tathāgata, arhataḥ, Samyaksaṃbuddha that has been brought forth—training in which path was unsurpassed samyaksaṃbodhi, the state of being Sarvajña, attained and abhisaṃbuddha to by the Tathāgata, arhataḥ, Samyaksaṃbuddha?"
+What do you think, Kauśika? As for this `ātmabhāva` (bodily form) of the state of being Sarvajña of the Tathāgata, arhataḥ, Samyaksaṃbuddha that has been brought forth—progressing in which path was unsurpassed samyaksaṃbodhi, the state of being Sarvajña, attained and abhisaṃbuddha to by the Tathāgata, arhataḥ, Samyaksaṃbuddha?"
 
 132.5 evam ukte śakro devānām indro bhagavantam etad avocat - ihaiva bhagavan bhagavatā prajñāpāramitāyāṃ śikṣamāṇena tathāgatenārhatā samyaksaṃbuddhenānuttarā samyaksaṃbodhiḥ sarvajñatā pratilabdhā abhisaṃbuddhā |  
 ⏏️(evam) 🚻⨀⑦🔽(ta)(ukta) 🚹⨀①(śakra) 🚹⨂⑥(deva) 🚹⨀①(indra) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) ⏏️(iha) ⏏️(eva) 🚹⨀⓪(bhagavat) 🚹⨀③(bhagavat) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀③🔽(māna)(śikṣamāṇa) 🚹⨀③(tathāgata) 🚹⨀③(arhat) 🚹⨀③(samyaksaṃbuddha) 🚺⨀①🆎(na+uttara) 🚺⨀①🆎(samyak+saṃbodhi) 🚺⨀①🔽(tā)(sarvajñatā) 🚺⨀①🔽(ta)(pratilabdha) 🚺⨀①(abhisambuddha)  
 thus | when spoken | Śakra | of the deva | Indra | Bhagavān | this | said | here | indeed | Bhagavan | by Bhagavān | in the perfection of wisdom | by the one training | by the Tathāgata | by the arhat | by the Samyaksaṃbuddha | unsurpassed | perfect awakening | omniscience | attained | fully awakened  
-When this had been said, Śakra, Indra of devas, spoke thus to the Bhagavān: "Training right here in this very prajñāpāramitā, Bhagavān, unsurpassed samyaksaṃbodhi, the state of being Sarvajña, was attained and abhisaṃbuddha to by the Bhagavān, the Tathāgata, arhat, Samyaksaṃbuddha."
+When this had been said, Śakra, Indra of devas, spoke thus to the Bhagavān: "Progressing right here in this very prajñāpāramitā, Bhagavān, unsurpassed samyaksaṃbodhi, the state of being Sarvajña, was attained and abhisaṃbuddha to by the Bhagavān, the Tathāgata, arhat, Samyaksaṃbuddha."
 
 133.1 bhagavān āha - tasmāt tarhi kauśika nānenātmabhāvaśarīrapratilambhena tathāgatas tathāgata iti saṃkhyāṃ gacchati |  
 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha) ⏏️(tasmāt) ⏏️(tarhi) 🚹⨀⓪(kauśika) 🚹⨀③(nāna) 🚹⨀③🆎(ātmabhāva+śarīra+pratilambha) 🚹⨀①(tathāgata) 🚹⨀①(tathāgata) ⏏️(iti) 🚺⨀②(saṃkhyā) 🟢⨀🤟▶️(gacchati)  
@@ -4262,7 +4262,7 @@ this one | indeed | Kauśika | of those two | of the kulaputra | of the two daug
 135.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 135.3 sarvajñajñānasya hi kauśika tena kulaputreṇa vā kuladuhitrā vā pūjā kṛtā bhaviṣyati, yaḥ kulaputro vā kuladuhitā vā iha prajñāpāramitāyāṃ likhyamānāyāṃ pustakagatāyāṃ vā satkāraṃ gurukāraṃ mānanāṃ pūjanāmarcanāmapacāyanāṃ pūjāṃ ca vividhāṃ kuryāt, ayam eva tato bahutaraṃ puṇyaṃ prasavet |  
 🚹⨂②🆎(sarva+jña+jña) *️⃣🤟🚹⨀⑥(idam) ⏏️(hi) 🚹⨀⓪(kauśika) *️⃣🤟🚹⨀③(tad) 🚹⨀③🆎(kula+putra) ⏏️(vā) 🚺⨀③🆎(kula+duhitṛ) ⏏️(vā) 🚺⨀①(pūjā) 🚺⨀①🔽(ta)(kṛta) 🟢⨀🤟⏭(bhavati) *️⃣🤟🚹⨀①(yad) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) ⏏️(iha) 🚺⨀⑦🆎(prajñā+pāramitā) 🚺⨀⑦🔽(māna)(likhyamānāyā) 🚺⨀①(pur) 🚺⨀⑦🔽(ta)🆎(taka+gata) ⏏️(vā) 🚹⨀②🆎(sat+kāra) 🚹⨀②🆎(guru+kāra) 🚺⨀②(mānanā) 🚺⨀②(pūjanā) 🚺⨀②(arcana) 🚺⨀②(apacāyanā) 🚺⨀②(pūjā) ⏏️(ca) 🚺⨀②(vividha) 🟢⨀🤟⏯(karoti) *️⃣🤟🚹⨀①(idam) ⏏️(eva) ⏏️(tatas) 🚻⨀②(bahutara) 🚻⨀②(puṇya) 🟢⨀🤟⏯(prasavati)  
@@ -4272,7 +4272,7 @@ For, Kauśika, worship will have been performed to the knowledge of the Sarvajñ
 135.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 135.5 sarvajñajñānasya hi kauśika tena pūjā kṛtā bhaviṣyati, yaḥ prajñāpāramitāyai pūjāṃ kariṣyati ||  
 🚹⨂②🆎(sarva+jña+jña) *️⃣🤟🚹⨀⑥(idam) ⏏️(hi) 🚹⨀⓪(kauśika) *️⃣🤟🚹⨀③(tad) 🚺⨀①(pūjā) 🚺⨀①🔽(ta)(kṛta) 🟢⨀🤟⏭(bhavati) *️⃣🤟🚹⨀①(yad) 🚺⨀④🆎(prajñā+pāramitā) 🚺⨀②(pūjā) 🟢⨀🤟⏭(karoti)  
@@ -4372,7 +4372,7 @@ Even fewer than those few are those who, practising and striving in the prajñā
 139.1 te te kauśika bodhisattvā mahāsattvā ye avinivartanīyāyāṃ bodhisattvabhūmau sthitvā anuttarāṃ samyaksaṃbodhim abhisaṃbudhyānyeṣām adhyāśayasaṃpannānāṃ kulaputrāṇāṃ kuladuhitṝṇāṃ ca prajñāpāramitāyāṃ śikṣamāṇānāṃ ghaṭamānānāṃ prajñāpāramitām upadiśanti ca uddiśanti |  
 *️⃣🤟🚹⨂①(tad) *️⃣🤟🚹⨂①(tad) 🚹⨀⓪(kauśika) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) *️⃣🤟🚹⨂①(yad) 🚺⨀⑦🔽(anīya)🆎(na+vinivartanīya) 🚹⨀⑦🆎(bodhisattva+bhūmi) 🔽(tvā)(tiṣṭhati) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔽(ya)(abhisaṃbudhyate) *️⃣🤟🚹⨂⑥(idam) 🚹⨂⑥🆎(adhyāśaya+sampanna) 🚹⨂⑥🆎(kula+putra) 🚺⨂⑥🆎(kula+duhitṛ) ⏏️(ca) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨂⑥🔽(māna)(śikṣamāṇa) 🚹⨂⑥🔽(māna)(ghaṭamāna) 🚺⨀②🆎(prajñā+pāramitā) 🟢⨂🤟▶️(upadiśati) ⏏️(ca) 🟢⨂🤟▶️(uddiśati)  
 those | those | Kauśika | bodhisattvas | mahāsattvas | who | on the irreversible | on the stage of a bodhisattva | having stood | unsurpassed | perfect awakening | having fully awakened to | of other | of those endowed with resolve | of kulaputra | of daughters of good family | and | in perfection of wisdom | of those training | of those striving | perfection of wisdom | explain | and | point out  
-"Those very ones, Kauśika, are the bodhisattvas, mahāsattvas, who, having stood firm on the irreversible bodhisattva stage and having fully awakened to unsurpassed samyaksaṃbodhi, instruct in and expound the prajñāpāramitā to other sons of a good family and daughters of a good family who are endowed with high resolve and are training and striving in the prajñāpāramitā.
+"Those very ones, Kauśika, are the bodhisattvas, mahāsattvas, who, having stood firm on the irreversible bodhisattva stage and having fully awakened to unsurpassed samyaksaṃbodhi, instruct in and expound the prajñāpāramitā to other sons of a good family and daughters of a good family who are endowed with high resolve and are progressing and striving in the prajñāpāramitā.
 
 139.2 te codgṛhṇanti dhārayanti vācayanti paryavāpnuvanti pravartayanti upadeśayanti upadiśanti uddiśanti svādhyāyanti |  
 *️⃣🤟🚹⨂①(tad) ⏏️(ca) 🟢⨂🤟▶️(udgṛhṇāti) 🟢⨂🤟▶️(dhārayati) 🟢⨂🤟▶️(vācayati) 🟢⨂🤟▶️(paryavāpnoti) 🟢⨂🤟▶️(pravartayati) 🟢⨂🤟▶️(upadeśayati) 🟢⨂🤟▶️(upadiśati) 🟢⨂🤟▶️(uddiśati) *️⃣🤟🚹⨀①(sva) 🟢⨂🤟▶️(adhyaiti)  
@@ -4397,7 +4397,7 @@ Yet even among those immeasurable, incalculable sattvas practising for awakening
 140.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 140.4 durabhisaṃbhavā hi kauśikānuttarā samyaksaṃbodhir hīnavīryaiḥ kusīdair hīnasattvair hīnacittair hīnasaṃjñair hīnādhimuktikair hīnaprajñaiḥ |  
 🚺⨀①(durabhisaṃbhava) ⏏️(hi) 🚺⨀①🆎(kauśika+na+uttara) 🚺⨀①🆎(samyak+saṃbodhi) 🚹⨂③🆎(hīna+vīrya) 🚹⨂③(kusīda) 🚹⨂③🆎(hīna+sattva) 🚹⨂③🆎(hīna+citta) 🚻⨂③🆎(hīna+saṃjñā) 🚹⨂③🆎(hīna+adhimuktika) 🚻⨂③🆎(hīna+prajñā)  
@@ -4412,7 +4412,7 @@ Therefore, Kauśika, by a son of a good family or a daughter of a good family wi
 141.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 141.2 tathā hi sa evaṃ jñāsyati - atra prajñāpāramitāyāṃ tathāgato 'rhan samyaksaṃbuddhaḥ pūrvaṃ bodhisattvacaryāṃ caran śikṣitaḥ |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨀①(tad) ⏏️(evam) 🟢⨀🤟⏭(jānāti) ⏏️(atra) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀①(tathāgata) 🚹⨀①(arhat) 🚹⨀①(samyaksaṃbuddha) ⏏️(pūrvam) 🚺⨀②🆎(bodhi+sattva+caryā) 🚹⨀①🔽(at)(carat) 🚹⨀①🔽(ta)(śikṣita)  
@@ -4452,7 +4452,7 @@ And having had them built, for as long as they live, they would honour, revere, 
 142.1 bhagavān āha - ataḥ sa kauśika kulaputro vā kuladuhitā vā bahutaraṃ puṇyaṃ prasavati, ya imāṃ prajñāpāramitām abhiśraddadhad avakalpayann adhimucya prasannacitto bodhāya cittam utpādyādhyāśayataḥ śṛṇuyād udgṛhṇīyād dhārayed vācayet paryavāpnuyāt pravartayed deśayed upadiśed uddiśet svādhyāyet, parebhyaś ca vistareṇa saṃprakāśayet, artham asyā vivṛṇuyāt, manasānvavekṣeta, yathādhikayā ca prajñayā atra parimīmāṃsām āpadyeta, antaśaḥ pustakagatām api kṛtvā dhārayet sthāpayet saddharmacirasthitihetoḥ - mā buddhanetrīsamucchedo bhūt, mā saddharmāntardhānam |  
 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha) ⏏️(atas) *️⃣🤟🚹⨀①(tad) 🚹⨀⓪(kauśika) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) 🚻⨀②(bahutara) 🚻⨀②(puṇya) 🟢⨀🤟▶️(prasavati) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚺⨀②(idam) 🚺⨀②🆎(prajñā+pāramitā) 🚹⨀①🔽(at)(abhiśraddadhat) 🚹⨀①🔽(at)(avakalpayat) 🚺⨀②(adhi) 🟢⨀🤘⏹(ucyati) 🚹⨀①🆎(prasanna+citta) 🚹⨀④(bodha) 🚻⨀②(citta) 🔽(ya)(utpādayati) 🟢⨁🤟▶️(adhyāśayati) 🟢⨀🤟⏯(śṛṇoti) 🟢⨀🤟⏯(udgṛhṇāti) 🟢⨀🤟⏯(dhārayati) 🟢⨀🤟⏯(vācayati) 🟢⨀🤟⏯(paryavāpnoti) 🟢⨀🤟⏯(pravartayati) 🟢⨀🤟⏯(deśayati) 🟢⨀🤟⏯(upadiśati) 🟢⨀🤟⏯(uddiśati) *️⃣🤟🚹⨀①(sva) 🟢⨀🤟⏯(ādhyāyati) *️⃣🤟🚹⨂④(para) ⏏️(ca) 🚹⨀③(vistara) 🟢⨀🤟⏯(saṃprakāśayati) 🚻⨀②(artha) *️⃣🤟🚺⨀⑥(idam) 🟢⨀🤟⏯(vivṛṇoti) 🚻⨀③(manas) 🟢⨀🤟⏯(anvavekṣate) ⏏️(yathā) 🚺⨀③🔽(ika)(ādhika) ⏏️(ca) 🚺⨀③(prajñā) ⏏️(atra) 🚺⨀②(parimīmāṃsā) 🟢⨀🤟⏯(āpadyate) ⏏️(antaśas) 🚺⨀①(pur) 🚺⨀②🔽(ta)🆎(taka+gata) ⏏️(api) 🔽(tvā)(karoti) 🟢⨀🤟⏯(dhārayati) 🟢⨀🤟⏯(sthāpayati) 🚹⨀⑤🆎(sad+dharma+cira+sthiti+hetu) *️⃣👆⚧⨀②(asmad) 🚹⨀①🆎(buddha+netrī+sa+mud) 🚹⨀①(cheda) ?(bhūt) *️⃣👆⚧⨀②(asmad) 🚻⨀①🆎(sad+dharma+antar+dhāna)  
 Bhagavān | said | than this | that | Kauśika | kulaputra | or | daughter of a good family | or | more abundant | merit | generates | who | this | perfection of wisdom | having faith in | having confidence in | firmly | having resolved | serene in mind | for awakening | mind | having produced | with sincere intention | would hear | would take up | would retain | would recite | would master | would propagate | would teach | would instruct in | would expound | oneself | would study | to others | and | in detail | would proclaim | meaning | of this | would unfold | with the mind | would reflect upon | according to | with superior | and | with wisdom | in this | careful investigation | would enter into | at least | book | placed in | even | having made | would retain | would preserve | from the primary cause of the long enduring of the True Dharma | not | guidance of the Buddha | complete cutting off | should occur | not | disappearance of the True Dharma  
-The Bhagavān said: "Far more puṇya than that, Kauśika, does that son of a good family or daughter of a good family generate who, having deep confidence in, firmly trusting, and being resolute in this prajñāpāramitā, with a serene citta, having given rise to the citta for awakening, with high resolve would hear, take up, retain, recite, master, spread, teach, instruct in, expound, and study it, and proclaim it in detail to others, uncover its meaning, examine it with the citta, and undertake thorough investigation into it with as much prajñā as they possess, or even merely put it into a book, keep it, and set it up for the hetu of the long `sthiti` (enduring) of the `saddharma` (True Dharma): 'May there be no cutting off of the Buddha's guiding line; may there be no disappearance of the True Dharma.
+The Bhagavān said: "Far more puṇya than that, Kauśika, does that son of a good family or daughter of a good family generate who, having deep confidence in, firmly trusting, and being resolute in this prajñāpāramitā, with a serene citta, having given rise to the citta for awakening, with high resolve would hear, take up, retain, recite, master, spread, teach, instruct in, expound, and study it, and proclaim it in detail to others, uncover its meaning, examine it with the citta, and undertake thorough investigation into it with as much prajñā as they possess, or even merely put it into a book, keep it, and set it up for the sake of the long `sthiti` (enduring) of the `saddharma` (True Dharma): 'May there be no cutting off of the Buddha's guiding line; may there be no disappearance of the True Dharma.
 
 142.2 bodhisattvānāṃ mahāsattvānāṃ cānugrahopasaṃhāraḥ kṛto bhaviṣyati netryavaikalyeneti |  
 🚹⨂⑥(bodhisattva) 🚹⨂⑥(mahāsattva) ⏏️(ca) 🚹⨀①🆎(anugraha+upasaṃhāra) 🚹⨀①🔽(ta)(kṛta) 🟢⨀🤟⏭(bhavati) 🚺⨀①(netrī) 🚻⨀③🆎(na+vaikalya) ⏏️(iti)  
@@ -4482,7 +4482,7 @@ Suppose, Kauśika, as for all sattvas in a `lokadhātu` (world system) of four g
 144.1 bhagavān āha - ataḥ sa kauśika kulaputro vā kuladuhitā vā bahutaraṃ puṇyaṃ prasavati, ya imāṃ prajñāpāramitām abhiśraddadhadavakalpayannadhimucya prasannacitto bodhāya cittam utpādyādhyāśayataḥ śṛṇuyādudgṛhṇīyāddhārayet vācayet paryavāpnuyāt pravartayet deśayet upadiśet uddiśet svādhyāyet, parebhyaś ca vistareṇa saṃprakāśayet, artham asyā vivṛṇuyāt, manasānvavekṣeta, yathādhikayā ca prajñayā atra parimīmāṃsām āpadyeta, antaśaḥ pustakagatām api kṛtvā dhārayet sthāpayet saddharmacirasthitihetoḥ - mā buddhanetrīsamucchedo bhūt, mā saddharmāntardhānam |  
 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha) ⏏️(atas) *️⃣🤟🚹⨀①(tad) 🚹⨀⓪(kauśika) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) 🚻⨀②(bahutara) 🚻⨀②(puṇya) 🟢⨀🤟▶️(prasavati) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚺⨀②(idam) 🚺⨀②🆎(prajñā+pāramitā) 🚹⨀①🔽(at)(abhiśraddadhat) 🚹⨀①🔽(at)(avakalpayat) 🚺⨀②(adhi) 🟢⨀🤘⏹(ucyati) 🚹⨀①🆎(prasanna+citta) 🚹⨀④(bodha) 🚻⨀②(citta) 🔽(ya)(utpādayati) 🟢⨁🤟▶️(adhyāśayati) 🟢⨀🤟⏯(śṛṇoti) 🟢⨀🤟⏯(udgṛhṇāti) 🟢⨀🤟⏯(dhārayati) 🟢⨀🤟⏯(vācayati) 🟢⨀🤟⏯(paryavāpnoti) 🟢⨀🤟⏯(pravartayati) 🟢⨀🤟⏯(deśayati) 🟢⨀🤟⏯(upadiśati) 🟢⨀🤟⏯(uddiśati) *️⃣🤟🚹⨀①(sva) 🟢⨀🤟⏯(ādhyāyati) *️⃣🤟🚹⨂④(para) ⏏️(ca) 🚹⨀③(vistara) 🟢⨀🤟⏯(saṃprakāśayati) 🚻⨀②(artha) *️⃣🤟🚺⨀⑥(idam) 🟢⨀🤟⏯(vivṛṇoti) 🚻⨀③(manas) 🟢⨀🤟⏯(anvavekṣate) ⏏️(yathā) 🚺⨀③🔽(ika)(ādhika) ⏏️(ca) 🚺⨀③(prajñā) ⏏️(atra) 🚺⨀②(parimīmāṃsā) 🟢⨀🤟⏯(āpadyate) ⏏️(antaśas) 🚺⨀①(pur) 🚺⨀②🔽(ta)🆎(taka+gata) ⏏️(api) 🔽(tvā)(karoti) 🟢⨀🤟⏯(dhārayati) 🟢⨀🤟⏯(sthāpayati) 🚹⨀⑤🆎(sad+dharma+cira+sthiti+hetu) *️⃣👆⚧⨀②(asmad) 🚹⨀①🆎(buddha+netrī+sa+mud) 🚹⨀①(cheda) ?(bhūt) *️⃣👆⚧⨀②(asmad) 🚻⨀①🆎(sad+dharma+antar+dhāna)  
 Bhagavān | said | than this | that | Kauśika | kulaputra | or | daughter of a good family | or | more abundant | merit | generates | who | this | perfection of wisdom | having faith in | having confidence in | firmly | having resolved | serene in mind | for awakening | mind | having produced | with sincere intention | would hear | would take up | would retain | would recite | would master | would propagate | would teach | would instruct in | would expound | oneself | would study | to others | and | in detail | would proclaim | meaning | of this | would unfold | with the mind | would reflect upon | according to | with superior | and | with wisdom | in this | careful investigation | would enter into | at least | book | placed in | even | having made | would retain | would preserve | from the primary cause of the long enduring of the True Dharma | not | guidance of the Buddha | complete cutting off | should occur | not | disappearance of the True Dharma  
-The Bhagavān said: "Far more puṇya than that, Kauśika, does that son of a good family or daughter of a good family generate who, having deep confidence in, firmly trusting, and being resolute in this prajñāpāramitā, with a serene citta, having given rise to the citta for awakening, with high resolve would hear, take up, retain, recite, master, spread, teach, instruct in, expound, and study it, and proclaim it in detail to others, uncover its meaning, examine it with the citta, and undertake thorough investigation into it with as much prajñā as they possess, or even merely put it into a book, keep it, and set it up for the hetu of the long sthiti of the Saddharma: 'May there be no cutting off of the Buddha's guiding line; may there be no disappearance of the Saddharma.
+The Bhagavān said: "Far more puṇya than that, Kauśika, does that son of a good family or daughter of a good family generate who, having deep confidence in, firmly trusting, and being resolute in this prajñāpāramitā, with a serene citta, having given rise to the citta for awakening, with high resolve would hear, take up, retain, recite, master, spread, teach, instruct in, expound, and study it, and proclaim it in detail to others, uncover its meaning, examine it with the citta, and undertake thorough investigation into it with as much prajñā as they possess, or even merely put it into a book, keep it, and set it up for the sake of the long sthiti of the Saddharma: 'May there be no cutting off of the Buddha's guiding line; may there be no disappearance of the Saddharma.
 
 144.2 bodhisattvānāṃ cānugrahopasaṃhāraḥ kṛto bhaviṣyati netryavaikalyeneti |  
 🚹⨂⑥(bodhisattva) ⏏️(ca) 🚹⨀①🆎(anugraha+upasaṃhāra) 🚹⨀①🔽(ta)(kṛta) 🟢⨀🤟⏭(bhavati) 🚺⨀①(netrī) 🚻⨀③🆎(na+vaikalya) ⏏️(iti)  
@@ -4512,7 +4512,7 @@ Suppose, Kauśika, as for all sattvas in a small thousandfold lokadhātu, each a
 146.1 bhagavān āha - ataḥ sa kauśika kulaputro vā kuladuhitā vā bahutaraṃ puṇyaṃ prasavati ya imāṃ prajñāpāramitām abhiśraddadhadavakalpayannadhimucya prasannacitto bodhāya cittam utpādyādhyāśayataḥ śṛṇuyād udgṛhṇīyād dhārayed vācayet paryavāpnuyāt pravartayed deśayed upadiśed uddiśet svādhyāyet, parebhyaś ca vistareṇa saṃprakāśayet, artham asyā vivṛṇuyāt, manasānvavekṣeta, yathādhikayā ca prajñayā atra parimīmāṃsām āpadyeta, antaśaḥ pustakagatām api kṛtvā dhārayet sthāpayet saddharmacirasthitihetoḥ - mā buddhanetrīsamucchedo 'bhūt, mā saddharmāntardhānam |  
 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha) ⏏️(atas) *️⃣🤟🚹⨀①(tad) 🚹⨀⓪(kauśika) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) 🚻⨀②(bahutara) 🚻⨀②(puṇya) 🟢⨀🤟▶️(prasavati) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚺⨀②(idam) 🚺⨀②🆎(prajñā+pāramitā) 🚹⨀①🔽(at)(abhiśraddadhat) 🚹⨀①🔽(at)(avakalpayat) 🚺⨀②(adhi) 🟢⨀🤘⏹(ucyati) 🚹⨀①🆎(prasanna+citta) 🚹⨀④(bodha) 🚻⨀②(citta) 🔽(ya)(utpādayati) 🟢⨁🤟▶️(adhyāśayati) 🟢⨀🤟⏯(śṛṇoti) 🟢⨀🤟⏯(udgṛhṇāti) 🟢⨀🤟⏯(dhārayati) 🟢⨀🤟⏯(vācayati) 🟢⨀🤟⏯(paryavāpnoti) 🟢⨀🤟⏯(pravartayati) 🟢⨀🤟⏯(deśayati) 🟢⨀🤟⏯(upadiśati) 🟢⨀🤟⏯(uddiśati) *️⃣🤟🚹⨀①(sva) 🟢⨀🤟⏯(ādhyāyati) *️⃣🤟🚹⨂④(para) ⏏️(ca) 🚹⨀③(vistara) 🟢⨀🤟⏯(saṃprakāśayati) 🚻⨀②(artha) *️⃣🤟🚺⨀⑥(idam) 🟢⨀🤟⏯(vivṛṇoti) 🚻⨀③(manas) 🟢⨀🤟⏯(anvavekṣate) ⏏️(yathā) 🚺⨀③🔽(ika)(ādhika) ⏏️(ca) 🚺⨀③(prajñā) ⏏️(atra) 🚺⨀②(parimīmāṃsā) 🟢⨀🤟⏯(āpadyate) ⏏️(antaśas) 🚺⨀①(pur) 🚺⨀②🔽(ta)🆎(taka+gata) ⏏️(api) 🔽(tvā)(karoti) 🟢⨀🤟⏯(dhārayati) 🟢⨀🤟⏯(sthāpayati) 🚹⨀⑤🆎(sad+dharma+cira+sthiti+hetu) *️⃣👆⚧⨀②(asmad) 🚹⨀①🆎(buddha+netrī+sa+mud) 🚹⨀①(cheda) 🟢⨀🤟⏮(bhavati) *️⃣👆⚧⨀②(asmad) 🚻⨀①🆎(sad+dharma+antar+dhāna)  
 Bhagavān | said | than this | that | Kauśika | kulaputra | or | daughter of a good family | or | more abundant | merit | generates | who | this | perfection of wisdom | having faith in | having confidence in | firmly | having resolved | serene in mind | for awakening | mind | having produced | with sincere intention | would hear | would take up | would retain | would recite | would master | would propagate | would teach | would instruct in | would expound | oneself | would study | to others | and | in detail | would proclaim | meaning | of this | would unfold | with the mind | would reflect upon | according to | with superior | and | with wisdom | in this | careful investigation | would enter into | at least | book | placed in | even | having made | would retain | would preserve | from the primary cause of the long enduring of the True Dharma | not | guidance of the Buddha | complete cutting off | should occur | not | disappearance of the True Dharma  
-The Bhagavān said: "Far more puṇya than that, Kauśika, does that son of a good family or daughter of a good family generate who, having deep confidence in, firmly trusting, and being resolute in this prajñāpāramitā, with a serene citta, having given rise to the citta for awakening, with high resolve would hear, take up, retain, recite, master, spread, teach, instruct in, expound, and study it, and proclaim it in detail to others, uncover its meaning, examine it with the citta, and undertake thorough investigation into it with as much prajñā as they possess, or even merely put it into a book, keep it, and set it up for the hetu of the long sthiti of the Saddharma: 'May there be no cutting off of the Buddha's guiding line; may there be no disappearance of the Saddharma.
+The Bhagavān said: "Far more puṇya than that, Kauśika, does that son of a good family or daughter of a good family generate who, having deep confidence in, firmly trusting, and being resolute in this prajñāpāramitā, with a serene citta, having given rise to the citta for awakening, with high resolve would hear, take up, retain, recite, master, spread, teach, instruct in, expound, and study it, and proclaim it in detail to others, uncover its meaning, examine it with the citta, and undertake thorough investigation into it with as much prajñā as they possess, or even merely put it into a book, keep it, and set it up for the sake of the long sthiti of the Saddharma: 'May there be no cutting off of the Buddha's guiding line; may there be no disappearance of the Saddharma.
 
 146.2 bodhisattvānāṃ mahāsattvānāṃ cānugrahopasaṃhāraḥ kṛto bhaviṣyati netryavaikalyeneti |  
 🚹⨂⑥(bodhisattva) 🚹⨂⑥(mahāsattva) ⏏️(ca) 🚹⨀①🆎(anugraha+upasaṃhāra) 🚹⨀①🔽(ta)(kṛta) 🟢⨀🤟⏭(bhavati) 🚺⨀①(netrī) 🚻⨀③🆎(na+vaikalya) ⏏️(iti)  
@@ -4537,7 +4537,7 @@ Furthermore indeed, Kauśika, leave aside all sattvas in a small thousandfold lo
 148.1 bhagavān āha - ataḥ sa kauśika kulaputro vā kuladuhitā vā bahutaraṃ puṇyaṃ prasavati, ya imāṃ prajñāpāramitām abhiśraddhadhadavakalpayann adhimucya prasannacitto bodhāya cittam utpādyādhyāśayataḥ śṛṇuyād udgṛhṇīyād dhārayed vācayetparyavāpnuyātpravartayed deśayed upadiśed uddiśet svādhyāyet, parebhyaś ca vistareṇa saṃprakāśayet, artham asyā vivṛṇuyāt, manasānvavekṣeta, yathādhikayā ca prajñayā atra parimīmāṃsām āpadyeta, antaśaḥ pustakagatām api kṛtvā dhārayetsthāpayet saddharmacirasthitihetoḥ - mā buddhanetrīsamucchedo bhūt, mā saddharmāntardhānam |  
 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha) ⏏️(atas) *️⃣🤟🚹⨀①(tad) 🚹⨀⓪(kauśika) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) 🚻⨀②(bahutara) 🚻⨀②(puṇya) 🟢⨀🤟▶️(prasavati) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚺⨀②(idam) 🚺⨀②🆎(prajñā+pāramitā) 🚹⨀①🔽(at)🆎(na+bhi+śraddha+dha+dava+kalpa+yat) 🚺⨀②(adhi) 🟢⨀🤘⏹(ucyati) 🚹⨀①🆎(prasanna+citta) 🚹⨀④(bodha) 🚻⨀②(citta) 🔽(ya)(utpādayati) 🟢⨁🤟▶️(adhyāśayati) 🟢⨀🤟⏯(śṛṇoti) 🟢⨀🤟⏯(udgṛhṇāti) 🟢⨀🤟⏯(dhārayati) ?(vācayetparyavāpnuyātpravartayed) 🟢⨀🤟⏯(deśayati) 🟢⨀🤟⏯(upadiśati) 🟢⨀🤟⏯(uddiśati) *️⃣🤟🚹⨀①(sva) 🟢⨀🤟⏯(ādhyāyati) *️⃣🤟🚹⨂④(para) ⏏️(ca) 🚹⨀③(vistara) 🟢⨀🤟⏯(saṃprakāśayati) 🚻⨀②(artha) *️⃣🤟🚺⨀⑥(idam) 🟢⨀🤟⏯(vivṛṇoti) 🚻⨀③(manas) 🟢⨀🤟⏯(anvavekṣate) ⏏️(yathā) 🚺⨀③🔽(ika)(ādhika) ⏏️(ca) 🚺⨀③(prajñā) ⏏️(atra) 🚺⨀②(parimīmāṃsā) 🟢⨀🤟⏯(āpadyate) ⏏️(antaśas) 🚺⨀①(pur) 🚺⨀②🔽(ta)🆎(taka+gata) ⏏️(api) 🔽(tvā)(karoti) ?(dhārayetsthāpayet) 🚹⨀⑤🆎(sad+dharma+cira+sthiti+hetu) *️⃣👆⚧⨀②(asmad) 🚹⨀①🆎(buddha+netrī+sa+mud) 🚹⨀①(cheda) ?(bhūt) *️⃣👆⚧⨀②(asmad) 🚻⨀①🆎(sad+dharma+antar+dhāna)  
 Bhagavān | said | than this | that | Kauśika | kulaputra | or | daughter of a noble family | or | greater | merit | generates | who | this | perfection of wisdom | trusting and having confidence | firmly | having resolved | having a serene mind | for awakening | mind | having aroused | with sincere intention | would hear | would take up | would retain | would recite, master, and set going | would teach | would explain | would expound | to oneself | would study | to others | and | in detail | would proclaim | meaning | of this | would reveal | with the mind | would examine | according to | greater | and | with wisdom | in this | thorough investigation | would enter into | even | book | entered | also | having made | would keep and establish | for the primary cause of the long enduring of the True Dharma | may not | of the guide of the Buddha | cutting off | occur | may not | disappearance of the True Dharma  
-The Bhagavān said: "Far more puṇya than that, Kauśika, does that son of a good family or daughter of a good family generate who, having deep confidence in, firmly trusting, and being resolute in this prajñāpāramitā, with a serene citta, having given rise to the citta for awakening, with high resolve would hear, take up, retain, recite, master, spread, teach, instruct in, expound, and study it, and proclaim it in detail to others, uncover its meaning, examine it with the citta, and undertake thorough investigation into it with as much prajñā as they possess, or even merely put it into a book, keep it, and set it up for the hetu of the long sthiti of the Saddharma: 'May there be no cutting off of the Buddha's guiding line; may there be no disappearance of the Saddharma.
+The Bhagavān said: "Far more puṇya than that, Kauśika, does that son of a good family or daughter of a good family generate who, having deep confidence in, firmly trusting, and being resolute in this prajñāpāramitā, with a serene citta, having given rise to the citta for awakening, with high resolve would hear, take up, retain, recite, master, spread, teach, instruct in, expound, and study it, and proclaim it in detail to others, uncover its meaning, examine it with the citta, and undertake thorough investigation into it with as much prajñā as they possess, or even merely put it into a book, keep it, and set it up for the sake of the long sthiti of the Saddharma: 'May there be no cutting off of the Buddha's guiding line; may there be no disappearance of the Saddharma.
 
 148.2 bodhisattvānāṃ mahāsattvānāṃ cānugrahopasaṃhāraḥ kṛto bhaviṣyati netryavaikalyeneti |  
 🚹⨂⑥(bodhisattva) 🚹⨂⑥(mahāsattva) ⏏️(ca) 🚹⨀①🆎(anugraha+upasaṃhāra) 🚹⨀①🔽(ta)(kṛta) 🟢⨀🤟⏭(bhavati) 🚺⨀①(netrī) 🚻⨀③🆎(na+vaikalya) ⏏️(iti)  
@@ -4562,7 +4562,7 @@ Furthermore indeed, Kauśika, leave aside all sattvas in a middling two-thousand
 150.1 bhagavān āha - ataḥ sa kauśika kulaputro vā kuladuhitā vā bahutaraṃ puṇyaṃ prasavati, ya imāṃ prajñāpāramitām abhiśraddadhadavakalpayannadhimucya prasannacitto bodhāya cittam utpādyādhyāśayataḥ śṛṇuyād udgṛhṇīyād dhārayed vācayetparyavāpnuyāt pravartayed deśayed upadiśed uddiśet svādhyāyet parebhyaś ca vistareṇa saṃprakāśayet, artham asyā vivṛṇuyāt, manasānvavekṣet, yathādhikayā ca prajñayā atra parimīmāṃsām āpadyeta, antaśaḥ pustakagatām api kṛtvā dhārayetsthāpayet saddharmacirasthitihetoḥ - mā buddhanetrīsamucchedo bhūt, mā saddharmāntardhānam |  
 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha) ⏏️(atas) *️⃣🤟🚹⨀①(tad) 🚹⨀⓪(kauśika) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) 🚻⨀②(bahutara) 🚻⨀②(puṇya) 🟢⨀🤟▶️(prasavati) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚺⨀②(idam) 🚺⨀②🆎(prajñā+pāramitā) 🚹⨀①🔽(at)(abhiśraddadhat) 🚹⨀①🔽(at)(avakalpayat) 🚺⨀②(adhi) 🟢⨀🤘⏹(ucyati) 🚹⨀①🆎(prasanna+citta) 🚹⨀④(bodha) 🚻⨀②(citta) 🔽(ya)(utpādayati) 🟢⨁🤟▶️(adhyāśayati) 🟢⨀🤟⏯(śṛṇoti) 🟢⨀🤟⏯(udgṛhṇāti) 🟢⨀🤟⏯(dhārayati) ?(vācayetparyavāpnuyāt) 🟢⨀🤟⏯(pravartayati) 🟢⨀🤟⏯(deśayati) 🟢⨀🤟⏯(upadiśati) 🟢⨀🤟⏯(uddiśati) *️⃣🤟🚹⨀①(sva) 🟢⨀🤟⏯(ādhyāyati) *️⃣🤟🚹⨂④(para) ⏏️(ca) 🚹⨀③(vistara) 🟢⨀🤟⏯(saṃprakāśayati) 🚻⨀②(artha) *️⃣🤟🚺⨀⑥(idam) 🟢⨀🤟⏯(vivṛṇoti) 🚻⨀③(manas) 🟢⨀🤟⏯(anvavekṣate) ⏏️(yathā) 🚺⨀③🔽(ika)(ādhika) ⏏️(ca) 🚺⨀③(prajñā) ⏏️(atra) 🚺⨀②(parimīmāṃsā) 🟢⨀🤟⏯(āpadyate) ⏏️(antaśas) 🚺⨀①(pur) 🚺⨀②🔽(ta)🆎(taka+gata) ⏏️(api) 🔽(tvā)(karoti) ?(dhārayetsthāpayet) 🚹⨀⑤🆎(sad+dharma+cira+sthiti+hetu) *️⃣👆⚧⨀②(asmad) 🚹⨀①🆎(buddha+netrī+sa+mud) 🚹⨀①(cheda) ?(bhūt) *️⃣👆⚧⨀②(asmad) 🚻⨀①🆎(sad+dharma+antar+dhāna)  
 Bhagavān | said | than this | that | Kauśika | kulaputra | or | daughter of a noble family | or | greater | merit | generates | who | this | perfection of wisdom | trusting | having confidence | firmly | having resolved | having a serene mind | for awakening | mind | having aroused | with sincere intention | would hear | would take up | would retain | would recite and master | would set going | would teach | would explain | would expound | to oneself | would study | to others | and | in detail | would proclaim | meaning | of this | would reveal | with the mind | would examine | according to | greater | and | with wisdom | in this | thorough investigation | would enter into | even | book | entered | also | having made | would keep and establish | for the primary cause of the long enduring of the True Dharma | may not | of the guide of the Buddha | cutting off | occur | may not | disappearance of the True Dharma  
-The Bhagavān said: "Far more puṇya than that, Kauśika, does that son of a good family or daughter of a good family generate who, having deep confidence in, firmly trusting, and being resolute in this prajñāpāramitā, with a serene citta, having given rise to the citta for awakening, with high resolve would hear, take up, retain, recite, master, spread, teach, instruct in, expound, and study it, and proclaim it in detail to others, uncover its meaning, examine it with the citta, and undertake thorough investigation into it with as much prajñā as they possess, or even merely put it into a book, keep it, and set it up for the hetu of the long sthiti of the Saddharma: 'May there be no cutting off of the Buddha's guiding line; may there be no disappearance of the Saddharma.
+The Bhagavān said: "Far more puṇya than that, Kauśika, does that son of a good family or daughter of a good family generate who, having deep confidence in, firmly trusting, and being resolute in this prajñāpāramitā, with a serene citta, having given rise to the citta for awakening, with high resolve would hear, take up, retain, recite, master, spread, teach, instruct in, expound, and study it, and proclaim it in detail to others, uncover its meaning, examine it with the citta, and undertake thorough investigation into it with as much prajñā as they possess, or even merely put it into a book, keep it, and set it up for the sake of the long sthiti of the Saddharma: 'May there be no cutting off of the Buddha's guiding line; may there be no disappearance of the Saddharma.
 
 150.2 bodhisattvānāṃ mahāsattvānāṃ cānugrahopasaṃhāraḥ kṛto bhaviṣyati netryavaikalyeneti |  
 🚹⨂⑥(bodhisattva) 🚹⨂⑥(mahāsattva) ⏏️(ca) 🚹⨀①🆎(anugraha+upasaṃhāra) 🚹⨀①🔽(ta)(kṛta) 🟢⨀🤟⏭(bhavati) 🚺⨀①(netrī) 🚻⨀③🆎(na+vaikalya) ⏏️(iti)  
@@ -4592,7 +4592,7 @@ with all offerings | with honour | would treat | would esteem | would respect | 
 152.3 bhagavān āha - ataḥ sa kauśika kulaputro vā kuladuhitā vā bahutaraṃ puṇyaṃ prasavati, ya imāṃ prajñāpāramitām abhiśraddadhadavakalpayannadhimucya prasannacitto bodhāya cittam utpādyādhyāśayataḥ śṛṇuyād udgṛhṇīyād dhārayed vācayet paryavāpnuyāt pravartayed deśayed upadiśed uddiśet svādhyāyet, parebhyaś ca vistareṇa saṃprakāśayet, artham asyā vivṛṇuyāt, manasānvavekṣeta, yathādhikayā ca prajñayā atra parimīmāṃsām āpadyeta, antaśaḥ pustakagatām api kṛtvā dhārayet sthāpayet saddharmacirasthitihetoḥ - mā buddhanetrīsamucchedo bhūt, mā saddharmāntardhānam |  
 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha) ⏏️(atas) *️⃣🤟🚹⨀①(tad) 🚹⨀⓪(kauśika) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) 🚻⨀②(bahutara) 🚻⨀②(puṇya) 🟢⨀🤟▶️(prasavati) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚺⨀②(idam) 🚺⨀②🆎(prajñā+pāramitā) 🚹⨀①🔽(at)(abhiśraddadhat) 🚹⨀①🔽(at)(avakalpayat) 🚺⨀②(adhi) 🟢⨀🤘⏹(ucyati) 🚹⨀①🆎(prasanna+citta) 🚹⨀④(bodha) 🚻⨀②(citta) 🔽(ya)(utpādayati) 🟢⨁🤟▶️(adhyāśayati) 🟢⨀🤟⏯(śṛṇoti) 🟢⨀🤟⏯(udgṛhṇāti) 🟢⨀🤟⏯(dhārayati) 🟢⨀🤟⏯(vācayati) 🟢⨀🤟⏯(paryavāpnoti) 🟢⨀🤟⏯(pravartayati) 🟢⨀🤟⏯(deśayati) 🟢⨀🤟⏯(upadiśati) 🟢⨀🤟⏯(uddiśati) *️⃣🤟🚹⨀①(sva) 🟢⨀🤟⏯(ādhyāyati) *️⃣🤟🚹⨂④(para) ⏏️(ca) 🚹⨀③(vistara) 🟢⨀🤟⏯(saṃprakāśayati) 🚻⨀②(artha) *️⃣🤟🚺⨀⑥(idam) 🟢⨀🤟⏯(vivṛṇoti) 🚻⨀③(manas) 🟢⨀🤟⏯(anvavekṣate) ⏏️(yathā) 🚺⨀③🔽(ika)(ādhika) ⏏️(ca) 🚺⨀③(prajñā) ⏏️(atra) 🚺⨀②(parimīmāṃsā) 🟢⨀🤟⏯(āpadyate) ⏏️(antaśas) 🚺⨀①(pur) 🚺⨀②🔽(ta)🆎(taka+gata) ⏏️(api) 🔽(tvā)(karoti) 🟢⨀🤟⏯(dhārayati) 🟢⨀🤟⏯(sthāpayati) 🚹⨀⑤🆎(sad+dharma+cira+sthiti+hetu) *️⃣👆⚧⨀②(asmad) 🚹⨀①🆎(buddha+netrī+sa+mud) 🚹⨀①(cheda) ?(bhūt) *️⃣👆⚧⨀②(asmad) 🚻⨀①🆎(sad+dharma+antar+dhāna)  
 Bhagavān | said | than this | that | Kauśika | kulaputra | or | daughter of a noble family | or | greater | merit | generates | who | this | perfection of wisdom | trusting | having confidence | firmly | having resolved | having a serene mind | for awakening | mind | having aroused | with sincere intention | would hear | would take up | would retain | would recite | would master | would set going | would teach | would explain | would expound | to oneself | would study | to others | and | in detail | would proclaim | meaning | of this | would reveal | with the mind | would examine | according to | greater | and | with wisdom | in this | thorough investigation | would enter into | even | book | entered | also | having made | would retain | would establish | for the primary cause of the long enduring of the True Dharma | may not | of the guide of the Buddha | cutting off | occur | may not | disappearance of the True Dharma  
-The Bhagavān said: "Far more puṇya than that, Kauśika, does that son of a good family or daughter of a good family generate who, having deep confidence in, firmly trusting, and being resolute in this prajñāpāramitā, with a serene citta, having given rise to the citta for awakening, with high resolve would hear, take up, retain, recite, master, spread, teach, instruct in, expound, and study it, and proclaim it in detail to others, uncover its meaning, examine it with the citta, and undertake thorough investigation into it with as much prajñā as they possess, or even merely put it into a book, keep it, and set it up for the hetu of the long sthiti of the Saddharma: 'May there be no cutting off of the Buddha's guiding line; may there be no disappearance of the Saddharma."
+The Bhagavān said: "Far more puṇya than that, Kauśika, does that son of a good family or daughter of a good family generate who, having deep confidence in, firmly trusting, and being resolute in this prajñāpāramitā, with a serene citta, having given rise to the citta for awakening, with high resolve would hear, take up, retain, recite, master, spread, teach, instruct in, expound, and study it, and proclaim it in detail to others, uncover its meaning, examine it with the citta, and undertake thorough investigation into it with as much prajñā as they possess, or even merely put it into a book, keep it, and set it up for the sake of the long sthiti of the Saddharma: 'May there be no cutting off of the Buddha's guiding line; may there be no disappearance of the Saddharma."
 
 153.1 bodhisattvānāṃ mahāsattvānāṃ cānugrahopasaṃhāraḥ kṛto bhaviṣyati netryavaikalyeneti |  
 🚹⨂⑥(bodhisattva) 🚹⨂⑥(mahāsattva) ⏏️(ca) 🚹⨀①🆎(anugraha+upasaṃhāra) 🚹⨀①🔽(ta)(kṛta) 🟢⨀🤟⏭(bhavati) 🚺⨀①(netrī) 🚻⨀③🆎(na+vaikalya) ⏏️(iti)  
@@ -4617,7 +4617,7 @@ For, Bhagavān, by a son of a good family or a daughter of a good family who hon
 154.3 tiṣṭhantu khalu punar bhagavan anena paryāyeṇa trisāhasramahāsāhasre lokadhātau sarvasattvāḥ, ye 'pi te bhagavan gaṅgānadīvālukopameṣu trisāhasramahāsāhasreṣu lokadhātuṣu sarvasattvāḥ, tatra ekaikaḥ sattvaḥ ekaikaṃ saptaratnamayaṃ tathāgatadhātugarbhaṃ stūpaṃ kārayet, ekaikaś ca sattvastān sarvān stūpān kārayet, kārayitvā ca tān pratiṣṭhāpya kalpaṃ vā kalpāvaśeṣaṃ vā sarvavādyaiḥ sarvagītaiḥ sarvanṛtyaiḥ sarvatūryatālāvacarairdivyaiḥ sarvapuṣpaiḥ sarvadhūpaiḥ sarvagandhaiḥ sarvamālyaiḥ sarvavilepanaiḥ sarvacūrṇaiḥ sarvavastrairdivyābhiḥ sarvacchatradhvajaghaṇṭāpatākābhiḥ samantāc ca sarvadīpamālābhiḥ, bahuvidhābhiś ca divyamānuṣikībhiḥ sarvapūjābhiḥ satkuryād gurukuryān mānayet pūjayed arcayed apacāyet, ayam eva tebhyaḥ sa bhagavan sarvasattvebhya kulaputro vā kuladuhitā vā bahutaraṃ puṇyaṃ prasavati, ya imāṃ prajñāpāramitām abhiśraddadhadavakalpayannadhimucya prasannacitto bodhāya cittam utpādyādhyāśayataḥ śṛṇuyād udgṛhṇīyād dhārayed vācayet paryavāpnuyāt pravartayed deśayed upadiśed uddiśet svādhyāyet, parebhyaś ca vistareṇa saṃprakāśayet, artham asyā vivṛṇuyāt, manasānvavekṣeta, yathādhikayā ca prajñayā atra parimīmāṃsām āpadyeta, antaśaḥ pustakagatām api kṛtvā dhārayet sthāpayet saddharmacirasthitihetoḥ - mā buddhanetrīsamucchedo bhūt, mā saddharmāntardhānam |  
 🟢⨂🤟⏹(tiṣṭhati) ⏏️(khalu) ⏏️(punar) 🚹⨀⓪(bhagavat) *️⃣🤟🚹⨀③(idam) 🚹⨀③(paryāya) 🚹⨀⑦🆎(tri+sāhasra+mahā+sāhasra) 🚹⨀⑦🆎(loka+dhātu) 🚹⨂①🆎(sarva+sattva) *️⃣🤟🚹⨂①(yad) ⏏️(api) *️⃣🤟🚹⨂①(tad) 🚹⨀⓪(bhagavat) 🚹⨂⑦🆎(gaṅgā+nadī+vāluka+upama) 🚹⨂⑦🆎(tri+sāhasra+mahā+sāhasra) 🚹⨂⑦🆎(loka+dhātu) 🚹⨂①🆎(sarva+sattva) ⏏️(tatra) *️⃣🤟🚹⨀①(eka) *️⃣🤟🚹⨀①(eka) 🚹⨀①(sattva) 🚹⨀②(ekaika) 🚹⨀②(saptaratnamaya) ⏏️(tathā) 🚹⨀②🆎(na+gata+dhātu+garbha) 🚹⨀②(stūpa) 🟢⨀🤟⏯(kārayati) *️⃣🤟🚹⨀①(eka) *️⃣🤟🚹⨀①(eka) ⏏️(ca) 🚹⨀①(sattva) *️⃣🤟🚹⨂②(tad) *️⃣🤟🚹⨂②(sarva) 🚹⨂②(stūpa) 🟢⨀🤟⏯(kārayati) 🔽(tvā)(kārayati) ⏏️(ca) *️⃣🤟🚹⨂②(tad) 🔽(ya)(pratiṣṭhāpayati) 🚹⨀②(kalpa) ⏏️(vā) 🚹⨁②(kalpa) 🚹⨀②🆎(na+śeṣa) ⏏️(vā) 🚻⨂③🔽(ya)🆎(sarva+vādya) 🚻⨂③🔽(ta)🆎(sarva+gīta) 🚻⨂③🆎(sarva+nṛtya) 🚻⨂③🆎(sarva+tūrya+tālāvacara) 🚻⨂③(divya) 🚻⨂③🆎(sarva+puṣpa) 🚻⨂③🆎(sarva+dhūpā) 🚹⨂③🆎(sarva+gandha) 🚻⨂③🔽(ya)🆎(sarva+mālya) 🚻⨂③🆎(sarva+vilepana) 🚻⨂③🔽(ta)🆎(sarva+cūrṇa) 🚹⨁①(saru) 🚻⨂③🆎(na+vastra) 🚺⨂③(divya) ?(sarvacchatradhvajaghaṇṭāpatākābhiḥ) 🚻⨀⑤(samanta) ⏏️(ca) 🚺⨂③🆎(sarva+dīpa+mālā) 🚺⨂③🆎(bahu+vidha) ⏏️(ca) ?(divyamānuṣikībhiḥ) 🚺⨂③🆎(sarva+pūjā) 🚹⨀⑤(satkṛ) 🚹⨀⑤(ya) ?(gurukuryān) 🟢⨀🤟⏯(mānati) 🟢⨀🤟⏯(pūjayati) 🟢⨀🤟⏯(arcayati) 🟢⨀🤟⏯(apacāyati) *️⃣🤟🚹⨀①(idam) ⏏️(eva) *️⃣🤟🚹⨂⑤(tad) *️⃣🤟🚹⨀①(tad) 🚹⨀⓪(bhagavat) 🚹⨂⑤🆎(sarva+sattva) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) 🚻⨀②(bahutara) 🚻⨀②(puṇya) 🟢⨀🤟▶️(prasavati) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚺⨀②(idam) 🚺⨀②🆎(prajñā+pāramitā) 🚹⨀①🔽(at)(abhiśraddadhat) 🚹⨀①🔽(at)(avakalpayat) 🚺⨀②(adhi) 🟢⨀🤘⏹(ucyati) 🚹⨀①🆎(prasanna+citta) 🚹⨀④(bodha) 🚻⨀②(citta) 🔽(ya)(utpādayati) 🚹⨀⑤🔽(at)(adhyāśayat) 🟢⨀🤟⏯(śṛṇoti) 🟢⨀🤟⏯(udgṛhṇāti) 🟢⨀🤟⏯(dhārayati) 🟢⨀🤟⏯(vācayati) 🟢⨀🤟⏯(paryavāpnoti) 🟢⨀🤟⏯(pravartayati) 🟢⨀🤟⏯(deśayati) 🟢⨀🤟⏯(upadiśati) 🟢⨀🤟⏯(uddiśati) *️⃣🤟🚹⨀①(sva) 🟢⨀🤟⏯(ādhyāyati) *️⃣🤟🚹⨂④(para) ⏏️(ca) 🚹⨀③(vistara) 🟢⨀🤟⏯(saṃprakāśayati) 🚻⨀②(artha) *️⃣🤟🚺⨀⑥(idam) 🟢⨀🤟⏯(vivṛṇoti) 🚻⨀③(manas) 🟢⨀🤟⏯(anvavekṣate) ⏏️(yathā) 🚺⨀③🔽(ika)(ādhika) ⏏️(ca) 🚺⨀③(prajñā) ⏏️(atra) 🚺⨀②(parimīmāṃsā) 🟢⨀🤟⏯(āpadyate) ⏏️(antaśas) 🚺⨀①(pur) 🚺⨀②🔽(ta)🆎(taka+gata) ⏏️(api) 🔽(tvā)(karoti) 🟢⨀🤟⏯(dhārayati) 🟢⨀🤟⏯(sthāpayati) 🚹⨀⑤🆎(sad+dharma+cira+sthiti+hetu) *️⃣👆⚧⨀②(asmad) 🚹⨀①🆎(buddha+netrī+sa+mud) 🚹⨀①(cheda) ?(bhūt) *️⃣👆⚧⨀②(asmad) 🚻⨀①🆎(sad+dharma+antar+dhāna)  
 let remain | indeed | furthermore | Bhagavan | by this | by manner | in the threefold great thousand | in the world system | all beings | who | even | those | Bhagavan | in those equal to the sands of the Gaṅgā river | in threefold great thousand | in world systems | all beings | there | each | single | being | each single | made of seven jewels | thus | containing components of the gone one | stūpa | would have built | each | single | and | being | those | all | stūpas | would have built | having had built | and | them | having established | eon | or | eon | remainder | or | with all instruments | with all songs | with all dances | with all musical instruments and ensembles | with divine | with all flowers | with Sarvadhūpā | with all perfumes | with all garlands | with all ointments | with all powders | all | with garments | with divine | with all parasols, banners, bells, and flags | from all sides | and | with all rows of lamps | with manifold | and | with divine and human | with all offerings | honouring | would do | would revere | would respect | would venerate | would worship | would esteem | this | indeed | than those | that | Bhagavan | than all beings | kulaputra | or | daughter of a good family | or | greater | merit | generates | who | this | perfection of wisdom | having confidence | trusting | deeply | having become convinced | having a serene mind | for awakening | mind | having generated | from sincere resolve | would hear | would take up | would retain | would recite | would master | would spread | would teach | would instruct | would expound | self | would study | to others | and | in detail | would proclaim | meaning | of this | would unfold | with the mind | would contemplate | according to | with abundant | and | with wisdom | herein | thorough investigation | would enter into | even | book | put into | even | having made | would retain | would place | for the primary cause of long enduring of the True Dharma | may not | guidance of the Buddha | complete cutting off | occur | may not | disappearance of the True Dharma  
-Furthermore indeed, Bhagavān, leave aside by this reckoning Sarvadhūpā sattvas in a great three-thousandfold lokadhātu. Even as for Sarvadhūpā those sattvas, Bhagavān, in great three-thousandfold lokadhātus as numerous as the sands of the river Gaṅgā—if there each and every sattva were to have a single made of the seven precious substances and containing relics of the Tathāgata built, and each and every sattva were to have Sarvadhūpā those stūpas built, and having had them built and enshrined them, for an aeon or the remainder of an aeon were to honour, revere, esteem, worship, venerate, and pay homage to them with Sarvadhūpā instrumental music, Sarvadhūpā songs, Sarvadhūpā dances, Sarvadhūpā musical instruments and cymbals, Sarvadhūpā divine flowers, Sarvadhūpā incenses, Sarvadhūpā perfumes, Sarvadhūpā garlands, Sarvadhūpā ointments, Sarvadhūpā powders, Sarvadhūpā garments, Sarvadhūpā divine parasols, banners, bells, and flags, Sarvadhūpā rows of lamps Sarvadhūpā around, and Sarvadhūpā manifold divine and human offerings—it is indeed that son of a good family or daughter of a good family, Bhagavān, who generates more puṇya than Sarvadhūpā those sattvas, who, having deep confidence in, firmly trusting, and being resolute in this prajñāpāramitā, with a serene citta, having given rise to the citta for awakening, with high resolve would hear, take up, retain, recite, master, spread, teach, instruct in, expound, and study it, and proclaim it in detail to others, uncover its meaning, examine it with the citta, and undertake thorough investigation into it with as much prajñā as they possess, or even merely put it into a book, keep it, and set it up for the hetu of the long sthiti of the Saddharma: 'May there be no cutting off of the Buddha's guiding line; may there be no disappearance of the Saddharma."
+Furthermore indeed, Bhagavān, leave aside by this reckoning Sarvadhūpā sattvas in a great three-thousandfold lokadhātu. Even as for Sarvadhūpā those sattvas, Bhagavān, in great three-thousandfold lokadhātus as numerous as the sands of the river Gaṅgā—if there each and every sattva were to have a single made of the seven precious substances and containing relics of the Tathāgata built, and each and every sattva were to have Sarvadhūpā those stūpas built, and having had them built and enshrined them, for an aeon or the remainder of an aeon were to honour, revere, esteem, worship, venerate, and pay homage to them with Sarvadhūpā instrumental music, Sarvadhūpā songs, Sarvadhūpā dances, Sarvadhūpā musical instruments and cymbals, Sarvadhūpā divine flowers, Sarvadhūpā incenses, Sarvadhūpā perfumes, Sarvadhūpā garlands, Sarvadhūpā ointments, Sarvadhūpā powders, Sarvadhūpā garments, Sarvadhūpā divine parasols, banners, bells, and flags, Sarvadhūpā rows of lamps Sarvadhūpā around, and Sarvadhūpā manifold divine and human offerings—it is indeed that son of a good family or daughter of a good family, Bhagavān, who generates more puṇya than Sarvadhūpā those sattvas, who, having deep confidence in, firmly trusting, and being resolute in this prajñāpāramitā, with a serene citta, having given rise to the citta for awakening, with high resolve would hear, take up, retain, recite, master, spread, teach, instruct in, expound, and study it, and proclaim it in detail to others, uncover its meaning, examine it with the citta, and undertake thorough investigation into it with as much prajñā as they possess, or even merely put it into a book, keep it, and set it up for the sake of the long sthiti of the Saddharma: 'May there be no cutting off of the Buddha's guiding line; may there be no disappearance of the Saddharma."
 
 155.1 bodhisattvānāṃ mahāsattvānāṃ cānugrahopasaṃhāraḥ kṛto bhaviṣyati netryavaikalyeneti |  
 🚹⨂⑥(bodhisattva) 🚹⨂⑥(mahāsattva) ⏏️(ca) 🚹⨀①🆎(anugraha+upasaṃhāra) 🚹⨀①🔽(ta)(kṛta) 🟢⨀🤟⏭(bhavati) 🚺⨀①(netrī) 🚻⨀③🆎(na+vaikalya) ⏏️(iti)  
@@ -4667,7 +4667,7 @@ Boundlessly more puṇya, Kauśika, does that son of a good family or daughter o
 157.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 157.2 prajñāpāramitānirjātā hi kauśika tathāgatānām arhatāṃ samyaksaṃbuddhānāṃ sarvajñatā |  
 🚺⨀①🆎(prajñā+pāramitā+nirjāta) ⏏️(hi) 🚹⨀⓪(kauśika) 🚹⨂⑥(tathāgata) 🚹⨂⑥(arhat) 🚹⨂⑥(samyaksaṃbuddha) 🚺⨀①🔽(tā)(sarvajñatā)  
@@ -4682,7 +4682,7 @@ And the worship of the relics of the Tathāgata is born from the state of being 
 157.4 tasmāt tarhi kauśika yaḥ kulaputro vā kuladuhitā vā imāṃ prajñāpāramitām abhiśraddadhadavakalpayannadhimucya prasannacitto bodhāya cittam utpādyādhyāśayataḥ śṛṇuyād udgṛhṇīyād dhārayed vācayetparyavāpnuyātpravartayed deśayed upadiśed uddiśet, svādhyāyet, parebhyaś ca vistareṇa saṃprakāśayet, artham asyā vivṛṇuyāt, manasānvavekṣeta, yathādhikayā ca prajñayā atra parimīmāṃsām āpadyeta, antaśaḥ pustakagatām api kṛtvā dhārayet sthāpayet saddharmacirasthitihetoḥ - mā buddhanetrīsamucchedo bhūt, mā saddharmāntardhānam |  
 ⏏️(tasmāt) ⏏️(tarhi) 🚹⨀⓪(kauśika) *️⃣🤟🚹⨀①(yad) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) *️⃣🤟🚺⨀②(idam) 🚺⨀②🆎(prajñā+pāramitā) 🚹⨀①🔽(at)(abhiśraddadhat) 🚹⨀①🔽(at)(avakalpayat) 🚺⨀②(adhi) 🟢⨀🤘⏹(ucyati) 🚹⨀①🆎(prasanna+citta) 🚹⨀④(bodha) 🚻⨀②(citta) 🔽(ya)(utpādayati) 🚹⨀⑤🔽(at)(adhyāśayat) 🟢⨀🤟⏯(śṛṇoti) 🟢⨀🤟⏯(udgṛhṇāti) 🟢⨀🤟⏯(dhārayati) ?(vācayetparyavāpnuyātpravartayed) 🟢⨀🤟⏯(deśayati) 🟢⨀🤟⏯(upadiśati) 🟢⨀🤟⏯(uddiśati) *️⃣🤟🚹⨀①(sva) 🟢⨀🤟⏯(ādhyāyati) *️⃣🤟🚹⨂④(para) ⏏️(ca) 🚹⨀③(vistara) 🟢⨀🤟⏯(saṃprakāśayati) 🚻⨀②(artha) *️⃣🤟🚺⨀⑥(idam) 🟢⨀🤟⏯(vivṛṇoti) 🚻⨀③(manas) 🟢⨀🤟⏯(anvavekṣate) ⏏️(yathā) 🚺⨀③🔽(ika)(ādhika) ⏏️(ca) 🚺⨀③(prajñā) ⏏️(atra) 🚺⨀②(parimīmāṃsā) 🟢⨀🤟⏯(āpadyate) ⏏️(antaśas) 🚺⨀①(pur) 🚺⨀②🔽(ta)🆎(taka+gata) ⏏️(api) 🔽(tvā)(karoti) 🟢⨀🤟⏯(dhārayati) 🟢⨀🤟⏯(sthāpayati) 🚹⨀⑤🆎(sad+dharma+cira+sthiti+hetu) *️⃣👆⚧⨀②(asmad) 🚹⨀①🆎(buddha+netrī+sa+mud) 🚹⨀①(cheda) ?(bhūt) *️⃣👆⚧⨀②(asmad) 🚻⨀①🆎(sad+dharma+antar+dhāna)  
 therefore | then | Kauśika | who | kulaputra | or | daughter of a good family | or | this | perfection of wisdom | having confidence | trusting | deeply | having become convinced | having a serene mind | for awakening | mind | having generated | from sincere resolve | would hear | would take up | would retain | would recite, master, and spread | would teach | would instruct | would expound | self | would study | to others | and | in detail | would proclaim | meaning | of this | would unfold | with the mind | would contemplate | according to | with abundant | and | with wisdom | herein | thorough investigation | would enter into | even | book | put into | even | having made | would retain | would place | for the primary cause of long enduring of the True Dharma | may not | guidance of the Buddha | complete cutting off | occur | may not | disappearance of the True Dharma  
-Therefore, Kauśika, whatever son of a good family or daughter of a good family, having deep confidence in, firmly trusting, and being resolute in this prajñāpāramitā, with a serene citta, having given rise to the citta for awakening, with high resolve would hear, take up, retain, recite, master, spread, teach, instruct in, expound, and study it, and proclaim it in detail to others, uncover its meaning, examine it with the citta, and undertake thorough investigation into it with as much prajñā as they possess, or even merely put it into a book, keep it, and set it up for the hetu of the long sthiti of the Saddharma: 'May there be no cutting off of the Buddha's guiding line; may there be no disappearance of the Saddharma.'"
+Therefore, Kauśika, whatever son of a good family or daughter of a good family, having deep confidence in, firmly trusting, and being resolute in this prajñāpāramitā, with a serene citta, having given rise to the citta for awakening, with high resolve would hear, take up, retain, recite, master, spread, teach, instruct in, expound, and study it, and proclaim it in detail to others, uncover its meaning, examine it with the citta, and undertake thorough investigation into it with as much prajñā as they possess, or even merely put it into a book, keep it, and set it up for the sake of the long sthiti of the Saddharma: 'May there be no cutting off of the Buddha's guiding line; may there be no disappearance of the Saddharma.'"
 
 158.1 bodhisattvānāṃ mahāsattvānāṃ cānugrahopasaṃhāraḥ kṛto bhaviṣyati netryavaikalyeneti |  
 🚹⨂⑥(bodhisattva) 🚹⨂⑥(mahāsattva) ⏏️(ca) 🚹⨀①🆎(anugraha+upasaṃhāra) 🚹⨀①🔽(ta)(kṛta) 🟢⨀🤟⏭(bhavati) 🚺⨀①(netrī) 🚻⨀③🆎(na+vaikalya) ⏏️(iti)  
@@ -4797,7 +4797,7 @@ Study the prajñāpāramitā, Kauśika.
 160.9 tat kasya heto?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⓪(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 160.10 yadā hi kauśikāsurāṇām evaṃrūpāḥ samudācārotpatsyante - devāṃs trāyastriṃśān yodhayiṣyāma iti, devais trāyastriṃśaiḥ sārdhaṃ saṃgrāmayiṣyāma iti, tadā tvaṃ kauśika imāṃ prajñāpāramitāṃ samanvāhareḥ, svādhyāyeḥ, evaṃ teṣām asurāṇāṃ te samudācārāḥ punar evāntardhāsyanti ||  
 ⏏️(yadā) ⏏️(hi) 🚹⨂⑥🆎(kauśika+asura) 🚹⨂①(evaṃrūpa) 🚹⨂①(samudācāra) 🔵⨂🤟⏭(utpadyate) 🚹⨂②(deva) 🚹⨂②(trāyastriṃśa) 🟢⨂👆⏭(yodhayati) ⏏️(iti) 🚹⨂③(deva) 🚹⨂③(trāyastriṃśa) ⏏️(sārdham) 🟢⨂👆⏭(saṃgrāmayati) ⏏️(iti) ⏏️(tadā) *️⃣🤘⚧⨀①(yuṣmad) 🚹⨀⓪(kauśika) *️⃣🤟🚺⨀②(idam) 🚺⨀②🆎(prajñā+pāramitā) 🟢⨀🤘⏯(samanvāharati) *️⃣🤟🚹⨀①(sva) 🚹⨀⑤🆎(na+dhyāyi) ⏏️(evam) *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥(asura) *️⃣🤟🚹⨂①(tad) 🚹⨂①(samudācāra) ⏏️(punar) ⏏️(eva) ⏏️(antar) 🟢⨂🤟⏭(dadhāti)  
@@ -4882,7 +4882,7 @@ This vidyā is equal to the unequalled, Kauśika, namely the prajñāpāramitā.
 162.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 162.7 imāṃ hi kauśika vidyām āgamya paurvakās tathāgatā arhantaḥ samyaksaṃbuddhā anuttarāṃ samyaksaṃbodhim abhisaṃbuddhāḥ, yad uta prajñāpāramitām |  
 *️⃣🤟🚺⨀②(idam) ⏏️(hi) 🚹⨀⓪(kauśika) 🚺⨀②(vidyā) 🔽(ya)(āgacchati) 🚹⨂①(paurvaka) 🚹⨂①(tathāgata) 🚹⨂①(arhat) 🚹⨂①(samyaksaṃbuddha) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🚹⨂①(abhisambuddha) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚺⨀②🆎(prajñā+pāramitā)  
@@ -4967,7 +4967,7 @@ And when those kings, or princes, or royal ministers, or high royal officials ha
 167.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 167.2 iyaṃ hi kauśika prajñāpāramitā sarvasattvānām antike maitropasaṃhāreṇa maitracittatayā karuṇopasaṃhāreṇa karuṇacittatayā pratyupasthitā |  
 *️⃣🤟🚺⨀①(idam) ⏏️(hi) 🚹⨀⓪(kauśika) 🚺⨀①🆎(prajñā+pāramitā) 🚹⨂⑥🆎(sarva+sattva) ⏏️(antike) 🚹⨀③🆎(maitra+upasaṃhāra) 🚺⨀③🔽(tā)🆎(maitra+citta) 🚹⨀③🆎(karuṇā+upasaṃhāra) 🚺⨀③🔽(tā)🆎(karuṇa+citta) 🚺⨀①🔽(ta)(pratyupasthita)  
@@ -5027,7 +5027,7 @@ by me | and | of Śakra | of deva | of lord | approved
 170.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 170.3 nāhaṃ śāriputra teṣām anyatīrthyānāṃ parivrājakānām ekasyāpi śuklaṃ dharmaṃ samanupaśyāmi |  
 🚹⨀②(nāha) 🚹⨀⓪(śāriputra) *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥🆎(anya+tīrthya) 🚹⨂⑥(parivrājaka) *️⃣🤟🚹⨀⑥(eka) ⏏️(api) 🚹⨀②(śukla) 🚹⨀②(dharma) 🟢⨀👆▶️(samanupaśyati)  
@@ -5127,7 +5127,7 @@ How much more those who will take it up, hold it in mind, recite it, master it, 
 174.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 174.4 ato hi sarvajñatā gaveṣitavyā yad uta prajñāpāramitātaḥ |  
 ⏏️(atas) ⏏️(hi) 🚺⨀①🔽(tā)(sarvajñatā) 🚺⨀①🆎(gaveṣita+vyoman) *️⃣🤟🚻⨀①(yad) ⏏️(uta) ⏏️(prajñāpāramitātas)  
@@ -5182,7 +5182,7 @@ I speak the praise of the prajñāpāramitā alone indeed, Ānanda, and proclaim
 175.7 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 175.8 prajñāpāramitā hi ānanda pūrvaṃgamā pañcānāṃ pāramitānām |  
 🚺⨀①🆎(prajñā+pāramitā) ⏏️(hi) 🚹⨀⓪(ānanda) 🚺⨀①(pūrvaṃgama) 🚺⨂⑥(pañca) 🚺⨂⑥🆎(pāra+mita)  
@@ -5307,7 +5307,7 @@ Moreover, Kauśika, it is not indeed only for one who will take up, hold in mind
 180.1 yo 'pi kauśika kulaputro vā kuladuhitā vā imāṃ prajñāpāramitāṃ likhitvā pustakagatāṃ kṛtvā dhārayiṣyati sthāpayiṣyati saddharmacirasthitihetoḥ - mā buddhanetrīsamucchedo bhūt, mā saddharmāntardhānam |  
 *️⃣🤟🚹⨀①(yad) ⏏️(api) 🚹⨀⓪(kauśika) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) *️⃣🤟🚺⨀②(idam) 🚺⨀②🆎(prajñā+pāramitā) 🔽(tvā)(likhati) 🚺⨀①(pur) 🚺⨀②🔽(ta)🆎(taka+gata) 🔽(tvā)(karoti) 🟢⨀🤟⏭(dhārayati) 🟢⨀🤟⏭(sthāpayati) 🚹⨀⑤🆎(sad+dharma+cira+sthiti+hetu) *️⃣👆⚧⨀②(asmad) 🚹⨀①🆎(buddha+netrī+sa+mud) 🚹⨀①(cheda) ?(bhūt) *️⃣👆⚧⨀②(asmad) 🚻⨀①🆎(sad+dharma+antar+dhāna)  
 whoever | also | Kauśika | kulaputra | or | daughter of a noble family | or | this | perfection of wisdom | having written | book | placed in | having made | will retain | will establish | for the primary cause of the long enduring of the True Dharma | not | guidance of the Buddha | complete cutting off | may occur | not | disappearance of the True Dharma  
-"Whatever son of good family or daughter of good family too, Kauśika, having written down this prajñāpāramitā and made it into a book, will keep and establish it for the hetu of the long sthiti of the Saddharma — thinking, 'May there be no cutting off of the guide of the Buddhas, may there be no disappearance of the Saddharma;
+"Whatever son of good family or daughter of good family too, Kauśika, having written down this prajñāpāramitā and made it into a book, will keep and establish it for the sake of the long sthiti of the Saddharma — thinking, 'May there be no cutting off of the guide of the Buddhas, may there be no disappearance of the Saddharma;
 
 180.2 bodhisattvānāṃ mahāsattvānāṃ cānugrahopasaṃhāraḥ kṛto bhaviṣyati netryavaikalyeneti |  
 🚹⨂⑥(bodhisattva) 🚹⨂⑥(mahāsattva) ⏏️(ca) 🚹⨀①🆎(anugraha+upasaṃhāra) 🚹⨀①🔽(ta)(kṛta) 🟢⨀🤟⏭(bhavati) 🚺⨀①(netrī) 🚻⨀③🆎(na+vaikalya) ⏏️(iti)  
@@ -5322,7 +5322,7 @@ and will honour, revere, esteem, pay homage to, pay respect to, and attend upon 
 181.1 evam ukte śakro devānām indro bhagavantam etad avocat - aham api bhagavaṃs tasyāpi kulaputrasya vā kuladuhitur vā rakṣāvaraṇaguptiṃ saṃvidhāsyāmi, ya imāṃ prajñāpāramitāṃ likhitvā pustakagatāṃ kṛtvā dhārayiṣyati sthāpayiṣyati saddharmacirasthitihetoḥ - mā buddhanetrīsamucchedo bhūt, mā saddharmāntardhānam |  
 ⏏️(evam) 🚻⨀⑦🔽(ta)(ukta) 🚹⨀①(śakra) 🚹⨂⑥(deva) 🚹⨀①(indra) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) *️⃣👆⚧⨀①(asmad) ⏏️(api) 🚹⨀⓪(bhagavat) *️⃣🤟🚹⨀⑥(tad) ⏏️(api) 🚹⨀⑥🆎(kula+putra) ⏏️(vā) 🚺⨀⑥🆎(kula+duhitṛ) ⏏️(vā) 🚺⨀②🆎(rakṣā+varaṇa+gupti) 🟢⨀👆⏭(saṃvidadhāti) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚺⨀②(idam) 🚺⨀②🆎(prajñā+pāramitā) 🔽(tvā)(likhati) 🚺⨀①(pur) 🚺⨀②🔽(ta)🆎(taka+gata) 🔽(tvā)(karoti) 🟢⨀🤟⏭(dhārayati) 🟢⨀🤟⏭(sthāpayati) 🚹⨀⑤🆎(sad+dharma+cira+sthiti+hetu) *️⃣👆⚧⨀②(asmad) 🚹⨀①🆎(buddha+netrī+sa+mud) 🚹⨀①(cheda) ?(bhūt) *️⃣👆⚧⨀②(asmad) 🚻⨀①🆎(sad+dharma+antar+dhāna)  
 thus | when spoken | Śakra | of the deva | Indra | Bhagavān | this | said | I | also | Bhagavaṃs | of that | also | of a kulaputra | or | of a daughter of a noble family | or | guard, protection, and defence | will provide | who | this | perfection of wisdom | having written | book | placed in | having made | will retain | will establish | for the primary cause of the long enduring of the True Dharma | not | guidance of the Buddha | complete cutting off | may occur | not | disappearance of the True Dharma  
-When this had been said, Śakra, Indra of the devas, said this to Bhagavān: "I too, Bhagavān, will arrange protection, defence, and guarding for that son of good family or daughter of good family as well, who, having written down this prajñāpāramitā and made it into a book, will keep and establish it for the hetu of the long sthiti of the Saddharma — thinking, 'May there be no cutting off of the guide of the Buddhas, may there be no disappearance of the Saddharma;
+When this had been said, Śakra, Indra of the devas, said this to Bhagavān: "I too, Bhagavān, will arrange protection, defence, and guarding for that son of good family or daughter of good family as well, who, having written down this prajñāpāramitā and made it into a book, will keep and establish it for the sake of the long sthiti of the Saddharma — thinking, 'May there be no cutting off of the guide of the Buddhas, may there be no disappearance of the Saddharma;
 
 181.2 bodhisattvānāṃ mahāsattvānāṃ cānugrahopasaṃhāraḥ kṛto bhaviṣyati netryavaikalyeneti |  
 🚹⨂⑥(bodhisattva) 🚹⨂⑥(mahāsattva) ⏏️(ca) 🚹⨀①🆎(anugraha+upasaṃhāra) 🚹⨀①🔽(ta)(kṛta) 🟢⨀🤟⏭(bhavati) 🚺⨀①(netrī) 🚻⨀③🆎(na+vaikalya) ⏏️(iti)  
@@ -5377,7 +5377,7 @@ again | furthermore | Kauśika | of that | of a kulaputra | of a daughter of a n
 184.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 184.3 tathā hi tasya prajñāpāramitā rakṣāvaraṇaguptiṃ karoti |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨀⑥(tad) 🚺⨀①🆎(prajñā+pāramitā) 🚺⨀②🆎(rakṣā+varaṇa+gupti) 🟢⨀🤟▶️(karoti)  
@@ -5637,7 +5637,7 @@ which | and | there | of little might | of little might | deities | residing | w
 198.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of a primary cause  
-What is the hetu of that?
+Why is that?
 
 198.3 teṣām eva hi mahaujaskānāṃ mahaujaskānāṃ devānāṃ nāgāna yakṣāṇāṃ gandharvāṇām asurāṇāṃ garuḍānāṃ kinnarāṇāṃ mahoragāṇāṃ manuṣyāṇāṃ mamanuṣyāṇāṃ vā śriyaṃ ca tejaś ca gauravaṃ cāsahamānā eva tā alpaujaskā alpaujaskā devatā tato 'pakramitavyaṃ maṃsyante |  
 *️⃣🤟🚹⨂⑥(tad) ⏏️(eva) ⏏️(hi) 🚹⨂⑥(mahaujaska) 🚹⨂⑥(mahaujaska) 🚹⨂⑥(deva) ⏏️(na) 🚹⨂⑥(aga) 🚹⨂⑥(yakṣa) 🚹⨂⑥(gandharva) 🚹⨂⑥(asura) 🚹⨂⑥(garuḍa) 🚹⨂⑥🆎(kiṃ+nara) 🚹⨂⑥(mahoraga) 🚹⨂⑥(manuṣya) ⏏️(mamat) 🚺⨀②🆎(uṣya+āṇā) ⏏️(vā) 🚻⨀①🔽(ya)(śriya) ⏏️(ca) 🚻⨀②(tejas) ⏏️(ca) 🚻⨀②(gaurava) ⏏️(ca) 🚺⨂①🔽(māna)🆎(na+sahamāna) ⏏️(eva) *️⃣🤟🚺⨂①(tad) 🚺⨂①🆎(alpa+ojaska) 🚺⨂①🆎(alpa+ojaska) 🚺⨂①🔽(tā)(devatā) ⏏️(tatas) 🚻⨀②🔽(tavya)(apakramitavya) 🔵⨂🤟⏭(manyate)  
@@ -5717,7 +5717,7 @@ and their saṃjñā of food will be mild.
 202.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 202.7 evaṃ hy etat kauśika bhavati - yathāpi nāma prajñāpāramitābhāvanāyogānuyuktatvāt tasya kulaputrasya vā kuladuhitur vā tathā hy asyāmanuṣyāḥ kāye oja upasaṃhartavyaṃ maṃsyante |  
 ⏏️(evam) ⏏️(hi) *️⃣🤟🚻⨀①(etad) 🚹⨀⓪(kauśika) 🟢⨀🤟▶️(bhavati) ⏏️(yathāpi) ⏏️(nāma) 🚻⨀⑤🔽(tva)🆎(prajñā+pāramitā+bhāvanā+yoga+anuyukta) *️⃣🤟🚹⨀⑥(tad) 🚹⨀⑥🆎(kula+putra) ⏏️(vā) 🚺⨀⑥🆎(kula+duhitṛ) ⏏️(vā) ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨀⑥(idam) 🚹⨂①🆎(na+manuṣya) 🚹⨀⑦(kāya) 🚻⨀②(ojas) 🚻⨀②🔽(tavya)(upasaṃhartavya) 🔵⨂🤟⏭(manyate)  
@@ -5737,7 +5737,7 @@ again | furthermore | Kauśika | whoever | kulaputra | or | daughter of a good f
 203.2 yaḥ kulaputro vā kuladuhitā vā imāṃ prajñāpāramitām abhiśraddadhadavakalpayann adhimucya prasannacitto bodhāya cittam utpādyādhyāśayataḥ śṛṇuyād udgṛhṇīyād dhārayed vācayet paryavāpnuyāt pravartayed deśayed upadiśed uddiśet svādhyāyet, parebhyaś ca vistareṇa saṃprakāśayet, artham asyā vivṛṇuyāt, manasānvavekṣeta, yathādhikayā ca prajñayā atra parimīmāṃsām āpadyeta, antaśaḥ pustakagatām api kṛtvā dhārayet sthāpayet saddharmacirasthitihetoḥ - mā buddhanetrīsamucchedo bhūt, mā saddharmāntardhānam |  
 *️⃣🤟🚹⨀①(yad) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) *️⃣🤟🚺⨀②(idam) 🚺⨀②🆎(prajñā+pāramitā) 🚹⨀①🔽(at)🆎(na+bhi+śrat+dadha+dava+kalpa+yat) 🚺⨀②(adhi) 🟢⨀🤘⏹(ucyati) 🚹⨀①🆎(prasanna+citta) 🚹⨀④(bodha) 🚻⨀②(citta) 🔽(ya)(utpādayati) 🚹⨀⑤🔽(at)(adhyāśayat) 🟢⨀🤟⏯(śṛṇoti) 🟢⨀🤟⏯(udgṛhṇāti) 🟢⨀🤟⏯(dhārayati) 🟢⨀🤟⏯(vācayati) 🟢⨀🤟⏯(paryavāpnoti) 🟢⨀🤟⏯(pravartayati) 🟢⨀🤟⏯(deśayati) 🟢⨀🤟⏯(upadiśati) 🟢⨀🤟⏯(uddiśati) *️⃣🤟🚹⨀①(sva) 🟢⨀🤟⏯(ādhyāyati) *️⃣🤟🚹⨂④(para) ⏏️(ca) 🚹⨀③(vistara) 🟢⨀🤟⏯(saṃprakāśayati) 🚻⨀②(artha) *️⃣🤟🚺⨀⑥(idam) 🟢⨀🤟⏯(vivṛṇoti) 🚻⨀③(manas) 🟢⨀🤟⏯(anvavekṣate) ⏏️(yathā) 🚺⨀③🔽(ika)(ādhika) ⏏️(ca) 🚺⨀③(prajñā) ⏏️(atra) 🚺⨀②(parimīmāṃsā) 🟢⨀🤟⏯(āpadyate) ⏏️(antaśas) 🚺⨀①(pur) 🚺⨀②🔽(ta)🆎(taka+gata) ⏏️(api) 🔽(tvā)(karoti) 🟢⨀🤟⏯(dhārayati) 🟢⨀🤟⏯(sthāpayati) 🚹⨀⑤🆎(sad+dharma+cira+sthiti+hetu) *️⃣👆⚧⨀②(asmad) 🚹⨀①🆎(buddha+netrī+sa+mud) 🚹⨀①(cheda) ?(bhūt) *️⃣👆⚧⨀②(asmad) 🚻⨀①🆎(sad+dharma+antar+dhāna)  
 whoever | kulaputra | or | daughter of a good family | or | this | perfection of wisdom | having confidence and trusting | firmly | having been convinced | having a serene mind | for awakening | mind | having generated | from earnest intention | would hear | would take up | would retain | would read aloud | would master | would propagate | would teach | would instruct | would expound | own | would recite | to others | and | in detail | would proclaim | meaning | of it | would reveal | with the mind | would examine | as | with greater | and | with wisdom | herein | investigation | would enter into | at least | book | put into | even | having made | would keep | would set up | for the primary cause of the long enduring of the True Dharma | not | guidance of the Buddha | cutting off | may be | not | disappearance of the True Dharma  
-Then there is the son of good family or daughter of good family who, having confidence in this prajñāpāramitā, accepting it, and resolving upon it, with a serene citta, having generated the citta for awakening, out of resolute intention would hear, take up, hold in citta, recite, master, propagate, teach, explain, point out, and study it, and illuminate it in detail to others, lay open its meaning, examine it in citta, and with superior prajñā investigate it thoroughly, and even at the very least, having made it into a book, would keep and establish it for the hetu of the long sthiti of the Saddharma, thinking: 'May there be no cutting off of the guide of the Buddhas, may there be no disappearance of the Saddharma.'"
+Then there is the son of good family or daughter of good family who, having confidence in this prajñāpāramitā, accepting it, and resolving upon it, with a serene citta, having generated the citta for awakening, out of resolute intention would hear, take up, hold in citta, recite, master, propagate, teach, explain, point out, and study it, and illuminate it in detail to others, lay open its meaning, examine it in citta, and with superior prajñā investigate it thoroughly, and even at the very least, having made it into a book, would keep and establish it for the sake of the long sthiti of the Saddharma, thinking: 'May there be no cutting off of the guide of the Buddhas, may there be no disappearance of the Saddharma.'"
 
 204.1 bodhisattvānāṃ mahāsattvānāṃ cānugrahopasaṃhāraḥ kṛto bhaviṣyati netryavaikalyeneti |  
 🚹⨂⑥(bodhisattva) 🚹⨂⑥(mahāsattva) ⏏️(ca) 🚹⨀①🆎(anugraha+upasaṃhāra) 🚹⨀①🔽(ta)(kṛta) 🟢⨀🤟⏭(bhavati) 🚺⨀①(netrī) 🚻⨀③🆎(na+vaikalya) ⏏️(iti)  
@@ -5762,7 +5762,7 @@ with a serene mind | for awakening | mind | having generated | with respectful e
 205.2 antaśaḥ pustakagatām api kṛtvā sthāpayitavyā pūjayitavyā saddharmacirasthitihetoḥ - mā buddhanetrīsamucchedo bhūt, mā saddharmāntardhānam |  
 ⏏️(antaśas) 🚺⨀①(pur) 🚺⨀②🔽(ta)🆎(taka+gata) ⏏️(api) 🔽(tvā)(karoti) 🚺⨀①🔽(tavya)(sthāpayitavya) 🚺⨀①🔽(tavya)(pūjayitavya) 🚹⨀⑤🆎(sad+dharma+cira+sthiti+hetu) *️⃣👆⚧⨀②(asmad) 🚹⨀①🆎(buddha+netrī+sa+mud) 🚹⨀①(cheda) ?(bhūt) *️⃣👆⚧⨀②(asmad) 🚻⨀①🆎(sad+dharma+antar+dhāna)  
 at least | book | put into | even | having made | to be set up | to be worshipped | for the primary cause of the long enduring of the True Dharma | not | guidance of the Buddha | cutting off | may be | not | disappearance of the True Dharma  
-Even at the very least, having made it into a book, it is to be established and venerated for the hetu of the long sthiti of the Saddharma, thinking: 'May there be no cutting off of the guide of the Buddhas, may there be no disappearance of the Saddharma.
+Even at the very least, having made it into a book, it is to be established and venerated for the sake of the long sthiti of the Saddharma, thinking: 'May there be no cutting off of the guide of the Buddhas, may there be no disappearance of the Saddharma.
 
 205.3 bodhisattvānāṃ mahāsattvānāṃ cānugrahopasaṃhāraḥ kṛto bhaviṣyati netryavaikalyeneti |  
 🚹⨂⑥(bodhisattva) 🚹⨂⑥(mahāsattva) ⏏️(ca) 🚹⨀①🆎(anugraha+upasaṃhāra) 🚹⨀①🔽(ta)(kṛta) 🟢⨀🤟⏭(bhavati) 🚺⨀①(netrī) 🚻⨀③🆎(na+vaikalya) ⏏️(iti)  
@@ -5894,7 +5894,7 @@ here | for | indeed | on the seat | having sat down | Śakra | of the deva | Ind
 211.7 evam eva bhagavan maheśākhyahetupratyayabhūtā prajñāpāramitā |  
 ⏏️(evam) ⏏️(eva) 🚹⨀⓪(bhagavat) 🚺⨀①🔽(ta)🆎(maheśākhya+hetu+pratyaya+bhūta) 🚺⨀①🆎(prajñā+pāramitā)  
 thus | indeed | Bhagavan | become the eminent primary cause and cause | perfection of wisdom  
-Just so indeed, Bhagavān, the prajñāpāramitā serves as the eminent `hetu` (primary cause) and `pratyaya` (cause).
+Just so indeed, Bhagavān, the prajñāpāramitā serves as the eminent primary cause and cause.
 
 211.8 tathāgatasyārhataḥ samyaksaṃbuddhasya sarvajñatāyā āhārikā |  
 🚹⨀⑥(tathāgata) 🚹⨀⑥(arhat) 🚹⨀⑥(samyaksaṃbuddha) 🚺⨀⑥🔽(tā)(sarvajñatā) 🚺⨀①🔽(ika)(āhārika)  
@@ -6326,7 +6326,7 @@ Fifth Chapter: The Exposition of Merit
 229.1 atha khalu śakro devānām indro bhagavantam etad avocat - yo bhagavan kulaputro vā kuladuhitā vā imāṃ prajñāpāramitām abhiśraddadhadavakalpayann adhimucya prasannacitto bodhāya cittam utpādyādhyāśayataḥ śṛṇuyād udgṛhṇīyād dhārayed vācayet paryavāpnuyāt pravartayed deśayed upadiśed uddiśet svādhyāyet, parebhyaś ca vistareṇa saṃprakāśayet, artham asyā vivṛṇuyāt, manasānvavekṣeta, yathādhikayā ca prajñayā atra parimīmāṃsām āpadyeta, antaśaḥ pustakagatām api kṛtvā dhārayet sthāpayet saddharmacirasthitihetoḥ - mā buddhanetrīsamucchedo bhūt, mā saddharmāntardhānam |  
 ⏏️(atha) ⏏️(khalu) 🚹⨀①(śakra) 🚹⨂⑥(deva) 🚹⨀①(indra) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) *️⃣🤟🚹⨀①(yad) 🚹⨀⓪(bhagavat) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) *️⃣🤟🚺⨀②(idam) 🚺⨀②🆎(prajñā+pāramitā) 🚹⨀①🔽(at)🆎(na+bhi+śrat+dadha+dava+kalpa+yat) 🚺⨀②(adhi) 🟢⨀🤘⏹(ucyati) 🚹⨀①🆎(prasanna+citta) 🚹⨀④(bodha) 🚻⨀②(citta) 🔽(ya)(utpādayati) 🟢⨁🤟▶️(adhyāśayati) 🟢⨀🤟⏯(śṛṇoti) 🟢⨀🤟⏯(udgṛhṇāti) 🟢⨀🤟⏯(dhārayati) 🟢⨀🤟⏯(vācayati) 🟢⨀🤟⏯(paryavāpnoti) 🟢⨀🤟⏯(pravartayati) 🟢⨀🤟⏯(deśayati) 🟢⨀🤟⏯(upadiśati) 🟢⨀🤟⏯(uddiśati) *️⃣🤟🚹⨀①(sva) 🟢⨀🤟⏯(ādhyāyati) *️⃣🤟🚹⨂④(para) ⏏️(ca) 🚹⨀③(vistara) 🟢⨀🤟⏯(saṃprakāśayati) 🚻⨀②(artha) *️⃣🤟🚺⨀⑥(idam) 🟢⨀🤟⏯(vivṛṇoti) 🚻⨀③(manas) 🟢⨀🤟⏯(anvavekṣate) ⏏️(yathā) 🚺⨀③🔽(ika)(ādhika) ⏏️(ca) 🚺⨀③(prajñā) ⏏️(atra) 🚺⨀②(parimīmāṃsā) 🟢⨀🤟⏯(āpadyate) ⏏️(antaśas) 🚺⨀①(pur) 🚺⨀②🔽(ta)🆎(taka+gata) ⏏️(api) 🔽(tvā)(karoti) 🟢⨀🤟⏯(dhārayati) 🟢⨀🤟⏯(sthāpayati) 🚹⨀⑤🆎(sad+dharma+cira+sthiti+hetu) *️⃣👆⚧⨀②(asmad) 🚹⨀①🆎(buddha+netrī+sa+mud) 🚹⨀①(cheda) ?(bhūt) *️⃣👆⚧⨀②(asmad) 🚻⨀①🆎(sad+dharma+antar+dhāna)  
 then | indeed | Śakra | of the deva | Indra | Bhagavān | this | said | whoever | Bhagavan | kulaputra | or | daughter of a good family | or | this | perfection of wisdom | believing and trusting | earnestly | having resolved | of serene mind | for awakening | mind | having generated | from deep resolve | should hear | should take up | should bear in mind | should recite | should master | should promulgate | should teach | should explain | should expound | by oneself | should study | to others | and | in detail | should reveal | meaning | of this | should unfold | mentally | should examine | according to | with greater | and | with wisdom | in this | careful investigation | should enter into | even | into a book | put | even | having made | should keep | should preserve | for the primary cause of the long enduring of the True Dharma | may not | of the guidance of the Buddha | cutting off | occur | may not | disappearance of the True Dharma  
-Then indeed Śakra, Indra of the devas, spoke thus to the Bhagavān: "Suppose, Bhagavān, a son of good family or a daughter of good family, having deep confidence in this `prajñāpāramitā` (perfection of wisdom), trusting it, being resolutely convinced of it, with a clear `citta` (mind), having generated the citta for awakening, would with sincere resolve hear it, take it up, bear it in citta, recite it, master it, set it in motion, expound it, teach it, point it out, and study it by oneself; and would explain it in detail to others, uncover its meaning, examine it with the citta, and with progressively greater `prajñā` (wisdom) enter into thorough investigation of it; and even at the very least, having put it into a book, would keep and preserve it for the `hetu` (primary cause) of the long `sthiti` (enduring) of the `saddharma` (True Dharma), thinking, 'May there be no cutting off of the guiding lineage of the Buddhas, may there be no disappearance of the True Dharma.
+Then indeed Śakra, Indra of the devas, spoke thus to the Bhagavān: "Suppose, Bhagavān, a son of good family or a daughter of good family, having deep confidence in this `prajñāpāramitā` (perfection of wisdom), trusting it, being resolutely convinced of it, with a clear `citta` (mind), having generated the citta for awakening, would with sincere resolve hear it, take it up, bear it in citta, recite it, master it, set it in motion, expound it, teach it, point it out, and study it by oneself; and would explain it in detail to others, uncover its meaning, examine it with the citta, and with progressively greater `prajñā` (wisdom) enter into thorough investigation of it; and even at the very least, having put it into a book, would keep and preserve it for the sake of the long `sthiti` (enduring) of the `saddharma` (True Dharma), thinking, 'May there be no cutting off of the guiding lineage of the Buddhas, may there be no disappearance of the True Dharma.
 
 229.2 bodhisattvānāṃ mahāsattvānāṃ cānugrahopasaṃhāraḥ kṛto bhaviṣyati netryavaikalyeneti |  
 🚹⨂⑥(bodhisattva) 🚹⨂⑥(mahāsattva) ⏏️(ca) 🚹⨀①🆎(anugraha+upasaṃhāra) 🚹⨀①🔽(ta)(kṛta) 🟢⨀🤟⏭(bhavati) 🚺⨀①(netrī) 🚻⨀③🆎(na+vaikalya) ⏏️(iti)  
@@ -6681,7 +6681,7 @@ When this had been said, the Bhagavān spoke thus to Śakra, Indra of the devas:
 251.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 251.4 utpatsyate hi kauśikānāgate 'dhvani prajñāpāramitāprativarṇikā |  
 🔵⨀🤟⏭(utpadyate) ⏏️(hi) 🚹⨀⑦🔽(ta)🆎(kauśika+na+āgata) 🚹⨀⑦(adhvan) 🚺⨀①🆎(prajñā+pāramitā+prativarṇika)  
@@ -6816,7 +6816,7 @@ This very one, Kauśika, would produce greater puṇya than that former son of g
 256.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 256.5 ato hi kauśika srotaāpattiphalaṃ prabhāvyate ||  
 ⏏️(atas) ⏏️(hi) 🚹⨀⓪(kauśika) 🚻⨀①🆎(srota+āpatti+phala) 🔵⨀🤟▶️(prabhāvyate)  
@@ -6886,7 +6886,7 @@ This very one, Kauśika, would produce greater puṇya than that former son of g
 263.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 263.6 ato hi kauśika srotaāpattiphalaṃ prabhāvyate ||  
 ⏏️(atas) ⏏️(hi) 🚹⨀⓪(kauśika) 🚻⨀①🆎(srota+āpatti+phala) 🔵⨀🤟▶️(prabhāvyate)  
@@ -6936,7 +6936,7 @@ This very one, Kauśika, would produce greater puṇya than that former son of g
 265.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 265.6 ato hi kauśika sakṛdāgāmiphalaṃ prabhāvyate |  
 ⏏️(atas) ⏏️(hi) 🚹⨀⓪(kauśika) 🚻⨀①(sakṛdāgāmiphala) 🔵⨀🤟▶️(prabhāvyate)  
@@ -6986,7 +6986,7 @@ Bhagavān said: "Indeed, Kauśika, that son of good family or daughter of good f
 269.1 atra hi tvaṃ śikṣamāṇaś caran vyāyacchamānaḥ kṣipram evānuttarāṃ samyaksaṃbodhim abhisaṃbhotsyase |  
 ⏏️(atra) ⏏️(hi) *️⃣🤘⚧⨀①(yuṣmad) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀①🔽(at)(carat) 🚹⨀①🔽(māna)(vyāyacchamāna) ⏏️(kṣipram) ⏏️(eva) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔵⨀🤘⏭(abhisaṃbudhyate)  
 herein | for | you | training | practising | striving | quickly | indeed | unsurpassed | perfect awakening | will fully realise  
-"'For training, practising, and striving here, you will quickly indeed fully awaken to unsurpassed samyaksaṃbodhi.
+"'For progressing, practising, and striving here, you will quickly indeed fully awaken to unsurpassed samyaksaṃbodhi.
 
 269.2 abhisaṃbudhya cāparimitaṃ sattvadhātum anuttare upadhisaṃkṣaye 'bhivineṣyasi yad uta bhūtakoṭiprabhāvanatāyām iti |  
 🔽(ya)(abhisaṃbudhyate) ⏏️(ca) 🚹⨀②🆎(na+parimita) 🚹⨀②🆎(sattva+dhātu) 🚹⨀⑦🆎(na+uttara) 🚹⨀⑦🆎(upadhi+saṃkṣaya) 🟢⨀🤘⏭(abhivinayati) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚺⨀⑦🔽(tā)🆎(bhūta+koṭi+prabhāvana) ⏏️(iti)  
@@ -7006,7 +7006,7 @@ This one indeed, Kauśika, would generate greater puṇya than that former son o
 269.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 269.6 ato hi kauśika sakṛdāgāmiphalaṃ prabhāvyate ||  
 ⏏️(atas) ⏏️(hi) 🚹⨀⓪(kauśika) 🚻⨀①(sakṛdāgāmiphala) 🔵⨀🤟▶️(prabhāvyate)  
@@ -7036,7 +7036,7 @@ Bhagavān said: "Indeed, Kauśika, that son of good family or daughter of good f
 272.1 atra hi tvaṃ śikṣamāṇaś caran vyāyacchamānaḥ kṣipram evānuttarāṃ samyaksaṃbodhim abhisaṃbhotsyase |  
 ⏏️(atra) ⏏️(hi) *️⃣🤘⚧⨀①(yuṣmad) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀①🔽(at)(carat) 🚹⨀①🔽(māna)(vyāyacchamāna) ⏏️(kṣipram) ⏏️(eva) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔵⨀🤘⏭(abhisaṃbudhyate)  
 herein | for | you | training | practising | striving | quickly | indeed | unsurpassed | perfect awakening | will fully realise  
-"'For training, practising, and striving here, you will quickly indeed fully awaken to unsurpassed samyaksaṃbodhi.
+"'For progressing, practising, and striving here, you will quickly indeed fully awaken to unsurpassed samyaksaṃbodhi.
 
 272.2 abhisaṃbudhya cāparimitaṃ sattvadhātum anuttare upadhisaṃkṣaye 'bhivineṣyasi yad uta bhūtakoṭiprabhāvanatāyām iti |  
 🔽(ya)(abhisaṃbudhyate) ⏏️(ca) 🚹⨀②🆎(na+parimita) 🚹⨀②🆎(sattva+dhātu) 🚹⨀⑦🆎(na+uttara) 🚹⨀⑦🆎(upadhi+saṃkṣaya) 🟢⨀🤘⏭(abhivinayati) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚺⨀⑦🔽(tā)🆎(bhūta+koṭi+prabhāvana) ⏏️(iti)  
@@ -7056,7 +7056,7 @@ This one indeed would generate greater puṇya than that.
 272.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 272.6 ato hi kauśikānāgāmiphalaṃ prabhāvyate |  
 ⏏️(atas) ⏏️(hi) 🚻⨀①🆎(kauśika+āna+āgāmin+phala) 🔵⨀🤟▶️(prabhāvyate)  
@@ -7106,7 +7106,7 @@ Bhagavān said: "Indeed, Kauśika, that son of good family or daughter of good f
 276.1 atra hi tvaṃ śikṣamāṇaś caran vyāyacchamānaḥ kṣipram evānuttarāṃ samyaksaṃbodhim abhisaṃbhotsyase |  
 ⏏️(atra) ⏏️(hi) *️⃣🤘⚧⨀①(yuṣmad) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀①🔽(at)(carat) 🚹⨀①🔽(māna)(vyāyacchamāna) ⏏️(kṣipram) ⏏️(eva) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔵⨀🤘⏭(abhisaṃbudhyate)  
 herein | for | you | training | practising | striving | quickly | indeed | unsurpassed | perfect awakening | will fully realise  
-"'For training, practising, and striving here, you will quickly indeed fully awaken to unsurpassed samyaksaṃbodhi.
+"'For progressing, practising, and striving here, you will quickly indeed fully awaken to unsurpassed samyaksaṃbodhi.
 
 276.2 abhisaṃbudhya cāparimitaṃ sattvadhātum anuttare upadhisaṃkṣaye 'bhivineṣyasi yad uta bhūtakoṭiprabhāvanatāyām iti |  
 🔽(ya)(abhisaṃbudhyate) ⏏️(ca) 🚹⨀②🆎(na+parimita) 🚹⨀②🆎(sattva+dhātu) 🚹⨀⑦🆎(na+uttara) 🚹⨀⑦🆎(upadhi+saṃkṣaya) 🟢⨀🤘⏭(abhivinayati) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚺⨀⑦🔽(tā)🆎(bhūta+koṭi+prabhāvana) ⏏️(iti)  
@@ -7126,7 +7126,7 @@ This one indeed would generate greater puṇya than that.
 276.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 276.6 ato hi kauśikānāgāmiphalaṃ prabhāvyate ||  
 ⏏️(atas) ⏏️(hi) 🚻⨀①🆎(kauśika+āna+āgāmin+phala) 🔵⨀🤟▶️(prabhāvyate)  
@@ -7156,7 +7156,7 @@ Bhagavān said: "Indeed, Kauśika, that son of good family or daughter of good f
 278.1 atra hi tvaṃ śikṣamāṇaś caran vyāyacchamānaḥ kṣipram evānuttarāṃ samyaksaṃbodhim abhisaṃbhotsyase |  
 ⏏️(atra) ⏏️(hi) *️⃣🤘⚧⨀①(yuṣmad) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀①🔽(at)(carat) 🚹⨀①🔽(māna)(vyāyacchamāna) ⏏️(kṣipram) ⏏️(eva) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔵⨀🤘⏭(abhisaṃbudhyate)  
 herein | for | you | training | practising | striving | quickly | indeed | unsurpassed | perfect awakening | will fully awaken to  
-"'For training, practising, and striving here, you will quickly indeed fully awaken to unsurpassed samyaksaṃbodhi.
+"'For progressing, practising, and striving here, you will quickly indeed fully awaken to unsurpassed samyaksaṃbodhi.
 
 278.2 abhisaṃbudhya cāparimitaṃ sattvadhātum anuttare upadhisaṃkṣaye 'bhivineṣyasi yad uta bhūtakoṭiprabhāvanatāyām iti |  
 🔽(ya)(abhisaṃbudhyate) ⏏️(ca) 🚹⨀②🆎(na+parimita) 🚹⨀②🆎(sattva+dhātu) 🚹⨀⑦🆎(na+uttara) 🚹⨀⑦🆎(upadhi+saṃkṣaya) 🟢⨀🤘⏭(abhivinayati) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚺⨀⑦🔽(tā)🆎(bhūta+koṭi+prabhāvana) ⏏️(iti)  
@@ -7176,7 +7176,7 @@ This one indeed would generate greater puṇya than that.
 278.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 278.6 ato hi kauśikārhattvaṃ prabhāvyate |  
 ⏏️(atas) ⏏️(hi) 🚻⨀①🔽(tva)🆎(kauśika+arhat) 🔵⨀🤟▶️(prabhāvyate)  
@@ -7191,7 +7191,7 @@ And thus he will increase his enthusiasm: 'For in whatever measure, kulaputra, y
 279.1 atra hi tvaṃ śikṣāyāṃ śikṣamāṇaś caran vyāyacchamānaḥ srotaāpattiphalaṃ prabhāvayiṣyasi, sakṛdāgāmiphalaṃ prabhāvayiṣyasi, anāgāmiphalaṃ prabhāvayiṣyasi, arhattvaṃ prabhāvayiṣyasi, pratyekabuddhatvaṃ prabhāvayiṣyasi, samyaksaṃbuddhatvaṃ prabhāvayiṣyasīti |  
 ⏏️(atra) ⏏️(hi) *️⃣🤘⚧⨀①(yuṣmad) 🚺⨀⑦(śikṣā) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀①🔽(at)(carat) 🚹⨀①🔽(māna)(vyāyacchamāna) 🚻⨀②🆎(srota+āpatti+phala) 🟢⨀🤘⏭(prabhāvayati) 🚻⨀②(sakṛdāgāmiphala) 🟢⨀🤘⏭(prabhāvayati) 🚻⨀②🆎(na+āgāmin+phala) 🟢⨀🤘⏭(prabhāvayati) 🚻⨀②🔽(tva)(arhattva) 🟢⨀🤘⏭(prabhāvayati) 🚻⨀②🔽(tva)(pratyekabuddhatva) 🟢⨀🤘⏭(prabhāvayati) 🚻⨀②🔽(tva)(samyaksaṃbuddhatva) 🟢⨀🤘⏭(prabhāvayati) ⏏️(iti)  
 in this | for | you | in the training | training | practising | striving | fruit of entering the stream | will bring forth | fruit of returning once | will bring forth | fruit of not returning | will bring forth | liberated state | will bring forth | state of a pratyekabuddha | will bring forth | state of a perfectly awakened Buddha | will bring forth | thus  
-"'For training, practising, and striving in this training, you will bring forth the phala of stream-entry, you will bring forth the phala of a once-returner, you will bring forth the phala of a non-returner, you will bring forth the arhattva, you will bring forth the state of a pratyekabuddha, and you will bring forth the state of a perfectly awakened Buddha.'
+"'For progressing, practising, and striving in this path of progress, you will bring forth the phala of stream-entry, you will bring forth the phala of a once-returner, you will bring forth the phala of a non-returner, you will bring forth the arhattva, you will bring forth the state of a pratyekabuddha, and you will bring forth the state of a perfectly awakened Buddha.'
 
 279.2 tiṣṭhatu khalu punaḥ kauśika jāmbūdvīpakān sarvasattvānarhatve pratiṣṭhāpya puṇyābhisaṃskāraḥ, yāvantaḥ kauśika cāturmahādvīpake lokadhātau sattvāḥ, tān api sarvān kaścid eva kulaputro vā kuladuhitā vā arhattve pratiṣṭhāpayet |  
 🟢⨀🤟⏹(tiṣṭhati) ⏏️(khalu) ⏏️(punar) 🚹⨀⓪(kauśika) 🚹⨂②(jāmbūdvīpaka) 🚻⨀⑦🆎(sarva+sattva+anas+hatva) 🔽(ya)(pratiṣṭhāpayati) 🚹⨀①🆎(puṇya+abhisaṃskāra) 🚹⨂①(yāvat) 🚹⨀⓪(kauśika) 🚹⨀⑦(cāturmahādvīpaka) 🚹⨀⑦🆎(loka+dhātu) 🚹⨂①(sattva) *️⃣🤟🚹⨂②(tad) ⏏️(api) *️⃣🤟🚹⨂②(sarva) *️⃣🤟🚹⨀①(kaścit) ⏏️(eva) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) 🚻⨀⑦🔽(tva)(arhattva) 🟢⨀🤟⏯(pratiṣṭhāpayati)  
@@ -7246,7 +7246,7 @@ Bhagavān said: "Indeed, Kauśika, that son of good family or daughter of good f
 283.1 atra hi tvaṃ śikṣamāṇaś caran vyāyacchamānaḥ kṣipram evānuttarāṃ samyaksaṃbodhim abhisaṃbhotsyase |  
 ⏏️(atra) ⏏️(hi) *️⃣🤘⚧⨀①(yuṣmad) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀①🔽(at)(carat) 🚹⨀①🔽(māna)(vyāyacchamāna) ⏏️(kṣipram) ⏏️(eva) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔵⨀🤘⏭(abhisaṃbudhyate)  
 herein | for | you | training | practising | striving | quickly | indeed | unsurpassed | perfect awakening | will fully awaken to  
-"'For training, practising, and striving here, you will quickly indeed fully awaken to unsurpassed samyaksaṃbodhi.
+"'For progressing, practising, and striving here, you will quickly indeed fully awaken to unsurpassed samyaksaṃbodhi.
 
 283.2 abhisaṃbudhya cāparimitaṃ sattvadhātum anuttare upadhisaṃkṣaye 'bhivineṣyasi yad uta bhūtakoṭiprabhāvanatāyām iti |  
 🔽(ya)(abhisaṃbudhyate) ⏏️(ca) 🚹⨀②🆎(na+parimita) 🚹⨀②🆎(sattva+dhātu) 🚹⨀⑦🆎(na+uttara) 🚹⨀⑦🆎(upadhi+saṃkṣaya) 🟢⨀🤘⏭(abhivinayati) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚺⨀⑦🔽(tā)🆎(bhūta+koṭi+prabhāvana) ⏏️(iti)  
@@ -7266,7 +7266,7 @@ This one indeed would generate greater puṇya than that.
 283.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 283.6 ato hi kauśikārhattvaṃ prabhāvyate |  
 ⏏️(atas) ⏏️(hi) 🚻⨀①🔽(tva)🆎(kauśika+arhat) 🔵⨀🤟▶️(prabhāvyate)  
@@ -7281,7 +7281,7 @@ And thus he will increase his enthusiasm: 'For in whatever measure, kulaputra, y
 284.1 atra hi tvaṃ śikṣāyāṃ śikṣamāṇaś caran vyāyacchamānaḥ srotaāpattiphalaṃ prabhāvayiṣyasi, sakṛdāgāmiphalaṃ prabhāvayiṣyasi, anāgāmiphalaṃ prabhāvayiṣyasi, arhattvaṃ prabhāvayiṣyasi, pratyekabuddhatvaṃ prabhāvayiṣyasi, samyaksaṃbuddhatvaṃ prabhāvayiṣyasi |  
 ⏏️(atra) ⏏️(hi) *️⃣🤘⚧⨀①(yuṣmad) 🚺⨀⑦(śikṣā) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀①🔽(at)(carat) 🚹⨀①🔽(māna)(vyāyacchamāna) 🚻⨀②🆎(srota+āpatti+phala) 🟢⨀🤘⏭(prabhāvayati) 🚻⨀②(sakṛdāgāmiphala) 🟢⨀🤘⏭(prabhāvayati) 🚻⨀②🆎(na+āgāmin+phala) 🟢⨀🤘⏭(prabhāvayati) 🚻⨀②🔽(tva)(arhattva) 🟢⨀🤘⏭(prabhāvayati) 🚻⨀②🔽(tva)(pratyekabuddhatva) 🟢⨀🤘⏭(prabhāvayati) 🚻⨀②🔽(tva)(samyaksaṃbuddhatva) 🟢⨀🤘⏭(prabhāvayati)  
 in this | for | you | in the training | training | practising | striving | fruit of entering the stream | will bring forth | fruit of returning once | will bring forth | fruit of not returning | will bring forth | liberated state | will bring forth | state of a pratyekabuddha | will bring forth | state of a perfectly awakened Buddha | will bring forth  
-"'For training, practising, and striving in this training, you will bring forth the phala of stream-entry, you will bring forth the phala of a once-returner, you will bring forth the phala of a non-returner, you will bring forth the arhattva, you will bring forth the state of a pratyekabuddha, and you will bring forth the state of a perfectly awakened Buddha.'"
+"'For progressing, practising, and striving in this path of progress, you will bring forth the phala of stream-entry, you will bring forth the phala of a once-returner, you will bring forth the phala of a non-returner, you will bring forth the arhattva, you will bring forth the state of a pratyekabuddha, and you will bring forth the state of a perfectly awakened Buddha.'"
 
 284.2 iti ||  
 ⏏️(iti)  
@@ -7311,7 +7311,7 @@ Bhagavān said: "Indeed, Kauśika, that son of good family or daughter of good f
 286.1 atra hi tvaṃ śikṣamāṇaś caran vyāyacchamānaḥ kṣipram evānuttarāṃ samyaksaṃbodhim abhisaṃbhotsyase |  
 ⏏️(atra) ⏏️(hi) *️⃣🤘⚧⨀①(yuṣmad) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀①🔽(at)(carat) 🚹⨀①🔽(māna)(vyāyacchamāna) ⏏️(kṣipram) ⏏️(eva) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔵⨀🤘⏭(abhisaṃbudhyate)  
 here | for | you | training | practising | striving | quickly | indeed | unsurpassed | perfect awakening | will fully awaken to  
-"'For training, practising, and striving here, you will quickly indeed fully awaken to unsurpassed samyaksaṃbodhi.
+"'For progressing, practising, and striving here, you will quickly indeed fully awaken to unsurpassed samyaksaṃbodhi.
 
 286.2 abhisaṃbudhya cāparimitaṃ sattvadhātum anuttare upadhisaṃkṣaye 'bhivineṣyasi yad uta bhūtakoṭiprabhāvanatāyām iti |  
 🔽(ya)(abhisaṃbudhyate) ⏏️(ca) 🚹⨀②🆎(na+parimita) 🚹⨀②🆎(sattva+dhātu) 🚹⨀⑦🆎(na+uttara) 🚹⨀⑦🆎(upadhi+saṃkṣaya) 🟢⨀🤘⏭(abhivinayati) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚺⨀⑦🔽(tā)🆎(bhūta+koṭi+prabhāvana) ⏏️(iti)  
@@ -7331,7 +7331,7 @@ This one indeed would generate greater puṇya than that.
 286.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 286.6 ato hi kauśika pratyekabuddhatvaṃ prabhāvyate |  
 ⏏️(atas) ⏏️(hi) 🚹⨀⓪(kauśika) 🚻⨀①🔽(tva)(pratyekabuddhatva) 🔵⨀🤟▶️(prabhāvyate)  
@@ -7346,7 +7346,7 @@ And thus he will increase his enthusiasm: 'For in whatever measure, kulaputra, y
 287.1 atra hi tvaṃ śikṣāyāṃ śikṣamāṇaś caran vyāyacchamānaḥ kṣipram eva srotaāpattiphalaṃ prabhāvayiṣyasi, sakṛdāgāmiphalaṃ prabhāvayiṣyasi, anāgāmiphalaṃ prabhāvayiṣyasi, arhattvaṃ prabhāvayiṣyasi, pratyekabuddhatvaṃ prabhāvayiṣyati, samyaksaṃbuddhatvaṃ prabhāvayiṣyasīti |  
 ⏏️(atra) ⏏️(hi) *️⃣🤘⚧⨀①(yuṣmad) 🚺⨀⑦(śikṣā) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀①🔽(at)(carat) 🚹⨀①🔽(māna)(vyāyacchamāna) ⏏️(kṣipram) ⏏️(eva) 🚻⨀②🆎(srota+āpatti+phala) 🟢⨀🤘⏭(prabhāvayati) 🚻⨀②(sakṛdāgāmiphala) 🟢⨀🤘⏭(prabhāvayati) 🚻⨀②🆎(na+āgāmin+phala) 🟢⨀🤘⏭(prabhāvayati) 🚻⨀②🔽(tva)(arhattva) 🟢⨀🤘⏭(prabhāvayati) 🚻⨀②🔽(tva)(pratyekabuddhatva) 🟢⨀🤟⏭(prabhāvayati) 🚻⨀②🔽(tva)(samyaksaṃbuddhatva) 🟢⨀🤘⏭(prabhāvayati) ⏏️(iti)  
 here | for | you | in training | training | practising | striving | quickly | indeed | fruit of entering the stream | will bring forth | fruit of returning once | will bring forth | fruit of not returning | will bring forth | liberated state | will bring forth | state of a pratyekabuddha | will bring forth | state of a perfectly awakened Buddha | will bring forth | thus  
-"'For training, practising, and striving in this training, you will quickly indeed bring forth the phala of stream-entry, you will bring forth the phala of a once-returner, you will bring forth the phala of a non-returner, you will bring forth the arhattva, you will bring forth the state of a pratyekabuddha, and you will bring forth the state of a perfectly awakened Buddha.'
+"'For progressing, practising, and striving in this path of progress, you will quickly indeed bring forth the phala of stream-entry, you will bring forth the phala of a once-returner, you will bring forth the phala of a non-returner, you will bring forth the arhattva, you will bring forth the state of a pratyekabuddha, and you will bring forth the state of a perfectly awakened Buddha.'
 
 287.2 tiṣṭhatu khalu punaḥ kauśika jambūdvīpakān sarvasattvān pratyekabuddhatve pratiṣṭhāpya puṇyābhisaṃskāraḥ, yāvantaḥ kauśika cāturmahādvīpake lokadhātau sattvāḥ, tān api sarvān kaścid eva kulaputro vā kuladuhitā vā pratyekabuddhatve pratiṣṭhāpayet |  
 🟢⨀🤟⏹(tiṣṭhati) ⏏️(khalu) ⏏️(punar) 🚹⨀⓪(kauśika) 🚹⨂②🆎(jambu+dvīpaka) 🚹⨂②🆎(sarva+sattva) 🚻⨀⑦🔽(tva)(pratyekabuddhatva) 🔽(ya)(pratiṣṭhāpayati) 🚹⨀①🆎(puṇya+abhisaṃskāra) 🚹⨂①(yāvat) 🚹⨀⓪(kauśika) 🚹⨀⑦(cāturmahādvīpaka) 🚹⨀⑦🆎(loka+dhātu) 🚹⨂①(sattva) *️⃣🤟🚹⨂②(tad) ⏏️(api) *️⃣🤟🚹⨂②(sarva) *️⃣🤟🚹⨀①(kaścit) ⏏️(eva) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) 🚻⨀⑦🔽(tva)(pratyekabuddhatva) 🟢⨀🤟⏯(pratiṣṭhāpayati)  
@@ -7386,7 +7386,7 @@ What do you think of that, Kauśika? Would that son of good family or daughter o
 289.1 bhagavān āha - ataḥ khalu punaḥ sa kauśika kulaputro vā kuladuhitā vā bahutaraṃ puṇyaṃ prasavet, ya imāṃ prajñāpāramitām antaśaḥ pustakagatām api kṛtvā abhiśraddadhad abhiśraddadhate, avakalpayann avakalpayate, adhimuñcann adhimuñcate, prasannacittaḥ prasannacittāya, adhyāśayasaṃpanno 'dhyāśayasaṃpannāya bodhāya cittam utpādya samutpāditabodhicittāya bodhisattvāyādhyāśayena dadyāt, antaśo likhanāyāpi vācanāyāpi akilāsitayā saṃpādayiṣyati, adyukto 'muṃ grāhayiṣyati, saṃdarśayiṣyati samādāpayiṣyati samuttejayiṣyati saṃpraharṣayiṣyati, vācā neṣyati vineṣyati anuneṣyati, artham asyā asmai saṃprakāśayiṣyati, evaṃ cāsya cittaṃ viśodhayiṣyati, nirvicikitsaṃ kariṣyati, evaṃ cainaṃ vakṣyati - ehi tvaṃ kulaputrāsminn eva bodhisattvamārge śikṣasva - atra hi tvaṃ śikṣamāṇaś caran vyāyacchamānaḥ kṣipram evānuttarāṃ samyaksaṃbodhim abhisaṃbhotsyase |  
 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha) ⏏️(atas) ⏏️(khalu) ⏏️(punar) *️⃣🤟🚹⨀①(tad) 🚹⨀⓪(kauśika) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) 🚻⨀②(bahutara) 🚻⨀②(puṇya) 🟢⨀🤟⏯(prasavati) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚺⨀②(idam) 🚺⨀②🆎(prajñā+pāramitā) ⏏️(antaśas) 🚺⨀①(pur) 🚺⨀②🔽(ta)🆎(taka+gata) ⏏️(api) 🔽(tvā)(karoti) 🚹⨀①🔽(at)(abhiśraddadhat) 🚹⨀④🔽(at)(abhiśraddadhat) 🚹⨀①🔽(at)(avakalpayat) 🚹⨀④🔽(at)(avakalpayat) 🚹⨀①🔽(at)(adhimuñcat) 🚹⨀④🔽(at)(adhimuñcat) 🚹⨀①🆎(prasanna+citta) 🚹⨀④🆎(prasanna+citta) 🚺⨀①🆎(adhyāśaya+sampad) ⏏️(no) 🚹⨀④🔽(ta)🆎(adhyāśaya+sampanna) 🚹⨀④(bodha) 🚻⨀②(citta) 🔽(ya)(utpādayati) 🚹⨀①(samutpṛ) 🚹⨀④🆎(na+dita+bodhi+citta) 🚹⨀④(bodhisattva) 🚹⨀③(adhyāśaya) 🟢⨀🤟⏯(dadāti) ⏏️(antaśas) 🚻⨀④(likhana) ⏏️(api) 🚻⨀④(vācana) ⏏️(api) 🚺⨀③🆎(na+kilāsitā) 🟢⨀🤟⏭(saṃpādayati) 🚹⨀⑦(ad) 🚹⨀①🔽(ta)(ukta) *️⃣🤟🚹⨀②(adas) 🟢⨀🤟⏭(grāhayati) 🟢⨀🤟⏭(saṃdarśayati) 🟢⨀🤟⏭(samādāpayati) 🟢⨀🤟⏭(samuttejayati) 🟢⨀🤟⏭(saṃpraharṣayati) 🚺⨀③(vāc) 🟢⨀🤟⏭(nayati) 🟢⨀🤟⏭(vinayati) 🟢⨀🤟⏭(anunayati) 🚻⨀②(artha) *️⃣🤟🚺⨀⑥(idam) *️⃣🤟🚹⨀④(idam) 🟢⨀🤟⏭(saṃprakāśayati) ⏏️(evam) ⏏️(ca) *️⃣🤟🚹⨀⑥(idam) 🚻⨀②(citta) 🟢⨀🤟⏭(viśodhayati) 🚻⨀②(nirvicikitsa) 🟢⨀🤟⏭(karoti) ⏏️(evam) ⏏️(ca) *️⃣🤟🚹⨀②(ena) 🟢⨀🤟⏭(vakti) 🟢⨀🤘⏹(aiti) *️⃣🤘⚧⨀①(yuṣmad) *️⃣🤟🚹⨀⑦🆎(kula+putra+idam) ⏏️(eva) 🚹⨀⑦🆎(bodhisattva+mārga) 🔵⨀🤘⏹(śikṣate) ⏏️(atra) ⏏️(hi) *️⃣🤘⚧⨀①(yuṣmad) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀①🔽(at)(carat) 🚹⨀①🔽(māna)(vyāyacchamāna) ⏏️(kṣipram) ⏏️(eva) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔵⨀🤘⏭(abhisaṃbudhyate)  
 Bhagavān | said | than this | indeed | furthermore | that | Kauśika | kulaputra | or | daughter of a noble family | or | greater | merit | would generate | who | this | perfection of wisdom | at least | book | committed to | even | having made | having faith | to one having faith | having confidence | to one having confidence | having conviction | to one having conviction | having a serene mind | to one having a serene mind | resolve | endowed with | to one endowed with resolve | for awakening | mind | having generated | generated | to one with mind of awakening | to a bodhisattva | with resolve | would give | at least | for writing | even | for reciting | even | without weariness | will provide | diligently | engaged | that one | will cause to grasp | will instruct | will encourage to undertake | will inspire | will gladden | by speech | will lead | will discipline | will guide | meaning | of this | to him | will expound | thus | and | his | mind | will purify | free from doubt | will make | thus | and | him | will say | come | you | kulaputra, in this | very | on the path of a bodhisattva | train | here | for | you | training | practising | striving | quickly | indeed | unsurpassed | perfect awakening | will fully awaken to  
-Bhagavān said: "Indeed, Kauśika, that son of good family or daughter of good family would furthermore generate greater puṇya than that who, having even at least put this prajñāpāramitā into book form, and having generated the citta for bodhi, would give it with earnest intention—confident to one who is confident, convinced to one who is convinced, resolute to one who is resolute, with a clear citta to one with a clear citta, endowed with earnest intention to one endowed with earnest intention—to a bodhisattva who has thoroughly generated the citta of bodhi; who will untiringly provide it even at least for copying and even for reciting; who, applying himself diligently, will have him take it up; who will instruct, rouse, inspire, and gladden him; who will lead, train, and guide him by speech; who will clearly explain its meaning to him; and who will thus purify his citta and make it free from doubt, and will speak to him thus: 'Come, kulaputra, train indeed in this bodhisattva mārga—for training, practising, and striving here, you will quickly indeed fully awaken to unsurpassed samyaksaṃbodhi.
+Bhagavān said: "Indeed, Kauśika, that son of good family or daughter of good family would furthermore generate greater puṇya than that who, having even at least put this prajñāpāramitā into book form, and having generated the citta for bodhi, would give it with earnest intention—confident to one who is confident, convinced to one who is convinced, resolute to one who is resolute, with a clear citta to one with a clear citta, endowed with earnest intention to one endowed with earnest intention—to a bodhisattva who has thoroughly generated the citta of bodhi; who will untiringly provide it even at least for copying and even for reciting; who, applying himself diligently, will have him take it up; who will instruct, rouse, inspire, and gladden him; who will lead, train, and guide him by speech; who will clearly explain its meaning to him; and who will thus purify his citta and make it free from doubt, and will speak to him thus: 'Come, kulaputra, train indeed in this bodhisattva mārga—for progressing, practising, and striving here, you will quickly indeed fully awaken to unsurpassed samyaksaṃbodhi.
 
 290.1 abhisaṃbudhya cāparimitaṃ sattvadhātum anuttare upadhisaṃkṣaye 'bhivineṣyasi yad uta bhūtakoṭiprabhāvanatāyām iti |  
 🔽(ya)(abhisaṃbudhyate) ⏏️(ca) 🚹⨀②🆎(na+parimita) 🚹⨀②🆎(sattva+dhātu) 🚹⨀⑦🆎(na+uttara) 🚹⨀⑦🆎(upadhi+saṃkṣaya) 🟢⨀🤘⏭(abhivinayati) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚺⨀⑦🔽(tā)🆎(bhūta+koṭi+prabhāvana) ⏏️(iti)  
@@ -7406,7 +7406,7 @@ This one indeed would generate greater puṇya than that.
 290.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 290.5 ato hi kauśika pratyekabuddhatvaṃ prabhāvyate |  
 ⏏️(atas) ⏏️(hi) 🚹⨀⓪(kauśika) 🚻⨀①🔽(tva)(pratyekabuddhatva) 🔵⨀🤟▶️(prabhāvyate)  
@@ -7421,7 +7421,7 @@ And thus you will increase his enthusiasm: 'For in whatever measure, kulaputra, 
 290.7 atra hi tvaṃ śikṣāyāṃ śikṣamāṇaś caran vyāyacchamānaḥ srotaāpattiphalaṃ prabhāvayiṣyasi, sakṛdāgāmiphalaṃ prabhāvayiṣyasi, anāgāmiphalaṃ prabhāvayiṣyasi, arhattvaṃ prabhāvayiṣyasi, samyaksaṃbuddhatvaṃ prabhāvayiṣyasīti ||  
 ⏏️(atra) ⏏️(hi) *️⃣🤘⚧⨀①(yuṣmad) 🚺⨀⑦(śikṣā) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀①🔽(at)(carat) 🚹⨀①🔽(māna)(vyāyacchamāna) 🚻⨀②🆎(srota+āpatti+phala) 🟢⨀🤘⏭(prabhāvayati) 🚻⨀②(sakṛdāgāmiphala) 🟢⨀🤘⏭(prabhāvayati) 🚻⨀②🆎(na+āgāmin+phala) 🟢⨀🤘⏭(prabhāvayati) 🚻⨀②🔽(tva)(arhattva) 🟢⨀🤘⏭(prabhāvayati) 🚻⨀②🔽(tva)(samyaksaṃbuddhatva) 🟢⨀🤘⏭(prabhāvayati) ⏏️(iti)  
 here | for | you | in training | training | practising | striving | fruit of entering the stream | will bring forth | fruit of returning once | will bring forth | fruit of not returning | will bring forth | liberated state | will bring forth | state of a perfectly awakened Buddha | will bring forth | thus  
-For training, practising, and striving in this training, you will bring forth the phala of stream-entry, you will bring forth the phala of a once-returner, you will bring forth the phala of a non-returner, you will bring forth the arhattva, and you will bring forth the state of a perfectly awakened Buddha.'"
+For progressing, practising, and striving in this path of progress, you will bring forth the phala of stream-entry, you will bring forth the phala of a once-returner, you will bring forth the phala of a non-returner, you will bring forth the arhattva, and you will bring forth the state of a perfectly awakened Buddha.'"
 
 291.1 punar aparaṃ kauśika yāvanto jambūdvīpe sattvāḥ, teṣāṃ sarveṣāṃ kaścid eva kulaputro vā kuladuhitā vā anuttarāyāṃ samyaksaṃbodhau cittaṃ samutpādayet, yaś cānyaḥ kaścit kauśika kulaputro vā kuladuhitā vā teṣāṃ sarveṣām anuttarāyāṃ samyaksaṃbodhau cittam utpādya tebhya imāṃ prajñāpāramitāṃ likhitvā dadyāt |  
 ⏏️(punar) ⏏️(aparam) 🚹⨀⓪(kauśika) 🚹⨂①(yāvat) 🚹⨀⑦🆎(jambū+dvīpa) 🚹⨂①(sattva) *️⃣🤟🚹⨂⑥(tad) *️⃣🤟🚹⨂⑥(sarva) *️⃣🤟🚹⨀①(kaścit) ⏏️(eva) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) 🚺⨀⑦🆎(na+uttara) 🚺⨀⑦🆎(samyak+saṃbodhi) 🚻⨀②(citta) 🟢⨀🤟⏯(samutpādayati) *️⃣🤟🚹⨀①(yad) 🚹⨀①🔽(ya)(cānya) *️⃣🤟🚹⨀①(kaścit) 🚹⨀⓪(kauśika) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) *️⃣🤟🚹⨂⑥(tad) *️⃣🤟🚹⨂⑥(sarva) 🚺⨀⑦🆎(na+uttara) 🚺⨀⑦🆎(samyak+saṃbodhi) 🚻⨀②(citta) 🔽(ya)(utpādayati) *️⃣🤟🚹⨂④(tad) *️⃣🤟🚺⨀②(idam) 🚺⨀②🆎(prajñā+pāramitā) 🔽(tvā)(likhati) 🟢⨀🤟⏯(dadāti)  
@@ -7446,7 +7446,7 @@ This one would generate greater puṇya than that former son of good family or d
 292.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 292.2 niyatam eṣo 'nuttarāṃ samyaksaṃbodhim abhisaṃbudhya sattvānāṃ duḥkhasyāntaṃ kariṣyatīti |  
 ⏏️(niyatam) *️⃣🤟🚹⨀①(etad) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔽(ya)(abhisaṃbudhyate) 🚹⨂⑥(sattva) 🚻⨀⑥(duḥkha) 🚹⨀②(anta) 🟢⨀🤟⏭(karoti) ⏏️(iti)  
@@ -7501,7 +7501,7 @@ This one, Kauśika, would generate greater puṇya than that former son of good 
 294.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 294.6 niyatam eṣo 'nuttarāṃ samyaksaṃbodhim abhisaṃbudhya sattvānāṃ duḥkhasyāntaṃ kariṣyatīti ||  
 ⏏️(niyatam) *️⃣🤟🚹⨀①(etad) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔽(ya)(abhisaṃbudhyate) 🚹⨂⑥(sattva) 🚻⨀⑥(duḥkha) 🚹⨀②(anta) 🟢⨀🤟⏭(karoti) ⏏️(iti)  
@@ -7646,7 +7646,7 @@ From this he generates greater puṇya.
 301.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 301.5 evaṃ hy etad bhagavan bhavati - yad bodhisattvo mahāsattva āsannībhavaty anuttarāyāḥ samyaksaṃbodheḥ ||  
 ⏏️(evam) ⏏️(hi) *️⃣🤟🚻⨀①(etad) 🚹⨀⓪(bhagavat) 🟢⨀🤟▶️(bhavati) *️⃣🤟🚻⨀①(yad) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨁①🆎(āsanna+bhavati) 🚺⨀⑥🆎(na+uttara) 🚺⨀⑥🆎(samyak+saṃbodhi)  
@@ -7666,7 +7666,7 @@ And thus, Kauśika, it is to be done by you: an `āryaśrāvaka` (disciple of th
 302.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 302.4 ataḥprasūtā hi bodhisattvānāṃ mahāsattvānām anuttarā samyaksaṃbodhiḥ |  
 ⏏️(atas) 🚺⨀①🔽(ta)(prasūta) ⏏️(hi) 🚹⨂⑥(bodhisattva) 🚹⨂⑥(mahāsattva) 🚺⨀①🆎(na+uttara) 🚺⨀①🆎(samyak+saṃbodhi)  
@@ -7676,12 +7676,12 @@ For the unsurpassed samyaksaṃbodhi of bodhisattvas mahāsattvas is produced fr
 302.5 yadi hi bodhisattvā mahāsattvā etad bodhicittaṃ notpādayeran, na caite bodhisattvā mahāsattvā anuttarāyāṃ samyaksaṃbodhau śikṣeran, na ṣaṭpāramitāsu śikṣeran, aśikṣamāṇā anuttarāṃ samyaksaṃbodhiṃ nābhisaṃbudhyeran |  
 ⏏️(yadi) ⏏️(hi) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) *️⃣🤟🚻⨀②(etad) 🚻⨀②🆎(bodhi+citta) ⏏️(na) 🔵⨂🤟⏯(utpādayati) ⏏️(na) ⏏️(ca) *️⃣🤟🚹⨂①(etad) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) 🚺⨀⑦🆎(na+uttara) 🚺⨀⑦🆎(samyak+saṃbodhi) 🔵⨂🤟⏯(śikṣate) ⏏️(na) ?(ṣaṭpāramitāsu) 🔵⨂🤟⏯(śikṣate) 🚹⨂①🔽(māna)🆎(na+śikṣamāṇa) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) ⏏️(na) 🔵⨂🤟⏯(abhisaṃbudhyate)  
 if | for | bodhisattvas | mahāsattvas | this | mind of awakening | not | would produce | not | and | these | bodhisattvas | mahāsattvas | in unsurpassed | in perfect awakening | would train | not | in the six perfections | would train | not training | unsurpassed | perfect awakening | not | would fully awaken to  
-For if bodhisattvas mahāsattvas were not to generate this citta of bodhi, and if these bodhisattvas mahāsattvas were not to train in unsurpassed samyaksaṃbodhi, and were not to train in the six perfections, then, not training, they would not fully awaken to unsurpassed samyaksaṃbodhi.
+For if bodhisattvas mahāsattvas were not to generate this citta of bodhi, and if these bodhisattvas mahāsattvas were not to train in unsurpassed samyaksaṃbodhi, and were not to train in the six perfections, then, not progressing, they would not fully awaken to unsurpassed samyaksaṃbodhi.
 
 302.6 yasmāt tarhi bodhisattvā mahāsattvā bodhisattvaśikṣāyāmāsu ṣaṭpāramitāsu śikṣante, tasmād etad bodhicittam utpādayante, tasmād  
 ⏏️(yasmāt) ⏏️(tarhi) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) 🚺⨀⑦🆎(bodhisattva+śikṣā) *️⃣🤟🚺⨂⑦(idam) ?(ṣaṭpāramitāsu) 🔵⨂🤟▶️(śikṣate) ⏏️(tasmāt) *️⃣🤟🚻⨀②(etad) 🚻⨀②🆎(bodhi+citta) 🔵⨂🤟▶️(utpādayati) ⏏️(tasmāt)  
 because | then | bodhisattvas | mahāsattvas | in the training of a bodhisattva | in these | in the six perfections | train | therefore | this | mind of awakening | produce | therefore  
-Since, then, bodhisattvas mahāsattvas train in the bodhisattva training, in these six perfections, therefore they generate this citta of bodhi.
+Since, then, bodhisattvas mahāsattvas progress in the bodhisattva path of progress, in these six perfections, therefore they generate this citta of bodhi.
 
 303.1 anuttarāṃ samyaksaṃbodhim abhisaṃbudhyanta iti ||  
 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔵⨂🤟▶️(abhisaṃbudhyate) ⏏️(iti)  
@@ -7713,7 +7713,7 @@ When this had been said, āyuṣmān Subhūti said this to the sthavira Maitreya
 308.1 dharmabherīsaṃpratāḍanam, dharmaśaṅkhaprapūraṇam, dharmaśaṅkhapravyāharaṇam, dharmakhaḍgapraharaṇam, dharmavṛṣṭipravarṣaṇam, dharmayajñayajanam, dharmadānena sarvasattvasaṃtarpaṇam, dharmadānasaṃpravāraṇam,ye ca tatra dharmadeśanāsu buddhadharmeṣu pratyekabuddhadharmeṣu śrāvakadharmeṣu vā vinītāḥ śikṣitā adhimuktā niyatāḥ saṃbodhiparāyaṇāḥ,teṣāṃ ca sarveṣāṃ yāni kuśalamūlāni, ye ca tair buddhair bhagavadbhir bodhisattvā mahāsattvā vyākṛtā anuttarāyāṃ samyaksaṃbodhau, teṣāṃ ca sarveṣāṃ yāni kuśalamūlāni ṣaṭpāramitāpratisaṃyuktāni, ye ca pratyekabuddhayānikāḥ pudgalā vyākṛtāḥ pratyekabodhau, teṣāṃ ca sarveṣāṃ yāni kuśalamūlāni, yac ca śrāvakayānikānāṃ pudgalānāṃ dānamayaṃ puṇyakriyāvastu, śīlamayaṃ puṇyakriyāvastu, bhāvanāmayaṃ puṇyakriyāvastu, yāni ca śaikṣāṇy anāsravāṇi kuśalamūlāni, yāni cāśaikṣāṇy anāsravāṇi kuśalamūlāni, yaiś ca pṛthagjanais tatra dharmakuśalamūlāny avaropitāni, teṣāṃ ca buddhānāṃ bhagavatāṃ catasṛṇāṃ parṣadāṃ bhikṣūṇāṃ bhikṣuṇīnāṃ upāsakānām upāsikānām, yac ca dānamayaṃ puṇyakriyāvastu, śīlamayaṃ puṇyakriyāvastu, bhāvanāmayaṃ puṇyakriyāvastu, yaiś ca tatra teṣāṃ buddhānāṃ bhagavatāṃ dharmaṃ deśayatāṃ devair nāgair yakṣair gandharvair asurair garuḍaiḥ kinnarair mahoragair manuṣyāmanuṣyair vā yaiś ca tiryagyonigatair api sattvaiḥ kuśalamūlāny avaropitāni, yaiś ca teṣāṃ buddhānāṃ bhagavatāṃ parinirvāpayatām api kuśalamūlāny avaropitāni, yaiś ca tatra teṣāṃ buddhānāṃ bhagavatāṃ parinirvṛtānām api kuśalamūlāny avaropitāni, buddhaṃ ca bhagavantam āgamya dharmaṃ cāgamya saṃghaṃ cāgamya manobhāvanīyāṃś ca pudgalān āgamyateṣāṃ ca sarveṣāṃ yāni kuśalamūlāni, tat sarvaṃ kuśalamūlaṃ niravaśeṣāniravaśeṣam anavaśeṣam aikadhyam abhisaṃkṣipya piṇḍayitvā tulayitvā agrayā anumodanayā anumodeta, śreṣṭhayā jyeṣṭhayā varayā pravarayā praṇītayottamayā anuttamayā niruttarayā asamayā asamasamayā anumodanayā anumodeta |  
 🚻⨀①🆎(dharma+bherī+sampra+tāḍana) 🚻⨀①🆎(dharma+śaṅkha+prapūraṇa) 🚻⨀①🆎(dharma+śaṅkha+pravyāharaṇa) 🚻⨀①🆎(dharma+khaḍga+praharaṇa) 🚻⨀①🆎(dharma+vṛṣṭi+pravarṣaṇa) 🚻⨀①🆎(dharma+yajña+yajana) 🚻⨀③🆎(dharma+dāna) 🚻⨀①🆎(sarva+sattva+saṃtarpaṇa) 🚻⨀①🆎(dharma+dāna+sampravāraṇa) *️⃣🤟🚹⨂①(yad) ⏏️(ca) ⏏️(tatra) 🚺⨂⑦🆎(dharma+deśanā) 🚹⨂⑦🆎(buddha+dharma) 🚹⨂⑦🆎(pratyeka+buddha+dharma) 🚹⨂⑦🆎(śrāvaka+dharma) ⏏️(vā) 🚹⨂①🔽(ta)(vinīta) 🚹⨂①🔽(ta)(śikṣita) 🚹⨂①(adhimukta) 🚹⨂①🔽(ta)(niyata) 🚹⨂①🆎(saṃbodhi+parāyaṇa) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚹⨂⑥(sarva) *️⃣🤟🚻⨂①(yad) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚹⨂①(yad) ⏏️(ca) *️⃣🤟🚹⨂③(tad) 🚹⨂③(buddha) 🚹⨂③(bhagavat) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) 🚹⨂①🔽(ta)(vyākṛta) 🚺⨀⑦🆎(na+uttara) 🚺⨀⑦🆎(samyak+saṃbodhi) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚹⨂⑥(sarva) *️⃣🤟🚻⨂①(yad) 🚻⨂①🆎(kuśala+mūla) ?(ṣaṭpāramitāpratisaṃyuktāni) *️⃣🤟🚹⨂①(yad) ⏏️(ca) 🚹⨂①🆎(pratyeka+buddha+yānika) 🚹⨂①(pudgala) 🚹⨂①🔽(ta)(vyākṛta) 🚺⨀⑦🆎(pratyeka+bodhi) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚹⨂⑥(sarva) *️⃣🤟🚻⨂①(yad) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚻⨀①(yad) ⏏️(ca) 🚹⨂⑥🆎(śrāvaka+yānika) 🚹⨂⑥(pudgala) 🚻⨀①(dāna) *️⃣🤟🚹⨀①(idam) 🚻⨀①🆎(puṇya+kriyā+vastṛ) 🚻⨀①(śīla) *️⃣🤟🚹⨀①(idam) 🚻⨀①🆎(puṇya+kriyā+vastṛ) 🚺⨀②(bhāvanā) *️⃣🤟🚹⨀①(idam) 🚻⨀①🆎(puṇya+kriyā+vastṛ) *️⃣🤟🚻⨂①(yad) ⏏️(ca) 🚻⨂①(śaikṣa) 🚻⨂①🆎(na+āsrava) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚻⨂①(yad) ⏏️(ca) 🚻⨂①🆎(na+śaikṣa) 🚻⨂①🆎(na+āsrava) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚹⨂③(yad) ⏏️(ca) 🚹⨂③(pṛthagjana) ⏏️(tatra) 🚻⨂①🆎(dharma+kuśala+mūla) 🚻⨂①🔽(ta)(avaropita) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚺⨂⑥(catasṛ) 🚺⨂⑥(parṣad) 🚹⨂⑥(bhikṣu) 🚺⨂⑥(bhikṣuṇī) 🚹⨂⑥(upāsaka) 🚺⨂⑥(upāsikā) *️⃣🤟🚻⨀①(yad) ⏏️(ca) 🚻⨀①(dāna) *️⃣🤟🚹⨀①(idam) 🚻⨀①🆎(puṇya+kriyā+vastṛ) 🚻⨀①(śīla) *️⃣🤟🚹⨀①(idam) 🚻⨀①🆎(puṇya+kriyā+vastṛ) 🚺⨀②(bhāvanā) *️⃣🤟🚹⨀①(idam) 🚻⨀①🆎(puṇya+kriyā+vastṛ) *️⃣🤟🚹⨂③(yad) ⏏️(ca) ⏏️(tatra) *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚹⨀②(dharma) 🚹⨂⑥🔽(at)(deśayat) 🚹⨂③(deva) 🚹⨂③(nāga) 🚹⨂③(yakṣa) 🚹⨂③(gandharva) 🚹⨂③(asura) 🚹⨂③(garuḍa) 🚹⨂③🆎(kiṃ+nara) 🚹⨂③(mahoraga) 🚹⨂③(manuṣyāmanuṣya) ⏏️(vā) *️⃣🤟🚹⨂③(yad) ⏏️(ca) 🚹⨂③🔽(ta)🆎(tiryagyoni+gata) ⏏️(api) 🚹⨂③(sattva) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①🔽(ta)(avaropita) *️⃣🤟🚹⨂③(yad) ⏏️(ca) *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚹⨂⑥🔽(at)(parinirvāpayat) ⏏️(api) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①🔽(ta)(avaropita) *️⃣🤟🚹⨂③(yad) ⏏️(ca) ⏏️(tatra) *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚹⨂⑥(parinirvṛta) ⏏️(api) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①🔽(ta)(avaropita) 🚹⨀②(buddha) ⏏️(ca) 🚹⨀②(bhagavat) 🔽(ya)(āgacchati) 🚹⨀②(dharma) ⏏️(ca) 🚹⨀①🔽(ya)🆎(na+gamya) 🚹⨀②(saṃgha) ⏏️(ca) 🚹⨀①🔽(ya)🆎(na+gamya) 🚹⨂②🔽(anīya)🆎(manas+bhāvanīya) ⏏️(ca) 🚹⨂②(pudgala) 🔴⨀🤟↩️(āgamyate) *️⃣🤟🚹⨂⑥(idam) ⏏️(ca) *️⃣🤟🚹⨂⑥(sarva) *️⃣🤟🚻⨂①(yad) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚻⨀②(tad) *️⃣🤟🚻⨀②(sarva) 🚻⨀②🆎(kuśala+mūla) 🚺⨀①(niravaśeṣa) 🚻⨀②🆎(na+niravaśeṣa) 🚻⨀②🆎(na+avaśeṣa) ⏏️(aikadhyam) 🔽(ya)(abhisaṃkṣipati) 🔽(tvā)(piṇḍayati) ?(tulayitvā) 🚺⨀③(agra) 🚺⨀③(anumodanā) 🟢⨀🤟⏯(anumodate) 🚺⨀③(śreṣṭha) 🚺⨀③(jyeṣṭha) 🚺⨀③(vara) 🚺⨀③(pravara) 🚺⨀③🔽(ta)(praṇīta) 🚺⨀③(uttama) 🚺⨀③🆎(na+uttama) 🚺⨀③(niruttara) 🚺⨀③🆎(na+sama) 🚺⨀③🆎(asama+sama) 🚺⨀③(anumodanā) 🟢⨀🤟⏯(anumodate)  
 beating of the drum of Dharma | blowing of the conch of Dharma | sounding of the conch of Dharma | striking with the sword of Dharma | pouring down of the rain of Dharma | offering of the sacrifice of Dharma | by the gift of Dharma | satisfying of all beings | presenting of the gift of Dharma | who | and | there | in the teachings of Dharma | in the dharmas of a Buddha | in the dharmas of a pratyekabuddha | in the dharmas of a disciple | or | disciplined | trained | resolved | fixed | destined for full awakening | of them | and | of all | which | root of wholesome merit | who | and | by those | by Buddhas | by Bhagavāns | bodhisattvas | mahāsattvas | predicted | in unsurpassed | in perfect awakening | of them | and | of all | which | root of wholesome merit | connected with the six perfections | who | and | belonging to the vehicle of a pratyekabuddha | persons | predicted | in solitary awakening | of them | and | of all | which | root of wholesome merit | which | and | of those belonging to the vehicle of disciples | of persons | giving | consisting of | object of action of merit | virtue | consisting of | object of action of merit | cultivation | consisting of | object of action of merit | which | and | of trainees | free from defilements | root of wholesome merit | which | and | of those beyond training | free from defilements | root of wholesome merit | by whom | and | by an ordinary person | there | roots of wholesome merit of Dharma | planted | of those | and | of Buddhas | of Bhagavāns | of the four | of assemblies | of bhikṣus | of bhikṣuṇīs | of upāsaka | of upāsikā | which | and | giving | consisting of | object of action of merit | virtue | consisting of | object of action of merit | cultivation | consisting of | object of action of merit | by whom | and | there | of those | of Buddhas | of Bhagavāns | Dharma | while teaching | by deva | by nāgas | by yakṣas | by gandharvas | by asuras | by garuḍas | by kinnaras | by great serpents | by humans and non-humans | or | by whom | and | by those gone to the animal womb | even | by beings | root of wholesome merit | planted | by whom | and | of those | of Buddhas | of Bhagavāns | while entering complete extinguishment | even | root of wholesome merit | planted | by whom | and | there | of those | of Buddhas | of Bhagavāns | of those completely extinguished | even | root of wholesome merit | planted | Buddha | and | Bhagavān | relying on | Dharma | and | relying on | community | and | relying on | worthy of mental cultivation | and | persons | relying on | of them | and | of all | which | root of wholesome merit | that | all | root of wholesome merit | without remainder | utterly without remainder | leaving nothing remaining | together | having gathered together | having rolled into a mass | having weighed | with foremost | with rejoicing | should rejoice | with best | with pre-eminent | with choicest | with most excellent | with exquisite | with highest | with unsurpassed | with unexcelled | with unequalled | with equal to the unequalled | with rejoicing | should rejoice  
-Beating of the drum of the Dharma, blowing of the conch of the Dharma, sounding forth of the conch of the Dharma, striking with the sword of the Dharma, pouring down of the rain of the Dharma, offering of the sacrifice of the Dharma, satisfying of all sattvas with the gift of the Dharma, and fulfilling with the gift of the Dharma; and whatever roots of wholesome `puṇya` (merit) belonged to all those who, in those teachings of the Dharma, were disciplined, trained, resolved, fixed, and bound for `saṃbodhi` (full awakening) in the dharmas of a Buddha, the dharmas of a pratyekabuddha, or the dharmas of a śrāvaka; and whatever roots of wholesome merit connected with the six perfections belonged to all those bodhisattvas, mahāsattvas who were predicted to unsurpassed samyaksaṃbodhi by those Buddhas, the Bhagavāns; and whatever roots of wholesome merit belonged to all those persons of the solitary-Buddha vehicle who were predicted to solitary `bodhi` (awakening); and whatever object of meritorious action consisting of generosity, object of meritorious action consisting of śīla, and object of meritorious action consisting of cultivation belonged to `pudgalas` (persons) of the śrāvaka vehicle; and whatever undefiled roots of wholesome merit belonged to those still in training, and whatever undefiled roots of wholesome merit belonged to those beyond training; and whatever roots of wholesome merit in the Dharma were planted there by ordinary people; and whatever object of meritorious action consisting of generosity, object of meritorious action consisting of śīla, and object of meritorious action consisting of cultivation belonged to the four assemblies of those Buddhas, the Bhagavāns — of bhikṣus, bhikṣuṇīs, upāsakas, and upāsikās; and whatever roots of wholesome merit were planted there while those Buddhas, the Bhagavāns were teaching the Dharma, by devas, nāgas, yakṣas, gandharvas, asuras, garuḍas, kinnaras, mahoragas, humans, or non-humans, and even by sattvas born in the animal womb; and whatever roots of wholesome merit were planted even while those Buddhas, the Bhagavāns were entering complete extinguishment; and whatever roots of wholesome merit were planted there even after those Buddhas, the Bhagavāns had attained complete extinguishment; and whatever roots of wholesome merit belonged to all of them relying on the Buddha, the Bhagavān, relying on the Dharma, relying on the community, and relying on pudgalas worthy of mental esteem — having gathered all that `kuśalamūla` (root of wholesome merit) together into one, without remainder, entirely without remainder, leaving nothing behind, having bundled it together and weighed it, he should rejoice in it with foremost rejoicing; he should rejoice in it with the best, chief, excellent, most excellent, refined, highest, unsurpassed, without-superior, unequalled, and equal-to-the-unequalled rejoicing.
+Beating of the drum of the Dharma, blowing of the conch of the Dharma, sounding forth of the conch of the Dharma, striking with the sword of the Dharma, pouring down of the rain of the Dharma, offering of the sacrifice of the Dharma, satisfying of all sattvas with the gift of the Dharma, and fulfilling with the gift of the Dharma; and whatever roots of wholesome `puṇya` (merit) belonged to all those who, in those teachings of the Dharma, were disciplined, trained, resolved, fixed, and bound for `saṃbodhi` (full awakening) in the dharmas of a Buddha, the dharmas of a pratyekabuddha, or the dharmas of a śrāvaka; and whatever roots of wholesome merit connected with the six perfections belonged to all those bodhisattvas, mahāsattvas who were predicted to unsurpassed samyaksaṃbodhi by those Buddhas, the Bhagavāns; and whatever roots of wholesome merit belonged to all those persons of the solitary-Buddha vehicle who were predicted to solitary `bodhi` (awakening); and whatever object of meritorious action consisting of generosity, object of meritorious action consisting of śīla, and object of meritorious action consisting of cultivation belonged to `pudgalas` (persons) of the śrāvaka vehicle; and whatever undefiled roots of wholesome merit belonged to those still in progress, and whatever undefiled roots of wholesome merit belonged to those beyond progress; and whatever roots of wholesome merit in the Dharma were planted there by ordinary people; and whatever object of meritorious action consisting of generosity, object of meritorious action consisting of śīla, and object of meritorious action consisting of cultivation belonged to the four assemblies of those Buddhas, the Bhagavāns — of bhikṣus, bhikṣuṇīs, upāsakas, and upāsikās; and whatever roots of wholesome merit were planted there while those Buddhas, the Bhagavāns were teaching the Dharma, by devas, nāgas, yakṣas, gandharvas, asuras, garuḍas, kinnaras, mahoragas, humans, or non-humans, and even by sattvas born in the animal womb; and whatever roots of wholesome merit were planted even while those Buddhas, the Bhagavāns were entering complete extinguishment; and whatever roots of wholesome merit were planted there even after those Buddhas, the Bhagavāns had attained complete extinguishment; and whatever roots of wholesome merit belonged to all of them relying on the Buddha, the Bhagavān, relying on the Dharma, relying on the community, and relying on pudgalas worthy of mental esteem — having gathered all that `kuśalamūla` (root of wholesome merit) together into one, without remainder, entirely without remainder, leaving nothing behind, having bundled it together and weighed it, he should rejoice in it with foremost rejoicing; he should rejoice in it with the best, chief, excellent, most excellent, refined, highest, unsurpassed, without-superior, unequalled, and equal-to-the-unequalled rejoicing.
 
 308.2 evam anumodyānumodanāsahagataṃ puṇyakriyāvastu anuttarāyāṃ samyaksaṃbodhau pariṇāmayāmīti vācaṃ bhāṣeta - anuttarāyāḥ samyaksaṃbodher āhārakaṃ bhavatv iti |  
 ⏏️(evam) 🚻⨀②🆎(anumā+udya+anumodana+saha+gata) 🚻⨀②🆎(puṇya+kriyā+vastṛ) 🚺⨀⑦🆎(na+uttara) 🚺⨀⑦🆎(samyak+saṃbodhi) 🟢⨀👆▶️(pariṇamayati) ⏏️(iti) 🚺⨀②(vāc) 🟢⨀🤟⏯(bhāṣate) 🚺⨀⑥🆎(na+uttara) 🚺⨀⑥🆎(samyak+saṃbodhi) 🚻⨀①(āhāraka) 🟢⨀🤟⏹(bhavati) ⏏️(iti)  
@@ -7738,7 +7738,7 @@ When this had been said, āyuṣmān Subhūti, the sthavira, said this to Maitre
 309.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the `hetu` (primary cause) of that?
+Why is that?
 
 309.5 tathā hi rāgo 'py asaṃvidyamānaṃ vastu anitye nityam iti duḥkhe sukham iti anātmany ātmeti aśubhe śubham iti vikalpya saṃkalpya utpadyate, saṃjñāviparyāsaś cittaviparyāso dṛṣṭiviparyāsaḥ |  
 ⏏️(tathā) ⏏️(hi) 🚹⨀①(rāga) ⏏️(api) 🚻⨀②🔽(māna)🆎(na+saṃvidāna) 🚻⨀②(vastu) 🚻⨀⑦(anitya) 🚻⨀①(nitya) ⏏️(iti) 🚻⨀⑦(duḥkha) 🚻⨀①(sukha) ⏏️(iti) 🚹⨀⑦(anātman) 🚹⨀①(ātman) ⏏️(iti) 🚻⨀⑦🆎(na+śubha) 🚻⨀①(śubha) ⏏️(iti) 🔽(ya)(vikalpayati) 🔽(ya)(saṃkalpayati) 🔵⨀🤟▶️(utpadyate) 🚹⨀①🆎(saṃjñā+viparyāsa) 🚹⨀①🆎(citta+viparyāsa) 🚹⨀①🆎(dṛṣṭi+viparyāsa)  
@@ -7768,7 +7768,7 @@ Then indeed Maitreya, the bodhisattva, the mahāsattva, said this to āyuṣmān
 311.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 311.3 yad api hi syāttasya śraddhāmātrakaṃ premamātrakaṃ prasādamātrakaṃ gauravamātrakam, tad api tasya sarvam antardhīyeta |  
 *️⃣🤟🚻⨀①(yad) ⏏️(api) ⏏️(hi) 🚹⨀⑥🔽(ta)🆎(sya+ātta) 🚻⨀①🆎(śraddhā+mātraka) 🚻⨀①🆎(preman+mātraka) 🚻⨀①🆎(prasāda+mātraka) 🚻⨀①🆎(gaurava+mātraka) *️⃣🤟🚻⨀①(tad) ⏏️(api) *️⃣🤟🚹⨀⑥(tad) *️⃣🤟🚻⨀①(sarva) ⏏️(antar) 🔴⨀🤟⏯(dhīyate)  
@@ -7833,7 +7833,7 @@ Then indeed āyuṣmān Subhūti, the sthavira, turning to Maitreya, the bodhisa
 315.1 lokadhātuṣu ekaikasyāṃ diśi ekaikasmiṃś ca trisāhasramahāsāhasre lokadhātau aprameyāsaṃkhyeyānāṃ buddhānāṃ bhagavatāṃ parinirvṛtānāṃ yāvat prathamacittotpādam upādāya yāvac cānuttarāṃ samyaksaṃbodhim abhisaṃbuddhānāṃ yāvac cānupadhiśeṣe nirvāṇadhātau parinirvṛtānāṃ yāvac ca saddharmo nāntarhitaḥ, etasminn antare yāni teṣāṃ buddhānāṃ bhagavatāṃ kuśalamūlāni pāramitāpratisaṃyuktāni, yaś ca teṣāṃ buddhānāṃ bhagavatāṃ puṇyābhisaṃskāraḥ kuśalamūlābhisaṃskāraḥ, yaś ca teṣāṃ buddhānāṃ bhagavatāṃ śīlaskandhaḥ samādhiskandhaḥ prajñāskandho vimuktiskandho vimuktijñānadarśanaskandhaḥ, yā ca hitaiṣitā, yā ca mahāmaitrī, yā ca mahākaruṇā, ye cāprameyāsaṃkhyeyā buddhaguṇāḥ, yaś ca tair buddhair bhagavadbhir dharmo deśitaḥ, ye ca tasmin dharme śikṣitā adhimuktāḥ pratiṣṭhitāḥ, teṣāṃ ca yāni kuśalamūlāni, ye ca tair buddhair bhagavadbhir bodhisattvā mahāsattvā vyākṛtā anuttarāyāṃ samyaksaṃbodhau, teṣāṃ ca yāni kuśalamūlāni ṣaṭpāramitāpratisaṃyuktāni, ye ca pratyekabuddhayānikāḥ pudgalā vyākṛtāḥ pratyekabodhau, teṣāṃ ca yāni kuśalamūlāni, yāni ca śrāvakayānikānāṃ pudgalānāṃ dānamayāni kuśalamūlāni śīlamayāni kuśalamūlāni bhāvanāmayāni kuśalamūlāni, yāni ca śaikṣāṇy anāsravāṇi kuśalamūlāni, yāni cāśaikṣāṇy anāsravāṇi kuśalamūlāni, yaiś ca tasmin dharme pṛthagjanaiḥ kuśalamūlāny avaropitāni, yaiś ca devanāgayakṣagandharvāsuragaruḍakinnaramahoragamanuṣyāmanuṣyair vā sa dharmaḥ śrutaḥ, śrutvā ca kuśalamūlāny avaropitāni, yaiś ca tiryagyonigatair api sattvaiḥ sa dharmaḥ śrutaḥ, śrutvā ca kuśalamūlāny avaropitāni, yaiś ca teṣu buddheṣu bhagavatsu parinirvāpayatsu parinirvṛteṣu ca kuśalamūlāny avaropitāni, teṣāṃ ca sarveṣāṃ yāni kuśalamūlāni, tāni sarvāṇyekato 'bhisaṃkṣipya piṇḍayitvā tulayitvā niravaśeṣya niravaśeṣam anumodeta |  
 🚹⨂⑦🆎(loka+dhātu) *️⃣🤟🚹⨀①(eka) *️⃣🤟🚺⨀⑦(eka) 🚺⨀⑦(diś) *️⃣🤟🚹⨀①(eka) *️⃣🤟🚹⨀⑦(eka) ⏏️(ca) 🚹⨀⑦🆎(tri+sāhasra+mahā+sāhasra) 🚹⨀⑦🆎(loka+dhātu) 🚹⨂⑥🔽(ya)🆎(na+prameya+na+saṃkhyeya) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚹⨂⑥(parinirvṛta) ⏏️(yāvat) 🚹⨀②🆎(prathama+citta+utpāda) 🔽(ya)(upādadāti) ⏏️(yāvat) ⏏️(ca) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🚹⨂⑥(abhisambuddha) ⏏️(yāvat) ⏏️(ca) 🚹⨀⑦🆎(na+upadhi+śeṣa) 🚹⨀⑦🆎(nirvāṇa+dhātu) 🚹⨂⑥(parinirvṛta) ⏏️(yāvat) ⏏️(ca) 🚹⨀①🆎(sad+dharma) ⏏️(na) 🚹⨀①🆎(antar+hita) *️⃣🤟🚻⨀⑦(etad) 🚻⨀⑦(antara) *️⃣🤟🚻⨂①(yad) *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①🔽(ta)🆎(pāramitā+pratisaṃyukta) *️⃣🤟🚹⨀①(yad) ⏏️(ca) *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚹⨀①🆎(puṇya+abhisaṃskāra) 🚹⨀①🆎(kuśala+mūla+abhisaṃskāra) *️⃣🤟🚹⨀①(yad) ⏏️(ca) *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚹⨀①🆎(śīla+skandha) *️⃣🤟🚺⨀①(sama) 🚹⨀①🆎(ādhi+skandha) 🚹⨀①🆎(prajñā+skandha) 🚹⨀①🆎(vimukti+skandha) 🚹⨀①🆎(vimukti+jñāna+darśana+skandha) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①(hitaiṣitā) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①🆎(mahā+maitrī) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①🆎(mahā+karuṇā) *️⃣🤟🚹⨂①(yad) ⏏️(ca) 🚹⨂①🔽(ya)🆎(na+prameya+na+saṃkhyeya) 🚹⨂①🆎(buddha+guṇa) *️⃣🤟🚹⨀①(yad) ⏏️(ca) *️⃣🤟🚹⨂③(tad) 🚹⨂③(buddha) 🚹⨂③(bhagavat) 🚹⨀①(dharma) 🚹⨀①🔽(ta)(deśita) *️⃣🤟🚹⨂①(yad) ⏏️(ca) *️⃣🤟🚹⨀⑦(tad) 🚹⨀⑦(dharma) 🚹⨂①🔽(ta)(śikṣita) 🚹⨂①(adhimukta) 🚹⨂①🔽(ta)(pratiṣṭhita) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚻⨂①(yad) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚹⨂①(yad) ⏏️(ca) *️⃣🤟🚹⨂③(tad) 🚹⨂③(buddha) 🚹⨂③(bhagavat) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) 🚹⨂①🔽(ta)(vyākṛta) 🚺⨀⑦🆎(na+uttara) 🚺⨀⑦🆎(samyak+saṃbodhi) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚻⨂①(yad) 🚻⨂①🆎(kuśala+mūla) ?(ṣaṭpāramitāpratisaṃyuktāni) *️⃣🤟🚹⨂①(yad) ⏏️(ca) 🚹⨂①🆎(pratyeka+buddha+yānika) 🚹⨂①(pudgala) 🚹⨂①🔽(ta)(vyākṛta) 🚺⨀⑦🆎(pratyeka+bodhi) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚻⨂①(yad) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚻⨂①(yad) ⏏️(ca) 🚹⨂⑥🆎(śrāvaka+yānika) 🚹⨂⑥(pudgala) 🚻⨂①(dānamaya) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①(śīlamaya) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①(bhāvanāmaya) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚻⨂①(yad) ⏏️(ca) 🚻⨂①(śaikṣa) 🚻⨂①🆎(na+āsrava) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚻⨂①(yad) ⏏️(ca) 🚻⨂①🆎(na+śaikṣa) 🚻⨂①🆎(na+āsrava) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚹⨂③(yad) ⏏️(ca) *️⃣🤟🚹⨀⑦(tad) 🚹⨀⑦(dharma) 🚹⨂③(pṛthagjana) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①🔽(ta)(avaropita) *️⃣🤟🚹⨂③(yad) ⏏️(ca) 🚹⨂①🆎(deva+nāga+yakṣa+gandharva) 🚹⨂③🆎(asura+garuḍa+kinnara+mahoraga+manuṣyāmanuṣya) ⏏️(vā) *️⃣🤟🚹⨀①(tad) 🚹⨀①(dharma) 🚹⨀①🔽(ta)(śruta) 🔽(tvā)(śṛṇoti) ⏏️(ca) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①🔽(ta)(avaropita) *️⃣🤟🚹⨂③(yad) ⏏️(ca) 🚹⨂③🔽(ta)🆎(tiryagyoni+gata) ⏏️(api) 🚹⨂③(sattva) *️⃣🤟🚹⨀①(tad) 🚹⨀①(dharma) 🚹⨀①🔽(ta)(śruta) 🔽(tvā)(śṛṇoti) ⏏️(ca) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①🔽(ta)(avaropita) *️⃣🤟🚹⨂③(yad) ⏏️(ca) *️⃣🤟🚹⨂⑦(tad) 🚹⨂⑦(buddha) 🚹⨂⑦(bhagavat) 🚹⨂⑦🔽(at)(parinirvāpayat) 🚹⨂⑦(parinirvṛta) ⏏️(ca) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①🔽(ta)(avaropita) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚹⨂⑥(sarva) *️⃣🤟🚻⨂①(yad) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚻⨂②(tad) *️⃣🤟🚻⨂②(sarva) ⏏️(ekatas) 🔽(ya)(abhisaṃkṣipati) 🔽(tvā)(piṇḍayati) ?(tulayitvā) 🔽(ya)(niravaśeṣati) 🚻⨀②(niravaśeṣa) 🟢⨀🤟⏯(anumodate)  
 in world systems | one | in each | in direction | one | in each | and | in a three-thousand great-thousand | in a world system | of immeasurable and incalculable | of Buddhas | of Bhagavāns | of those who have entered final extinguishment | up to | arising of the first mind | beginning from | up to | and | unsurpassed | perfect awakening | of those fully awakened | up to | and | in that without remainder of substrate | in the component of extinguishment | of those who have entered final extinguishment | as long as | and | True Dharma | not | disappeared | in this | in interval | which | of those | of Buddhas | of Bhagavāns | root of wholesome merit | connected with perfection | which | and | of those | of Buddhas | of Bhagavāns | meritorious mental construction | mental construction of roots of wholesome merit | which | and | of those | of Buddhas | of Bhagavāns | collection of virtue | focus | collection | collection of wisdom | collection of liberation | collection of knowledge and vision of liberation | which | and | desire for welfare | which | and | great goodwill | which | and | great compassion | which | and | immeasurable and incalculable | qualities of a Buddha | which | and | by those | by Buddhas | by Bhagavāns | Dharma | taught | who | and | in that | in Dharma | trained | devoted | established | of those | and | which | root of wholesome merit | which | and | by those | by Buddhas | by Bhagavāns | bodhisattvas | mahāsattvas | predicted | in unsurpassed | in perfect awakening | of those | and | which | root of wholesome merit | connected with the six perfections | which | and | following the vehicle of a pratyekabuddha | persons | predicted | in solitary awakening | of those | and | which | root of wholesome merit | which | and | of those following the vehicle of the hearer | of persons | consisting of giving | root of wholesome merit | consisting of virtue | root of wholesome merit | consisting of cultivation | root of wholesome merit | which | and | trainee | free from defilements | root of wholesome merit | which | and | non-trainee | free from defilements | root of wholesome merit | by which | and | in that | in Dharma | by an ordinary person | root of wholesome merit | planted | by which | and | gods, nāgas, yakṣas, and gandharvas | by asuras, garuḍas, kinnaras, mahoragas, humans, and non-humans | or | that | Dharma | heard | having heard | and | root of wholesome merit | planted | by which | and | by those gone to the womb of animals | even | by beings | that | Dharma | heard | having heard | and | root of wholesome merit | planted | by whom | and | in those | in Buddhas | in Bhagavāns | in those entering final extinguishment | in those who have entered final extinguishment | and | root of wholesome merit | planted | of those | and | of all | which | root of wholesome merit | those | all | together | having gathered | having lumped together | having weighed | having left nothing out | without remainder | would rejoice in  
-World systems, in each and every direction and in each and every three-thousand great-thousand `lokadhātu` (world system), of those immeasurable and incalculable Buddhas, the Bhagavāns, who attained complete nirvāṇa, starting from the first utpāda of the citta, and up to when they `abhisaṃbuddha` (fully awakened) to unsurpassed samyaksaṃbodhi, and up to when they attained complete nirvāṇa in the dhātu of nirvāṇa without remainder of substrate, and while the saddharma had not disappeared — in that interval, whatever roots of wholesome puṇya connected with the pāramitās belonged to those Buddhas, the Bhagavāns; and whatever `puṇyābhisaṃskāra` (meritorious mental construction) and `abhisaṃskāra` (mental construction) of roots of wholesome puṇya belonged to those Buddhas, the Bhagavāns; and whatever skandha of śīla, skandha of focus, skandha of prajñā, skandha of liberation, and skandha of jñāna and vision of liberation belonged to those Buddhas, the Bhagavāns; and whatever wish for welfare, whatever great maitrī, whatever great karuṇā, and whatever immeasurable and incalculable qualities of a Buddha; and whatever Dharma was taught by those Buddhas, the Bhagavāns; and whatever roots of wholesome puṇya belonged to those who were trained, resolved, and established in that Dharma; and whatever roots of wholesome puṇya connected with the six pāramitās belonged to those bodhisattvas, mahāsattvas who were predicted to unsurpassed samyaksaṃbodhi by those Buddhas, the Bhagavāns; and whatever roots of wholesome puṇya belonged to those pudgalas of the solitary-Buddha vehicle who were predicted to solitary bodhi; and whatever roots of wholesome puṇya consisting of generosity, roots of wholesome puṇya consisting of śīla, and roots of wholesome puṇya consisting of cultivation belonged to pudgalas of the śrāvaka vehicle; and whatever undefiled roots of wholesome puṇya belonged to those still in training, and whatever undefiled roots of wholesome puṇya belonged to those beyond training; and whatever roots of wholesome puṇya were planted in that Dharma by ordinary people; and those devas, nāgas, yakṣas, gandharvas, asuras, garuḍas, kinnaras, mahoragas, humans, or non-humans who heard that Dharma and, having heard it, planted roots of wholesome puṇya; and even those sattvas born in the animal womb who heard that Dharma and, having heard it, planted roots of wholesome puṇya; and whatever roots of wholesome puṇya were planted while those Buddhas, the Bhagavāns were entering complete nirvāṇa and after they had attained complete nirvāṇa — having gathered all those roots of wholesome puṇya of all of them together into one, bundled them together, weighed them, and left nothing behind, he should rejoice in them without remainder.
+World systems, in each and every direction and in each and every three-thousand great-thousand `lokadhātu` (world system), of those immeasurable and incalculable Buddhas, the Bhagavāns, who attained complete nirvāṇa, starting from the first utpāda of the citta, and up to when they `abhisaṃbuddha` (fully awakened) to unsurpassed samyaksaṃbodhi, and up to when they attained complete nirvāṇa in the dhātu of nirvāṇa without remainder of substrate, and while the saddharma had not disappeared — in that interval, whatever roots of wholesome puṇya connected with the pāramitās belonged to those Buddhas, the Bhagavāns; and whatever `puṇyābhisaṃskāra` (meritorious mental construction) and `abhisaṃskāra` (mental construction) of roots of wholesome puṇya belonged to those Buddhas, the Bhagavāns; and whatever skandha of śīla, skandha of focus, skandha of prajñā, skandha of liberation, and skandha of jñāna and vision of liberation belonged to those Buddhas, the Bhagavāns; and whatever wish for welfare, whatever great maitrī, whatever great karuṇā, and whatever immeasurable and incalculable qualities of a Buddha; and whatever Dharma was taught by those Buddhas, the Bhagavāns; and whatever roots of wholesome puṇya belonged to those who were trained, resolved, and established in that Dharma; and whatever roots of wholesome puṇya connected with the six pāramitās belonged to those bodhisattvas, mahāsattvas who were predicted to unsurpassed samyaksaṃbodhi by those Buddhas, the Bhagavāns; and whatever roots of wholesome puṇya belonged to those pudgalas of the solitary-Buddha vehicle who were predicted to solitary bodhi; and whatever roots of wholesome puṇya consisting of generosity, roots of wholesome puṇya consisting of śīla, and roots of wholesome puṇya consisting of cultivation belonged to pudgalas of the śrāvaka vehicle; and whatever undefiled roots of wholesome puṇya belonged to those still in progress, and whatever undefiled roots of wholesome puṇya belonged to those beyond progress; and whatever roots of wholesome puṇya were planted in that Dharma by ordinary people; and those devas, nāgas, yakṣas, gandharvas, asuras, garuḍas, kinnaras, mahoragas, humans, or non-humans who heard that Dharma and, having heard it, planted roots of wholesome puṇya; and even those sattvas born in the animal womb who heard that Dharma and, having heard it, planted roots of wholesome puṇya; and whatever roots of wholesome puṇya were planted while those Buddhas, the Bhagavāns were entering complete nirvāṇa and after they had attained complete nirvāṇa — having gathered all those roots of wholesome puṇya of all of them together into one, bundled them together, weighed them, and left nothing behind, he should rejoice in them without remainder.
 
 315.2 anumodyānumodanāsahagataṃ puṇyakriyāvastu anuttarāyāṃ samyaksaṃbodhau pariṇāmayate, pariṇāmayato bodhisattvasya mahāsattvasya kathaṃ na saṃjñāviparyāso na cittaviparyāso na dṛṣṭiviparyāso bhavati?  
 🚻⨀①🆎(anumā+udya+anumodana+saha+gata) 🚻⨀②🆎(puṇya+kriyā+vastṛ) 🚺⨀⑦🆎(na+uttara) 🚺⨀⑦🆎(samyak+saṃbodhi) 🔵⨀🤟▶️(pariṇamayati) 🟢⨁🤟▶️(pariṇamayati) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) ⏏️(katham) ⏏️(na) 🚹⨀①🆎(saṃjñā+viparyāsa) ⏏️(na) 🚹⨀①🆎(citta+viparyāsa) ⏏️(na) 🚹⨀①🆎(dṛṣṭi+viparyāsa) 🟢⨀🤟▶️(bhavati)  
@@ -7908,7 +7908,7 @@ And thus it is to be dedicated by a bodhisattva, a mahāsattva.
 318.1 punar aparam ārya subhūte bodhisattvena mahāsattvena yathā atītānām evam anāgatānāṃ buddhānāṃ bhagavatāṃ chinnavartmanāṃ chinnavartmanīnāṃ chinnaprapañcabhavanetrīkāṇām aprameyāṇām asaṃkhyeyānāṃ yāvat prathamacittotpādam upādāya yāvac cānuttarāṃ samyaksaṃbodhim abhisaṃbhotsyante, yāvac cānupadhiśeṣe nirvāṇadhātau parinirvāsyanti, yāvac ca saddharmo nāntardhāsyati, etasminn antare yāni teṣāṃ buddhānāṃ bhagavatāṃ pāramitāpratisaṃyuktāni kuśalamūlāni, yaś ca teṣāṃ buddhānāṃ bhagavatāṃ śīlaskandhaḥ samādhiskandhaḥ prajñāskandho vimuktiskandho vimuktijñānadarśanaskandhaḥ, yā ca hitaiṣitā, yā ca mahāmaitrī, yā ca mahākaruṇā, ye cāprameyāsaṃkhyeyā buddhaguṇāḥ, ye ca te buddhā bhagavanto dharmaṃ deśayiṣyanti, ye ca tasmin dharme śikṣiṣyante 'dhimokṣayiṣyanti pratiṣṭhāsyanti, teṣāṃ ca yāni kuśalamūlāni yāṃś ca te buddhā bhagavanto bodhisattvān mahāsattvān vyākariṣyanti anuttarāyāṃ samyaksaṃbodhau, teṣāṃ ca yāni ṣaṭpāramitāpratisaṃyuktāni kuśalamūlāni, yāṃś ca te buddhā bhagavantaḥ pratyekabuddhayānikān pudgalān vyākariṣyanti pratyekabodhau, teṣāṃ ca yāni kuśalamūlāni, yāni ca śrāvakayānikānāṃ pudgalānāṃ dānamayāni kuśalamūlāni śīlamayāni kuśalamūlāni bhāvanāmayāni kuśalamūlāni, yāni ca śaikṣāṇy anāsravāṇi kuśalamūlāni, yāni cāśaikṣāṇy anāsravāṇi kuśalamūlāni, ye ca tasmin dharme pṛthagjanāḥ kuśalamūlāny avaropayiṣyanti, ye ca devanāgayakṣagandharvāsuragaruḍakinnaramahoragamanuṣyāmanuṣyāḥ kuśalamūlāny avaropayiṣyanti, ye ca  
 ⏏️(punar) ⏏️(aparam) 🚹⨀⓪(ārya) 🚹⨀⓪(subhūti) 🚹⨀③(bodhisattva) 🚹⨀③(mahāsattva) ⏏️(yathā) 🚹⨂⑥🔽(ta)(atīta) ⏏️(evam) 🚹⨂⑥🔽(ta)🆎(na+āgata) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚻⨂⑥🆎(chinna+vartman) 🚺⨂⑥🆎(chinna+vartmani) 🚹⨂⑥🔽(ka)🆎(chinna+prapañca+bhava+netrī) 🚹⨂⑥🔽(ya)🆎(na+prameya) 🚹⨂⑥🔽(ya)🆎(na+saṃkhyeya) ⏏️(yāvat) 🚹⨀②🆎(prathama+citta+utpāda) 🔽(ya)(upādadāti) ⏏️(yāvat) ⏏️(ca) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔵⨂🤟⏭(abhisaṃbudhyate) ⏏️(yāvat) ⏏️(ca) 🚹⨀⑦🆎(na+upadhi+śeṣa) 🚹⨀⑦🆎(nirvāṇa+dhātu) 🟢⨂🤟⏭(parinirvāti) ⏏️(yāvat) ⏏️(ca) 🚹⨀①🆎(sad+dharma) ⏏️(na) ⏏️(antar) 🟢⨀🤟⏭(dadhāti) *️⃣🤟🚻⨀⑦(etad) 🚻⨀⑦(antara) *️⃣🤟🚻⨂①(yad) *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚻⨂①🔽(ta)🆎(pāramitā+pratisaṃyukta) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚹⨀①(yad) ⏏️(ca) *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚹⨀①🆎(śīla+skandha) ⏏️(sam) 🚹⨀①🆎(ādhi+skandha) 🚹⨀①🆎(prajñā+skandha) 🚹⨀①🆎(vimukti+skandha) 🚹⨀①🆎(vimukti+jñāna+darśana+skandha) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①(hitaiṣitā) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①🆎(mahā+maitrī) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①🆎(mahā+karuṇā) *️⃣🤟🚹⨂①(yad) ⏏️(ca) 🚹⨂①🔽(ya)🆎(na+prameya+na+saṃkhyeya) 🚹⨂①🆎(buddha+guṇa) *️⃣🤟🚹⨂①(yad) ⏏️(ca) *️⃣🤟🚹⨂①(tad) 🚹⨂①(buddha) 🚹⨂①(bhagavat) 🚹⨀②(dharma) 🟢⨂🤟⏭(deśayati) *️⃣🤟🚹⨂①(yad) ⏏️(ca) *️⃣🤟🚹⨀⑦(tad) 🚹⨀⑦(dharma) 🔵⨂🤟⏭(śikṣate) 🟢⨂🤟⏭(adhimokṣayati) 🟢⨂🤟⏭(pratitiṣṭhati) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚻⨂①(yad) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚹⨂②(yad) ⏏️(ca) *️⃣🤟🚹⨂①(tad) 🚹⨂①(buddha) 🚹⨂①(bhagavat) 🚹⨂②(bodhisattva) 🚹⨂②(mahāsattva) 🟢⨂🤟⏭(vyākaroti) 🚺⨀⑦🆎(na+uttara) 🚺⨀⑦🆎(samyak+saṃbodhi) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚻⨂①(yad) ?(ṣaṭpāramitāpratisaṃyuktāni) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚹⨂②(yad) ⏏️(ca) *️⃣🤟🚹⨂①(tad) 🚹⨂①(buddha) 🚹⨂①(bhagavat) 🚹⨂②🆎(pratyeka+buddha+yānika) 🚹⨂②(pudgala) 🟢⨂🤟⏭(vyākaroti) 🚺⨀⑦🆎(pratyeka+bodhi) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚻⨂①(yad) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚻⨂①(yad) ⏏️(ca) 🚹⨂⑥🆎(śrāvaka+yānika) 🚹⨂⑥(pudgala) 🚻⨂①(dānamaya) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①(śīlamaya) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①(bhāvanāmaya) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚻⨂①(yad) ⏏️(ca) 🚻⨂①(śaikṣa) 🚻⨂①🆎(na+āsrava) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚻⨂①(yad) ⏏️(ca) 🚻⨂①🆎(na+śaikṣa) 🚻⨂①🆎(na+āsrava) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚹⨂①(yad) ⏏️(ca) *️⃣🤟🚹⨀⑦(tad) 🚹⨀⑦(dharma) 🚹⨂①(pṛthagjana) 🚻⨂②🆎(kuśala+mūla) 🟢⨂🤟⏭(avaropayati) *️⃣🤟🚹⨂①(yad) ⏏️(ca) 🚹⨂①🆎(deva+nāga+yakṣa+gandharva) 🚹⨂①🆎(asura+garuḍa+kinnara+mahoraga+manuṣyāmanuṣya) 🚻⨂②🆎(kuśala+mūla) 🟢⨂🤟⏭(avaropayati) *️⃣🤟🚹⨂①(yad) ⏏️(ca)  
 again | moreover | ārya | Subhūti | by a bodhisattva | by a mahāsattva | just as | of past | so | of future | of Buddhas | of Bhagavāns | of those with cut-off tracks | of those with cut-off courses | of those with cut-off conduits of proliferation and existence | of immeasurable | of innumerable | as far as | first arising of mind | beginning from | up to | and | unsurpassed | perfect awakening | will fully awaken to | up to | and | in that without remainder of substrate | in the component of extinguishment | will enter final extinguishment | as long as | and | True Dharma | not | out of sight | will vanish | in this | in the interval | whatever | of those | of Buddhas | of Bhagavāns | connected with perfection | root of wholesome merit | whatever | and | of those | of Buddhas | of Bhagavāns | collection of virtue | together | collection of focus | collection of wisdom | collection of liberation | collection of knowledge and vision of liberation | whatever | and | desire for welfare | whatever | and | great goodwill | whatever | and | great compassion | whatever | and | immeasurable and innumerable | qualities of Buddhas | who | and | those | Buddhas | Bhagavāns | Dharma | will teach | who | and | in that | in Dharma | will train | will have conviction | will become established | of those | and | whatever | root of wholesome merit | whom | and | those | Buddhas | Bhagavāns | bodhisattvas | mahāsattvas | will predict | in unsurpassed | in perfect awakening | of those | and | whatever | connected with the six perfections | root of wholesome merit | whom | and | those | Buddhas | Bhagavāns | following the vehicle of pratyekabuddhas | persons | will predict | in solitary awakening | of those | and | whatever | root of wholesome merit | whatever | and | of those following the vehicle of hearers | of persons | consisting of giving | root of wholesome merit | consisting of virtue | root of wholesome merit | consisting of cultivation | root of wholesome merit | whatever | and | belonging to training | free from defilements | root of wholesome merit | whatever | and | having completed training | free from defilements | root of wholesome merit | who | and | in that | in Dharma | an ordinary person | root of wholesome merit | will plant | who | and | gods, nāgas, yakṣas, and gandharvas | asuras, garuḍas, kinnaras, mahoragas, humans, and non-humans | root of wholesome merit | will plant | who | and  
-Furthermore, ārya Subhūti, by a bodhisattva, a mahāsattva, just as for the past ones, so for the immeasurable and incalculable future Buddhas, the Bhagavāns, who cut off the course, who cut off the track, and who cut off prapañca and the conduit to bhava — starting from the first utpāda of the citta, and up to when they will fully awaken to unsurpassed samyaksaṃbodhi, and up to when they will attain complete nirvāṇa in the dhātu of nirvāṇa without remainder of substrate, and for so long as the saddharma will not disappear — in that interval, whatever roots of wholesome merit connected with the pāramitās belong to those Buddhas, the Bhagavāns; and whatever skandha of śīla, skandha of focus, skandha of prajñā, skandha of liberation, and skandha of jñāna and vision of liberation belong to those Buddhas, the Bhagavāns; and whatever wish for welfare, whatever great maitrī, whatever great karuṇā, and whatever immeasurable and incalculable qualities of a Buddha; and those Buddhas, the Bhagavāns, who will teach the Dharma; and whatever roots of wholesome merit belong to those who will train, be resolved, and become established in that Dharma; and whatever roots of wholesome merit connected with the six pāramitās belong to those bodhisattvas, mahāsattvas whom those Buddhas, the Bhagavāns, will predict to unsurpassed samyaksaṃbodhi; and whatever roots of wholesome merit belong to those pudgalas of the solitary-Buddha vehicle whom those Buddhas, the Bhagavāns, will predict to solitary bodhi; and whatever roots of wholesome merit consisting of generosity, roots of wholesome merit consisting of śīla, and roots of wholesome merit consisting of cultivation belong to pudgalas of the śrāvaka vehicle; and whatever undefiled roots of wholesome merit belong to those still in training, and whatever undefiled roots of wholesome merit belong to those beyond training; and those ordinary people who will plant roots of wholesome merit in that Dharma; and those devas, nāgas, yakṣas, gandharvas, asuras, garuḍas, kinnaras, mahoragas, humans, and non-humans who will plant roots of wholesome merit; and those.
+Furthermore, ārya Subhūti, by a bodhisattva, a mahāsattva, just as for the past ones, so for the immeasurable and incalculable future Buddhas, the Bhagavāns, who cut off the course, who cut off the track, and who cut off prapañca and the conduit to bhava — starting from the first utpāda of the citta, and up to when they will fully awaken to unsurpassed samyaksaṃbodhi, and up to when they will attain complete nirvāṇa in the dhātu of nirvāṇa without remainder of substrate, and for so long as the saddharma will not disappear — in that interval, whatever roots of wholesome merit connected with the pāramitās belong to those Buddhas, the Bhagavāns; and whatever skandha of śīla, skandha of focus, skandha of prajñā, skandha of liberation, and skandha of jñāna and vision of liberation belong to those Buddhas, the Bhagavāns; and whatever wish for welfare, whatever great maitrī, whatever great karuṇā, and whatever immeasurable and incalculable qualities of a Buddha; and those Buddhas, the Bhagavāns, who will teach the Dharma; and whatever roots of wholesome merit belong to those who will train, be resolved, and become established in that Dharma; and whatever roots of wholesome merit connected with the six pāramitās belong to those bodhisattvas, mahāsattvas whom those Buddhas, the Bhagavāns, will predict to unsurpassed samyaksaṃbodhi; and whatever roots of wholesome merit belong to those pudgalas of the solitary-Buddha vehicle whom those Buddhas, the Bhagavāns, will predict to solitary bodhi; and whatever roots of wholesome merit consisting of generosity, roots of wholesome merit consisting of śīla, and roots of wholesome merit consisting of cultivation belong to pudgalas of the śrāvaka vehicle; and whatever undefiled roots of wholesome merit belong to those still in progress, and whatever undefiled roots of wholesome merit belong to those beyond progress; and those ordinary people who will plant roots of wholesome merit in that Dharma; and those devas, nāgas, yakṣas, gandharvas, asuras, garuḍas, kinnaras, mahoragas, humans, and non-humans who will plant roots of wholesome merit; and those.
 
 319.1 tiryagyonigatā api sattvāstaṃ dharmaṃ śroṣyanti, śrutvā ca kuśalamūlāny avaropayiṣyanti, ye ca sattvās teṣu buddheṣu bhagavatsu parinirvāyatsu parinirvṛteṣu ca kuśalamūlāny avaropayiṣyanti, teṣāṃ ca sarveṣāṃ yāni kuśalamūlāni, tāni sarvāṇyekato 'bhisaṃkṣipya piṇḍayitvā tulayitvā niravaśeṣya niravaśeṣam anumoditavyāni |  
 🚹⨂①🔽(ta)🆎(tiryagyoni+gata) ⏏️(api) 🚹⨂①(sattva) *️⃣🤟🚹⨀②(tad) 🚹⨀②(dharma) 🟢⨂🤟⏭(śṛṇoti) 🔽(tvā)(śṛṇoti) ⏏️(ca) 🚻⨂②🆎(kuśala+mūla) 🟢⨂🤟⏭(avaropayati) *️⃣🤟🚹⨂①(yad) ⏏️(ca) 🚹⨂①(sattva) *️⃣🤟🚹⨂⑦(tad) 🚹⨂⑦(buddha) 🚹⨂⑦(bhagavat) 🚹⨂⑦🔽(at)(parinirvāyat) 🚹⨂⑦(parinirvṛta) ⏏️(ca) 🚻⨂②🆎(kuśala+mūla) 🟢⨂🤟⏭(avaropayati) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚹⨂⑥(sarva) *️⃣🤟🚻⨂①(yad) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚻⨂①(tad) *️⃣🤟🚻⨂①(sarva) ⏏️(ekatas) 🔽(ya)(abhisaṃkṣipati) 🔽(tvā)(piṇḍayati) ?(tulayitvā) 🔽(ya)(niravaśeṣati) 🚻⨀②(niravaśeṣa) 🚻⨂①🔽(tavya)(anumoditavya)  
@@ -7988,7 +7988,7 @@ And thus it is to be dedicated by a bodhisattva, a mahāsattva.
 321.1 punar aparam ārya subhūte bodhisattvena mahāsattvena pratyutpannānāṃ buddhānāṃ bhagavatāṃ chinnavartmanāṃ chinnavartmanīnāṃ chinnaprapañcabhavanetrīkāṇām aprameyāṇām asaṃkhyeyānām aprameyāsaṃkhyeyeṣu trisāhasra mahāsāhasreṣu lokadhātuṣu tiṣṭhatāṃ dhriyamāṇānāṃ yāpayatāṃ yāvat prathamacittotpādam upādāya yāvac cānuttarāṃ samyaksaṃbodhim abhisaṃbudhyante, yāvac ca nirupadhiśeṣe nirvāṇadhātau parinirvānti, yāvac ca saddharmo nāntardadhāti, etasminn antare yāni teṣāṃ buddhānāṃ bhagavatāṃ pāramitāpratisaṃyuktāni kuśalamūlāni, yaś ca teṣāṃ buddhānāṃ bhagavatāṃ śīlaskandhaḥ samādhiskandhaḥ prajñāskandho vimuktiskandho vimuktijñānadarśanaskandhaḥ, yā ca hitaiṣitā, yā ca mahāmaitrī, yā ca mahākaruṇā, ye cāprameyāsaṃkhyeyā buddhaguṇāḥ, yaṃ ca te buddhā bhagavanto dharmaṃ deśayanti, ye ca tasmin dharme śikṣante 'dhimokṣayanti pratitiṣṭhanti, teṣāṃ ca yāni kuśalamūlāni, yāṃś ca te buddhā bhagavanto bodhisattvān mahāsattvān vyākurvanti anuttarāyāṃ samyaksaṃbodhau, teṣāṃ ca yāni ṣaṭpāramitāpratisaṃyuktāni kuśalamūlāni, yāṃś ca te buddhā bhagavantaḥ pratyekabuddhayānikān pudgalān vyākurvanti pratyekabodhau, teṣāṃ ca yāni kuśalamūlāni, yāni ca śrāvakayānikānāṃ pudgalānāṃ dānamayāni kuśalamūlāni śīlamayāni kuśalamūlāni bhāvanāmayāni kuśalamūlāni, yāni ca śaikṣāṇy anāsravāṇi kuśalamūlāni, yāni cāśaikṣāṇy anāsravāṇi kuśalamulāni, ye ca tasmin dharme pṛthagjanāḥ kuśalamūlāny avaropayanti, ye ca devānāgayakṣagandharvāsuragaruḍakinnaramahoragā manuṣyāmanuṣyā vā taṃ dharmaṃ śṛṇvanti, śrutvā ca kuśalamūlāny avaropayanti, ye ca tiryagyonigatā api sattvāstaṃ dharmaṃ śṛṇvanti, śrutvā ca kuśalamūlāny avaropayanti, ye ca teṣu buddheṣu bhagavatsu parinirvāyatsu parinirvṛteṣu ca kuśalamūlāny avaropayanti, teṣāṃ ca sarveṣāṃ yāni kuśalamulāni, tāni sarvāṇyekato 'bhisaṃkṣipya piṇḍayitvā tulayitvā niravaśeṣya niravaśeṣam anumoditavyāni |  
 ⏏️(punar) ⏏️(aparam) 🚹⨀⓪(ārya) 🚹⨀⓪(subhūti) 🚹⨀③(bodhisattva) 🚹⨀③(mahāsattva) 🚹⨂⑥🔽(ta)(pratyutpanna) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚻⨂⑥🆎(chinna+vartman) 🚺⨂⑥🆎(chinna+vartmani) 🚹⨂⑥🔽(ka)🆎(chinna+prapañca+bhava+netrī) 🚹⨂⑥🔽(ya)🆎(na+prameya) 🚹⨂⑥🔽(ya)🆎(na+saṃkhyeya) 🚹⨂⑦🔽(ya)🆎(na+prameya+na+saṃkhyeya) 🚹⨀①🆎(tri+sāhasra) 🚹⨂⑦🆎(mahā+sāhasra) 🚹⨂⑦🆎(loka+dhātu) 🚹⨂⑥🔽(at)(tiṣṭhat) 🚹⨂⑥🔽(māna)(dhriyamāṇa) 🚹⨂⑥🔽(at)(yāpayat) ⏏️(yāvat) 🚹⨀②🆎(prathama+citta+utpāda) 🔽(ya)(upādadāti) ⏏️(yāvat) ⏏️(ca) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔵⨂🤟▶️(abhisaṃbudhyate) ⏏️(yāvat) ⏏️(ca) 🚹⨀⑦(nirupadhiśeṣa) 🚹⨀⑦🆎(nirvāṇa+dhātu) 🟢⨂🤟▶️(parinirvāti) ⏏️(yāvat) ⏏️(ca) 🚹⨀①🆎(sad+dharma) ⏏️(na) ⏏️(antar) 🟢⨀🤟▶️(dadhāti) *️⃣🤟🚻⨀⑦(etad) 🚻⨀⑦(antara) *️⃣🤟🚻⨂①(yad) *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚻⨂①🔽(ta)🆎(pāramitā+pratisaṃyukta) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚹⨀①(yad) ⏏️(ca) *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚹⨀①🆎(śīla+skandha) ⏏️(sam) 🚹⨀①🆎(ādhi+skandha) 🚹⨀①🆎(prajñā+skandha) 🚹⨀①🆎(vimukti+skandha) 🚹⨀①🆎(vimukti+jñāna+darśana+skandha) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①(hitaiṣitā) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①🆎(mahā+maitrī) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①🆎(mahā+karuṇā) *️⃣🤟🚹⨂①(yad) ⏏️(ca) 🚹⨂①🔽(ya)🆎(na+prameya+na+saṃkhyeya) 🚹⨂①🆎(buddha+guṇa) *️⃣🤟🚹⨀②(yad) ⏏️(ca) *️⃣🤟🚹⨂①(tad) 🚹⨂①(buddha) 🚹⨂①(bhagavat) 🚹⨀②(dharma) 🟢⨂🤟▶️(deśayati) *️⃣🤟🚹⨂①(yad) ⏏️(ca) *️⃣🤟🚹⨀⑦(tad) 🚹⨀⑦(dharma) 🔵⨂🤟▶️(śikṣate) 🟢⨂🤟▶️(adhimokṣayati) 🟢⨂🤟▶️(pratitiṣṭhati) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚻⨂①(yad) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚹⨂②(yad) ⏏️(ca) *️⃣🤟🚹⨂①(tad) 🚹⨂①(buddha) 🚹⨂①(bhagavat) 🚹⨂②(bodhisattva) 🚹⨂②(mahāsattva) 🟢⨂🤟▶️(vyākaroti) 🚺⨀⑦🆎(na+uttara) 🚺⨀⑦🆎(samyak+saṃbodhi) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚻⨂①(yad) ?(ṣaṭpāramitāpratisaṃyuktāni) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚹⨂②(yad) ⏏️(ca) *️⃣🤟🚹⨂①(tad) 🚹⨂①(buddha) 🚹⨂①(bhagavat) 🚹⨂②🆎(pratyeka+buddha+yānika) 🚹⨂②(pudgala) 🟢⨂🤟▶️(vyākaroti) 🚺⨀⑦🆎(pratyeka+bodhi) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚻⨂①(yad) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚻⨂①(yad) ⏏️(ca) 🚹⨂⑥🆎(śrāvaka+yānika) 🚹⨂⑥(pudgala) 🚻⨂①(dānamaya) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①(śīlamaya) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①(bhāvanāmaya) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚻⨂①(yad) ⏏️(ca) 🚻⨂①(śaikṣa) 🚻⨂①🆎(na+āsrava) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚻⨂①(yad) ⏏️(ca) 🚻⨂①🆎(na+śaikṣa) 🚻⨂①🆎(na+āsrava) 🚻⨂①🆎(kuśala+ula) *️⃣🤟🚹⨂①(yad) ⏏️(ca) *️⃣🤟🚹⨀⑦(tad) 🚹⨀⑦(dharma) 🚹⨂①(pṛthagjana) 🚻⨂②🆎(kuśala+mūla) 🟢⨂🤟▶️(avaropayati) *️⃣🤟🚹⨂①(yad) ⏏️(ca) 🚹⨂①🆎(deva+na+āga+yakṣa+gandharva+asura+garuḍa+kinnara+mahoraga) 🚹⨂①(manuṣyāmanuṣya) ⏏️(vā) *️⃣🤟🚹⨀②(tad) 🚹⨀②(dharma) 🟢⨂🤟▶️(śṛṇoti) 🔽(tvā)(śṛṇoti) ⏏️(ca) 🚻⨂②🆎(kuśala+mūla) 🟢⨂🤟▶️(avaropayati) *️⃣🤟🚹⨂①(yad) ⏏️(ca) 🚹⨂①🔽(ta)🆎(tiryagyoni+gata) ⏏️(api) 🚹⨂①(sattva) *️⃣🤟🚹⨀②(tad) 🚹⨀②(dharma) 🟢⨂🤟▶️(śṛṇoti) 🔽(tvā)(śṛṇoti) ⏏️(ca) 🚻⨂②🆎(kuśala+mūla) 🟢⨂🤟▶️(avaropayati) *️⃣🤟🚹⨂①(yad) ⏏️(ca) *️⃣🤟🚹⨂⑦(tad) 🚹⨂⑦(buddha) 🚹⨂⑦(bhagavat) 🚹⨂⑦🔽(at)(parinirvāyat) 🚹⨂⑦(parinirvṛta) ⏏️(ca) 🚻⨂②🆎(kuśala+mūla) 🟢⨂🤟▶️(avaropayati) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚹⨂⑥(sarva) *️⃣🤟🚻⨂①(yad) 🚻⨂①🆎(kuśala+ula) *️⃣🤟🚻⨂①(tad) *️⃣🤟🚻⨂①(sarva) ⏏️(ekatas) 🔽(ya)(abhisaṃkṣipati) 🔽(tvā)(piṇḍayati) ?(tulayitvā) 🔽(ya)(niravaśeṣati) 🚻⨀②(niravaśeṣa) 🚻⨂①🔽(tavya)(anumoditavya)  
 again | moreover | ārya | Subhūti | by a bodhisattva | by a mahāsattva | of present | of Buddhas | of Bhagavāns | of those with cut-off tracks | of those with cut-off courses | of those with cut-off conduits of proliferation and existence | of immeasurable | of innumerable | in immeasurable and innumerable | threefold thousand | in great thousand | in world systems | of those remaining | of those continuing to live | of those carrying on | as far as | first arising of mind | beginning from | up to | and | unsurpassed | perfect awakening | fully awaken to | up to | and | in that free of remainder of substrate | in the component of extinguishment | enter final extinguishment | as long as | and | True Dharma | not | out of sight | vanishes | in this | in the interval | whatever | of those | of Buddhas | of Bhagavāns | connected with perfection | root of wholesome merit | whatever | and | of those | of Buddhas | of Bhagavāns | collection of virtue | together | collection of focus | collection of wisdom | collection of liberation | collection of knowledge and vision of liberation | whatever | and | desire for welfare | whatever | and | great goodwill | whatever | and | great compassion | whatever | and | immeasurable and innumerable | qualities of Buddhas | which | and | those | Buddhas | Bhagavāns | Dharma | teach | who | and | in that | in Dharma | train | have conviction | become established | of those | and | whatever | root of wholesome merit | whom | and | those | Buddhas | Bhagavāns | bodhisattvas | mahāsattvas | predict | in unsurpassed | in perfect awakening | of those | and | whatever | connected with the six perfections | root of wholesome merit | whom | and | those | Buddhas | Bhagavāns | following the vehicle of pratyekabuddhas | persons | predict | in solitary awakening | of those | and | whatever | root of wholesome merit | whatever | and | of those following the vehicle of hearers | of persons | consisting of giving | root of wholesome merit | consisting of virtue | root of wholesome merit | consisting of cultivation | root of wholesome merit | whatever | and | belonging to training | free from defilements | root of wholesome merit | whatever | and | having completed training | free from defilements | roots of wholesome merit | who | and | in that | in Dharma | an ordinary person | root of wholesome merit | plant | who | and | gods, nāgas, yakṣas, gandharvas, asuras, garuḍas, kinnaras, and mahoragas | humans and non-humans | or | that | Dharma | hear | having heard | and | root of wholesome merit | plant | who | and | gone to the animal realm | even | beings | that | Dharma | hear | having heard | and | root of wholesome merit | plant | who | and | in those | in Buddhas | in Bhagavāns | in those entering final extinguishment | in those having entered final extinguishment | and | root of wholesome merit | plant | of those | and | of all | whatever | roots of wholesome merit | those | all | together | having gathered together | having heaped up | having weighed | having left no remainder | without remainder | to be rejoiced in  
-Furthermore, ārya Subhūti, by a bodhisattva, a mahāsattva — of the immeasurable and incalculable present Buddhas, the Bhagavāns, who cut off the course, who cut off the track, and who cut off prapañca and the conduit to bhava, who are living, remaining, and carrying on in immeasurable and incalculable three-thousand great-thousand lokadhātus — starting from the first utpāda of the citta, and up to when they fully awaken to unsurpassed samyaksaṃbodhi, and up to when they attain complete nirvāṇa in the dhātu of nirvāṇa without remainder of substrate, and while the saddharma does not disappear — in that interval, whatever roots of wholesome merit connected with the pāramitās belong to those Buddhas, the Bhagavāns; and whatever skandha of śīla, skandha of focus, skandha of prajñā, skandha of liberation, and skandha of jñāna and vision of liberation belong to those Buddhas, the Bhagavāns; and whatever wish for welfare, whatever great maitrī, whatever great karuṇā, and whatever immeasurable and incalculable qualities of a Buddha; and whatever Dharma those Buddhas, the Bhagavāns, teach; and whatever roots of wholesome merit belong to those who train, are resolved, and are established in that Dharma; and whatever roots of wholesome merit connected with the six pāramitās belong to those bodhisattvas, mahāsattvas whom those Buddhas, the Bhagavāns, predict to unsurpassed samyaksaṃbodhi; and whatever roots of wholesome merit belong to those pudgalas of the solitary-Buddha vehicle whom those Buddhas, the Bhagavāns, predict to solitary bodhi; and whatever roots of wholesome merit consisting of generosity, roots of wholesome merit consisting of śīla, and roots of wholesome merit consisting of cultivation belong to pudgalas of the śrāvaka vehicle; and whatever undefiled roots of wholesome merit belong to those still in training, and whatever undefiled roots of wholesome merit belong to those beyond training; and those ordinary people who plant roots of wholesome merit in that Dharma; and those devas, nāgas, yakṣas, gandharvas, asuras, garuḍas, kinnaras, mahoragas, humans, or non-humans who hear that Dharma and, having heard it, plant roots of wholesome merit; and even those sattvas born in the animal womb who hear that Dharma and, having heard it, plant roots of wholesome merit; and those who plant roots of wholesome merit while those Buddhas, the Bhagavāns are entering complete nirvāṇa and after they have attained complete nirvāṇa — all of those roots of wholesome merit of all of them, having been gathered together into one, bundled together, and weighed, with nothing left behind, are to be rejoiced in without remainder.
+Furthermore, ārya Subhūti, by a bodhisattva, a mahāsattva — of the immeasurable and incalculable present Buddhas, the Bhagavāns, who cut off the course, who cut off the track, and who cut off prapañca and the conduit to bhava, who are living, remaining, and carrying on in immeasurable and incalculable three-thousand great-thousand lokadhātus — starting from the first utpāda of the citta, and up to when they fully awaken to unsurpassed samyaksaṃbodhi, and up to when they attain complete nirvāṇa in the dhātu of nirvāṇa without remainder of substrate, and while the saddharma does not disappear — in that interval, whatever roots of wholesome merit connected with the pāramitās belong to those Buddhas, the Bhagavāns; and whatever skandha of śīla, skandha of focus, skandha of prajñā, skandha of liberation, and skandha of jñāna and vision of liberation belong to those Buddhas, the Bhagavāns; and whatever wish for welfare, whatever great maitrī, whatever great karuṇā, and whatever immeasurable and incalculable qualities of a Buddha; and whatever Dharma those Buddhas, the Bhagavāns, teach; and whatever roots of wholesome merit belong to those who train, are resolved, and are established in that Dharma; and whatever roots of wholesome merit connected with the six pāramitās belong to those bodhisattvas, mahāsattvas whom those Buddhas, the Bhagavāns, predict to unsurpassed samyaksaṃbodhi; and whatever roots of wholesome merit belong to those pudgalas of the solitary-Buddha vehicle whom those Buddhas, the Bhagavāns, predict to solitary bodhi; and whatever roots of wholesome merit consisting of generosity, roots of wholesome merit consisting of śīla, and roots of wholesome merit consisting of cultivation belong to pudgalas of the śrāvaka vehicle; and whatever undefiled roots of wholesome merit belong to those still in progress, and whatever undefiled roots of wholesome merit belong to those beyond progress; and those ordinary people who plant roots of wholesome merit in that Dharma; and those devas, nāgas, yakṣas, gandharvas, asuras, garuḍas, kinnaras, mahoragas, humans, or non-humans who hear that Dharma and, having heard it, plant roots of wholesome merit; and even those sattvas born in the animal womb who hear that Dharma and, having heard it, plant roots of wholesome merit; and those who plant roots of wholesome merit while those Buddhas, the Bhagavāns are entering complete nirvāṇa and after they have attained complete nirvāṇa — all of those roots of wholesome merit of all of them, having been gathered together into one, bundled together, and weighed, with nothing left behind, are to be rejoiced in without remainder.
 
 322.1 anumodyānumodanāsahagataṃ puṇyakriyāvastu anuttarāyai samyaksaṃbodhaye pariṇāmayato bodhisattvasya mahāsattvasya kathaṃ na saṃjñāviparyāso na cittaviparyāso na dṛṣṭiviparyāso bhavati?  
 🚻⨀②🆎(anumā+udya+anumodana+saha+gata) 🚻⨀②🆎(puṇya+kriyā+vastṛ) 🚺⨀④🆎(na+uttara) 🚺⨀④🆎(samyak+saṃbodhi) 🟢⨁🤟▶️(pariṇamayati) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) ⏏️(katham) ⏏️(na) 🚹⨀①🆎(saṃjñā+viparyāsa) ⏏️(na) 🚹⨀①🆎(citta+viparyāsa) ⏏️(na) 🚹⨀①🆎(dṛṣṭi+viparyāsa) 🟢⨀🤟▶️(bhavati)  
@@ -8058,7 +8058,7 @@ And thus it is to be dedicated by a bodhisattva, a mahāsattva.
 324.1 punar aparam ārya subhūte bodhisattvo mahāsattvo 'tītānāgatapratyutpannānāṃ buddhānāṃ bhagavatāṃ chinnavartmanāṃ chinnavartmanīnāṃ chinnaprapañcabhavanetrīkāṇām aprameyāṇām asaṃkhyeyānāṃ yāvat prathamacittotpādam upādāya yāvac cānuttarāṃ samyaksaṃbodhim abhisaṃbuddhā abhisaṃbhotsyante abhisaṃbudhyante ca, yāvac ca nirupadhiśeṣe nirvāṇadhātau parinirvṛtāḥ parinirvāsyanti parinirvānti ca, yāvac ca saddharmo nāntarhito nāntardhāsyati nāntardadhāti ca, etasminn antare yāni teṣāṃ buddhānāṃ bhagavatāṃ ṣaṭpāramitāpratisaṃyuktāni kuśalamūlāni, yaś ca teṣāṃ buddhānāṃ bhagavatāṃ śīlaskandhaḥ samādhiskandhaḥ prajñāskandho vimuktiskandho vimuktijñānadarśanaskandhaḥ, yā ca hitaiṣitā, yā ca mahāmaitrī, yā ca mahākaruṇā, ye cāprameyāsaṃkhyeyā buddhaguṇāḥ, yaiś ca tair buddhair bhagavadbhir dharmo deśito deśayiṣyate deśyate ca, ye ca tasmin dharme śikṣitāḥ śikṣiṣyante śikṣante ca, adhimuktā adhimokṣayiṣyanti adhimokṣayanti ca, sthitāḥ sthāsyanti tiṣṭhanti ca, teṣāṃ ca sarveṣāṃ yāni kuśalamūlāni, ye ca tair buddhair bhagavadbhir bodhisattvā mahāsattvā vyākṛtā vyākariṣyante vyākriyante cānuttarāyāṃ samyaksaṃbodhau, teṣāṃ ca sarveṣāṃ yāni kuśalamūlāni, ye ca pratyekabuddhayānikāḥ pudgalā vyākṛtā vyākariṣyante vyākriyante ca pratyekabodhau, teṣāṃ ca sarveṣāṃ yāni kuśalamūlāni, yāni ca śrāvakayānikānāṃ pudgalānāṃ dānamayāni kuśalamūlāni śīlamayāni kuśalamūlāni bhāvanāmayāni kuśalamūlāni, yāni ca śaikṣāṇy anāsravāṇi kuśalamūlāni, yāni cāśaikṣāṇy anāsravāṇi kuśalamūlāni, yaiś ca tasmin dharme pṛthagjanaiḥ kuśalamūlāny avaropitāni avaropayiṣyante 'varopyante ca, yaiś ca devanāgayakṣagandharvāsuragaruḍakinnaramahoragairmanuṣyāmanuṣyair vā sa dharmaḥ śrutaḥ śroṣyate śrūyate ca, śrutvā ca kuśalamūlāny avaropitāni avaropayiṣyante 'varopyante ca, yaiś ca tiryagyonigatair api sattvaiḥ sa dharmaḥ śrutaḥ śroṣyate śrūyate ca, śrutvā ca kuśalamūlāni avaropitānyavaropayiṣyante 'varopyante ca, yaiś ca sattvaisteṣu buddheṣu bhagavatsu parinirvṛteṣu parinirvāsyatsu parinirvāyatsu ca kuśalamūlāny avaropitāni avaropayiṣyante 'varopyante ca, teṣāṃ ca sarveṣāṃ yāni kuśalamūlāni, tāni sarvāṇyakato 'bhisaṃkṣipya piṇḍayitvā tulayitvā niravaśeṣya niravaśeṣam agrayā anumodanayā anumodeta, śreṣṭhayā jyeṣṭhayā varayā pravarayā praṇītayottamayā anuttamayā niruttamayā asamayā asamasamayā anumodanayā anumodeta |  
 ⏏️(punar) *️⃣🤟🚻⨀②🆎(na+para) 🚹⨀⓪(ārya) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨂⑥🔽(ta)🆎(atīta+na+āgata+pratyutpanna) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚻⨂⑥🆎(chinna+vartman) 🚺⨂⑥🆎(chinna+vartmani) 🚹⨂⑥🔽(ka)🆎(chinna+prapañca+bhava+netrī) 🚹⨂⑥🔽(ya)🆎(na+prameya) 🚹⨂⑥🔽(ya)🆎(na+saṃkhyeya) ⏏️(yāvat) 🚹⨀②🆎(prathama+citta+utpāda) 🔽(ya)(upādadāti) ⏏️(yāvat) ⏏️(ca) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🚹⨂①(abhisambuddha) 🔵⨂🤟⏭(abhisaṃbudhyate) 🔵⨂🤟▶️(abhisaṃbudhyate) ⏏️(ca) ⏏️(yāvat) ⏏️(ca) 🚹⨀⑦(nirupadhiśeṣa) 🚹⨀⑦🆎(nirvāṇa+dhātu) 🚹⨂①(parinirvṛta) 🟢⨂🤟⏭(parinirvāti) 🟢⨂🤟▶️(parinirvāti) ⏏️(ca) ⏏️(yāvat) ⏏️(ca) 🚹⨀①🆎(sad+dharma) ⏏️(na) 🚹⨀①🆎(antar+hita) ⏏️(na) ⏏️(antar) 🟢⨀🤟⏭(dadhāti) ⏏️(na) ⏏️(antar) 🟢⨀🤟▶️(dadhāti) ⏏️(ca) *️⃣🤟🚻⨀⑦(etad) 🚻⨀⑦(antara) *️⃣🤟🚻⨂①(yad) *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) ?(ṣaṭpāramitāpratisaṃyuktāni) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚹⨀①(yad) ⏏️(ca) *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚹⨀①🆎(śīla+skandha) ⏏️(sam) 🚹⨀①🆎(ādhi+skandha) 🚹⨀①🆎(prajñā+skandha) 🚹⨀①🆎(vimukti+skandha) 🚹⨀①🆎(vimukti+jñāna+darśana+skandha) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①(hitaiṣitā) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①🆎(mahā+maitrī) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①🆎(mahā+karuṇā) *️⃣🤟🚹⨂①(yad) ⏏️(ca) 🚹⨂①🔽(ya)🆎(na+prameya+na+saṃkhyeya) 🚹⨂①🆎(buddha+guṇa) *️⃣🤟🚹⨂③(yad) ⏏️(ca) *️⃣🤟🚹⨂③(tad) 🚹⨂③(buddha) 🚹⨂③(bhagavat) 🚹⨀①(dharma) 🚹⨀①🔽(ta)(deśita) 🔵⨀🤟⏭(deśyate) 🔵⨀🤟▶️(deśyate) ⏏️(ca) *️⃣🤟🚹⨂①(yad) ⏏️(ca) *️⃣🤟🚹⨀⑦(tad) 🚹⨀⑦(dharma) 🚹⨂①🔽(ta)(śikṣita) 🔵⨂🤟⏭(śikṣate) 🔵⨂🤟▶️(śikṣate) ⏏️(ca) 🚹⨂①(adhimukta) 🟢⨂🤟⏭(adhimokṣayati) 🟢⨂🤟▶️(adhimokṣayati) ⏏️(ca) 🚹⨂①🔽(ta)(sthita) 🟢⨂🤟⏭(tiṣṭhati) 🟢⨂🤟▶️(tiṣṭhati) ⏏️(ca) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚹⨂⑥(sarva) *️⃣🤟🚻⨂①(yad) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚹⨂①(yad) ⏏️(ca) *️⃣🤟🚹⨂③(tad) 🚹⨂③(buddha) 🚹⨂③(bhagavat) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) 🚹⨂①🔽(ta)(vyākṛta) 🔵⨂🤟⏭(vyākriyate) 🔵⨂🤟▶️(vyākriyate) ⏏️(ca) 🚺⨀⑦🆎(na+uttara) 🚺⨀⑦🆎(samyak+saṃbodhi) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚹⨂⑥(sarva) *️⃣🤟🚻⨂①(yad) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚹⨂①(yad) ⏏️(ca) 🚹⨂①🆎(pratyeka+buddha+yānika) 🚹⨂①(pudgala) 🚹⨂①🔽(ta)(vyākṛta) 🔵⨂🤟⏭(vyākriyate) 🔵⨂🤟▶️(vyākriyate) ⏏️(ca) 🚺⨀⑦🆎(pratyeka+bodhi) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚹⨂⑥(sarva) *️⃣🤟🚻⨂①(yad) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚻⨂①(yad) ⏏️(ca) 🚹⨂⑥🆎(śrāvaka+yānika) 🚹⨂⑥(pudgala) 🚻⨂①(dānamaya) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①(śīlamaya) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①(bhāvanāmaya) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚻⨂①(yad) ⏏️(ca) 🚻⨂①(śaikṣa) 🚻⨂①🆎(na+āsrava) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚻⨂①(yad) ⏏️(ca) 🚻⨂①🆎(na+śaikṣa) 🚻⨂①🆎(na+āsrava) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚹⨂③(yad) ⏏️(ca) *️⃣🤟🚹⨀⑦(tad) 🚹⨀⑦(dharma) 🚹⨂③(pṛthagjana) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①🔽(ta)(avaropita) 🔵⨂🤟⏭(avaropyate) 🔵⨂🤟▶️(avaropyate) ⏏️(ca) *️⃣🤟🚹⨂③(yad) ⏏️(ca) 🚹⨂①🆎(deva+nāga+yakṣa+gandharva) 🚻⨁⑥🆎(asura+garuḍa+kinnara+mahā) 🚹⨂③(aga) 🚹⨂③(manuṣyāmanuṣya) ⏏️(vā) *️⃣🤟🚹⨀①(tad) 🚹⨀①(dharma) 🚹⨀①🔽(ta)(śruta) 🔵⨀🤟⏭(śrūyate) 🔵⨀🤟▶️(śrūyate) ⏏️(ca) 🔽(tvā)(śṛṇoti) ⏏️(ca) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①🔽(ta)(avaropita) 🔵⨂🤟⏭(avaropyate) 🔵⨂🤟▶️(avaropyate) ⏏️(ca) *️⃣🤟🚹⨂③(yad) ⏏️(ca) 🚹⨂③🔽(ta)🆎(tiryagyoni+gata) ⏏️(api) 🚹⨂③(sattva) *️⃣🤟🚹⨀①(tad) 🚹⨀①(dharma) 🚹⨀①🔽(ta)(śruta) 🔵⨀🤟⏭(śrūyate) 🔵⨀🤟▶️(śrūyate) ⏏️(ca) 🔽(tvā)(śṛṇoti) ⏏️(ca) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①🔽(ta)(avaropita) 🔵⨂🤟⏭(avaropyate) 🔵⨂🤟▶️(avaropyate) ⏏️(ca) *️⃣🤟🚹⨂③(yad) ⏏️(ca) 🚹⨂③(sattva) *️⃣🤟🚹⨂⑦(tad) 🚹⨂⑦(buddha) 🚹⨂⑦(bhagavat) 🚹⨂⑦(parinirvṛta) 🚹⨂⑦🔽(at)(parinirvāt) 🚹⨂⑦🔽(at)(parinirvāyat) ⏏️(ca) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①🔽(ta)(avaropita) 🔵⨂🤟⏭(avaropyate) 🔵⨂🤟▶️(avaropyate) ⏏️(ca) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚹⨂⑥(sarva) *️⃣🤟🚻⨂①(yad) 🚻⨂①🆎(kuśala+mūla) *️⃣🤟🚻⨂②(tad) *️⃣🤟🚻⨂②(sarva) 🚹⨀⑤🔽(at)🆎(na+kat) 🔽(ya)(abhisaṃkṣipati) 🔽(tvā)(piṇḍayati) ?(tulayitvā) 🔽(ya)(niravaśeṣati) 🚻⨀②(niravaśeṣa) 🚺⨀③(agra) 🚺⨀③(anumodanā) 🟢⨀🤟⏯(anumodate) 🚺⨀③(śreṣṭha) 🚺⨀③(jyeṣṭha) 🚺⨀③(vara) 🚺⨀③(pravara) 🚺⨀③🔽(ta)(praṇīta) 🚺⨀③(uttama) 🚺⨀③🆎(na+uttama) 🚺⨀③🔽(tama)(niruttama) 🚺⨀③🆎(na+sama) 🚺⨀③🆎(asama+sama) 🚺⨀③(anumodanā) 🟢⨀🤟⏯(anumodate)  
 again | further | ārya | Subhūti | bodhisattva | mahāsattva | of past, future, and present | of Buddhas | of Bhagavāns | of those whose tracks are cut off | of those whose paths are cut off | of those whose cords of proliferation and existence are cut off | of immeasurable | of innumerable | as far as | arising of the first mind | beginning from | up to | and | unsurpassed | perfect awakening | fully awakened | will fully awaken | fully awaken | and | up to | and | in that without remainder of substrate | in the component of extinguishment | entered final extinguishment | will enter final extinguishment | enter final extinguishment | and | as long as | and | True Dharma | not | disappeared | not | away | will disappear | not | away | disappears | and | in this | in the interval | which | of those | of Buddhas | of Bhagavāns | connected with the six perfections | root of wholesome merit | which | and | of those | of Buddhas | of Bhagavāns | collection of virtue | together | collection of concentration | collection of wisdom | collection of liberation | collection of knowledge and vision of liberation | which | and | desire for welfare | which | and | great goodwill | which | and | great compassion | which | and | immeasurable and innumerable | qualities of a Buddha | by whom | and | by those | by Buddhas | by Bhagavāns | Dharma | taught | will be taught | is taught | and | who | and | in that | in Dharma | trained | will train | train | and | resolved | will resolve | resolve | and | stood | will stand | stand | and | of those | and | of all | which | root of wholesome merit | which | and | by those | by Buddhas | by Bhagavāns | bodhisattvas | mahāsattvas | predicted | will be predicted | are predicted | and | in unsurpassed | in perfect awakening | of those | and | of all | which | root of wholesome merit | which | and | of the vehicle of pratyekabuddhas | persons | predicted | will be predicted | are predicted | and | in solitary awakening | of those | and | of all | which | root of wholesome merit | which | and | of those of the vehicle of disciples | of persons | consisting in giving | root of wholesome merit | consisting in virtue | root of wholesome merit | consisting in cultivation | root of wholesome merit | which | and | of those in training | free from defilements | root of wholesome merit | which | and | of those beyond training | free from defilements | root of wholesome merit | by whom | and | in that | in Dharma | by an ordinary person | root of wholesome merit | planted | will be planted | are planted | and | by whom | and | by devas, nāgas, yakṣas, and gandharvas | by asuras, garuḍas, kinnaras, and great | by serpents | by humans and non-humans | or | that | Dharma | heard | will be heard | is heard | and | having heard | and | root of wholesome merit | planted | will be planted | are planted | and | by which | and | by those gone to animal wombs | even | by beings | that | Dharma | heard | will be heard | is heard | and | having heard | and | root of wholesome merit | planted | will be planted | are planted | and | by which | and | by beings | in those | in Buddhas | in Bhagavāns | in those finally extinguished | in those about to enter final extinguishment | in those entering final extinguishment | and | root of wholesome merit | planted | will be planted | are planted | and | of those | and | of all | which | root of wholesome merit | those | all | together | having gathered together | having combined into a mass | having weighed | having left no remainder | without remainder | with foremost | with rejoicing | would rejoice | with best | with chief | with excellent | with most excellent | with refined | with highest | with unsurpassed | with unrivalled | with unequalled | with equal to the unequalled | with rejoicing | would rejoice  
-Furthermore, ārya Subhūti, a bodhisattva, a mahāsattva — of the immeasurable and incalculable past, future, and present Buddhas, the Bhagavāns, who cut off the course, who cut off the track, and who cut off prapañca and the conduit to bhava — starting from the first utpāda of the citta, and up to when they have abhisaṃbuddha, will fully awaken, and are fully bodhi to unsurpassed samyaksaṃbodhi, and up to when they have attained complete nirvāṇa, will attain complete nirvāṇa, and are attaining complete nirvāṇa in the dhātu of nirvāṇa without remainder of substrate, and while the saddharma has not disappeared, will not disappear, and does not disappear — in that interval, whatever roots of wholesome merit connected with the six perfections belong to those Buddhas, the Bhagavāns; and whatever skandha of śīla, skandha of focus, skandha of prajñā, skandha of liberation, and skandha of jñāna and vision of liberation belong to those Buddhas, the Bhagavāns; and whatever wish for welfare, whatever great maitrī, whatever great karuṇā, and whatever immeasurable and incalculable qualities of a Buddha; and whatever Dharma has been taught, will be taught, and is being taught by those Buddhas, the Bhagavāns; and whatever roots of wholesome merit belong to all those who have trained, will train, and are training, who have been resolved, will be resolved, and are resolved, and who have stood, will stand, and are standing in that Dharma; and whatever roots of wholesome merit belong to all those bodhisattvas, mahāsattvas who have been predicted, will be predicted, and are being predicted to unsurpassed samyaksaṃbodhi by those Buddhas, the Bhagavāns; and whatever roots of wholesome merit belong to all those pudgalas of the solitary-Buddha vehicle who have been predicted, will be predicted, and are being predicted to solitary bodhi; and whatever roots of wholesome merit consisting of generosity, roots of wholesome merit consisting of śīla, and roots of wholesome merit consisting of cultivation belong to pudgalas of the śrāvaka vehicle; and whatever undefiled roots of wholesome merit belong to those still in training, and whatever undefiled roots of wholesome merit belong to those beyond training; and whatever roots of wholesome merit have been planted, will be planted, and are being planted in that Dharma by ordinary people; and those devas, nāgas, yakṣas, gandharvas, asuras, garuḍas, kinnaras, mahoragas, humans, or non-humans by whom that Dharma has been heard, will be heard, and is being heard and who, having heard it, have planted, will plant, and are planting roots of wholesome merit; and even those sattvas born in the animal womb by whom that Dharma has been heard, will be heard, and is being heard and who, having heard it, have planted, will plant, and are planting roots of wholesome merit; and whatever roots of wholesome merit have been planted, will be planted, and are being planted by sattvas when those Buddhas, the Bhagavāns have attained complete nirvāṇa, will enter complete nirvāṇa, and are entering complete nirvāṇa — having gathered all those roots of wholesome merit of all of them together into one, bundled them together, weighed them, and left nothing behind, he should rejoice in them without remainder with foremost rejoicing; he should rejoice in them with the best, chief, excellent, most excellent, refined, highest, unsurpassed, without-superior, unequalled, and equal-to-the-unequalled rejoicing.
+Furthermore, ārya Subhūti, a bodhisattva, a mahāsattva — of the immeasurable and incalculable past, future, and present Buddhas, the Bhagavāns, who cut off the course, who cut off the track, and who cut off prapañca and the conduit to bhava — starting from the first utpāda of the citta, and up to when they have abhisaṃbuddha, will fully awaken, and are fully bodhi to unsurpassed samyaksaṃbodhi, and up to when they have attained complete nirvāṇa, will attain complete nirvāṇa, and are attaining complete nirvāṇa in the dhātu of nirvāṇa without remainder of substrate, and while the saddharma has not disappeared, will not disappear, and does not disappear — in that interval, whatever roots of wholesome merit connected with the six perfections belong to those Buddhas, the Bhagavāns; and whatever skandha of śīla, skandha of focus, skandha of prajñā, skandha of liberation, and skandha of jñāna and vision of liberation belong to those Buddhas, the Bhagavāns; and whatever wish for welfare, whatever great maitrī, whatever great karuṇā, and whatever immeasurable and incalculable qualities of a Buddha; and whatever Dharma has been taught, will be taught, and is being taught by those Buddhas, the Bhagavāns; and whatever roots of wholesome merit belong to all those who have trained, will train, and are progressing, who have been resolved, will be resolved, and are resolved, and who have stood, will stand, and are standing in that Dharma; and whatever roots of wholesome merit belong to all those bodhisattvas, mahāsattvas who have been predicted, will be predicted, and are being predicted to unsurpassed samyaksaṃbodhi by those Buddhas, the Bhagavāns; and whatever roots of wholesome merit belong to all those pudgalas of the solitary-Buddha vehicle who have been predicted, will be predicted, and are being predicted to solitary bodhi; and whatever roots of wholesome merit consisting of generosity, roots of wholesome merit consisting of śīla, and roots of wholesome merit consisting of cultivation belong to pudgalas of the śrāvaka vehicle; and whatever undefiled roots of wholesome merit belong to those still in progress, and whatever undefiled roots of wholesome merit belong to those beyond progress; and whatever roots of wholesome merit have been planted, will be planted, and are being planted in that Dharma by ordinary people; and those devas, nāgas, yakṣas, gandharvas, asuras, garuḍas, kinnaras, mahoragas, humans, or non-humans by whom that Dharma has been heard, will be heard, and is being heard and who, having heard it, have planted, will plant, and are planting roots of wholesome merit; and even those sattvas born in the animal womb by whom that Dharma has been heard, will be heard, and is being heard and who, having heard it, have planted, will plant, and are planting roots of wholesome merit; and whatever roots of wholesome merit have been planted, will be planted, and are being planted by sattvas when those Buddhas, the Bhagavāns have attained complete nirvāṇa, will enter complete nirvāṇa, and are entering complete nirvāṇa — having gathered all those roots of wholesome merit of all of them together into one, bundled them together, weighed them, and left nothing behind, he should rejoice in them without remainder with foremost rejoicing; he should rejoice in them with the best, chief, excellent, most excellent, refined, highest, unsurpassed, without-superior, unequalled, and equal-to-the-unequalled rejoicing.
 
 325.1 evam anumodyānumodanāsahagataṃ puṇyakriyāvastu anuttarāyai samyaksaṃbodhaye pariṇāmayāmīti vācaṃ bhāṣeta - anuttarāyāḥ samyaksaṃbodher āhārakaṃ bhavatv iti |  
 ⏏️(evam) 🚻⨀②🆎(anumā+udya+anumodana+saha+gata) 🚻⨀②🆎(puṇya+kriyā+vastṛ) 🚺⨀④🆎(na+uttara) 🚺⨀④🆎(samyak+saṃbodhi) 🟢⨀👆▶️(pariṇamayati) ⏏️(iti) 🚺⨀②(vāc) 🟢⨀🤟⏯(bhāṣate) 🚺⨀⑥🆎(na+uttara) 🚺⨀⑥🆎(samyak+saṃbodhi) 🚻⨀①(āhāraka) 🟢⨀🤟⏹(bhavati) ⏏️(iti)  
@@ -8088,7 +8088,7 @@ Thus, Bhadanta Subhūti, for a bodhisattva, a mahāsattva who dedicates in this 
 326.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 326.2 tathā hi sa tāṃ pariṇāmanāṃ nābhiniviśate |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚺⨀②(tad) 🚹⨀①(pariṇā) 🚻⨂⑥🆎(na+mā) ⏏️(na) 🔵⨀🤟▶️(abhiniviśate)  
@@ -8113,7 +8113,7 @@ If, however, a bodhisattva apperceives that puṇyābhisaṃskāra, he does not 
 326.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 326.7 tathā hi sa tāṃ pariṇāmanām abhiniviśate |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚺⨀②(tad) 🚹⨀①(pariṇā) 🚻⨂⑥🆎(na+mā) 🔵⨀🤟▶️(abhiniviśate)  
@@ -8143,7 +8143,7 @@ If he apperceives it thus, he does not dedicate to unsurpassed samyaksaṃbodhi.
 327.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 327.5 na hi buddhā bhagavanto nimittayogena pariṇāmanām abhyanujānanti |  
 ⏏️(na) ⏏️(hi) 🚹⨂①(buddha) 🚹⨂①(bhagavat) 🚹⨀③🆎(nimitta+yoga) 🚹⨀①(pariṇā) 🚻⨂⑥🆎(na+mā) 🟢⨂🤟▶️(abhyanujānāti)  
@@ -8188,7 +8188,7 @@ And by a bodhisattva, a mahāsattva wishing to train in skill in means herein, t
 329.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 329.2 na hi prajñāpāramitām anāgamya śakyeyam aśrutavatā prajñāpāramitāpariṇāmanākriyā praveṣṭum |  
 ⏏️(na) ⏏️(hi) 🚺⨀②🆎(prajñā+pāramitā) 🔽(ya)(anāgamayati) 🚺⨀①🔽(ya)(śakya) *️⃣🤟🚺⨀①(idam) 🚹⨀③🔽(tavat)🆎(na+śrutavat) 🚺⨀①🆎(prajñā+pāramitā+pariṇāmana+na+kriya) 🔽(tum)(praviśati)  
@@ -8203,7 +8203,7 @@ Therein, whoever should speak thus — 'Without relying on the prajñāpāramit�
 329.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 329.5 niruddhā hi te ātmabhāvāḥ, niruddhā hi te saṃskārāḥ, śāntā viviktā virahitopalabdhinaḥ |  
 🚹⨂①🔽(ta)(niruddha) ⏏️(hi) *️⃣🤟🚹⨂①(tad) 🚹⨂①(ātmabhāva) 🚹⨂①🔽(ta)(niruddha) ⏏️(hi) *️⃣🤟🚹⨂①(tad) 🚹⨂①(saṃskāra) 🚹⨂①🔽(ta)(śānta) 🚹⨂①🔽(ta)(vivikta) 🚻⨀⑤🆎(virahita+upalabdhi)  
@@ -8218,7 +8218,7 @@ Yet indeed again, if that pudgala, having made signs and discriminated, appercei
 330.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 330.2 eṣa eva hi tasya mahān upalambho bhavati, yat sa parinirvāṇam api buddhānāṃ bhagavatāṃ nimittīkaroti vikalpayati ca |  
 *️⃣🤟🚹⨀①(etad) ⏏️(eva) ⏏️(hi) *️⃣🤟🚹⨀⑥(tad) 🚹⨀①(mahat) 🚹⨀①(upalambha) 🟢⨀🤟▶️(bhavati) *️⃣🤟🚻⨀①(yad) *️⃣🤟🚹⨀①(tad) 🚻⨀②(parinirvāṇa) ⏏️(api) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚻⨀①🆎(nimitta+kara+ūti) 🟢⨀🤟▶️(vikalpayati) ⏏️(ca)  
@@ -8238,7 +8238,7 @@ And the Tathāgatas, arhats, Samyaksaṃbuddhas do not say that the dedication o
 330.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 330.6 saviṣaḥ saśalyo hy eṣaḥ pariṇāmaḥ |  
 🚹⨀①🆎(sa+viṣa) 🚹⨀①🆎(sa+śalya) ⏏️(hi) *️⃣🤟🚹⨀①(etad) 🚹⨀①(pariṇā) 🚹⨀①(āma)  
@@ -8288,7 +8288,7 @@ There is no dedication for one who has the apperception of apprehension.
 332.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 332.4 saviṣatvād upalambhasya |  
 🚻⨀⑤🔽(tva)🆎(sa+viṣatva) 🚹⨀⑥(upalambha)  
@@ -8358,7 +8358,7 @@ Furthermore, a son of good family or daughter of good family of the bodhisattva 
 334.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 334.3 tryadhvatraidhātukāparyāpannatvāt |  
 🚻⨀⑤🔽(tva)🆎(tri+adhvan+traidhātuka+na+pariāpanna)  
@@ -8408,7 +8408,7 @@ You do the work of the Śāstṛ, Subhūti, you who teach the teaching to the bo
 336.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 336.4 yo hy ayaṃ subhūte pariṇāmaḥ, dharmadhātupariṇāmo 'yaṃ bodhisattvasya mahāsattvasya |  
 *️⃣🤟🚹⨀①(yad) ⏏️(hi) *️⃣🤟🚹⨀①(idam) 🚹⨀⓪(subhūti) 🚹⨀①(pariṇā) 🚹⨀①(āma) 🚹⨀①🆎(dharma+dhātu+pariṇāma) *️⃣🤟🚹⨀①(idam) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva)  
@@ -8538,7 +8538,7 @@ Compared with this puṇyaskandha born of the dedication of the dhātu of phenom
 343.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 343.5 tathā hi teṣāṃ paurvakāṇām upalambhasaṃjñināṃ bodhisattvānāṃ subahv api dānaṃ dattaṃ subahv ity api parisaṃkhyātaṃ bhavati ||  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥🔽(ka)🆎(paurva+ka) 🚹⨂⑥🆎(upalambha+saṃjñin) 🚹⨂⑥(bodhisattva) 🚻⨀①(subahu) ⏏️(api) 🚻⨀①(dāna) 🚻⨀①🔽(ta)(datta) 🚻⨀①(subahu) ⏏️(iti) ⏏️(api) 🚻⨀①🔽(ta)(parisaṃkhyāta) 🟢⨀🤟▶️(bhavati)  
@@ -8623,7 +8623,7 @@ Compared with this ground of deeds of puṇya accompanied by rejoicing and dedic
 349.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 349.5 tathā hi te bodhisattvāḥ sarve 'py upalambhasaṃjñino dānaṃ dadati ||  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨂①(tad) 🚹⨂①(bodhisattva) *️⃣🤟🚹⨂①(sarva) ⏏️(api) 🚹⨂①🆎(upalambha+saṃjñin) 🚻⨀②(dāna) 🟢⨂🤟▶️(dadāti)  
@@ -8753,7 +8753,7 @@ Compared with this ground of deeds of puṇya accompanied by rejoicing, Subhūti
 356.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 356.4 tathā hi te bodhisattvopalambhasaṃjñinaḥ śīlaṃ samādāya vartanta iti |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨂①(tad) 🚹⨂①🆎(bodhisattva+upalambha+saṃjñin) 🚻⨀②(śīla) 🔽(ya)(samādadāti) 🔵⨂🤟▶️(vartate) ⏏️(iti)  
@@ -8803,7 +8803,7 @@ Compared with this ground of deeds of puṇya accompanied by rejoicing, Subhūti
 360.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 360.2 tathā hi te bodhisattvopalambhasaṃjñinaḥ kṣāntiṃ samādāya vartante |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨂①(tad) 🚹⨂①🆎(bodhisattva+upalambha+saṃjñin) 🚺⨀②(kṣānti) 🔽(ya)(samādadāti) 🔵⨂🤟▶️(vartate)  
@@ -8848,7 +8848,7 @@ Compared with this ground of deeds of puṇya accompanied by rejoicing, Subhūti
 362.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 362.4 tathā hi te bodhisattvāḥ sarve 'py upalambhasaṃjñino vīryaṃ samādāya vartante |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨂①(tad) 🚹⨂①(bodhisattva) *️⃣🤟🚹⨂①(sarva) ⏏️(api) 🚹⨂①🆎(upalambha+saṃjñin) 🚻⨀②(vīrya) 🔽(ya)(samādadāti) 🔵⨂🤟▶️(vartate)  
@@ -8893,7 +8893,7 @@ Compared with this ground of deeds of puṇya accompanied by rejoicing, Subhūti
 364.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 364.5 tathā hi te bodhisattvopalambhasaṃjñino dhyānāni samāpadyante iti ||  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨂①(tad) 🚹⨂①🆎(bodhisattva+upalambha+saṃjñin) 🚻⨂②(dhyāna) 🔵⨂🤟▶️(samāpadyate) ⏏️(iti)  
@@ -9880,7 +9880,7 @@ Whatever immeasurability and abundance of duḥkha of this very duḥkha, Śāri
 396.6 tataḥ sa tebhyo dharmavyasanasaṃvartanīyebhyaḥ karmabhyo vinivṛtya puṇyābhisaṃskāram eva kuryāt, jīvitahetor api saddharmaṃ na pratikṣepsyati - mā bhūd asmākam api tādṛśair duḥkhai samavadhānam iti ||  
 ⏏️(tatas) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚻⨂⑤(tad) 🚻⨂⑤🔽(anīya)🆎(dharma+vyasana+saṃvartanīya) 🚻⨂⑤(karman) 🔽(ya)(vinivartate) 🚹⨀②🆎(puṇya+abhisaṃskāra) ⏏️(eva) 🟢⨀🤟⏯(karoti) 🚹⨀⑤🆎(jīvita+hetu) ⏏️(api) 🚹⨀②🆎(sad+dharma) ⏏️(na) 🟢⨀🤟⏭(pratikṣipati) *️⃣👆⚧⨀②(asmad) ?(bhūd) *️⃣👆⚧⨂⑥(asmad) ⏏️(api) 🚻⨂③(tādṛśa) 🚺⨀④🆎(duḥkh+hā) 🚻⨀①(samavadhāna) ⏏️(iti)  
 therefore | he | from those | conducive to ruin of the Dharma | from actions | having turned away | meritorious mental construction | only | would make | for the primary cause of life | even | True Dharma | not | will reject | not | may be | of us | also | with such | with dissatisfactions | meeting | thus  
-Then, turning away from those karmans conducive to the ruin of the Dharma, he would perform only puṇyābhisaṃskāra, and even with life as the `hetu` (primary cause) he will not reject the `saddharma` (True Dharma), thinking, 'May there not be for us too an encounter with such duḥkhas!'"
+Then, turning away from those karmans conducive to the ruin of the Dharma, he would perform only puṇyābhisaṃskāra, and even for the sake of his life he will not reject the `saddharma` (True Dharma), thinking, 'May there not be for us too an encounter with such duḥkhas!'"
 
 397.1 atha khalv āyuṣmān subhūtir bhagavantam etad avocat - susaṃvṛtakāyakarmavākkarmamanaskarmaṇā bhagavan kulaputreṇa vā kuladuhitrā vā bhavitavyam |  
 ⏏️(atha) ⏏️(khalu) 🚹⨀①(āyuṣmat) 🚹⨀①(subhūti) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) ?(susaṃvṛtakāyakarmavākkarmamanaskarmaṇā) 🚹⨀⓪(bhagavat) 🚹⨀③🆎(kula+putra) ⏏️(vā) 🚺⨀③🆎(kula+duhitṛ) ⏏️(vā) 🚻⨀①🔽(tavya)(bhavitavya)  
@@ -9940,7 +9940,7 @@ When the Saṃgha of śrāvakas of the Tathāgata too is opposed, thus utterly a
 399.1 evam ukte āyuṣmān subhūtir bhagavantam etad avocat - ko 'tra bhagavan hetuḥ kaḥ pratyayo yatsa kulaputro vā kuladuhitā vā imāṃ prajñāpāramitāṃ pratibādhitavyāṃ maṃsyate?  
 ⏏️(evam) 🚻⨀⑦🔽(ta)(ukta) 🚹⨀①(āyuṣmat) 🚹⨀①(subhūti) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) *️⃣🤟🚹⨀①(kim) ⏏️(atra) 🚹⨀⓪(bhagavat) 🚹⨀①(hetu) *️⃣🤟🚹⨀①(kim) 🚹⨀①(pratyaya) ?(yatsa) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) *️⃣🤟🚺⨀②(idam) 🚺⨀②🆎(prajñā+pāramitā) 🚺⨀②🔽(tavya)(pratibādhitavya) 🔵⨀🤟⏭(manyate)  
 thus | said | āyuṣmān | Subhūti | Bhagavān | this | said | what | here | Bhagavan | primary cause | what | cause | whereby that | kulaputra | or | daughter of a noble family | or | this | perfection of wisdom | to be opposed | will consider  
-When this had been said, āyuṣmān Subhūti said this to the Bhagavān: "What here, Bhagavān, is the hetu, what is the `pratyaya` (cause), by which that son of good family or daughter of good family will consider this prajñāpāramitā something to be opposed?"
+When this had been said, āyuṣmān Subhūti said this to the Bhagavān: "What here, Bhagavān, is the primary cause, what is the cause, by which that son of good family or daughter of good family will consider this prajñāpāramitā something to be opposed?"
 
 399.2 bhagavān āha - mārādhiṣṭhito vā subhūte sa kulaputro vā kuladuhitā vā bhaviṣyati |  
 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha) 🚹⨀①🔽(ta)🆎(māra+adhiṣṭhita) ⏏️(vā) 🚹⨀⓪(subhūti) *️⃣🤟🚹⨀①(tad) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) 🟢⨀🤟⏭(bhavati)  
@@ -10007,7 +10007,7 @@ Bhagavān said: "Subhūti, `rūpa` (form) is neither bound nor freed.
 403.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of a primary cause  
-What is the `hetu` (primary cause) of that?
+Why is that?
 
 403.4 rūpāsvabhāvatvāt subhūte rūpam abaddham amuktam |  
 🚻⨀⑤🔽(tva)🆎(rūpā+sva+bhāva) 🚹⨀⓪(subhūti) 🚻⨀①(rūpa) 🚻⨀①🔽(ta)🆎(na+baddha) 🚻⨀①🔽(ta)🆎(na+mukta)  
@@ -10027,7 +10027,7 @@ consciousness | Subhūti | unbound | unliberated
 403.7 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of a primary cause  
-What is the hetu of that?
+Why is that?
 
 403.8 vijñānāsvabhāvatvāt subhūte vijñānam abaddham amuktam |  
 🚻⨀⑤🔽(tva)🆎(vijñānā+sva+bhāva) 🚹⨀⓪(subhūti) 🚻⨀①(vijñāna) 🚻⨀①🔽(ta)🆎(na+baddha) 🚻⨀①🔽(ta)🆎(na+mukta)  
@@ -10042,7 +10042,7 @@ The prior extreme of rūpa, Subhūti, is neither bound nor freed.
 403.10 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of a primary cause  
-What is the hetu of that?
+Why is that?
 
 403.11 pūrvāntāsvabhāvaṃ hi subhūte rūpam |  
 🚻⨀①🆎(pūrvānta+na+sva+bhāva) ⏏️(hi) 🚹⨀⓪(subhūti) 🚻⨀①(rūpa)  
@@ -10057,7 +10057,7 @@ The later extreme of rūpa, Subhūti, is neither bound nor freed.
 403.13 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of a primary cause  
-What is the hetu of that?
+Why is that?
 
 403.14 aparāntāsvabhāvaṃ hi subhūte rūpam |  
 🚻⨀①🆎(aparānta+na+sva+bhāva) ⏏️(hi) 🚹⨀⓪(subhūti) 🚻⨀①(rūpa)  
@@ -10072,7 +10072,7 @@ Present rūpa, Subhūti, is neither bound nor freed.
 403.16 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of a primary cause  
-What is the hetu of that?
+Why is that?
 
 403.17 pratyutpannāsvabhāvaṃ hi subhūte pratyutpannaṃ rūpam |  
 🚻⨀①🆎(pratyutpanna+na+sva+bhāva) ⏏️(hi) 🚹⨀⓪(subhūti) 🚻⨀①🔽(ta)(pratyutpanna) 🚻⨀①(rūpa)  
@@ -10092,7 +10092,7 @@ The prior extreme of vijñāna, Subhūti, is neither bound nor freed.
 404.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of a primary cause  
-What is the hetu of that?
+Why is that?
 
 404.4 pūrvāntāsvabhāvaṃ hi subhūte vijñānam |  
 🚻⨀①🆎(pūrvānta+na+sva+bhāva) ⏏️(hi) 🚹⨀⓪(subhūti) 🚻⨀①(vijñāna)  
@@ -10107,7 +10107,7 @@ The later extreme of vijñāna, Subhūti, is neither bound nor freed.
 404.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of a primary cause  
-What is the hetu of that?
+Why is that?
 
 404.7 aparāntāsvabhāvaṃ hi subhūte vijñānam |  
 🚻⨀①🆎(aparānta+na+sva+bhāva) ⏏️(hi) 🚹⨀⓪(subhūti) 🚻⨀①(vijñāna)  
@@ -10122,7 +10122,7 @@ Present vijñāna, Subhūti, is neither bound nor freed.
 404.9 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of a primary cause  
-What is the hetu of that?
+Why is that?
 
 404.10 pratyutpannāsvabhāvaṃ hi subhūte pratyutpannaṃ vijñānam ||  
 🚻⨀①🆎(pratyutpanna+na+sva+bhāva) ⏏️(hi) 🚹⨀⓪(subhūti) 🚻⨀①🔽(ta)(pratyutpanna) 🚻⨀①(vijñāna)  
@@ -10147,7 +10147,7 @@ Subhūti, the prajñāpāramitā is difficult to have conviction in; Subhūti, t
 405.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of a primary cause  
-What is the hetu of that?
+Why is that?
 
 405.5 yā subhūte rūpaviśuddhiḥ, sā phalaviśuddhiḥ, yā phalaviśuddhiḥ, sā rūpaviśuddhiḥ |  
 *️⃣🤟🚺⨀①(yad) 🚹⨀⓪(subhūti) 🚺⨀①🆎(rūpa+viśuddhi) *️⃣🤟🚺⨀①(tad) 🚺⨀①🆎(phala+viśuddhi) *️⃣🤟🚺⨀①(yad) 🚺⨀①🆎(phala+viśuddhi) *️⃣🤟🚺⨀①(tad) 🚺⨀①🆎(rūpa+viśuddhi)  
@@ -10327,7 +10327,7 @@ Bhagavān said: "Śāriputra, the prajñāpāramitā neither knows nor apperceiv
 409.8 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of a primary cause  
-What is the hetu of that?
+Why is that?
 
 409.9 viśuddhatvāc chāriputra |  
 🚻⨀⑤🔽(tva)(viśuddhatva) 🚹⨀⓪(śāriputra)  
@@ -10347,7 +10347,7 @@ consciousness | Śāriputra | perfection of wisdom | not | knows | not | apperce
 409.12 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of a primary cause  
-What is the hetu of that?
+Why is that?
 
 409.13 viśuddhatvāc chāriputra |  
 🚻⨀⑤🔽(tva)(viśuddhatva) 🚹⨀⓪(śāriputra)  
@@ -10487,7 +10487,7 @@ So it is, Subhūti, so it is.
 413.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of a primary cause  
-What is the hetu of that?
+Why is that?
 
 413.4 nāmato 'pi hi subhūto saṅgo nimittato 'pi saṅgaḥ |  
 ⏏️(nāmatas) ⏏️(api) ⏏️(hi) 🚹⨀①(subhūta) 🚹⨀①(saṅga) ⏏️(nimittatas) ⏏️(api) 🚹⨀①(saṅga)  
@@ -10602,7 +10602,7 @@ Yet indeed, Subhūti, as many nimittas as there are, so many attachments are the
 416.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 416.4 nimittato hi subhūte saṅgaḥ |  
 ⏏️(nimittatas) ⏏️(hi) 🚹⨀⓪(subhūti) 🚹⨀①(saṅga)  
@@ -10682,7 +10682,7 @@ And whatever is the natural isolation of all phenomena, Subhūti, that is the pr
 418.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 418.4 tathā hi subhūte akṛtāḥ sarvadharmās tathāgatenārhatā samyaksaṃbuddhenābhisaṃbuddhāḥ |  
 ⏏️(tathā) ⏏️(hi) 🚹⨀⓪(subhūti) 🚹⨂①🔽(ta)🆎(na+kṛta) 🚹⨂①🆎(sarva+dharma) 🚹⨀③(tathāgata) 🚹⨀③(arhat) 🚹⨀③(samyaksaṃbuddha) 🚹⨂①(abhisambuddha)  
@@ -10712,7 +10712,7 @@ Therefore, Subhūti, all phenomena are not abhisaṃbuddha to by the Tathāgata,
 418.9 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 418.10 na hi subhūte dve dharmaprakṛtī |  
 ⏏️(na) ⏏️(hi) 🚹⨀⓪(subhūti) 🚺⨁①(dvi) 🚺⨁①🆎(dharma+prakṛti)  
@@ -10967,7 +10967,7 @@ He generates no attachment to the earth dhātu, and so forth up to generating no
 423.8 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 423.9 asaktā abaddhā amuktā asamatikrāntā hi subhūte sarvajñatā |  
 🚺⨀①🔽(ta)🆎(na+sakta) 🚺⨀①🔽(ta)🆎(na+baddha) 🚺⨀①🔽(ta)🆎(na+mukta) 🚺⨀①🔽(ta)🆎(na+samatikrānta) ⏏️(hi) 🚹⨀⓪(subhūti) 🚺⨀①🔽(tā)(sarvajñatā)  
@@ -11052,7 +11052,7 @@ Those bodhisattvas mahāsattvas, Bhagavān, by whom this armour has been put on,
 425.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 425.6 ākāśena sārdhaṃ sa bhagavan saṃnaddhukāmo yaḥ sattvānāṃ kṛtaśaḥ saṃnāhaṃ badhnāti |  
 🚻⨀③(ākāśa) ⏏️(sārdham) *️⃣🤟🚹⨀①(tad) 🚹⨀⓪(bhagavat) 🚹⨀①🆎(sanat+dhuka+āma) *️⃣🤟🚹⨀①(yad) 🚹⨂⑥(sattva) 🚻⨀②(kṛtaśas) 🚹⨀②(saṃnāha) 🟢⨀🤟▶️(badhnāti)  
@@ -11399,7 +11399,7 @@ And they will provide protection, shelter, and guarding for that dharmabhāṇak
 439.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the `hetu` (primary cause) of that?
+Why is that?
 
 439.6 sadevamānuṣāsurasya hi subhūte lokasya prajñāpāramitā anuttaraṃ ratnam |  
 🚹⨀⑥🆎(sa+deva+mānuṣa+āsura) ⏏️(hi) 🚹⨀⓪(subhūti) 🚹⨀⑥(loka) 🚺⨀①🆎(prajñā+pāramitā) 🚻⨀①🆎(na+uttara) 🚻⨀①(ratna)  
@@ -11419,7 +11419,7 @@ Yet indeed, moreover, Subhūti, there will be many obstacles while this profound
 440.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 440.2 tathā hi subhūte bahupratyarthikāni mahāratnāni bhavanti |  
 ⏏️(tathā) ⏏️(hi) 🚹⨀⓪(subhūti) 🚻⨂①🆎(bahu+pratyarthika) 🚻⨂①🆎(mahā+ratna) 🟢⨂🤟▶️(bhavati)  
@@ -11454,7 +11454,7 @@ And, Subhūti, the prajñāpāramitā adheres to no dharma, defiles no dharma, a
 440.8 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 440.9 tathā hi subhūte sarve te dharmā na saṃvidyante nopalabhyante |  
 ⏏️(tathā) ⏏️(hi) 🚹⨀⓪(subhūti) *️⃣🤟🚹⨂①(sarva) *️⃣🤟🚹⨂①(tad) 🚹⨂①(dharma) ⏏️(na) 🔵⨂🤟▶️(saṃvidyate) ⏏️(na) 🔵⨂🤟▶️(upalambhyate)  
@@ -11519,7 +11519,7 @@ When this had been said, āyuṣmān Subhūti said this to the Bhagavān: "This,
 443.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 443.3 na hi kaścid dharmo ya upalabhyate, yo vā dharmaḥ sūcyate |  
 ⏏️(na) ⏏️(hi) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(dharma) *️⃣🤟🚹⨀①(yad) 🔵⨀🤟▶️(upalambhyate) *️⃣🤟🚹⨀①(yad) ⏏️(vā) 🚹⨀①(dharma) 🔵⨀🤟▶️(sūcyate)  
@@ -11534,7 +11534,7 @@ Nor indeed will anyone turn forward a dharma.
 443.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 443.6 atyantānabhinirvṛttā hi bhagavan sarvadharmāḥ |  
 🚹⨂①🔽(ta)🆎(atyanta+na+abhinirvṛtta) ⏏️(hi) 🚹⨀⓪(bhagavat) 🚹⨂①🆎(sarva+dharma)  
@@ -11549,7 +11549,7 @@ Nor indeed will he turn back any dharma.
 443.8 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 443.9 ādyanabhinirvṛttā hi bhagavan sarvadharmāḥ, prakṛtiviviktatvāt sarvadharmāṇām ||  
 🚹⨀①(ādi) 🚹⨂①🔽(ta)🆎(na+abhinirvṛtta) ⏏️(hi) 🚹⨀⓪(bhagavat) 🚹⨂①🆎(sarva+dharma) 🚻⨀⑤🔽(tva)🆎(prakṛti+vivikta) 🚹⨂⑥🆎(sarva+dharma)  
@@ -12876,12 +12876,12 @@ They are surveyed by the Tathāgata, Śāriputra, with the Buddha eye.
 489.1 ye te bodhisattvā mahāsattvā imāṃ prajñāpāramitāṃ śroṣyanti udgrahīṣyanti dhārayiṣyanti vācayiṣyanti paryavāpsyanti pravartayiṣyanti deśayiṣyanty upadekṣyanty uddekṣyanti svādhyāsyanti likhiṣyanti ca, tathatvāya ca śikṣiṣyante, tathatvāya pratipatsyante, tathatvāya yogam āpatsyante, śrutvodgṛhya dhārayitvā vācayitvā paryavāpya pravartya deśayitvopadiśyoddiśya svādhyāyya likhitvā tathatvāya śikṣamāṇās tathatvāya pratipadyamānās tathatvāya yogam āpadyamānā āsannībhaviṣyanty anuttarāyāḥ samyaksaṃbodheḥ, tathatvāya sthāsyanty anuttarāyai samyaksaṃbodhaye |  
 *️⃣🤟🚹⨂①(yad) *️⃣🤟🚹⨂①(tad) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) *️⃣🤟🚺⨀②(idam) 🚺⨀②🆎(prajñā+pāramitā) 🟢⨂🤟⏭(śṛṇoti) 🟢⨂🤟⏭(udgṛhṇāti) 🟢⨂🤟⏭(dhārayati) 🟢⨂🤟⏭(vācayati) 🟢⨂🤟⏭(paryavāpnoti) 🟢⨂🤟⏭(pravartayati) 🟢⨂🤟⏭(deśayati) 🟢⨂🤟⏭(upadiśati) 🟢⨂🤟⏭(uddiśati) *️⃣🤟🚹⨀①(sva) 🟢⨂🤟▶️(adhyāsyati) ?(likhiṣyanti) ⏏️(ca) 🚻⨀④(tathatva) ⏏️(ca) 🔵⨂🤟⏭(śikṣate) 🚻⨀④(tathatva) 🔵⨂🤟⏭(pratipadyate) 🚻⨀④(tathatva) 🚹⨀②(yoga) 🔵⨂🤟⏭(āpadyate) 🔽(tvā)(śṛṇoti) 🔽(ya)(udgṛhṇāti) 🔽(tvā)(dhārayati) 🔽(tvā)(vācayati) 🔽(ya)(paryavāpnoti) 🔽(ya)(pravartayati) 🔽(tvā)(deśayati) 🔽(ya)(upadiśati) 🔽(ya)(uddiśati) *️⃣🤟🚹⨀①(sva) 🔽(ya)(adhiyatate) 🔽(tvā)(likhati) 🚻⨀④(tathatva) 🚹⨂①🔽(māna)(śikṣamāṇa) 🚻⨀④(tathatva) 🚹⨂①🔽(māna)(pratipadyamāna) 🚻⨀④(tathatva) 🚹⨀②(yoga) 🚹⨂①🔽(māna)(āpadyamāna) 🚻⨂①🆎(āsanna+bhavat) 🚺⨀⑥🆎(na+uttara) 🚺⨀⑥🆎(samyak+saṃbodhi) 🚻⨀④(tathatva) 🟢⨂🤟⏭(tiṣṭhati) 🚺⨀④🆎(na+uttara) 🚺⨀④🆎(samyak+saṃbodhi)  
 who | those | bodhisattvas | mahāsattvas | this | perfection of wisdom | will hear | will take up | will retain | will recite | will master | will propagate | will teach | will instruct | will expound | to oneself | will rehearse | will write | and | for suchness | and | will train | for suchness | will practise | for suchness | exertion | will undertake | having heard | having taken up | having retained | having recited | having mastered | having propagated | having taught | having instructed | having expounded | to oneself | having rehearsed | having written | for suchness | training | for suchness | practising | for suchness | exertion | undertaking | will become near | of unsurpassed | of perfect awakening | for suchness | will stand | for unsurpassed | for perfect awakening  
-Those bodhisattvas, mahāsattvas, who will hear, take up, hold, recite, master, disseminate, teach, explain, point out, study, and write this prajñāpāramitā, and train for suchness, practise for suchness, and apply themselves for suchness—having heard, taken up, held, recited, mastered, disseminated, taught, explained, pointed out, studied, and written it, training for suchness, practising for suchness, and applying themselves for suchness, they will draw near to unsurpassed samyaksaṃbodhi, and they will stand for suchness, for unsurpassed samyaksaṃbodhi.
+Those bodhisattvas, mahāsattvas, who will hear, take up, hold, recite, master, disseminate, teach, explain, point out, study, and write this prajñāpāramitā, and train for suchness, practise for suchness, and apply themselves for suchness—having heard, taken up, held, recited, mastered, disseminated, taught, explained, pointed out, studied, and written it, progressing for suchness, practising for suchness, and applying themselves for suchness, they will draw near to unsurpassed samyaksaṃbodhi, and they will stand for suchness, for unsurpassed samyaksaṃbodhi.
 
 489.2 ye 'pi śāriputra enāṃ prajñāpāramitāṃ likhitvā dhārayiṣyanti vācayiṣyanti paryavāpsyanti deśayiṣyanty upadekṣyanty uddekṣyanti svādhyāsyanti likhiṣyanti, na ca tathatvāya śikṣiṣyante, na ca tathatvāya pratipatsyante, na ca tathatvāya yogam āpatsyante, te na tathatvāya śikṣamāṇā na tathatvāya pratipadyamānā na tathatvāya yogam āpadyamānā na tathatāyāṃ sthāsyanty anuttarāyāṃ samyaksaṃbodhau, te 'pi śāriputra tathāgatena jñātāḥ |  
 *️⃣🤟🚹⨂①(yad) ⏏️(api) 🚻⨀⓪🆎(śāri+putra) *️⃣🤟🚺⨀②(ena) 🚺⨀②🆎(prajñā+pāramitā) 🔽(tvā)(likhati) 🟢⨂🤟⏭(dhārayati) 🟢⨂🤟⏭(vācayati) 🟢⨂🤟⏭(paryavāpnoti) 🟢⨂🤟⏭(deśayati) 🟢⨂🤟⏭(upadiśati) 🟢⨂🤟⏭(uddiśati) *️⃣🤟🚹⨀①(sva) 🟢⨂🤟▶️(adhyāsyati) ?(likhiṣyanti) ⏏️(na) ⏏️(ca) 🚻⨀④(tathatva) 🔵⨂🤟⏭(śikṣate) ⏏️(na) ⏏️(ca) 🚻⨀④(tathatva) 🔵⨂🤟⏭(pratipadyate) ⏏️(na) ⏏️(ca) 🚻⨀④(tathatva) 🚹⨀②(yoga) 🔵⨂🤟⏭(āpadyate) *️⃣🤟🚹⨂①(tad) ⏏️(na) 🚻⨀④(tathatva) 🚹⨂①🔽(māna)(śikṣamāṇa) ⏏️(na) 🚻⨀④(tathatva) 🚹⨂①🔽(māna)(pratipadyamāna) ⏏️(na) 🚻⨀④(tathatva) 🚹⨀②(yoga) 🚹⨂①🔽(māna)(āpadyamāna) ⏏️(na) 🚺⨀⑦(tathatā) 🟢⨂🤟⏭(tiṣṭhati) 🚺⨀⑦🆎(na+uttara) 🚺⨀⑦🆎(samyak+saṃbodhi) *️⃣🤟🚹⨂①(tad) ⏏️(api) 🚹⨀⓪(śāriputra) 🚹⨀③(tathāgata) 🚹⨂①🔽(ta)(jñāta)  
 who | also | śāri (L. also written śārī or sāri) a partic. bird (= śār | this | perfection of wisdom | having written | will retain | will recite | will master | will teach | will instruct | will expound | to oneself | will rehearse | will write | not | and | for suchness | will train | not | and | for suchness | will practise | not | and | for suchness | exertion | will undertake | they | not | for suchness | training | not | for suchness | practising | not | for suchness | exertion | undertaking | not | in suchness | will stand | in unsurpassed | in perfect awakening | they | also | Śāriputra | by the Tathāgata | known  
-And those too, Śāriputra, who, having written this prajñāpāramitā, will hold, recite, master, teach, explain, point out, study, and write it, yet will not train for suchness, will not practise for suchness, and will not apply themselves for suchness—they, not training for suchness, not practising for suchness, and not applying themselves for suchness, will not stand in suchness, in unsurpassed samyaksaṃbodhi; yet they too, Śāriputra, are known by the Tathāgata.
+And those too, Śāriputra, who, having written this prajñāpāramitā, will hold, recite, master, teach, explain, point out, study, and write it, yet will not train for suchness, will not practise for suchness, and will not apply themselves for suchness—they, not progressing for suchness, not practising for suchness, and not applying themselves for suchness, will not stand in suchness, in unsurpassed samyaksaṃbodhi; yet they too, Śāriputra, are known by the Tathāgata.
 
 490.1 te 'pi tathāgatenādhiṣṭhitāḥ |  
 *️⃣🤟🚹⨂①(tad) ⏏️(api) 🚹⨀③(tathāgata) 🚹⨂①🔽(ta)(adhiṣṭhita)  
@@ -13368,7 +13368,7 @@ Moreover, Subhūti, just as indeed those who do not wish to train in mundane and
 507.4 prajñāpāramitāyām aśikṣamāṇā na laukikalokottareṣu dharmeṣu niryānti |  
 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨂①🔽(māna)🆎(na+śikṣamāṇa) ⏏️(na) 🚹⨂⑦🆎(laukika+lokottara) 🚹⨂⑦(dharma) 🟢⨂🤟▶️(niryāti)  
 in the perfection of wisdom | not training | not | in worldly and supramundane | in dharmas | go forth  
-— and, not training in the prajñāpāramitā, do not go forth in mundane and supramundane dharmas —
+— and, not progressing in the prajñāpāramitā, do not go forth in mundane and supramundane dharmas —
 
 507.5 evaṃ te parīttabuddhayo laukikalokottarāṇāṃ yathābhūtaparijñāyā mūlaṃ prajñāpāramitāṃ vivarjya utsṛjya praśākhām adhyālambitavyāṃ maṃsyante |  
 ⏏️(evam) *️⃣🤟🚹⨂①(tad) 🚺⨂①🆎(parītta+buddhi) 🚹⨂⑥🆎(laukika+lokottara) ⏏️(yathā) 🚺⨀⑥🆎(na+bhūta+parijñā) 🚻⨀②(mūla) 🚺⨀②🆎(prajñā+pāramitā) 🔽(ya)(vivarjati) 🔽(ya)(utsṛjati) 🚺⨀②(praśākhā) 🚺⨀②🔽(tavya)(adhyālambitavya) 🔵⨂🤟⏭(manyate)  
@@ -14535,7 +14535,7 @@ When their mother is ill, all of them would exert themselves, thinking: "How may
 551.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the `hetu` (primary cause) of that?
+Why is that?
 
 551.4 etayā hi vayaṃ janitāḥ |  
 *️⃣🤟🚺⨀③(etad) ⏏️(hi) *️⃣👆⚧⨂①(asmad) 🚹⨂①🔽(ta)(janita)  
@@ -14580,7 +14580,7 @@ For, Subhūti, it is thus that the Tathāgatas, arhats, Samyaksaṃbuddhas cheri
 554.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 554.3 eṣā hi mātā janayitrī tathāgatānām arhatāṃ samyaksaṃbuddhānām |  
 *️⃣🤟🚺⨀①(etad) ⏏️(hi) 🚺⨀①(mātṛ) 🚺⨀①(janayitrī) 🚹⨂⑥(tathāgata) 🚹⨂⑥(arhat) 🚹⨂⑥(samyaksaṃbuddha)  
@@ -14680,7 +14680,7 @@ When this had been said, the Bhagavān said this to āyuṣmān Subhūti: "The f
 558.4 tat kasya hetoḥ na lujyante na pralujyante iti darśitāḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu) ⏏️(na) ?(lujyante) ⏏️(na) ?(pralujyante) ⏏️(iti) 🚹⨂①🔽(ta)(darśita)  
 that | of what | of primary cause | not | break up | not | disintegrate | thus | shown  
-What is the hetu of their being shown as neither breaking up nor crumbling away?
+Why are they shown as neither breaking up nor crumbling away?
 
 558.5 śūnyatāsvabhāvā hi subhūte pañca skandhāḥ, asvabhāvatvāt |  
 🚹⨂①🆎(śūnyatā+sva+bhāva) ⏏️(hi) 🚹⨀⓪(subhūti) 🚹⨂①(pañcan) 🚹⨂①(skandha) 🚻⨀⑤🔽(tva)🆎(na+sva+bhāva)  
@@ -15715,7 +15715,7 @@ And whatever indeed, Subhūti, is the suchness of the skandhas, that very same i
 597.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 597.4 uktaṃ hy etat subhūte tathāgatena - pañca skandhā loka iti saṃjñātāḥ iti |  
 🚻⨀①🔽(ta)(ukta) ⏏️(hi) *️⃣🤟🚻⨀①(etad) 🚹⨀⓪(subhūti) 🚹⨀③(tathāgata) 🚹⨂①(pañcan) 🚹⨂①(skandha) 🚹⨀①(loka) ⏏️(iti) 🚹⨂①🔽(ta)(saṃjñāta) ⏏️(iti)  
@@ -15865,7 +15865,7 @@ As non-mental-construction, as non-arising, as non-cessation, as non-defilement,
 601.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 601.2 aniśritāni hi devaputrā etāni lakṣaṇāni |  
 🚻⨂①🔽(ta)🆎(na+niśrita) ⏏️(hi) 🚹⨂⓪🆎(deva+putra) *️⃣🤟🚻⨂①(etad) 🚻⨂①(lakṣaṇa)  
@@ -15910,7 +15910,7 @@ These lakṣaṇas cannot be moved by the world with its devas, humans, and asur
 601.10 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 601.11 sadevamānuṣāsuro 'pi hi loka etal lakṣaṇa eva |  
 🚹⨀①🆎(sa+deva+mānuṣa+asura) ⏏️(api) ⏏️(hi) 🚹⨀①(loka) *️⃣🤟🚻⨀①(etad) 🚹⨀①(lakṣaṇa) ⏏️(eva)  
@@ -15935,7 +15935,7 @@ When this had been said, the sons of devas of the sense-realm and of the form-re
 602.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 602.2 asaṃskṛtatvād bhagavan ākāśasya nākāśaṃ kenacit sthāpitam ||  
 🚻⨀⑤🔽(tva)🆎(na+saṃskṛtatva) 🚹⨀⓪(bhagavat) 🚻⨀⑥(ākāśa) ⏏️(na) 🚻⨀①🆎(na+kāśa) *️⃣🤟🚹⨀③(kaścit) 🚻⨀①🔽(ta)(sthāpita)  
@@ -15955,7 +15955,7 @@ Whether there is an utpāda of Tathāgatas or no utpāda of Tathāgatas, these l
 602.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 602.6 yathaitāni hi sthitāni, tathā bhūtāni tathāgatenābhisaṃbudhya ākhyātāni |  
 ⏏️(yathā) *️⃣🤟🚻⨂①(etad) ⏏️(hi) 🚻⨂①🔽(ta)(sthita) ⏏️(tathā) 🚻⨂①🔽(ta)(bhūta) 🚹⨀③(tathāgata) 🔽(ya)(abhisaṃbudhyate) 🚻⨂①🔽(ta)(ākhyāta)  
@@ -16010,7 +16010,7 @@ Thinking, 'Indeed, Subhūti, this very prajñāpāramitā is the dharma-nature o
 605.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 605.2 ato hi subhūte prajñāpāramitātas tathāgatānām arhatāṃ samyaksaṃbuddhānāṃ sarvajñatāyāḥ prabhāvanā bhavati |  
 ⏏️(atas) ⏏️(hi) 🚹⨀⓪(subhūti) ⏏️(prajñāpāramitātas) 🚹⨂⑥(tathāgata) 🚹⨂⑥(arhat) 🚹⨂⑥(samyaksaṃbuddha) 🚺⨀⑥🔽(tā)(sarvajñatā) 🚺⨀①(prabhāvanā) 🟢⨀🤟▶️(bhavati)  
@@ -16257,7 +16257,7 @@ For this cannot be conceived by the mind.
 613.8 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of a primary cause  
-What is the `hetu` (primary cause) of that?
+Why is that?
 
 613.9 na hi cittaṃ vā cetanā vā caitasiko vā atra dharmaḥ pravartate |  
 ⏏️(na) ⏏️(hi) 🚻⨀①(citta) ⏏️(vā) 🚺⨀①(cetanā) ⏏️(vā) 🚹⨀①(caitasika) ⏏️(vā) ⏏️(atra) 🚹⨀①(dharma) 🔵⨀🤟▶️(pravartate)  
@@ -16372,7 +16372,7 @@ Likewise all phenomena too, Subhūti, are inconceivable, incomparable, immeasura
 616.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of a primary cause  
-What is the hetu of that?
+Why is that?
 
 616.4 rūpasya hi subhūte yā dharmatā, na tatra cittaṃ na cetanā na caitasikā dharmā na tulanā |  
 🚻⨀⑥(rūpa) ⏏️(hi) 🚹⨀⓪(subhūti) *️⃣🤟🚺⨀①(yad) 🚺⨀①🔽(tā)(dharmatā) ⏏️(na) ⏏️(tatra) 🚻⨀①(citta) ⏏️(na) 🚺⨀①(cetanā) ⏏️(na) 🚹⨂①(caitasika) 🚹⨂①(dharma) ⏏️(na) 🚺⨀①(tulanā)  
@@ -16432,7 +16432,7 @@ Vijñāna too, Subhūti, is immeasurable, and all phenomena too, Subhūti, are i
 617.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of a primary cause  
-What is the hetu of that?
+Why is that?
 
 617.6 rūpasya hi subhūte pramāṇaṃ na prajñāyate |  
 🚻⨀⑥(rūpa) ⏏️(hi) 🚹⨀⓪(subhūti) 🚻⨀①(pramāṇa) ⏏️(na) 🔵⨀🤟▶️(prajñāyate)  
@@ -16677,7 +16677,7 @@ This prajñāpāramitā, Subhūti, is present with a great task.
 622.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 622.7 atra hi subhūte sarvajñatā samāyuktā, atra pratyekabuddhabhūmiḥ samāyuktā, atra sarvaśrāvakabhūmiḥ samāyuktā |  
 ⏏️(atra) ⏏️(hi) 🚹⨀⓪(subhūti) 🚺⨀①🔽(tā)(sarvajñatā) 🚺⨀①(samāyukta) ⏏️(atra) 🚹⨀①🆎(pratyeka+buddhabhūmi) 🚺⨀①(samāyukta) ⏏️(atra) 🚺⨀①🆎(sarva+śrāvakabhūmi) 🚺⨀①(samāyukta)  
@@ -16777,7 +16777,7 @@ May bodhisattvas, mahāsattvas who are newly set out in the vehicle and have few
 626.1 api tu khalu punar bhagavan ye bodhisattvā mahāsattvā hetusaṃpannāḥ pūrvajinakṛtādhikārā dīrgharātrāvaropitakuśalamūlā bhaviṣyanti, ta imāṃ gambhīrāṃ prajñāpāramitāṃ śrutvā adhimokṣyanti |  
 ⏏️(api) ⏏️(tu) ⏏️(khalu) ⏏️(punar) 🚹⨀⓪(bhagavat) *️⃣🤟🚹⨂①(yad) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) 🚹⨂①🆎(hetu+sampanna) 🚹⨂①🆎(pūrvajina+kṛtādhikāra) 🚹⨂①🆎(dīrgha+rātra+avaropita+kuśala+mūla) 🟢⨂🤟⏭(bhavati) *️⃣🤟🚹⨂①(tad) *️⃣🤟🚺⨀②(idam) 🚺⨀②(gambhīra) 🚺⨀②🆎(prajñā+pāramitā) 🔽(tvā)(śṛṇoti) 🟢⨂🤟⏭(adhimuñcati)  
 yet | but | indeed | moreover | Bhagavan | who | bodhisattvas | mahāsattvas | endowed with primary cause | having performed service to former victors | having planted roots of wholesome merit for a long time | will be | they | this | profound | perfection of wisdom | having heard | will firmly trust  
-"Yet indeed furthermore, Bhagavān, those bodhisattvas, mahāsattvas who will be endowed with hetus, who have performed service to former victors, and who have planted roots of wholesome merit over a long period of time—they, having heard this profound prajñāpāramitā, will accept it with resolve."
+"Yet indeed furthermore, Bhagavān, those bodhisattvas, mahāsattvas who will be endowed with primary causes, who have performed service to former victors, and who have planted roots of wholesome merit over a long period of time—they, having heard this profound prajñāpāramitā, will accept it with resolve."
 
 626.2 bhagavān āha - evam etat subhūte, evam etat ||  
 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha) ⏏️(evam) *️⃣🤟🚻⨀①(etad) 🚹⨀⓪(subhūti) ⏏️(evam) *️⃣🤟🚻⨀①(etad)  
@@ -16879,7 +16879,7 @@ by which | indeed | however | Subhūti | by bodhisattva | by mahāsattva | in th
 634.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the `hetu` (primary cause) of that?
+Why is that?
 
 634.3 tathā hi asyāṃ asyāṃ gambhīrāyāṃ prajñāpāramitāyāṃ bhāṣyamāṇāyāṃ bhavati kāṅkṣāyitatvam, bhavati dhandhāyitatvam, bhavati cittasyāvalīnateti ||  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚺⨀⑦(idam) *️⃣🤟🚺⨀⑦(idam) 🚺⨀⑦(gambhīra) 🚺⨀⑦🆎(prajñā+pāramitā) 🚺⨀⑦🔽(māna)(bhāṣamāṇa) 🟢⨀🤟▶️(bhavati) ?(kāṅkṣāyitatvam) 🟢⨀🤟▶️(bhavati) 🚺⨀④🆎(dhan+dhā) 🚻⨀①🔽(tva)(itatva) 🟢⨀🤟▶️(bhavati) 🚻⨀⑥(citta) 🚹⨂②(āvali) ⏏️(atas) ⏏️(iti)  
@@ -16894,7 +16894,7 @@ again | furthermore | Subhūti | by which | by bodhisattva | by mahāsattva | th
 635.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 635.3 evaṃ hy etat subhūte bhavati - yena pūrvaṃ na saṃparipṛṣṭā bhavatīyaṃ prajñāpāramitā, na saṃparipṛcchitā, na saṃparipraśnīkṛtā, na cānuvartitā bhavati, tasya kaṃcit kālaṃ chando 'nuvartate asyāṃ gambhīrāyāṃ prajñāpāramitāyāṃ śravaṇāya, kaṃcit kālaṃ chando na bhavati |  
 ⏏️(evam) ⏏️(hi) *️⃣🤟🚻⨀①(etad) 🚹⨀⓪(subhūti) 🟢⨀🤟▶️(bhavati) *️⃣🤟🚹⨀③(yad) ⏏️(pūrvam) ⏏️(na) 🚺⨀①(samparipṛṣṭa) 🚻⨀①🆎(bhavatī+yad) 🚺⨀①🆎(prajñā+pāramitā) ⏏️(na) 🚺⨀①(saṃparipṛcchita) ⏏️(na) 🚺⨀①(saṃparipraśnīkṛta) ⏏️(na) ⏏️(ca) 🚺⨀①(anuvartita) 🟢⨀🤟▶️(bhavati) *️⃣🤟🚹⨀⑥(tad) *️⃣🤟🚹⨀②(kaścit) 🚹⨀②(kāla) 🚹⨀①(chanda) 🔵⨀🤟▶️(anuvartate) *️⃣🤟🚺⨀⑦(idam) 🚺⨀⑦(gambhīra) 🚺⨀⑦🆎(prajñā+pāramitā) 🚻⨀④(śravaṇa) *️⃣🤟🚹⨀②(kaścit) 🚹⨀②(kāla) 🚹⨀①(chanda) ⏏️(na) 🟢⨀🤟▶️(bhavati)  
@@ -16969,7 +16969,7 @@ just as | even | for instance | Subhūti | woman | or | man | or | unbaked | wit
 639.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 639.3 yathāpi nāma tadaparipakvatvād dhaṭasya, sa bhūmiparyavasāna eva bhaviṣyatīti |  
 ⏏️(yathāpi) ⏏️(nāma) *️⃣🤟🚻⨀①(tad) 🚻⨀⑤🔽(tva)🆎(na+paripakva) 🚹⨀⑥(dhaṭa) *️⃣🤟🚹⨀①(tad) 🚹⨀①🆎(bhūmi+pariavasa) 🚹⨀①(āna) ⏏️(eva) 🟢⨀🤟⏭(bhavati) ⏏️(iti)  
@@ -17009,7 +17009,7 @@ Just as, for instance, Subhūti, if a woman or a man were to carry water in a we
 640.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 640.5 yathāpi nāma suparipakvatvāddhaṭasya |  
 ⏏️(yathāpi) ⏏️(nāma) 🚻⨀⑤🔽(tva)(suparipakvatva) 🚹⨀⑥(dhaṭa)  
@@ -17089,7 +17089,7 @@ In just the same way indeed, Subhūti, a bodhisattva mahāsattva who has śraddh
 644.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 644.2 evaṃ hy etat subhūte bhavati - yato 'sya bodhisattvasya mahāsattvasyāsti śraddhā, asti kṣāntiḥ, asti ruciḥ, asti chandaḥ, asti vīryam, asty apramādaḥ, asty adhimuktiḥ asty adhyāśayaḥ, asti tyāgaḥ, asti gauravam, asti asti prītiḥ, asti prāmodyam, asti prasādaḥ, asti prema, asty anikṣiptadhuratā anuttarāṃ samyaksaṃbodhim abhisaṃboddhum |  
 ⏏️(evam) ⏏️(hi) *️⃣🤟🚻⨀①(etad) 🚹⨀⓪(subhūti) 🟢⨀🤟▶️(bhavati) ⏏️(yatas) *️⃣🤟🚹⨀⑥(idam) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) 🟢⨀🤟▶️(asti) 🚺⨀①(śraddhā) 🟢⨀🤟▶️(asti) 🚺⨀①(kṣānti) 🟢⨀🤟▶️(asti) 🚺⨀①(ruci) 🟢⨀🤟▶️(asti) 🚹⨀①(chanda) 🟢⨀🤟▶️(asti) 🚻⨀①(vīrya) 🟢⨀🤟▶️(asti) 🚹⨀①🆎(na+pramāda) 🟢⨀🤟▶️(asti) 🚺⨀①(adhimukti) 🟢⨀🤟▶️(asti) 🚹⨀①(adhyāśaya) 🟢⨀🤟▶️(asti) 🚹⨀①(tyāga) 🟢⨀🤟▶️(asti) 🚻⨀①(gaurava) 🟢⨀🤟▶️(asti) 🟢⨀🤟▶️(asti) 🚺⨀①(prīti) 🟢⨀🤟▶️(asti) 🚻⨀①(prāmodya) 🟢⨀🤟▶️(asti) 🚹⨀①(prasāda) 🟢⨀🤟▶️(asti) 🚻⨀①(preman) 🟢⨀🤟▶️(asti) 🚺⨀①🔽(tā)(anikṣiptadhuratā) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔽(tum)(abhisaṃbudhyate)  
@@ -17149,7 +17149,7 @@ Even so, Subhūti, it should be known thus: this bodhisattva will sink midway al
 646.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 646.4 yathāpi nāma prajñāpāramitayā aparigṛhītatvād upāyakauśalyena ca virahitatvāt |  
 ⏏️(yathāpi) ⏏️(nāma) 🚺⨀③🆎(prajñā+pāramitā) 🚻⨀⑤🔽(tva)🆎(na+parigṛhīta) 🚻⨀③🆎(upāya+kauśalya) ⏏️(ca) 🚻⨀⑤🔽(tva)(virahitatva)  
@@ -17191,7 +17191,7 @@ The fifteenth chapter, the chapter of the devas
 651.1 atha khalv āyuṣmān subhūtir bhagavantam etad avocat - ādikarmikeṇa bhagavan bodhisattvena mahāsattvena kathaṃ prajñāpāramitāyāṃ sthātavyaṃ kathaṃ śikṣitavyam?  
 ⏏️(atha) ⏏️(khalu) 🚹⨀①(āyuṣmat) 🚹⨀①(subhūti) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) 🚹⨀③🆎(ādi+karmika) 🚹⨀⓪(bhagavat) 🚹⨀③(bodhisattva) 🚹⨀③(mahāsattva) ⏏️(katham) 🚺⨀⑦🆎(prajñā+pāramitā) 🚻⨀①🔽(tavya)(sthātavya) ⏏️(katham) 🚻⨀①🔽(tavya)(śikṣitavya)  
 then | indeed | āyuṣmān | Subhūti | Bhagavān | this | said | by a beginner | Bhagavan | by a bodhisattva | by a mahāsattva | how | in the perfection of wisdom | to be stood | how | to be trained  
-Then indeed āyuṣmān Subhūti said this to the Bhagavān: "How, Bhagavān, is the `prajñāpāramitā` (perfection of wisdom) to be stood in and how is training to be undertaken by a beginner bodhisattva mahāsattva?"
+Then indeed āyuṣmān Subhūti said this to the Bhagavān: "How, Bhagavān, is the `prajñāpāramitā` (perfection of wisdom) to be stood in and how is progress to be undertaken by a beginner bodhisattva mahāsattva?"
 
 651.2 evam ukte bhagavān āyuṣmantaṃ subhūtim etad avocat - iha subhūte ādikarmikeṇa bodhisattvena mahāsattvena prajñāpāramitāyāṃ śikṣitukāmena kalyāṇamitrāṇi sevitavyāni bhaktavyāni paryupāsitavyāni |  
 ⏏️(evam) 🚻⨀⑦🔽(ta)(ukta) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(subhūti) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) ⏏️(iha) 🚹⨀⓪(subhūti) 🚹⨀③🆎(ādi+karmika) 🚹⨀③(bodhisattva) 🚹⨀③(mahāsattva) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀③(śikṣitukāma) 🚻⨂①🆎(kalyāṇa+mitra) 🚻⨂①🔽(tavya)(sevitavya) 🚻⨂①🔽(tavya)(bhaktavya) 🚻⨂①🔽(tavya)(paryupāsitavya)  
@@ -17226,7 +17226,7 @@ And do not, kulaputra, apprehend unsurpassed samyaksaṃbodhi in terms of `vijñ
 652.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the `hetu` (primary cause) of that?
+Why is that?
 
 652.5 aparāmṛṣṭā hi kulaputra sarvajñatā |  
 🚺⨀①🔽(ta)🆎(na+parāmṛṣṭa) ⏏️(hi) 🚹⨀⓪🆎(kula+putra) 🚺⨀①🔽(tā)(sarvajñatā)  
@@ -17256,7 +17256,7 @@ And do not, kulaputra, apprehend unsurpassed samyaksaṃbodhi in terms of vijñ�
 653.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 653.5 aparāmṛṣṭā hi kulaputra sarvajñatā |  
 🚺⨀①🔽(ta)🆎(na+parāmṛṣṭa) ⏏️(hi) 🚹⨀⓪🆎(kula+putra) 🚺⨀①🔽(tā)(sarvajñatā)  
@@ -17461,7 +17461,7 @@ Subhūti said: "If, Bhagavān, just as rūpa is, so are vedanā, saṃjñā, sa�
 658.10 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 658.11 na hy atra bhagavan kaścid vikalpaḥ |  
 ⏏️(na) ⏏️(hi) ⏏️(atra) 🚹⨀⓪(bhagavat) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(vikalpa)  
@@ -17636,7 +17636,7 @@ Just as ākāśa is not come, not gone, unmade, unaltered, unconstructed, unesta
 663.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 663.4 yā subhūte rūpasya śūnyatā, na sā āgacchati vā gacchati vā |  
 *️⃣🤟🚺⨀①(yad) 🚹⨀⓪(subhūti) 🚻⨀⑥(rūpa) 🚺⨀①(śūnyatā) ⏏️(na) *️⃣🤟🚺⨀①(tad) 🟢⨀🤟▶️(āgacchati) ⏏️(vā) 🟢⨀🤟▶️(gacchati) ⏏️(vā)  
@@ -17661,7 +17661,7 @@ In just the same way indeed, Subhūti, whatever is the śūnyatā of all dharmas
 663.8 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 663.9 śūnyatāgatikā hi subhūte sarvadharmāḥ |  
 🚹⨂①🆎(śūnyatā+gatika) ⏏️(hi) 🚹⨀⓪(subhūti) 🚹⨂①🆎(sarva+dharma)  
@@ -17976,7 +17976,7 @@ It is not even connected with the stage of a Buddha, nor even connected for the 
 669.10 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 669.11 sarvadharmāsaṃnaddho batāyaṃ subhūte saṃnāho bodhisattvasya mahāsattvasya mahāsaṃnāhasaṃnaddhasya ||  
 🚹⨀①🔽(ta)🆎(sarva+dharma+na+saṃnaddha) ⏏️(bata) *️⃣🤟🚹⨀①(idam) 🚹⨀⓪(subhūti) 🚹⨀①(saṃnāha) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) 🚹⨀⑥🔽(ta)🆎(mahā+saṃnāha+saṃnaddha)  
@@ -18041,7 +18041,7 @@ For no one has cultivated that, nor even does anyone cultivate it, nor even will
 671.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 671.5 na hi bhagavan prajñāpāramitāyāṃ na kaścid dharmaḥ pariniṣpannaḥ |  
 ⏏️(na) ⏏️(hi) 🚹⨀⓪(bhagavat) 🚺⨀⑦🆎(prajñā+pāramitā) ⏏️(na) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(dharma) 🚹⨀①(pariniṣpanna)  
@@ -18111,7 +18111,7 @@ This is to be known, Subhūti: even in former times, the prajñāpāramitā was 
 672.7 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 672.8 tathā hi subhūte gambhīrāyāṃ prajñāpāramitāyāṃ bhāṣyamāṇāyāṃ notrasyati na saṃtrasyati na saṃtrāsam āpadyate ||  
 ⏏️(tathā) ⏏️(hi) 🚹⨀⓪(subhūti) 🚺⨀⑦(gambhīra) 🚺⨀⑦🆎(prajñā+pāramitā) 🚺⨀⑦🔽(māna)(bhāṣamāṇa) ⏏️(na) 🔵⨀🤟▶️(utrasyate) ⏏️(na) 🟢⨀🤟▶️(saṃtrasati) ⏏️(na) 🚹⨀②(saṃtrāsa) 🔵⨀🤟▶️(āpadyate)  
@@ -18146,7 +18146,7 @@ And indeed, Subhūti, whatever investigation there is with a continuity sloping 
 674.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 674.2 aprameyā hi subhūte sarvajñatā, apramāṇā hi subhūte sarvajñatā |  
 🚺⨀①🔽(ya)🆎(na+prameya) ⏏️(hi) 🚹⨀⓪(subhūti) 🚺⨀①🔽(tā)(sarvajñatā) 🚺⨀①🔽(māna)🆎(na+pramāṇa) ⏏️(hi) 🚹⨀⓪(subhūti) 🚺⨀①🔽(tā)(sarvajñatā)  
@@ -18176,7 +18176,7 @@ it cannot be fully awakened to by form, nor by vedanā, nor by saṃjñā, nor b
 675.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 675.2 rūpam eva hi subhūte sarvajñatā |  
 🚻⨀①(rūpa) ⏏️(eva) ⏏️(hi) 🚹⨀⓪(subhūti) 🚺⨀①🔽(tā)(sarvajñatā)  
@@ -18373,7 +18373,7 @@ Then indeed Indra of the devas, Brahmā Sahāpati, and those sons of the devas m
 682.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the `hetu` (primary cause) of that?
+Why is that?
 
 682.3 tathā hi bhagavan yaṃ yam evāyam āryasubhūtiḥ sthaviro dharmaṃ deśayati, taṃ tam eva dharmaṃ śūnyatām ārabhya deśayati ||  
 ⏏️(tathā) ⏏️(hi) 🚹⨀⓪(bhagavat) *️⃣🤟🚹⨀②(yad) *️⃣🤟🚹⨀②(yad) ⏏️(eva) *️⃣🤟🚹⨀①(idam) 🚹⨀①(āryasubhūti) 🚹⨀①(sthavira) 🚹⨀②(dharma) 🟢⨀🤟▶️(deśayati) *️⃣🤟🚹⨀②(tad) *️⃣🤟🚹⨀②(tad) ⏏️(eva) 🚹⨀②(dharma) 🚺⨀②(śūnyatā) 🔽(ya)(ārabhate) 🟢⨀🤟▶️(deśayati)  
@@ -18413,7 +18413,7 @@ From the very beginning indeed the sthavira Subhūti is born after the suchness 
 683.7 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 683.8 yā hi tathāgatatathatā, sā sarvadharmatathatā |  
 *️⃣🤟🚺⨀①(yad) ⏏️(hi) ⏏️(tathā) 🚺⨀①🆎(na+gata+tathatā) *️⃣🤟🚺⨀①(tad) 🚺⨀①🆎(sarvadharman+tathatā)  
@@ -18478,7 +18478,7 @@ And just as the suchness of the Tathāgata, being without alteration and free fr
 685.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 685.2 yā ca tathāgatatathatā, yā ca sarvadharmatathatā, ekaivaiṣā tathatā advayādvaidhīkārā advayatathatā |  
 *️⃣🤟🚺⨀①(yad) ⏏️(ca) ⏏️(tathā) 🚺⨀①🆎(na+gata+tathatā) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①🆎(sarvadharman+tathatā) *️⃣🤟🚹⨀①(eka) ⏏️(eva) *️⃣🤟🚺⨀①(etad) 🚺⨀①(tathatā) 🚻⨀⑤🆎(na+dvaya) 🚺⨀①(vaidha) 🚹⨂①(ikāra) 🚺⨀①🆎(na+dvaya+tathatā)  
@@ -18648,7 +18648,7 @@ again | moreover | Subhūti | sthavira | not | form | born after | not | feeling
 690.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 690.3 tathā hi te dharmā na saṃvidyante nopalabhyante yair anujāyeta, ye cānujāyeran |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨂①(tad) 🚹⨂①(dharma) ⏏️(na) 🔵⨂🤟▶️(saṃvidyate) ⏏️(na) 🔵⨂🤟▶️(upalambhyate) *️⃣🤟🚹⨂③(yad) 🔴⨀🤟⏯(anujāyate) *️⃣🤟🚹⨂①(yad) ⏏️(ca) 🔵⨂🤟⏯(anujāyate)  
@@ -18683,7 +18683,7 @@ Moreover, indeed, while this exposition of suchness was being expounded, the min
 692.1 atha khalv āyuṣmān śāriputras teṣāṃ bodhisattvānām anupādāyāsravebhyaś cittāni vimuktāni viditvā bhagavantam etad avocat - ko bhagavan hetuḥ kaḥ pratyayo yad eteṣāṃ bodhisattvānām anupādāyāsravebhyaś cittāni vimuktāni?  
 ⏏️(atha) ⏏️(khalu) 🚹⨀①(āyuṣmat) 🚹⨀①(śāriputra) *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥(bodhisattva) 🔽(ya)🆎(na+upādadāti+tvā) 🚹⨂⑤🆎(na+srava) 🚻⨂②(citta) 🚻⨂②🔽(ta)(vimukta) 🔽(tvā)(vindati) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) *️⃣🤟🚹⨀①(kim) 🚹⨀⓪(bhagavat) 🚹⨀①(hetu) *️⃣🤟🚹⨀①(kim) 🚹⨀①(pratyaya) *️⃣🤟🚻⨀①(yad) *️⃣🤟🚹⨂⑥(etad) 🚹⨂⑥(bodhisattva) 🔽(ya)🆎(na+upādadāti+tvā) 🚹⨂⑤🆎(na+srava) 🚻⨂①(citta) 🚻⨂①🔽(ta)(vimukta)  
 then | indeed | āyuṣmān | Śāriputra | of those | of bodhisattvas | without fuel | from defilements | minds | freed | having known | Bhagavān | this | said | what | Bhagavan | primary cause | what | cause | that | of these | of bodhisattvas | without fuel | from defilements | minds | freed  
-Then indeed āyuṣmān Śāriputra, knowing that the `cittas` (minds) of those bodhisattvas had been freed from āsravas without fuel, said this to the Bhagavān: "What, Bhagavān, is the hetu, what is the `pratyaya` (cause), that the cittas of these bodhisattvas were freed from āsravas without fuel?"
+Then indeed āyuṣmān Śāriputra, knowing that the `cittas` (minds) of those bodhisattvas had been freed from āsravas without fuel, said this to the Bhagavān: "What, Bhagavān, is the primary cause, what is the cause, that the cittas of these bodhisattvas were freed from āsravas without fuel?"
 
 692.2 bhagavān āha - etaiḥ śāriputra bodhisattvaiḥ pañcabuddhaśatāni paryupāsitāni, sarvatra ca dānaṃ dattaṃ śīlaṃ rakṣityaṃ kṣāntyā saṃpāditaṃ vīryam ārabdhaṃ dhyānāny utpāditāni |  
 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha) *️⃣🤟🚹⨂③(etad) 🚹⨀⓪(śāriputra) 🚹⨂③(bodhisattva) 🚻⨂①🆎(pañca+buddha+śata) 🚻⨂①🔽(ta)(paryupāsita) ⏏️(sarvatra) ⏏️(ca) 🚻⨀①(dāna) 🚻⨀①🔽(ta)(datta) 🚻⨀①(śīla) 🚻⨀①🔽(ya)(rakṣitya) 🚺⨀③(kṣānti) 🚻⨀①🔽(ta)(saṃpādita) 🚻⨀①(vīrya) 🚻⨀①🔽(ta)(ārabdha) 🚻⨂①(dhyāna) 🚻⨂①🔽(ta)(utpādita)  
@@ -18758,7 +18758,7 @@ Both injured and harmed would it be, Bhagavān, and having fallen in Jambūdvīp
 694.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 694.6 evaṃ hy etad bhagavan bhavati - yad asya mahāṃś cātmabhāvo bhavati, pakṣau cāsya na bhavataḥ, uccāc ca prapatati ||  
 ⏏️(evam) ⏏️(hi) *️⃣🤟🚻⨀①(etad) 🚹⨀⓪(bhagavat) 🟢⨀🤟▶️(bhavati) *️⃣🤟🚻⨀①(yad) *️⃣🤟🚹⨀⑥(idam) 🚹⨀①(mahat) ⏏️(ca) 🚹⨀①(ātmabhāva) 🟢⨀🤟▶️(bhavati) 🚹⨁①(pakṣa) ⏏️(ca) *️⃣🤟🚹⨀⑥(idam) ⏏️(na) 🟢⨁🤟▶️(bhavati) 🚻⨀⑤(ucca) ⏏️(ca) 🟢⨀🤟▶️(prapatati)  
@@ -18813,7 +18813,7 @@ From this it should be known: 'This one will stand on Śrāvakabhūmi or on the 
 696.7 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 696.8 evaṃ hy etac chāriputra bhavati - yatprajñāpāramitayā aparigṛhītaḥ upāyakauśalyena ca virahito bhavati ||  
 ⏏️(evam) ⏏️(hi) *️⃣🤟🚻⨀①(etad) 🚹⨀⓪(śāriputra) 🟢⨀🤟▶️(bhavati) 🚺⨀③🆎(yat+prajñā+pāramitā) 🚹⨀①🔽(ta)🆎(na+parigṛhīta) 🚻⨀③🆎(upāya+kauśalya) ⏏️(ca) 🚹⨀①🔽(ta)(virahita) 🟢⨀🤟▶️(bhavati)  
@@ -18893,7 +18893,7 @@ and how is unsurpassed samyaksaṃbodhi exceedingly hard to attain to fully awak
 699.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 699.5 śūnyatvād bhagavan sarvadharmāṇām |  
 🚻⨀⑤🔽(tva)(śūnyatva) 🚹⨀⓪(bhagavat) 🚹⨂⑥🆎(sarva+dharma)  
@@ -18963,7 +18963,7 @@ Unsurpassed samyaksaṃbodhi is exceedingly hard to attain to fully awaken to.
 701.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 701.4 na hy āyuṣman subhūte ākāśasyaivaṃ bhavati - aham anuttarāṃ samyaksaṃbodhim abhisaṃbhotsye iti |  
 ⏏️(na) ⏏️(hi) 🚹⨀⓪(āyuṣmat) 🚹⨀⓪(subhūti) 🚻⨀⑥(ākāśa) ⏏️(evam) 🟢⨀🤟▶️(bhavati) *️⃣👆⚧⨀①(asmad) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔴⨀👆⏭(abhisaṃbudhyate) ⏏️(iti)  
@@ -18978,7 +18978,7 @@ And it is in this way, āyuṣmān Subhūti, that these phenomena are to be full
 701.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 701.7 ākāśasamā hy āyuṣman subhūte sarvadharmāḥ |  
 *️⃣🤟🚹⨂①🆎(ākāśa+sama) ⏏️(hi) 🚹⨀⓪(āyuṣmat) 🚹⨀⓪(subhūti) 🚹⨂①🆎(sarva+dharma)  
@@ -19478,7 +19478,7 @@ Thus, having stood in the `satyas` (truths), and so forth up to entering into th
 714.6 tasyaivaṃ spṛhayata evaṃ śikṣamāṇasyānāvaraṇaṃ rūpaṃ yāvad dharmasthitir anāvaraṇā bhaviṣyatīti ||  
 *️⃣🤟🚹⨀⑥(tad) ⏏️(evam) 🚹⨀⑥🔽(at)(spṛhayat) ⏏️(evam) 🚻⨀①🆎(śikṣa+mānasya+na+āvaraṇa) 🚻⨀①(rūpa) ⏏️(yāvat) 🚺⨀①🆎(dharma+sthiti) 🚺⨀①🆎(na+āvaraṇa) 🟢⨀🤟⏭(bhavati) ⏏️(iti)  
 of him | thus | of one aspiring | thus | of one training, unobstructed | form | up to | enduring of phenomena | unobstructed | will become | thus  
-For him, thus aspiring and thus training, rūpa will be unobstructed, and so forth up to the sthiti of phenomena will be unobstructed."
+For him, thus aspiring and thus progress, rūpa will be unobstructed, and so forth up to the sthiti of phenomena will be unobstructed."
 
 715.1 āryāṣṭasāhasrikāyāṃ prajñāpāramitāyāṃ tathatāparivarto nāma ṣoḍaśaḥ ||  
 🚺⨀⑦🆎(ārya+aṣṭa+sāhasrika) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀①🆎(tathatā+parivarta) ⏏️(nāma) 🚹⨀①(ṣoḍaśa)  
@@ -19705,7 +19705,7 @@ And indeed, those eighty thousand families of worms that arise in the bodies of 
 724.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the `hetu` (primary cause) of that?
+Why is that?
 
 724.7 tathā hi tasya tāni kuśalamūlāni sarvalokābhyudgatāni bhavanti ||  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨀⑥(tad) *️⃣🤟🚻⨂①(tad) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①🔽(ta)🆎(sarva+loka+abhyudgata) 🟢⨂🤟▶️(bhavati)  
@@ -19930,7 +19930,7 @@ thus | even | having stood | thus | having practised | thus | indeed | effort | 
 732.2 tathā avavādānuśāsanyāṃ sthitais tathā śikṣamāṇaiḥ sarvajñatā nānuprāptā |  
 ⏏️(tathā) 🚺⨀⑦🆎(avavāda+anuśāsana) 🚹⨂③🔽(ta)(sthita) ⏏️(tathā) 🚹⨂③🔽(māna)(śikṣamāṇa) 🚺⨀①🔽(tā)(sarvajñatā) ⏏️(na) 🚺⨀①(anuprāpta)  
 thus | in admonition and instruction | by those standing | thus | by those training | state of All Knowing | not | attained  
-Standing thus in the admonition and instruction, training thus, they have not attained the state of being Sarvajña.
+Standing thus in the admonition and instruction, progressing thus, they have not attained the state of being Sarvajña.
 
 732.3 kutaḥ punas tvam anuttarāṃ samyaksaṃbodhim anuprāpsyasīti?  
 ⏏️(kutas) 🚻⨀①(punas) *️⃣🤘⚧⨀①(yuṣmad) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔴⨀👆⏮(anuprāpyate) 🟢⨀🤘▶️(asti) ⏏️(iti)  
@@ -19985,7 +19985,7 @@ he does not mentally construct a saṃjñā of `vijñāna` (consciousness) and d
 734.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 734.5 tathā hi avinivartanīyo bodhisattvo mahāsattvaḥ svalakṣaṇaśūnyair dharmair bodhisattvanyāmāvakrāntaḥ |  
 ⏏️(tathā) ⏏️(hi) 🚹⨀①🔽(anīya)🆎(na+vinivartanīya) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨂③🆎(sva+lakṣaṇa+śūnya) 🚹⨂③(dharma) 🚹⨂①🆎(bodhisattva+nyāma) 🚹⨀①🔽(ta)(avakrānta)  
@@ -20165,7 +20165,7 @@ They would rather undergo death, but indeed they never oppress others.
 739.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 739.7 tathā hi taiḥ satpuruṣair mahāpuruṣair atipuruṣaiḥ puruṣapravaraiḥ puruṣaśobhanaiḥ puruṣarṣabhaiḥ puruṣodāraiḥ puruṣaśauṭīraiḥ puruṣapuṃgavaiḥ puruṣadhuryaiḥ puruṣapadmaiḥ puruṣapuṇḍarīkaiḥ puruṣājāneyaiḥ puruṣanāgaiḥ puruṣasiṃhaiḥ puruṣadamyasārathibhiḥ sarvasattvāḥ paramasukhe niyojayitavyāḥ |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨂③(tad) 🚹⨂③🆎(sat+puruṣa) 🚹⨂③🆎(mahā+puruṣa) 🚹⨂③(atipuruṣa) 🚹⨂③🆎(puruṣa+pravara) 🚹⨂③🆎(puruṣa+śobhana) 🚹⨂③(puruṣarṣabha) 🚹⨂③🆎(puruṣa+udāra) 🚹⨂③🆎(puruṣa+śauṭīra) 🚹⨂③🆎(puruṣa+puṃgava) 🚺⨀①🆎(puruṣa+dhur) *️⃣🤟🚹⨂③(yad) 🚹⨂③🆎(puruṣa+padma) 🚹⨂③🆎(puruṣa+puṇḍarīka) 🚹⨂③🆎(puruṣa+ājāneya) 🚹⨂③🆎(puruṣa+nāga) 🚹⨂③🆎(puruṣa+siṃha) 🚹⨂③🆎(puruṣa+damya+sārathi) 🚹⨂①🆎(sarva+sattva) 🚻⨀⑦🆎(parama+sukha) 🚹⨂①🔽(tavya)(niyojayitavya)  
@@ -20440,7 +20440,7 @@ He is not to be led by others, and cannot be crushed on his own stage.
 748.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 748.3 tathā hi sa sthito 'saṃhāryeṇa cittenāsaṃhāryeṇa jñānena samanvāgato bhavati |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨀①(tad) 🚹⨀①🔽(ta)(sthita) 🚻⨀③🔽(ya)🆎(na+saṃhārya) 🚻⨀③(citta) 🚻⨀③🔽(ya)🆎(na+saṃhārya) 🚻⨀③(jñāna) 🚹⨀①🔽(ta)(samanvāgata) 🟢⨀🤟▶️(bhavati)  
@@ -20515,7 +20515,7 @@ this bodhisattva, this mahāsattva, stands on the irreversible bodhisattva stage
 750.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 750.4 tathā hyasya te ākārās tāni liṅgāni tāni nimittāni saṃvidyante, yāni avinivartanīyasya bodhisattvasya mahāsattvasya |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨀⑥(idam) *️⃣🤟🚹⨂①(tad) 🚹⨂①(ākāra) *️⃣🤟🚻⨂①(tad) 🚻⨂①(liṅga) *️⃣🤟🚻⨂①(tad) 🚻⨂①(nimitta) 🔵⨂🤟▶️(saṃvidyate) *️⃣🤟🚻⨂①(yad) 🚹⨀⑥🔽(anīya)🆎(na+vinivartanīya) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva)  
@@ -20580,7 +20580,7 @@ The Bhagavān said: "Even when a śrāvaka is teaching the Dharma, Subhūti, he 
 753.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 753.5 tathā hi tena bodhisattvena mahāsattvenānutpattikeṣu dharmeṣu kṣāntiḥ pratilabdhā |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨀③(tad) 🚹⨀③(bodhisattva) 🚹⨀③(mahāsattva) 🚹⨂⑦🔽(ka)🆎(na+utpatti) 🚹⨂⑦(dharma) 🚺⨀①(kṣānti) 🚺⨀①🔽(ta)(pratilabdha)  
@@ -22204,7 +22204,7 @@ Then indeed those golden flowers remained suspended, unsupported, in mid-air alo
 815.1 atha khalv āyuṣmān ānanda utthāyāsanād ekāṃsam uttarāsaṅgaṃ kṛtvā dakṣiṇaṃ jānumaṇḍalaṃ pṛthivyāṃ pratiṣṭhāpya yena bhagavāṃs tenāñjaliṃ praṇamya bhagavantam etad avocat - ko bhagavan hetuḥ, kaḥ pratyayaḥ smitasya prāduṣkaraṇāya?  
 ⏏️(atha) ⏏️(khalu) 🚹⨀①(āyuṣmat) 🟢⨀🤟🔄(andati) 🔽(ya)(uttiṣṭhati) 🚻⨀⑤(āsana) *️⃣🤟🚹⨀①(eka) 🚹⨀②(aṃsa) *️⃣🤟🚺⨀①(uttara) 🚹⨀②🆎(na+saṅga) 🔽(tvā)(karoti) *️⃣🤟🚻⨀②(dakṣiṇa) 🚻⨀②🆎(jānu+maṇḍala) 🚺⨀⑦(pṛthivī) 🔽(ya)(pratiṣṭhāpayati) ⏏️(yena) 🚹⨀①(bhagavat) ⏏️(tena) 🚹⨀②(añjali) 🔽(ya)(praṇamati) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) *️⃣🤟🚹⨀①(kim) 🚹⨀⓪(bhagavat) 🚹⨀①(hetu) *️⃣🤟🚹⨀①(kim) 🚹⨀①(pratyaya) 🚻⨀⑥(smita) 🚻⨀④(prāduṣkaraṇa)  
 then | indeed | āyuṣmān | Ānanda | having risen | from the seat | one | shoulder | upper | robe | having arranged | right | kneecap | on the ground | having placed | where | Bhagavān | towards there | joined palms | having offered | Bhagavān | this | said | what | Bhagavan | primary cause | what | cause | of the smile | for the manifestation  
-Then indeed āyuṣmān Ānanda rose from his seat, arranged his upper robe over one shoulder, placed his right knee on the ground, raised his joined palms toward where Bhagavān was, and said this to Bhagavān: "What, Bhagavān, is the `hetu` (primary cause), what is the pratyaya for the manifestation of a smile?
+Then indeed āyuṣmān Ānanda rose from his seat, arranged his upper robe over one shoulder, placed his right knee on the ground, raised his joined palms toward where Bhagavān was, and said this to Bhagavān: "What, Bhagavān, is the primary cause, what is the cause for the manifestation of a smile?
 
 815.2 nāhetukaṃ nāpratyayaṃ tathāgatā arhantaḥ samyaksaṃbuddhāḥ smitaṃ prāduṣkurvanti |  
 ⏏️(na) 🚻⨀②🆎(na+hetuka) ⏏️(na) 🚻⨀②🆎(na+pratyaya) 🚹⨂①(tathāgata) 🚹⨂①(arhat) 🚹⨂①(samyaksaṃbuddha) 🚻⨀②(smita) 🟢⨂🤟▶️(prāduṣkaroti)  
@@ -22421,7 +22421,7 @@ At the time in which a bodhisattva, a mahāsattva, dwells by means of the samād
 825.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the `hetu` (primary cause) of that?
+"Why is that?
 
 825.2 evam ārūḍhakuśalamūladharmasamanvāgato hi bodhisattvo mahāsattvaḥ - paripākasyāyaṃ kālaḥ, nāyaṃ kālaḥ sākṣātkriyāyā iti pratyavekṣate |  
 ⏏️(evam) 🚻⨀⑤🆎(ārūḍha+kuśala+mūla+dharma+sa+manu+āgā) ⏏️(hi) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨀⑥(paripāka) *️⃣🤟🚹⨀①(idam) 🚹⨀①(kāla) 🚺⨀⑦(na) 🚹⨀①(kāla) 🚺⨀⑥(sākṣātkriyā) ⏏️(iti) 🔵⨀🤟▶️(pratyavekṣate)  
@@ -22496,7 +22496,7 @@ Subhūti said: "Indeed not so, Bhagavān.
 830.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 830.4 tathā hi bhagavaṃs tasya puruṣasya tanmātāpitṛputradāram aparityaktam, ādhyātmikaś ca bāhyaś ca balavān saṃbhāraḥ |  
 ⏏️(tathā) ⏏️(hi) 🚹⨀⓪(bhagavat) *️⃣🤟🚹⨀⑥(tad) 🚹⨀⑥(puruṣa) *️⃣🤟🚻⨀①(tad) 🚻⨀①🆎(mātā+pitṛ+putra+dāra) 🚻⨀①🆎(na+parityakta) 🚹⨀①(ādhyātmika) ⏏️(ca) 🚹⨀①(bāhya) ⏏️(ca) 🚹⨀①(balavat) 🚹⨀①(saṃbhāra)  
@@ -22526,7 +22526,7 @@ When this had been said, Bhagavān said this to āyuṣmān Subhūti: "In just t
 831.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 831.3 tathā hy asya balavattamā dṛḍhatamāś ca parigrāhakāḥ, yad uta prajñāpāramitopāyakauśalyaṃ ca |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨀⑥(idam) 🚹⨂①(balavattama) 🚹⨂①🔽(tama)🆎(dṛḍha+tama) ⏏️(ca) 🚹⨂①(parigrāhaka) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚻⨀①🆎(prajñā+pāramitā+upāya+kauśalya) ⏏️(ca)  
@@ -22576,7 +22576,7 @@ And he does not fall into śūnyatā, or into signlessness, or into wishlessness
 833.3 tadyathāpi nāma subhūte balavāniṣvastrācārya iṣvastraśikṣāyāṃ suśikṣitaḥ supariniṣṭhitaḥ |  
 ⏏️🆎(tad+yathā) ⏏️(api) ⏏️(nāma) 🚹⨀⓪(subhūti) 🚹⨀①(balavat) 🚹⨂①(iṣvastra) 🚹⨀①(ācārya) 🚻⨀①(iṣu) 🚺⨀⑦🆎(astra+śikṣā) 🚹⨀①(suśikṣita) 🚹⨀①🔽(ta)🆎(sū+pariniṣṭhita)  
 just as | also | indeed | Subhūti | strong | of archery | ācārya | arrow | in training of weapons | well trained | thoroughly accomplished  
-Even just as, namely, Subhūti, a strong archery ācārya is well-trained and thoroughly accomplished in the training of archery.
+Even just as, namely, Subhūti, a strong archery ācārya is well-practised and thoroughly accomplished in the craft of archery.
 
 833.4 sa ūrdhvaṃ kāṇḍaṃ kṣipet |  
 *️⃣🤟🚹⨀①(tad) ⏏️(ūrdhvam) 🚹⨀②(kāṇḍa) 🟢⨀🤟⏯(kṣipati)  
@@ -22636,7 +22636,7 @@ A bodhisattva, a mahāsattva, is a kāraka of what is supremely difficult to do�
 836.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 836.2 tathā hi subhūte bodhisattvasya mahāsattvasya sarvasattvā aparityaktāḥ |  
 ⏏️(tathā) ⏏️(hi) 🚹⨀⓪(subhūti) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) 🚹⨂①🆎(sarva+sattva) 🚹⨂①🆎(na+parityakta)  
@@ -22656,7 +22656,7 @@ When a bodhisattva, a mahāsattva, brings forth his citta thus—'All sattvas ar
 836.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 836.6 tathā hi asyopāyakauśalyaṃ rakṣāṃ karoti |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨀⑥(idam) 🚻⨀①🆎(upāya+kauśalya) 🚺⨀②(rakṣā) 🟢⨀🤟▶️(karoti)  
@@ -22711,7 +22711,7 @@ Thus, endowed with this arising of mind and with this skill in means, the bodhis
 838.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 838.6 upāyakauśalyaparigṛhīto hi bodhisattvo mahāsattvo bhūyasyā mātrayā vivardhate śuklair dharmaiḥ |  
 🚹⨀①🔽(ta)🆎(upāya+kauśalya+parigṛhīta) ⏏️(hi) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀①🔽(ya)(bhūyasya) 🚺⨀③(mātrā) 🔵⨀🤟▶️(vivardhate) 🚹⨂③(śukla) 🚹⨂③(dharma)  
@@ -22751,7 +22751,7 @@ And he does not fall away from the focuses of maitrī, karuṇā, happiness for 
 839.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 839.7 upāyakauśalyaparigṛhīto bodhisattvo mahāsattvo bhūyasyā mātrayā vivardhate śūklair dharmaiḥ |  
 🚹⨀①🔽(ta)🆎(upāya+kauśalya+parigṛhīta) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀①🔽(ya)(bhūyasya) 🚺⨀③(mātrā) 🔵⨀🤟▶️(vivardhate) ?(śūklair) 🚹⨂③(dharma)  
@@ -22796,7 +22796,7 @@ And he does not fall away from all the focuses of maitrī, karuṇā, happiness 
 840.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 840.7 upāyakauśalyaparigṛhīto hi bodhisattvo mahāsattvo bhūyasyā mātrayā vivardhate śūklair dharmaiḥ |  
 🚹⨀①🔽(ta)🆎(upāya+kauśalya+parigṛhīta) ⏏️(hi) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀①🔽(ya)(bhūyasya) 🚺⨀③(mātrā) 🔵⨀🤟▶️(vivardhate) ?(śūklair) 🚹⨂③(dharma)  
@@ -22861,7 +22861,7 @@ And he does not fall away from maitrī, or from karuṇā, or from muditā, or f
 842.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 842.5 upāyakauśalyaparigṛhīto bodhisattvo mahāsattvo bhūyasyā mātrayā vivardhate śūklair dharmaiḥ |  
 🚹⨀①🔽(ta)🆎(upāya+kauśalya+parigṛhīta) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀①🔽(ya)(bhūyasya) 🚺⨀③(mātrā) 🔵⨀🤟▶️(vivardhate) ?(śūklair) 🚹⨂③(dharma)  
@@ -22961,7 +22961,7 @@ If he does not point out that utpāda of citta of not abandoning all sattvas, or
 845.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 845.4 yo hy asāv avinivartanīyasya bodhisattvasya mahāsattvasyāveṇiko dharmaḥ, taṃ dharmaṃ na sūcayati, na prabhāvayati, nopadarśayati, na prajānāti, paripṛṣṭo na vyākaroti, na visarjayati, na tāṃ bhūmim avakrāmayati, yo 'vinivartanīyasya bodhisattvasya mahāsattvasya bhūmir iti ||  
 *️⃣🤟🚹⨀①(yad) ⏏️(hi) *️⃣🤟🚹⨀①(adas) 🚹⨀⑥🔽(anīya)🆎(na+vinivartanīya) 🚹⨀⑥(bodhisattva) 🚹⨀①🆎(mahāsattva+sya+āveṇika) 🚹⨀①(dharma) *️⃣🤟🚹⨀②(tad) 🚹⨀②(dharma) ⏏️(na) 🟢⨀🤟▶️(sūcayati) ⏏️(na) 🟢⨀🤟▶️(prabhāvayati) ⏏️(na) 🟢⨀🤟▶️(upadarśayati) ⏏️(na) 🟢⨀🤟▶️(prajānāti) 🚹⨀①🔽(ta)(paripṛṣṭa) ⏏️(na) 🟢⨀🤟▶️(vyākaroti) ⏏️(na) 🟢⨀🤟▶️(visarjayati) ⏏️(na) *️⃣🤟🚺⨀②(tad) 🚺⨀②(bhūmi) 🚺⨀②🆎(na+vakra) 🚹⨀⑦🔽(at)🆎(na+yat) *️⃣🤟🚹⨀①(yad) 🚹⨀⑥🔽(anīya)🆎(na+vinivartanīya) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) 🚺⨀①(bhūmi) ⏏️(iti)  
@@ -23151,7 +23151,7 @@ From that very rejection of the Dharma, the residual karman ripens in this way.
 856.5 ity ayaṃ subhūte heturayaṃ pratyayo 'sya bodhisattvasya mahāsattvasyāvinivartanīyalakṣaṇatāyā iti |  
 ⏏️(iti) *️⃣🤟🚹⨀①(idam) 🚹⨀⓪(subhūti) 🚹⨀①(hetu) *️⃣🤟🚹⨀①(idam) 🚹⨀①(pratyaya) *️⃣🤟🚹⨀⑥(idam) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) 🚺⨀①🔽(tā)🆎(na+vinivartanīya+lakṣaṇa) 🚹⨂①(āya) ⏏️(iti)  
 thus | this | Subhūti | primary cause | this | cause | of this | of a bodhisattva | of a mahāsattva | of the state of having the characteristic of irreversibility | (part of avinivartanīyalakṣaṇatāyāḥ) | thus  
-Thus, Subhūti, this is the hetu and this is the `pratyaya` (cause) of this bodhisattva's, this mahāsattva's, having the lakṣaṇa of non-retrogression.
+Thus, Subhūti, this is the primary cause and this is the cause of this bodhisattva's, this mahāsattva's, having the lakṣaṇa of non-retrogression.
 
 856.6 ayam api subhūte bodhisattvo mahāsattvo 'vinivartanīyo 'nuttarāyāḥ samyaksaṃbodher dhārayitavyaḥ ||  
 *️⃣🤟🚹⨀①(idam) ⏏️(api) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨀①🔽(anīya)🆎(na+vinivartanīya) 🚺⨀⑤🆎(na+uttara) 🚺⨀⑤🆎(samyak+saṃbodhi) 🚹⨀①🔽(tavya)(dhārayitavya)  
@@ -24025,7 +24025,7 @@ For devoid of the prajñāpāramitā, the five pāramitās are not known, nor to
 892.6 tasmāt tarhi subhūte aparapraṇeyatāṃ gantukāmena bodhisattvena mahāsattvenāparapraṇeyatāyāṃ sthātukāmena ihaiva prajñāpāramitāyāṃ śikṣitavyam ||  
 ⏏️(tasmāt) ⏏️(tarhi) 🚹⨀⓪(subhūti) 🚺⨀②🔽(tā)🆎(apara+praṇeya) 🚹⨀③🆎(gantu+kāma) 🚹⨀③(bodhisattva) 🚹⨀③(mahāsattva) 🚺⨀⑦🔽(tā)🆎(apara+praṇeya) 🚹⨀③🆎(sthā+tuka+āma) ⏏️(iha) ⏏️(eva) 🚺⨀⑦🆎(prajñā+pāramitā) 🚻⨀①🔽(tavya)(śikṣitavya)  
 therefore | then | Subhūti | independence of others | by one wishing to attain | by the bodhisattva | by the mahāsattva | in independence of others | by one wishing to abide | here | indeed | in the perfection of wisdom | should be trained  
-Therefore, Subhūti, by a bodhisattva, a mahāsattva who desires to attain independence from being led by others and desires to stand firm in independence from being led by others, training should indeed be undertaken right here in the prajñāpāramitā."
+Therefore, Subhūti, by a bodhisattva, a mahāsattva who desires to attain independence from being led by others and desires to stand firm in independence from being led by others, progress should indeed be undertaken right here in the prajñāpāramitā."
 
 893.1 subhūtir āha - kiṃ lakṣaṇā bhagavan prajñāpāramitā?  
 🚹⨀①(subhūti) 🟢⨀🤟🔄(āha) *️⃣🤟🚻⨀①(kim) 🚺⨀①(lakṣaṇā) 🚹⨀⓪(bhagavat) 🚺⨀①🆎(prajñā+pāramitā)  
@@ -24937,7 +24937,7 @@ in the as described | for | in the perfection of wisdom | practising | bodhisatt
 922.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the `hetu` (primary cause) of that?
+Why is that?
 
 922.3 yo hi bodhisattvo mahāsattvo yathānirdiṣṭāyāṃ prajñāpāramitāyāṃ carati, prajñāpāramitām anuvartate, ayaṃ bodhisattvo mahāsattvaḥ sarvajñavaṃśasyānupacchedāya sthito bhavati |  
 *️⃣🤟🚹⨀①(yad) ⏏️(hi) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀⑦🆎(yathā+nirdiṣṭa) 🚺⨀⑦🆎(prajñā+pāramitā) 🟢⨀🤟▶️(carati) 🚺⨀②🆎(prajñā+pāramitā) 🔵⨀🤟▶️(anuvartate) *️⃣🤟🚹⨀①(idam) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨀⑥🆎(sarva+jña+vaṃśa) 🚹⨀④🆎(na+upa+cheda) 🚹⨀①🔽(ta)(sthita) 🟢⨀🤟▶️(bhavati)  
@@ -24957,17 +24957,17 @@ Practising thus, this bodhisattva, mahāsattva, will before long go to the seat 
 922.6 ayaṃ bodhisattvo mahāsattva evaṃ śikṣamāṇaḥ sattvān kleśapaṅke saṃsīdamānān uddhariṣyati |  
 *️⃣🤟🚹⨀①(idam) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨂②(sattva) 🚹⨀⑦🆎(kleśa+paṅka) 🚹⨂②🔽(māna)(saṃsīdamāna) 🟢⨀🤟⏭(uddharati)  
 this | bodhisattva | mahāsattva | thus | training | beings | in the mire of defilement | sinking | will lift out  
-Training thus, this bodhisattva, mahāsattva, will lift out sattvas who are sinking in the mire of `kleśa` (defilements).
+Progressing thus, this bodhisattva, mahāsattva, will lift out sattvas who are sinking in the mire of `kleśa` (defilements).
 
 922.7 ayaṃ bodhisattvo mahāsattva evaṃ śikṣamāṇo bodhisattvaśikṣāyāṃ śikṣate, na śrāvakaśikṣāyāṃ śikṣate, na pratyekabuddhaśikṣāyāṃ śikṣate |  
 *️⃣🤟🚹⨀①(idam) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚺⨀⑦🆎(bodhisattva+śikṣā) 🔵⨀🤟▶️(śikṣate) ⏏️(na) 🚺⨀⑦🆎(śrāvaka+śikṣā) 🔵⨀🤟▶️(śikṣate) ⏏️(na) 🚺⨀⑦🆎(pratyeka+buddha+śikṣā) 🔵⨀🤟▶️(śikṣate)  
 this | bodhisattva | mahāsattva | thus | training | in the training of a bodhisattva | trains | not | in the training of a listener | trains | not | in the training of a pratyekabuddha | trains  
-Training thus, this bodhisattva, mahāsattva, trains in the training of a bodhisattva; he does not train in the training of a śrāvaka, and does not train in the training of a pratyekabuddha.
+Progressing thus, this bodhisattva, mahāsattva, advances in the progress of a bodhisattva; he does not advance in the progress of a śrāvaka, and does not advance in the progress of a pratyekabuddha.
 
 923.1 evaṃ śikṣamāṇaṃ ca prajñāpāramitāyāṃ bodhisattvaṃ mahāsattvaṃ catvāro lokapālā mahārājāna upasaṃkramyaivaṃ vakṣyanti - kṣipraṃ tvaṃ kulaputrāsyāṃ bodhisattvacaryāyāṃ śikṣasva, laghu śikṣasva |  
 ⏏️(evam) 🚹⨀②🔽(māna)(śikṣamāṇa) ⏏️(ca) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀②(bodhisattva) 🚹⨀②(mahāsattva) 🚹⨂①(catur) 🚹⨂①🆎(loka+pāla) 🚹⨂⑥(mahārāja) 🔽(ya)(upasaṃkrāmati) ⏏️(evam) 🟢⨂🤟⏭(vakti) ⏏️(kṣipram) *️⃣🤘⚧⨀①(yuṣmad) *️⃣🤟🚺⨀⑦🆎(kula+putra+idam) 🚺⨀⑦🆎(bodhi+sattva+caryā) 🔵⨀🤘⏹(śikṣate) ⏏️(laghu) 🔵⨀🤘⏹(śikṣate)  
 thus | training | and | in the perfection of wisdom | bodhisattva | mahāsattva | four | guardians of the world | mahārāja | having approached | thus | will say | quickly | you | kulaputra, in this | in the practice of a bodhisattva | train | swiftly | train  
-"And approaching a bodhisattva, a mahāsattva, who is training thus in the prajñāpāramitā, the four world-protectors, the mahārājas, will speak thus: 'You, kulaputra, train quickly in this course of a bodhisattva; train swiftly.
+"And approaching a bodhisattva, a mahāsattva, who is progressing thus in the prajñāpāramitā, the four world-protectors, the mahārājas, will speak thus: 'You, kulaputra, train quickly in this course of a bodhisattva; train swiftly.
 
 923.2 imāni te catvāri pātrāṇi yāni tvayā bodhimaṇḍe niṣadyānuttarāṃ samyaksaṃbodhim abhisaṃbuddhena pratigrahītavyānīti |  
 🚻⨂①(ima) *️⃣🤘⚧⨀④(yuṣmad) 🚻⨂①(catur) 🚻⨂①(pātra) *️⃣🤟🚻⨂①(yad) *️⃣🤘⚧⨀③(yuṣmad) 🚻⨀⑦🆎(bodhi+maṇḍa) 🟢⨀🤟⏫(niṣīdati) *️⃣🤟🚺⨀②(uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🚹⨀③(abhisambuddha) 🚻⨂①🔽(tavya)(pratigrahītavya) ⏏️(iti)  
@@ -24977,7 +24977,7 @@ These are the four bowls for you which are to be accepted by you once you have s
 923.3 evaṃ śikṣamāṇaṃ bodhisattvaṃ mahāsattvaṃ yathānirdiṣṭāyāṃ prajñāpāramitāyāṃ na kevalaṃ catvāro lokapālā mahārājāna upasaṃkramitavyaṃ maṃsyante, aham api bhagavaṃs taṃ bodhisattvaṃ mahāsattvam upasaṃkramiṣyāmi, kaḥ punar vādas tadanye devaputrāḥ |  
 ⏏️(evam) 🚹⨀②🔽(māna)(śikṣamāṇa) 🚹⨀②(bodhisattva) 🚹⨀②(mahāsattva) 🚺⨀⑦🆎(yathā+nirdiṣṭa) 🚺⨀⑦🆎(prajñā+pāramitā) ⏏️(na) ⏏️(kevalam) 🚹⨂①(catur) 🚹⨂①🆎(loka+pāla) 🚹⨂⑥(mahārāja) 🚹⨀②🔽(tavya)(upasaṃkramitavya) 🔵⨂🤟⏭(manyate) *️⃣👆⚧⨀①(asmad) ⏏️(api) 🚹⨀⓪(bhagavat) *️⃣🤟🚹⨀②(tad) 🚹⨀②(bodhisattva) 🚹⨀②(mahāsattva) 🟢⨀👆⏭(upasaṃkrāmati) *️⃣🤟🚹⨀①(kim) ⏏️(punar) 🚹⨀①(vāda) 🚹⨀⑦🆎(tad+anya) 🚹⨂①🆎(deva+putra)  
 thus | training | bodhisattva | mahāsattva | in the as described | in the perfection of wisdom | not | only | four | guardians of the world | mahārāja | to be approached | will think | I | also | Bhagavaṃs | that | bodhisattva | mahāsattva | will approach | what | further | talk | other than those | sons of gods  
-Not only will the four world-protectors, the mahārājas, think it fit to approach a bodhisattva, a mahāsattva, training thus in the prajñāpāramitā as it has been set forth, I too, Bhagavān, will approach that bodhisattva, mahāsattva; what then is to be said of the other sons of devas?
+Not only will the four world-protectors, the mahārājas, think it fit to approach a bodhisattva, a mahāsattva, progressing thus in the prajñāpāramitā as it has been set forth, I too, Bhagavān, will approach that bodhisattva, mahāsattva; what then is to be said of the other sons of devas?
 
 923.4 tathāgatair api so 'rhadbhiḥ samyaksaṃbuddhair nityam eva samanvāhṛto bhaviṣyati bodhisattvo mahāsattvaḥ |  
 🚹⨂③(tathāgata) ⏏️(api) *️⃣🤟🚹⨀①(tad) 🚹⨂③(arhat) 🚹⨂③(samyaksaṃbuddha) ⏏️(nityam) ⏏️(eva) 🚹⨀①🔽(ta)(samanvāhṛta) 🟢⨀🤟⏭(bhavati) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva)  
@@ -25139,7 +25139,7 @@ at that time, Ānanda, Māra the wicked one becomes pleased, elated, delighted, 
 934.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of a primary cause  
-What is the `hetu` (primary cause) of that?
+Why is that?
 
 934.4 dūrīkarotyeṣo 'nuttarāṃ samyaksaṃbodhim iti ||  
 *️⃣🤟🚹⨀①🆎(dūra+karoti+etad) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) ⏏️(iti)  
@@ -25199,7 +25199,7 @@ Coming to imitate what they have seen and heard, they will not train for suchnes
 936.7 evaṃ te na tathatāyāṃ śikṣamāṇā na tathatāyāṃ pratipadyamānā na tathatāyāṃ yogam āpadyamānāḥ saṃkleśaṃ vivardhayiṣyanti |  
 ⏏️(evam) *️⃣🤟🚹⨂①(tad) ⏏️(na) 🚺⨀⑦(tathatā) 🚹⨂①🔽(māna)(śikṣamāṇa) ⏏️(na) 🚺⨀⑦(tathatā) 🚹⨂①🔽(māna)(pratipadyamāna) ⏏️(na) 🚺⨀⑦(tathatā) 🚹⨀②(yoga) 🚹⨂①🔽(māna)(āpadyamāna) 🚹⨀②(saṃkleśa) 🟢⨂🤟⏭(vivardhayati)  
 thus | they | not | in suchness | training | not | in suchness | practising | not | in suchness | exertion | undertaking | impurity | will increase  
-Thus, not training in suchness, not practising in suchness, and not applying themselves to suchness, they will increase defilement.
+Thus, not progressing in suchness, not practising in suchness, and not applying themselves to suchness, they will increase defilement.
 
 937.1 evaṃ te viparyastayā cittasaṃtatyā yad yad eva karma ārapsyante kāyena vā vācā vā manasā vā, tat sarvam anirdiṣṭatvāyākāntatvāyāpriyatvāyāmanaāpatvāya saṃvartsyate |  
 ⏏️(evam) *️⃣🤟🚹⨂①(tad) 🚺⨀③(viparyasta) 🚺⨀③🆎(citta+saṃtati) *️⃣🤟🚻⨀②(yad) *️⃣🤟🚻⨀②(yad) ⏏️(eva) 🚻⨀②(karman) 🔵⨂🤟⏭(ārabhate) 🚹⨀③(kāya) ⏏️(vā) 🚺⨀③(vāc) ⏏️(vā) 🚻⨀③(manas) ⏏️(vā) *️⃣🤟🚻⨀①(tad) *️⃣🤟🚻⨀①(sarva) 🚻⨀④🔽(tva)🆎(na+nirdiṣṭa) 🚻⨀④🔽(tva)🆎(na+kānta) 🚻⨀④🔽(tva)🆎(na+priya) 🚻⨀④🔽(tva)(amanaāpatva) 🟢⨁🤟⏭(saṃvartate)  
@@ -25289,7 +25289,7 @@ This too is not fitting for me, that I should even consider others' faults worth
 942.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 942.6 na mayā adhyāśayo vikopayitavyaḥ, yena mayā sarvasattvāḥ sarvasukhopadhānaiḥ sukhayitavyāḥ, parinirvāpayitavyāś cānuttarāṃ samyaksaṃbodhim abhisaṃbudhya, sa nāmāhaṃ vyāpadye |  
 ⏏️(na) *️⃣👆⚧⨀③(asmad) 🚹⨀①(adhyāśaya) 🚹⨀①🔽(tavya)(vikopayitavya) *️⃣🤟🚹⨀③(yad) *️⃣👆⚧⨀③(asmad) 🚹⨂①🆎(sarva+sattva) 🚻⨂③🆎(sarva+sukhopadhāna) 🚹⨂①🔽(tavya)(sukhayitavya) 🚹⨂①🔽(tavya)(parinirvāpayitavya) ⏏️(ca) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔽(ya)(abhisaṃbudhyate) *️⃣🤟🚹⨀①(tad) ⏏️(na) ⏏️(amā) *️⃣👆⚧⨀①(asmad) 🟢⨀👆▶️(vyāpadyate)  
@@ -25381,17 +25381,17 @@ For a bodhisattva mahāsattva who trains in all-knowingness in this way, Ānanda
 in the liberated eight-thousand | in the perfection of wisdom | chapter on conceit | by name | twenty-fourth  
 In the ārya prajñāpāramitā in Eight Thousand Lines, the twenty-fourth chapter is by name the Chapter on Conceit.
 
-## Chapter 25: Training
+## Chapter 25: Progress
 
 946.1 śikṣāparivartaḥ pañcaviṃśatitamaḥ |  
 🚹⨀①🆎(śikṣā+parivarta) 🚹⨀①(pañcaviṃśatitama)  
 chapter on training | twenty-fifth  
-The Twenty-Fifth Chapter, on Training
+The Twenty-Fifth Chapter, on Progress
 
 947.1 atha khalv āyuṣmān subhūtir bhagavantam etad avocat - kva punar bhagavan śikṣamāṇo bodhisattvo mahāsattvaḥ sarvajñatāyāṃ śikṣate?  
 ⏏️(atha) ⏏️(khalu) 🚹⨀①(āyuṣmat) 🚹⨀①(subhūti) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) ⏏️(kva) ⏏️(punar) 🚹⨀⓪(bhagavat) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀⑦🔽(tā)(sarvajñatā) 🔵⨀🤟▶️(śikṣate)  
 then | indeed | āyuṣmān | Subhūti | Bhagavān | this | said | where | now | Bhagavan | training | bodhisattva | mahāsattva | in the state of All Knowing | trains  
-Then indeed āyuṣmān Subhūti said this to Bhagavān: "Training in what, then, Bhagavān, does a bodhisattva mahāsattva train in all-knowingness?"
+Then indeed āyuṣmān Subhūti said this to Bhagavān: "Progressing in what, then, Bhagavān, does a bodhisattva mahāsattva train in all-knowingness?"
 
 947.2 bhagavān āha - sacet subhūte bodhisattvo mahāsattvaḥ kṣaye śikṣate, sarvajñatāyāṃ śikṣate |  
 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha) ⏏️(sacet) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨀⑦(kṣaya) 🔵⨀🤟▶️(śikṣate) 🚺⨀⑦🔽(tā)(sarvajñatā) 🔵⨀🤟▶️(śikṣate)  
@@ -25411,17 +25411,17 @@ If, Subhūti, a bodhisattva mahāsattva trains in `nirvāṇa` (extinguishment),
 947.5 subhūtir āha - kiṃ kāraṇaṃ bhagavan bodhisattvo mahāsattvaḥ kṣaye śikṣamāṇaḥ śikṣate sarvajñatāyām, evam anutpāde 'nirodhe 'jātau abhāve viveke virāge ākāśe dharmadhātau nirvāṇe śikṣamāṇaḥ śikṣate sarvajñatāyām?  
 🚹⨀①(subhūti) 🟢⨀🤟🔄(āha) *️⃣🤟🚻⨀①(kim) 🚻⨀①(kāraṇa) 🚹⨀⓪(bhagavat) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨀⑦(kṣaya) 🚹⨀①🔽(māna)(śikṣamāṇa) 🔵⨀🤟▶️(śikṣate) 🚺⨀⑦🔽(tā)(sarvajñatā) ⏏️(evam) 🚹⨀⑦🆎(na+utpāda) 🚹⨀⑦🆎(na+nirodha) 🚺⨀⑦🆎(na+jāti) 🚹⨀⑦(abhāva) 🚹⨀⑦(viveka) 🚹⨀⑦(virāga) 🚹⨀⑦(ākāśa) 🚹⨀⑦🆎(dharma+dhātu) 🚻⨀⑦(nirvāṇa) 🚹⨀①🔽(māna)(śikṣamāṇa) 🔵⨀🤟▶️(śikṣate) 🚺⨀⑦🔽(tā)(sarvajñatā)  
 Subhūti | said | what | reason | Bhagavan | bodhisattva | mahāsattva | in exhaustion | training | trains | in the state of All Knowing | thus | in non-arising | in non-cessation | in non-birth | in the non-existent | in separation | in dispassion | in space | in the component of dharma | in extinguishment | training | trains | in the state of All Knowing  
-Subhūti said: "For what reason, Bhagavān, does a bodhisattva mahāsattva, training in exhaustion, train in all-knowingness, and likewise, training in non-arising, non-cessation, non-birth, the abhāva, seclusion, dispassion, ākāśa, the dhātu of phenomena, and nirvāṇa, train in all-knowingness?"
+Subhūti said: "For what reason, Bhagavān, does a bodhisattva mahāsattva, progressing in exhaustion, train in all-knowingness, and likewise, progressing in non-arising, non-cessation, non-birth, the abhāva, seclusion, dispassion, ākāśa, the dhātu of phenomena, and nirvāṇa, train in all-knowingness?"
 
 947.6 evam ukte bhagavān āyuṣmantaṃ subhūtim etad avocat - yat subhūte evaṃ vadasi - kiṃ kāraṇaṃ bodhisattvo mahāsattvaḥ kṣaye śikṣamāṇaḥ śikṣate sarvajñatāyām |  
 ⏏️(evam) 🚻⨀⑦🔽(ta)(ukta) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(subhūti) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) *️⃣🤟🚻⨀②(yad) 🚹⨀⓪(subhūti) ⏏️(evam) 🟢⨀🤘▶️(vadati) *️⃣🤟🚻⨀①(kim) 🚻⨀①(kāraṇa) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨀⑦(kṣaya) 🚹⨀①🔽(māna)(śikṣamāṇa) 🔵⨀🤟▶️(śikṣate) 🚺⨀⑦🔽(tā)(sarvajñatā)  
 thus | having been said | Bhagavān | āyuṣmān | Subhūti | this | said | that | Subhūti | thus | you say | what | reason | bodhisattva | mahāsattva | in exhaustion | training | trains | in the state of All Knowing  
-When this was said, Bhagavān said this to āyuṣmān Subhūti: "As to what you say thus, Subhūti: 'For what reason does a bodhisattva mahāsattva, training in exhaustion, train in all-knowingness?
+When this was said, Bhagavān said this to āyuṣmān Subhūti: "As to what you say thus, Subhūti: 'For what reason does a bodhisattva mahāsattva, progressing in exhaustion, train in all-knowingness?
 
 948.1 evam anutpāde 'nirodhe 'jātau abhāve viveke virāge ākāśe dharmadhātau nirvāṇe śikṣamāṇaḥ śikṣate sarvajñatāyām iti?  
 ⏏️(evam) 🚹⨀⑦🆎(na+utpāda) 🚹⨀⑦🆎(na+nirodha) 🚺⨀⑦🆎(na+jāti) 🚹⨀⑦(abhāva) 🚹⨀⑦(viveka) 🚹⨀⑦(virāga) 🚹⨀⑦(ākāśa) 🚹⨀⑦🆎(dharma+dhātu) 🚻⨀⑦(nirvāṇa) 🚹⨀①🔽(māna)(śikṣamāṇa) 🔵⨀🤟▶️(śikṣate) 🚺⨀⑦🔽(tā)(sarvajñatā) ⏏️(iti)  
 thus | in non-arising | in non-cessation | in non-birth | in the non-existent | in separation | in dispassion | in space | in the component of dharma | in extinguishment | training | trains | in the state of All Knowing | thus  
-"And likewise, training in non-arising, non-cessation, non-birth, the abhāva, seclusion, dispassion, ākāśa, the dhātu of phenomena, and nirvāṇa, does he train in all-knowingness?'
+"And likewise, progressing in non-arising, non-cessation, non-birth, the abhāva, seclusion, dispassion, ākāśa, the dhātu of phenomena, and nirvāṇa, does he train in all-knowingness?'
 
 948.2 tat kiṃ manyase subhūte yā tathāgatasya tathatā yayā tathatayā tathāgatas tathāgata iti prabhāvyate, api nu sā kṣīyate?  
 *️⃣🤟🚻⨀②(tad) *️⃣🤟🚻⨀②(kim) 🔵⨀🤘▶️(manyate) 🚹⨀⓪(subhūti) *️⃣🤟🚺⨀①(yad) 🚹⨀⑥(tathāgata) 🚺⨀①(tathatā) *️⃣🤟🚺⨀③(yad) 🚺⨀③(tathatā) 🚹⨀①(tathāgata) 🚹⨀①(tathāgata) ⏏️(iti) 🔵⨀🤟▶️(prabhāvyate) ⏏️(api) ⏏️(nu) *️⃣🤟🚺⨀①(tad) 🔵⨀🤟▶️(kṣīyate)  
@@ -25436,7 +25436,7 @@ Subhūti said: "No indeed, Bhagavān.
 948.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the `hetu` (primary cause) of that?
+Why is that?
 
 948.5 na hi bhagavan kṣayaḥ kṣīyate |  
 ⏏️(na) ⏏️(hi) 🚹⨀⓪(bhagavat) 🚹⨀①(kṣaya) 🔵⨀🤟▶️(kṣīyate)  
@@ -25471,87 +25471,87 @@ He said: "No indeed, Bhagavān."
 949.3 bhagavān āha - tasmāt tarhi subhūte evaṃ śikṣamāṇo bodhisattvo mahāsattvaḥ na tathatā kṣīyate ity evaṃ śikṣate |  
 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha) ⏏️(tasmāt) ⏏️(tarhi) 🚹⨀⓪(subhūti) ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) ⏏️(na) 🚺⨀①(tathatā) 🔵⨀🤟▶️(kṣīyate) ⏏️(iti) ⏏️(evam) 🔵⨀🤟▶️(śikṣate)  
 Bhagavān | said | therefore | then | Subhūti | thus | training | bodhisattva | mahāsattva | not | suchness | is exhausted | thus | thus | trains  
-Bhagavān said: "Therefore, then, Subhūti, a bodhisattva mahāsattva training thus trains in this way: 'suchness is not exhausted.'
+Bhagavān said: "Therefore, then, Subhūti, a bodhisattva mahāsattva progressing thus trains in this way: 'suchness is not exhausted.'
 
 949.4 evaṃ śikṣamāṇaḥ subhūte bodhisattvo mahāsattvaḥ śikṣate sarvajñatāyām |  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🔵⨀🤟▶️(śikṣate) 🚺⨀⑦🔽(tā)(sarvajñatā)  
 thus | training | Subhūti | bodhisattva | mahāsattva | trains | in the state of All Knowing  
-Training thus, Subhūti, a bodhisattva mahāsattva trains in all-knowingness.
+Progressing thus, Subhūti, a bodhisattva mahāsattva trains in all-knowingness.
 
 949.5 evaṃ śikṣamāṇaḥ śikṣate prajñāpāramitāyām , śikṣate buddhabhūmau, śikṣate baleṣu, śikṣate vaiśāradyeṣu, śikṣate sarvabuddhadharmeṣu, śikṣate sarvajñajñāne |  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🔵⨀🤟▶️(śikṣate) 🚺⨀⑦🆎(prajñā+pāramitā) 🔵⨀🤟▶️(śikṣate) 🚺⨀⑦🆎(buddha+bhūmi) 🔵⨀🤟▶️(śikṣate) 🚻⨂⑦(bala) 🔵⨀🤟▶️(śikṣate) 🚻⨂⑦(vaiśāradya) 🔵⨀🤟▶️(śikṣate) 🚹⨂⑦🆎(sarva+buddha+dharma) 🔵⨀🤟▶️(śikṣate) 🚻⨀⑦🆎(sarva+jña+jñāna)  
 thus | training | trains | in the perfection of wisdom | trains | in the stage of a Buddha | trains | in powers | trains | in confidences | trains | in all dharmas of a Buddha | trains | in the knowledge of the All Knowing  
-Training thus, he trains in the `prajñāpāramitā` (perfection of wisdom), trains in the Buddha stage, trains in the powers, trains in the grounds of self-confidence, trains in all the qualities of a Buddha, and trains in the `jñāna` (wisdom) of the `sarvajña` (All Knowing).
+Progressing thus, he trains in the `prajñāpāramitā` (perfection of wisdom), trains in the Buddha stage, trains in the powers, trains in the grounds of self-confidence, trains in all the qualities of a Buddha, and trains in the `jñāna` (wisdom) of the `sarvajña` (All Knowing).
 
 949.6 evaṃ śikṣamāṇaḥ subhūte bodhisattvo mahāsattvaḥ sarvaśikṣāpāramitām anuprāpsyati |  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀②🆎(sarva+śikṣā+pāramitā) 🟢⨀🤟⏭(anuprāpnoti)  
 thus | training | Subhūti | bodhisattva | mahāsattva | perfection of all training | will attain  
-Training thus, Subhūti, a bodhisattva mahāsattva will attain the `pāramitā` (perfections) of all training.
+Progressing thus, Subhūti, a bodhisattva mahāsattva will attain the `pāramitā` (perfections) of all progress.
 
 949.7 evaṃ śikṣamāṇaḥ subhūte bodhisattvo mahāsattvo na śakyo māreṇa vā māraparṣadā vā mārakāyikābhirvā devatābhir abhimarditum |  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) ⏏️(na) 🚹⨀①🔽(ya)(śakya) 🚹⨀③(māra) ⏏️(vā) 🚻⨀③🆎(māra+parṣadā) ⏏️(vā) 🚺⨂③🆎(māra+kāyika) ⏏️(vā) 🚺⨂③🔽(tā)(devatā) 🔽(tum)(abhimṛdnāti)  
 thus | training | Subhūti | bodhisattva | mahāsattva | not | possible | by Māra | or | by the assembly of Māra | or | by those of the retinue of Māra | or | by deities | to overcome  
-Training thus, Subhūti, a bodhisattva mahāsattva cannot be overpowered by Māra, or by the assembly of Māra, or by deities belonging to the host of Māra.
+Progressing thus, Subhūti, a bodhisattva mahāsattva cannot be overpowered by Māra, or by the assembly of Māra, or by deities belonging to the host of Māra.
 
 950.1 evaṃ śikṣamāṇaḥ subhūte bodhisattvo mahāsattvaḥ kṣipram avinivartanīyadharmatām anuprāpsyati |  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) ⏏️(kṣipram) 🚺⨀②🔽(tā)🆎(na+vinivartanīya+dharma) 🟢⨀🤟⏭(anuprāpnoti)  
 thus | training | Subhūti | bodhisattva | mahāsattva | quickly | state of non-turning-back dharma | will attain  
-"Training thus, Subhūti, a bodhisattva mahāsattva will quickly attain the state of irreversibility.
+"Progressing thus, Subhūti, a bodhisattva mahāsattva will quickly attain the state of irreversibility.
 
 950.2 evaṃ śikṣamāṇaḥ subhūte bodhisattvo mahāsattvaḥ kṣipraṃ bodhimaṇḍe niṣatsyati |  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) ⏏️(kṣipram) 🚻⨀⑦🆎(bodhi+maṇḍa) 🟢⨀🤟⏭(niṣīdati)  
 thus | training | Subhūti | bodhisattva | mahāsattva | quickly | at the seat of awakening | will sit down  
-Training thus, Subhūti, a bodhisattva mahāsattva will quickly sit down on the terrace of `bodhi` (awakening).
+Progressing thus, Subhūti, a bodhisattva mahāsattva will quickly sit down on the terrace of `bodhi` (awakening).
 
 950.3 evaṃ śikṣamāṇaḥ subhūte bodhisattvo mahāsattvaḥ svake gocare carati |  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨀⑦(svaka) 🚹⨀⑦(gocara) 🟢⨀🤟▶️(carati)  
 thus | training | Subhūti | bodhisattva | mahāsattva | in one's own | in range | moves  
-Training thus, Subhūti, a bodhisattva mahāsattva moves in his own domain.
+Progressing thus, Subhūti, a bodhisattva mahāsattva moves in his own domain.
 
 950.4 evaṃ śikṣamāṇaḥ subhūte bodhisattvo mahāsattvaḥ śikṣate nāthakarakeṣu dharmeṣu, śikṣate mahāmaitryām, mahākaruṇāyāṃ śikṣate, mahāmuditāyāṃ śikṣate, mahopekṣāyāṃ śikṣate |  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🔵⨀🤟▶️(śikṣate) ⏏️(na) 🚹⨂⑦🆎(atha+karaka) 🚹⨂⑦(dharma) 🔵⨀🤟▶️(śikṣate) 🚺⨀⑦🆎(mahā+maitrī) 🚺⨀⑦🆎(mahā+karuṇā) 🔵⨀🤟▶️(śikṣate) 🚺⨀②(mahā) 🚺⨀⑦🔽(ta)(udita) 🔵⨀🤟▶️(śikṣate) 🚺⨀⑦(mahopekṣā) 🔵⨀🤟▶️(śikṣate)  
 thus | training | Subhūti | bodhisattva | mahāsattva | trains | protector | in making | in dharmas | trains | in great goodwill | in great compassion | trains | great | in sympathetic joy | trains | in great equanimity | trains  
-Training thus, Subhūti, a bodhisattva mahāsattva trains in the qualities that make one a nātha, trains in great `maitrī` (goodwill), trains in great `karuṇā` (compassion), trains in great sympathetic joy, and trains in great equanimity.
+Progressing thus, Subhūti, a bodhisattva mahāsattva trains in the qualities that make one a nātha, trains in great `maitrī` (goodwill), trains in great `karuṇā` (compassion), trains in great sympathetic joy, and trains in great equanimity.
 
 950.5 evaṃ śikṣamāṇaḥ subhūte bodhisattvo mahāsattvaḥ śikṣate triparivartasya dvādaśākārasya dharmacakrasya pravartanāya |  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🔵⨀🤟▶️(śikṣate) 🚻⨀⑥🆎(tri+parivarta) 🚻⨀⑥(dvādaśākāra) 🚻⨀⑥🆎(dharma+cakra) 🚻⨀④(pravartana)  
 thus | training | Subhūti | bodhisattva | mahāsattva | trains | of three turnings | of twelve aspects | of the wheel of the dharma | for turning  
-Training thus, Subhūti, a bodhisattva mahāsattva trains for the turning of the wheel of the teaching with its three rounds and twelve aspects.
+Progressing thus, Subhūti, a bodhisattva mahāsattva trains for the turning of the wheel of the teaching with its three rounds and twelve aspects.
 
 950.6 evaṃ śikṣamāṇaḥ subhūte bodhisattvo mahāsattvaḥ sarvadhātuṃ nonīkariṣyāmīti śikṣate |  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) ⏏️(sarvadhātas) 🚹⨀⑦🆎(nona+kariṣya) ⏏️(iti) 🔵⨀🤟▶️(śikṣate)  
 thus | training | Subhūti | bodhisattva | mahāsattva | every component | I will not diminish | thus | trains  
-Training thus, Subhūti, a bodhisattva mahāsattva trains thinking, 'I will not diminish all components.'
+Progressing thus, Subhūti, a bodhisattva mahāsattva trains thinking, 'I will not diminish all components.'
 
 951.1 evaṃ śikṣamāṇaḥ subhūte bodhisattvo mahāsattvas tathāgatavaṃśasyānupacchedāya śikṣate |  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) ⏏️(tathā) 🚹⨀⑥🆎(na+gata+vaṃśa) 🚹⨀④🆎(na+upa+cheda) 🔵⨀🤟▶️(śikṣate)  
 thus | training | Subhūti | bodhisattva | mahāsattva | thus | of the lineage of the gone one | for non-interruption | trains  
-"Training thus, Subhūti, a bodhisattva mahāsattva trains for the non-interruption of the lineage of the Tathāgata.
+"Progressing thus, Subhūti, a bodhisattva mahāsattva trains for the non-interruption of the lineage of the Tathāgata.
 
 951.2 evaṃ śikṣamāṇaḥ subhūte bodhisattvo mahāsattvo 'mṛtadhātudvāraṃ vivariṣyāmīti śikṣate |  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚻⨀②🆎(na+mṛta+dhātu+dvāra) 🚺⨀②🔽(ya)(vivariṣya) ⏏️(īti) 🔵⨀🤟▶️(śikṣate)  
 thus | training | Subhūti | bodhisattva | mahāsattva | door of the deathless component | I will open | thus | trains  
-Training thus, Subhūti, a bodhisattva mahāsattva trains thinking, 'I will open the door to the deathless dhātu.'
+Progressing thus, Subhūti, a bodhisattva mahāsattva trains thinking, 'I will open the door to the deathless dhātu.'
 
 951.3 neyaṃ subhūte udārā śikṣā śakyā hīnasattvena śikṣitum |  
 🚻⨀①🔽(ya)(neya) 🚹⨀⓪(subhūti) 🚺⨀①(udāra) 🚺⨀①(śikṣā) 🚺⨀①🔽(ya)(śakya) 🚹⨀③🆎(hīna+sattva) 🔽(tum)(śikṣate)  
 not this | Subhūti | exalted | training | possible | by an inferior being | to train  
-This lofty training, Subhūti, cannot be trained in by an inferior being.
+This lofty progress, Subhūti, cannot be trained in by an inferior being.
 
 951.4 na hi alpasthāmnā śakyamasyāṃ śikṣāyāṃ śikṣitum |  
 ⏏️(na) ⏏️(hi) 🚻⨀③🆎(alpa+sthāman) 🚻⨀①🔽(ya)(śakya) *️⃣🤟🚺⨀⑦(idam) 🚺⨀⑦(śikṣā) 🔽(tum)(śikṣate)  
 not | for | by one of little strength | possible | in this | in training | to train  
-For this training cannot be trained in by one of little strength.
+For this progress cannot be trained in by one of little strength.
 
 951.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 951.6 sarvasattvasārā hi te subhūte, sarvasattvanāthakāmā hi te subhūte, ye 'syāṃ śikṣāyāṃ śikṣante |  
 🚹⨂①🆎(sarva+sat+tva+sāra) ⏏️(hi) *️⃣🤟🚹⨂①(tad) 🚹⨀⓪(subhūti) 🚹⨂①🆎(sarva+sattva+nātha+kāma) ⏏️(hi) *️⃣🤟🚹⨂①(tad) 🚹⨀⓪(subhūti) *️⃣🤟🚹⨂①(yad) *️⃣🤟🚺⨀⑦(idam) 🚺⨀⑦(śikṣā) 🔵⨂🤟▶️(śikṣate)  
 essence of all beings | for | those | Subhūti | desiring to be protector of all beings | for | those | Subhūti | who | in this | in training | train  
-For they, Subhūti, are the finest of all `sattvas` (beings), and indeed they, Subhūti, desire to be a nātha for all beings, who train in this training.
+For they, Subhūti, are the finest of all `sattvas` (beings), and indeed they, Subhūti, desire to be a nātha for all beings, who advance in this progress.
 
 951.7 sarvasattvābhyudgatatāṃ te 'nuprāptukāmāḥ, ya iha śikṣante |  
 🚹⨂①🆎(sarva+sattva) 🚺⨀②🔽(tā)🆎(abhyudgacchati+ta) *️⃣🤟🚹⨂①(tad) 🚹⨂①🆎(anupra+aptu+kāma) *️⃣🤟🚹⨂①(yad) ⏏️(iha) 🔵⨂🤟▶️(śikṣate)  
@@ -25561,12 +25561,12 @@ They who train here desire to attain pre-eminence over all sattvas.
 951.8 evaṃ śikṣamāṇaḥ subhūte bodhisattvo mahāsattvo na nirayeṣūpapadyate, na tiryagyoniṣūpapadyate, na pretaviṣayeṣūpapadyate, nāsureṣu kāyeṣūpapadyate, na pratyantajanapadeṣūpapadyate, na caṇḍālakuleṣūpapadyate, na śākunikakuleṣūpapadyate, na niṣādadhīvaraurabhrikakuleṣūpapadyate, nāpy anyeṣv evaṃrūpeṣu hīnajātikeṣu hīnakarmaseviṣu vā kuleṣūpapadyate |  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) ⏏️(na) 🚹⨂⑦(niraya) 🔵⨀🤟▶️(upapadyate) ⏏️(na) 🚺⨂⑦(tiryagyoni) 🔵⨀🤟▶️(upapadyate) ⏏️(na) 🚹⨂⑦🆎(preta+viṣaya) 🔵⨀🤟▶️(upapadyate) ⏏️(na) 🚹⨂⑦(asura) 🚹⨂⑦(kāya) 🔵⨀🤟▶️(upapadyate) ⏏️(na) 🚻⨂⑦(pratyantajanapada) 🔵⨀🤟▶️(upapadyate) ⏏️(na) 🚹⨀⓪🆎(caṇḍāla+kula+iṣu+upapat+yati) ⏏️(na) 🚻⨂⑦🆎(śākunika+kula) 🔵⨀🤟▶️(upapadyate) ⏏️(na) 🚹⨂①🆎(niṣāda+dhīvara+aurabhrika+kula) 🚻⨀①(iṣu) 🔵⨀🤟▶️(upapadyate) ⏏️(na) ⏏️(api) *️⃣🤟🚻⨂⑦(anya) 🚻⨂⑦(evaṃrūpa) 🚻⨂⑦🆎(hīna+jātika) ⏏️(hi) 🚻⨂⑦🆎(ina+karman+sevi) ⏏️(vā) 🚹⨂⑦(kula) 🔵⨀🤟▶️(upapadyate)  
 thus | training | Subhūti | bodhisattva | mahāsattva | not | in hells | is reborn | not | in wombs of animals | is reborn | not | in realms of ghosts | is reborn | not | in asura | in hosts | is reborn | not | in border regions | is reborn | not | is reborn in families of outcasts | not | in families of fowlers | is reborn | not | families of hunters, fishermen, and sheep-butchers | in | is reborn | not | even | in other | in such | in low-born | low | in those pursuing actions | or | in families | is reborn  
-Training thus, Subhūti, a bodhisattva mahāsattva is not reborn in the hells, is not reborn in animal wombs, is not reborn in the domains of hungry ghosts, is not reborn in the hosts of titans, is not reborn in border regions, is not reborn in outcaste families, is not reborn in bird-catcher families, is not reborn in families of hunters, fishermen, or sheep-butchers, nor even is he reborn in any other families of such form, of lowly birth, or pursuing inferior `karmans` (actions).
+Progressing thus, Subhūti, a bodhisattva mahāsattva is not reborn in the hells, is not reborn in animal wombs, is not reborn in the domains of hungry ghosts, is not reborn in the hosts of titans, is not reborn in border regions, is not reborn in outcaste families, is not reborn in bird-catcher families, is not reborn in families of hunters, fishermen, or sheep-butchers, nor even is he reborn in any other families of such form, of lowly birth, or pursuing inferior `karmans` (actions).
 
 952.1 evaṃ śikṣamāṇaḥ subhūte bodhisattvo mahāsattvo nāndho bhavati, na badhiro bhavati, na kāṇo bhavati, na kuṇṭho bhavati, na kubjo bhavati, na kuṇir bhavati, na laṅgo bhavati, na khañjo bhavati, na jaḍo bhavati, na lolo bhavati, na lollo bhavati, na kallo bhavati, na hīnāṅgo bhavati, na vikalāṅgo bhavati, na vikṛtāṅgo bhavati, na durbalo bhavati, na durvarṇo bhavati, na duḥsaṃsthāno bhavati, na hīnendriyo bhavati, na vikalendriyo bhavati |  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) ⏏️(na) 🚹⨀①(andha) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①(badhira) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①(kāṇa) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①(kuṇṭha) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①(kubja) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①(kuṇi) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①(laṅga) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①(khañja) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①(jaḍa) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①(lola) 🟢⨀🤟▶️(bhavati) ⏏️(na) ?(lollo) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①(kalla) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①(hīnāṅga) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①(vikalāṅga) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①(vikṛtāṅga) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①(durbala) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①(durvarṇa) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①(dussaṃstha) 🚹⨀①(āna) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①🆎(hīna+indriya) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①(vikalendriya) 🟢⨀🤟▶️(bhavati)  
 thus | training | Subhūti | bodhisattva | mahāsattva | not | blind | becomes | not | deaf | becomes | not | one-eyed | becomes | not | mutilated | becomes | not | hunchbacked | becomes | not | withered-armed | becomes | not | lame | becomes | not | limping | becomes | not | slow-witted | becomes | not | unsteady | becomes | not | lisping | becomes | not | stammering | becomes | not | deficient in limbs | becomes | not | incomplete in limbs | becomes | not | deformed in limbs | becomes | not | weak | becomes | not | bad-coloured | becomes | not | badly | proportioned | becomes | not | deficient in faculties | becomes | not | impaired in faculties | becomes  
-"Training thus, Subhūti, a bodhisattva mahāsattva does not become blind, does not become deaf, does not become one-eyed, does not become mutilated, does not become hunchbacked, does not become crooked-armed, does not become lame, does not become limping, does not become slow-witted, does not become unsteady, does not become stammering, does not become deaf-mute, does not become lacking in limbs, does not become defective in limbs, does not become deformed in limbs, does not become weak, does not become ill-coloured, does not become ill-proportioned, does not become deficient in faculties, and does not become defective in faculties.
+"Progressing thus, Subhūti, a bodhisattva mahāsattva does not become blind, does not become deaf, does not become one-eyed, does not become mutilated, does not become hunchbacked, does not become crooked-armed, does not become lame, does not become limping, does not become slow-witted, does not become unsteady, does not become stammering, does not become deaf-mute, does not become lacking in limbs, does not become defective in limbs, does not become deformed in limbs, does not become weak, does not become ill-coloured, does not become ill-proportioned, does not become deficient in faculties, and does not become defective in faculties.
 
 952.2 sarvākāraparipūrṇendriyo bhavati, svarasaṃpanno bhavati |  
 *️⃣🤟🚹⨀①(sarva) 🚹⨀①🆎(ākāra+paripūrṇa+indriya) 🟢⨀🤟▶️(bhavati) 🚹⨀①🆎(svara+sampanna) 🟢⨀🤟▶️(bhavati)  
@@ -25576,17 +25576,17 @@ He has faculties `paripūrṇa` (complete) in every aspect, and he is endowed wi
 952.3 evaṃ śikṣamāṇaḥ subhūte bodhisattvo mahāsattvo na prāṇātipātī bhavati, nādattādāyī bhavati, na kāmamithyācārī bhavati, na mṛṣāvādī bhavati, na piśunavāgbhavati, na paruṣavāgbhavati, na saṃbhinnapralāpī bhavati, nābhidhyālur bhavati, na vyāpannacitto bhavati, na mithyādṛṣṭiko bhavati, na mithyājīvena jīvikāṃ kalpayati |  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) ⏏️(na) 🚹⨀①🆎(prāṇa+atipātin) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①🆎(na+datta+ādāyin) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①🆎(kāma+mithyā+cārin) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①🆎(mṛṣā+vādin) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀⑦🆎(piśuna+vāc+bhavat) ⏏️(na) 🚹⨀①🆎(paruṣa+vāc) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①🆎(sambhinna+pralāpin) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①(abhidhyālu) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①🆎(vyāpanna+citta) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①🔽(ka)🆎(mithyā+dṛṣṭi+ka) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀③🆎(mithyā+jīva) 🚺⨀②(jīvikā) 🟢⨀🤟▶️(kalpayati)  
 thus | training | Subhūti | bodhisattva | mahāsattva | not | destroyer of life | becomes | not | taker of the not given | becomes | not | practiser of misconduct in sensual desires | becomes | not | speaker of falsehood | becomes | not | becomes slanderous in speech | not | harsh in speech | becomes | not | speaker of idle chatter | becomes | not | covetous | becomes | not | malevolent in mind | becomes | not | holding wrong view | becomes | not | by wrong livelihood | livelihood | makes  
-Training thus, Subhūti, a bodhisattva mahāsattva does not become a taker of life, does not become one who takes what is not given, does not become one who engages in sexual misconduct, does not become a speaker of falsehood, does not become one of divisive speech, does not become one of harsh speech, does not become one who indulges in frivolous chatter, does not become covetous, does not become one of malevolent `citta` (mind), does not become one of false `dṛṣṭis` (views), and does not make a living by false livelihood.
+Progressing thus, Subhūti, a bodhisattva mahāsattva does not become a taker of life, does not become one who takes what is not given, does not become one who engages in sexual misconduct, does not become a speaker of falsehood, does not become one of divisive speech, does not become one of harsh speech, does not become one who indulges in frivolous chatter, does not become covetous, does not become one of malevolent `citta` (mind), does not become one of false `dṛṣṭis` (views), and does not make a living by false livelihood.
 
 953.1 evaṃ śikṣamāṇaḥ subhūte bodhisattvo mahāsattvo na dīrghāyuṣkeṣu deveṣūpapadyate, na duḥśīlaparigrāhako bhavati, nābhūtadharmaparigrāhako bhavati, na dhyānasamāpattivaśenopapadyate |  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) ⏏️(na) 🚹⨀①(dīrghāyus) *️⃣🤟🚹⨂⑦(kim) 🚹⨂⑦(deva) 🔵⨀🤟▶️(upapadyate) ⏏️(na) 🚹⨀①🆎(duḥśīla+parigrāhaka) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①🆎(na+bhūta+dharma+parigrāhaka) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀③🆎(dhyāna+samāpatti+vaśa) 🔵⨀🤟▶️(upapadyate)  
 thus | training | Subhūti | bodhisattva | mahāsattva | not | long-lived | among | deva | is reborn | not | embracer of bad conduct | becomes | not | embracer of untrue dharmas | becomes | not | by the power of attainment of mental disposition | is reborn  
-"Training thus, Subhūti, a bodhisattva mahāsattva is not reborn among the long-lived devas, does not become an upholder of immorality, does not become an upholder of unreal phenomena, and is not reborn under the sway of the attainments of mental disposition.
+"Progressing thus, Subhūti, a bodhisattva mahāsattva is not reborn among the long-lived devas, does not become an upholder of immorality, does not become an upholder of unreal phenomena, and is not reborn under the sway of the attainments of mental disposition.
 
 953.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 953.3 asti hi tasyopāyakauśalyaṃ yenopāyakauśalyena samanvāgato bodhisattvo mahāsattvo na dīrghāyuṣkeṣu deveṣūpapadyate |  
 🟢⨀🤟▶️(asti) ⏏️(hi) *️⃣🤟🚹⨀⑥(tad) 🚻⨀①🆎(upāya+kauśalya) *️⃣🤟🚻⨀③(yad) 🚻⨀③🆎(upāya+kauśalya) 🚹⨀①🔽(ta)(samanvāgata) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) ⏏️(na) 🚹⨀①(dīrghāyus) *️⃣🤟🚹⨂⑦(kim) 🚹⨂⑦(deva) 🔵⨀🤟▶️(upapadyate)  
@@ -25611,7 +25611,7 @@ And he applies himself to this skill in means in such a way that, endowed with a
 953.7 evaṃ śikṣamāṇaḥ subhūte bodhisattvo mahāsattvo balapariśuddhiṃ nigacchati, vaiśāradyapariśuddhiṃ nigacchati, sarvabuddhadharmapariśuddhiṃ nigacchati, tām anuprāpnoti ||  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀②🆎(bala+pariśuddhi) 🟢⨀🤟▶️(nigacchati) 🚺⨀②🆎(vaiśāradya+pariśuddhi) 🟢⨀🤟▶️(nigacchati) 🚺⨀②🆎(sarva+buddha+dharma+pariśuddhi) 🟢⨀🤟▶️(nigacchati) *️⃣🤟🚺⨀②(tad) 🟢⨀🤟▶️(anuprāpnoti)  
 thus | training | Subhūti | bodhisattva | mahāsattva | purity of power | reaches | purity of confidence | reaches | purity of all dharmas of a Buddha | reaches | that | attains  
-Training thus, Subhūti, a bodhisattva mahāsattva arrives at the purity of the powers, arrives at the purity of the grounds of self-confidence, arrives at the purity of all Buddha qualities, and attains it."
+Progressing thus, Subhūti, a bodhisattva mahāsattva arrives at the purity of the powers, arrives at the purity of the grounds of self-confidence, arrives at the purity of all Buddha qualities, and attains it."
 
 954.1 āyuṣmān subhūtir āha - yadā bhagavan sarvadharmā evaṃ prakṛtipariśuddhāḥ, tat katamasya bhagavan dharmasya bodhisattvo mahāsattvo balapariśuddhiṃ nigacchati, vaiśāradyapariśuddhiṃ nigacchati, sarvabuddhadharmapariśuddhiṃ nigacchati, tām anuprāpnoti?  
 🚹⨀①(āyuṣmat) 🚹⨀①(subhūti) 🟢⨀🤟🔄(āha) ⏏️(yadā) 🚹⨀⓪(bhagavat) 🚹⨀①🆎(sarva+dharman) ⏏️(evam) 🚹⨂①🆎(prakṛti+pariśuddha) *️⃣🤟🚻⨀②(tad) *️⃣🤟🚹⨀⑥(katama) 🚹⨀⓪(bhagavat) 🚹⨀⑥(dharma) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀②🆎(bala+pariśuddhi) 🟢⨀🤟▶️(nigacchati) 🚺⨀②🆎(vaiśāradya+pariśuddhi) 🟢⨀🤟▶️(nigacchati) 🚺⨀②🆎(sarva+buddha+dharma+pariśuddhi) 🟢⨀🤟▶️(nigacchati) *️⃣🤟🚺⨀②(tad) 🟢⨀🤟▶️(anuprāpnoti)  
@@ -25626,7 +25626,7 @@ When this was said, Bhagavān said this to āyuṣmān Subhūti: "So it is, Subh
 954.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 954.4 sarvadharmā hi subhūte prakṛtyaiva pariśuddhāḥ |  
 🚹⨀①🆎(sarva+dharman) ⏏️(hi) 🚹⨀⓪(subhūti) 🚺⨀③(prakṛti) ⏏️(eva) 🚹⨂①(pariśuddha)  
@@ -25636,7 +25636,7 @@ For all phenomena, Subhūti, are pure by nature indeed.
 954.5 evaṃ subhūte prakṛtipariśuddheṣu sarvadharmeṣu bodhisattvasya mahāsattvasya prajñāpāramitāyāṃ śikṣamāṇasya yā asaṃsīdanatā anavalīnatā, iyaṃ sā subhūte prajñāpāramitā |  
 ⏏️(evam) 🚹⨀⓪(subhūti) 🚹⨂⑦🆎(prakṛti+pariśuddha) 🚹⨂⑦🆎(sarva+dharma) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀⑥🔽(māna)(śikṣamāṇa) *️⃣🤟🚺⨀①(yad) 🚺⨀①🔽(tā)🆎(na+saṃsīdana) 🚺⨀①🔽(tā)(anavalīnatā) *️⃣🤟🚺⨀①(idam) *️⃣🤟🚺⨀①(tad) 🚹⨀⓪(subhūti) 🚺⨀①🆎(prajñā+pāramitā)  
 thus | Subhūti | pure by nature | in all phenomena | of a bodhisattva | of a mahāsattva | in the perfection of wisdom | training | which | state of not sinking | state of not shrinking back | this | that | Subhūti | perfection of wisdom  
-When all phenomena are thus pure by nature, Subhūti, whatever non-despondency and non-shrinking-back belongs to a bodhisattva mahāsattva training in the prajñāpāramitā—this, Subhūti, is that prajñāpāramitā.
+When all phenomena are thus pure by nature, Subhūti, whatever non-despondency and non-shrinking-back belongs to a bodhisattva mahāsattva progressing in the prajñāpāramitā—this, Subhūti, is that prajñāpāramitā.
 
 954.6 evaṃ subhūte bālapṛthagjanā enān dharmān ajānanto 'paśyanto dharmāṇāṃ dharmatāṃ na jānanti, na paśyanti |  
 ⏏️(evam) 🚹⨀⓪(subhūti) 🚹⨂①🆎(bāla+pṛthagjana) *️⃣🤟🚹⨂②(ena) 🚹⨂②(dharma) 🚹⨂①🔽(at)🆎(na+jānat) 🚹⨂①🔽(at)(apaśyat) 🚹⨂⑥(dharma) 🚺⨀②🔽(tā)(dharmatā) ⏏️(na) 🟢⨂🤟▶️(jānāti) ⏏️(na) 🟢⨂🤟▶️(paśyati)  
@@ -25646,12 +25646,12 @@ Thus, Subhūti, foolish ordinary persons, neither knowing nor seeing these pheno
 955.1 teṣāṃ sattvānāṃ kṛtaśaḥ subhūte bodhisattvā mahāsattvā vyāyacchante, vīryam ārabhante - vayam evam ajānakān sattvān jānayiṣyāmaḥ, vayam evam apaśyakān sattvān paśyayiṣyāmaḥ ity atra śikṣāyāṃ śikṣante |  
 *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥(sattva) 🚻⨀①(kṛtaśas) 🚹⨀⓪(subhūti) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) 🔵⨂🤟▶️(vyāyacchati) 🚻⨀②(vīrya) 🔵⨂🤟▶️(ārabhate) *️⃣👆⚧⨂①(asmad) ⏏️(evam) 🚹⨂②🆎(na+jānaka) 🚹⨂②(sattva) 🟢⨂👆⏭(jānayati) *️⃣👆⚧⨂①(asmad) ⏏️(evam) 🚹⨂②🆎(na+paśyaka) 🚹⨂②(sattva) ?(paśyayiṣyāmaḥ) ⏏️(iti) ⏏️(atra) 🚺⨀⑦(śikṣā) 🔵⨂🤟▶️(śikṣate)  
 of those | of beings | for the sake | Subhūti | bodhisattvas | mahāsattvas | they strive | vigour | they arouse | we | thus | unknowing | beings | we will make know | we | thus | unseeing | beings | we will make see | thus | in this | in the training | they train  
-"For the sake of those beings, Subhūti, bodhisattvas mahāsattvas strive and arouse vigour; thinking, 'We will thus cause unknowing sattvas to know, we will thus cause unseeing sattvas to see,' they train in this training.
+"For the sake of those beings, Subhūti, bodhisattvas mahāsattvas strive and arouse vigour; thinking, 'We will thus cause unknowing sattvas to know, we will thus cause unseeing sattvas to see,' they train in this progress.
 
 955.2 atra śikṣāyāṃ śikṣamāṇā bodhisattvā mahāsattvā balāny anuprāpnuvanti, vaiśāradyāny anuprāpnuvanti |  
 ⏏️(atra) 🚺⨀⑦(śikṣā) 🚹⨂①🔽(māna)(śikṣamāṇa) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) 🚻⨂②(bala) 🟢⨂🤟▶️(anuprāpnoti) 🚻⨂②(vaiśāradya) 🟢⨂🤟▶️(anuprāpnoti)  
 in this | in the training | training | bodhisattvas | mahāsattvas | powers | they attain | fearlessnesses | they attain  
-Training in this training, bodhisattvas mahāsattvas attain the powers and attain the grounds of self-confidence.
+Progressing in this progress, bodhisattvas mahāsattvas attain the powers and attain the grounds of self-confidence.
 
 955.3 sarvabuddhadharmān anuprāpnuvanti |  
 🚹⨂②🆎(sarva+buddha+dharma) 🟢⨂🤟▶️(anuprāpnoti)  
@@ -25661,7 +25661,7 @@ They attain all Buddha qualities.
 955.4 evaṃ śikṣamāṇāḥ subhūte bodhisattvā mahāsattvāḥ parasattvānāṃ parapudgalānāṃ cittacaritavispanditāni yathābhūtaṃ prajānanti |  
 ⏏️(evam) 🚹⨂①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) 🚹⨂⑥🆎(para+sattva) 🚹⨂⑥🆎(para+pudgala) 🚻⨂②🔽(ta)🆎(citta+carita+vispandita) ⏏️(yathābhūtam) 🟢⨂🤟▶️(prajānāti)  
 thus | training | Subhūti | bodhisattvas | mahāsattvas | of other beings | of other persons | stirrings of the behaviour of the mind | as it really is | they discern  
-Training thus, Subhūti, bodhisattvas mahāsattvas understand as they really are the courses and stirrings of the cittas of other sattvas and other `pudgalas` (persons).
+Progressing thus, Subhūti, bodhisattvas mahāsattvas understand as they really are the courses and stirrings of the cittas of other sattvas and other `pudgalas` (persons).
 
 955.5 yathābhūtaṃ prajānantaḥ paracittacaritajñatāyāḥ pāraṃ gacchanti |  
 ⏏️(yathābhūtam) 🚹⨂①🔽(at)(prajānat) 🚺⨀⑥🆎(para+citta+carita+jñata) 🚻⨀②(pāra) 🟢⨂🤟▶️(gacchati)  
@@ -25681,12 +25681,12 @@ Rather, indeed, far more numerous are those regions of earth on the great earth 
 956.3 evam eva subhūte alpakās te bodhisattvā mahāsattvāḥ sattvanikāye saṃvidyante, ye 'syāṃ sarvajñatāśikṣāyāṃ śikṣante yad uta prajñāpāramitāśikṣāyām |  
 ⏏️(evam) ⏏️(eva) 🚹⨀⓪(subhūti) 🚹⨂①(alpaka) *️⃣🤟🚹⨂①(tad) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) 🚹⨀⑦🆎(sattva+nikāya) 🔵⨂🤟▶️(saṃvidyate) *️⃣🤟🚹⨂①(yad) *️⃣🤟🚺⨀⑦(idam) 🚺⨀①🔽(tā)(sarvajñatā) 🚺⨀⑦🆎(na+śikṣā) 🔵⨂🤟▶️(śikṣate) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚺⨀⑦🆎(prajñā+pāramitā+śikṣā)  
 thus | indeed | Subhūti | few | those | bodhisattvas | mahāsattvas | in the assembly of beings | are found | who | in this | state of All Knowing | in the training | they train | that | namely | in the training of the perfection of wisdom  
-Even so indeed, Subhūti, few are those bodhisattvas mahāsattvas found in the multitude of sattvas who train in this training in all-knowingness, namely, in the training in the prajñāpāramitā.
+Even so indeed, Subhūti, few are those bodhisattvas mahāsattvas found in the multitude of sattvas who advance in this progress in all-knowingness, namely, in the progress in the prajñāpāramitā.
 
 956.4 atha khalu bahutarakās te sattvāḥ sattvanikāye saṃvidyante, ye śrāvakapratyekabuddhaśikṣāyāṃ śikṣante ||  
 ⏏️(atha) ⏏️(khalu) 🚹⨂①(bahutaraka) *️⃣🤟🚹⨂①(tad) 🚹⨂①(sattva) 🚹⨀⑦🆎(sattva+nikāya) 🔵⨂🤟▶️(saṃvidyate) *️⃣🤟🚹⨂①(yad) 🚺⨀⑦🆎(śrāvaka+pratyeka+buddha+śikṣā) 🔵⨂🤟▶️(śikṣate)  
 then | indeed | more numerous | those | beings | in the assembly of beings | are found | who | in the training of disciples and pratyekabuddhas | they train  
-Rather, indeed, far more numerous are those sattvas found in the multitude of sattvas who train in the training of śrāvakas and pratyekabuddhas.
+Rather, indeed, far more numerous are those sattvas found in the multitude of sattvas who advance in the progress of śrāvakas and pratyekabuddhas.
 
 957.1 punar aparaṃ subhūte tadyathāpi nāmālpakās te sattvāḥ sattvanikāye saṃvidyante, ye cakravartirājyasaṃvartanīyaṃ karma samādāya vartante |  
 ⏏️(punar) ⏏️(aparam) 🚹⨀⓪(subhūti) ⏏️🆎(tad+yathā) ⏏️(api) 🚹⨂①🆎(nāma+alpaka) *️⃣🤟🚹⨂①(tad) 🚹⨂①(sattva) 🚹⨀⑦🆎(sattva+nikāya) 🔵⨂🤟▶️(saṃvidyate) *️⃣🤟🚹⨂①(yad) 🚻⨀②🔽(anīya)🆎(cakra+varti+rājya+saṃvartanīya) 🚻⨀②(karman) 🔽(ya)(samādadāti) 🔵⨂🤟▶️(vartate)  
@@ -25721,12 +25721,12 @@ Rather, indeed, far more numerous are those sattvas found in the multitude of sa
 958.3 evam eva subhūte alpakās te bodhisattvā mahāsattvāḥ sattvanikāye saṃvidyante, ye 'syāṃ prajñāpāramitāśikṣāyāṃ śikṣante |  
 ⏏️(evam) ⏏️(eva) 🚹⨀⓪(subhūti) 🚹⨂①(alpaka) *️⃣🤟🚹⨂①(tad) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) 🚹⨀⑦🆎(sattva+nikāya) 🔵⨂🤟▶️(saṃvidyate) *️⃣🤟🚹⨂①(yad) *️⃣🤟🚺⨀⑦(idam) 🚺⨀⑦🆎(prajñā+pāramitā+śikṣā) 🔵⨂🤟▶️(śikṣate)  
 thus | indeed | Subhūti | few | those | bodhisattvas | mahāsattvas | in the assembly of beings | are found | who | in this | in the training of the perfection of wisdom | they train  
-Even so indeed, Subhūti, few are those bodhisattvas mahāsattvas found in the multitude of sattvas who train in this training in the prajñāpāramitā.
+Even so indeed, Subhūti, few are those bodhisattvas mahāsattvas found in the multitude of sattvas who advance in this progress in the prajñāpāramitā.
 
 958.4 atha khalu bahutarakās te bodhisattvā mahāsattvāḥ sattvanikāye saṃvidyante, ye śrāvakapratyekabuddhaśikṣāyāṃ śikṣante ||  
 ⏏️(atha) ⏏️(khalu) 🚹⨂①(bahutaraka) *️⃣🤟🚹⨂①(tad) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) 🚹⨀⑦🆎(sattva+nikāya) 🔵⨂🤟▶️(saṃvidyate) *️⃣🤟🚹⨂①(yad) 🚺⨀⑦🆎(śrāvaka+pratyeka+buddha+śikṣā) 🔵⨂🤟▶️(śikṣate)  
 then | indeed | more numerous | those | bodhisattvas | mahāsattvas | in the assembly of beings | are found | who | in the training of disciples and pratyekabuddhas | they train  
-Rather, indeed, far more numerous are those bodhisattvas mahāsattvas found in the multitude of sattvas who train in the training of śrāvakas and pratyekabuddhas.
+Rather, indeed, far more numerous are those bodhisattvas mahāsattvas found in the multitude of sattvas who advance in the progress of śrāvakas and pratyekabuddhas.
 
 959.1 punar aparaṃ subhūte tadyathāpi nāmālpakās te sattvāḥ sattvanikāye saṃvidyante, ye brahmasaṃvartanīyaṃ karma samādāya vartante |  
 ⏏️(punar) ⏏️(aparam) 🚹⨀⓪(subhūti) ⏏️🆎(tad+yathā) ⏏️(api) 🚹⨂①🆎(nāma+alpaka) *️⃣🤟🚹⨂①(tad) 🚹⨂①(sattva) 🚹⨀⑦🆎(sattva+nikāya) 🔵⨂🤟▶️(saṃvidyate) *️⃣🤟🚹⨂①(yad) 🚻⨀②🆎(brahman+saṃvartanī) *️⃣🤟🚺⨀①(idam) 🚻⨀②(karman) 🔽(ya)(samādadāti) 🔵⨂🤟▶️(vartate)  
@@ -25776,12 +25776,12 @@ Therefore, then, Subhūti, a bodhisattva mahāsattvāḥ who wishes to be counte
 961.1 punar aparaṃ subhūte bodhisattvasya mahāsattvasya evaṃ prajñāpāramitāyāṃ śikṣamāṇasya na khilasahagataṃ cittam utpadyate, na vicikitsāsahagataṃ cittam utpadyate, nerṣyāmātsaryasahagataṃ cittam utpadyate, na dauḥśīlyasahagataṃ cittam utpadyate, na vyāpādasahagataṃ cittam utpadyate, na kausīdyasahagataṃ cittam utpadyate, na vikṣepasahagataṃ cittam utpadyate, na dauṣprajñasahagataṃ cittam utpadyate |  
 ⏏️(punar) ⏏️(aparam) 🚹⨀⓪(subhūti) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) ⏏️(evam) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀⑥🔽(māna)(śikṣamāṇa) ⏏️(na) 🚻⨀①🆎(khila+saha+gata) 🚻⨀①(citta) 🔵⨀🤟▶️(utpadyate) ⏏️(na) 🚻⨀①🆎(vicikitsā+saha+gata) 🚻⨀①(citta) 🔵⨀🤟▶️(utpadyate) ⏏️(na) 🚺⨀①(irṣyā) 🚺⨀①🆎(na+mātsara) 🚻⨀①🆎(na+saha+gata) 🚻⨀①(citta) 🔵⨀🤟▶️(utpadyate) ⏏️(na) 🚺⨁⑥(dā) 🚻⨀①(śīlin) 🚻⨀①🆎(na+saha+gata) 🚻⨀①(citta) 🔵⨀🤟▶️(utpadyate) ⏏️(na) 🚻⨀①🆎(vyāpāda+saha+gata) 🚻⨀①(citta) 🔵⨀🤟▶️(utpadyate) ⏏️(na) 🚻⨀①🆎(kausīdya+saha+gata) 🚻⨀①(citta) 🔵⨀🤟▶️(utpadyate) ⏏️(na) 🚻⨀①🆎(vikṣepa+saha+gata) 🚻⨀①(citta) 🔵⨀🤟▶️(utpadyate) ⏏️(na) 🚻⨀①🆎(dauṣ+prajña+saha+gata) 🚻⨀①(citta) 🔵⨀🤟▶️(utpadyate)  
 again | furthermore | Subhūti | of a bodhisattva | of a mahāsattva | thus | in the perfection of wisdom | training | not | accompanied by barrenness | mind | arises | not | accompanied by doubt | mind | arises | not | envy | stinginess | accompanied by | mind | arises | not | bad | morality | accompanied by | mind | arises | not | accompanied by ill will | mind | arises | not | accompanied by laziness | mind | arises | not | accompanied by distraction | mind | arises | not | accompanied by lack of wisdom | mind | arises  
-"Furthermore, Subhūti, in a bodhisattva mahāsattva training thus in the prajñāpāramitā, no citta accompanied by stubbornness arises, no mind accompanied by doubt arises, no mind accompanied by envy and stinginess arises, no mind accompanied by immorality arises, no mind accompanied by ill will arises, no mind accompanied by laziness arises, no mind accompanied by distraction arises, and no mind accompanied by lack of wisdom arises.
+"Furthermore, Subhūti, in a bodhisattva mahāsattva progressing thus in the prajñāpāramitā, no citta accompanied by stubbornness arises, no mind accompanied by doubt arises, no mind accompanied by envy and stinginess arises, no mind accompanied by immorality arises, no mind accompanied by ill will arises, no mind accompanied by laziness arises, no mind accompanied by distraction arises, and no mind accompanied by lack of wisdom arises.
 
 962.1 evaṃ hi subhūte prajñāpāramitāyāṃ śikṣamāṇena bodhisattvena mahāsattvena sarvāḥ pāramitā saṃgṛhītā bhavanti, sarvāḥ pāramitodgṛhītā bhavanti, sarvāḥ pāramitā anugatā bhavanti |  
 ⏏️(evam) ⏏️(hi) 🚹⨀⓪(subhūti) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀③🔽(māna)(śikṣamāṇa) 🚹⨀③(bodhisattva) 🚹⨀③(mahāsattva) *️⃣🤟🚺⨂①(sarva) 🚺⨂①(pāramitā) 🚺⨂①🔽(ta)(saṃgṛhīta) 🟢⨂🤟▶️(bhavati) *️⃣🤟🚺⨂①(sarva) 🚺⨂①(pāramitā) 🚺⨂①🔽(ta)(udgṛhīta) 🟢⨂🤟▶️(bhavati) *️⃣🤟🚺⨂①(sarva) 🚺⨂①(pāramitā) 🚺⨂①(anugata) 🟢⨂🤟▶️(bhavati)  
 thus | indeed | Subhūti | in the perfection of wisdom | training | by a bodhisattva | by a mahāsattva | all | perfections | gathered | they become | all | perfections | taken up | they become | all | perfections | followed | they become  
-"For thus, Subhūti, by a bodhisattva mahāsattva training in the prajñāpāramitā, all perfections are encompassed, all perfections are taken up, and all perfections are followed.
+"For thus, Subhūti, by a bodhisattva mahāsattva progressing in the prajñāpāramitā, all perfections are encompassed, all perfections are taken up, and all perfections are followed.
 
 962.2 sarvāḥ pāramitā antargatā bhavanti |  
 *️⃣🤟🚺⨂①(sarva) 🚺⨂①(pāramitā) 🚺⨂①🆎(antar+gata) 🟢⨂🤟▶️(bhavati)  
@@ -25791,17 +25791,17 @@ All pāramitās are included within it.
 962.3 tadyathāpi nāma subhūte satkāyadṛṣṭau dvāṣaṣṭidṛṣṭigatāny antargatāni bhavanti, evam eva subhūte prajñāpāramitāyāṃ śikṣamāṇasya bodhisattvasya mahāsattvasya tasyāṃ sarvāḥ pāramitā antargatā bhavanti |  
 ⏏️🆎(tad+yathā) ⏏️(api) ⏏️(nāma) 🚹⨀⓪(subhūti) 🚺⨀⑦🆎(satkāya+dṛṣṭi) 🚻⨂①🆎(dvāṣaṣṭi+dṛṣṭi+gata) 🚻⨂①🆎(antar+gata) 🟢⨂🤟▶️(bhavati) ⏏️(evam) ⏏️(eva) 🚹⨀⓪(subhūti) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀⑥🔽(māna)(śikṣamāṇa) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) *️⃣🤟🚺⨀⑦(tad) *️⃣🤟🚺⨂①(sarva) 🚺⨂①(pāramitā) 🚺⨂①🆎(antar+gata) 🟢⨂🤟▶️(bhavati)  
 just as | even | indeed | Subhūti | in the view of real personality | sixty-two kinds of views | included | they become | thus | indeed | Subhūti | in the perfection of wisdom | training | of a bodhisattva | of a mahāsattva | in that | all | perfections | included | they become  
-Even as, for instance, Subhūti, the sixty-two standpoints of dṛṣṭi are included in the dṛṣṭi of an existing body, even so indeed, Subhūti, for a bodhisattva mahāsattva training in the prajñāpāramitā, all pāramitās are included in it.
+Even as, for instance, Subhūti, the sixty-two standpoints of dṛṣṭi are included in the dṛṣṭi of an existing body, even so indeed, Subhūti, for a bodhisattva mahāsattva progressing in the prajñāpāramitā, all pāramitās are included in it.
 
 962.4 tadyathāpi nāma subhūte puruṣasya jīvitendriye pravartamāne sarvāṇīndriyāṇy antargatāni bhavanti, evam eva subhūte bodhisattvasya mahāsattvasya prajñāpāramitāyāṃ śikṣamāṇasya sarvakuśalā dharmā antargatā bhavanti |  
 ⏏️🆎(tad+yathā) ⏏️(api) ⏏️(nāma) 🚹⨀⓪(subhūti) 🚹⨀⑥(puruṣa) 🚻⨀⑦🆎(jīvita+indriya) 🚻⨀⑦🔽(māna)(pravartamāna) *️⃣🤟🚻⨂①(sarva) 🚻⨂①(indriya) 🚻⨂①🆎(antar+gata) 🟢⨂🤟▶️(bhavati) ⏏️(evam) ⏏️(eva) 🚹⨀⓪(subhūti) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀⑥🔽(māna)(śikṣamāṇa) 🚹⨂①🆎(sarva+kuśala) 🚹⨂①(dharma) 🚹⨂①🆎(antar+gata) 🟢⨂🤟▶️(bhavati)  
 just as | even | indeed | Subhūti | of a man | in the faculty of life | continuing | all | faculty | included | they become | thus | indeed | Subhūti | of a bodhisattva | of a mahāsattva | in the perfection of wisdom | training | all wholesome | qualities | included | they become  
-Even as, for instance, Subhūti, while a man's life `indriya` (faculty) continues to operate, all faculties are included within it, even so indeed, Subhūti, for a bodhisattva mahāsattva training in the prajñāpāramitā, all wholesome qualities are included within it.
+Even as, for instance, Subhūti, while a man's life `indriya` (faculty) continues to operate, all faculties are included within it, even so indeed, Subhūti, for a bodhisattva mahāsattva progressing in the prajñāpāramitā, all wholesome qualities are included within it.
 
 962.5 tadyathāpi nāma subhūte puruṣasya jīvitendriye niruddhe sarvāṇīndriyāṇi niruddhāni bhavanti, evam eva subhūte bodhisattvasya mahāsattvasya prajñāpāramitāyāṃ śikṣamāṇasyājñāne niruddhe sarve 'kuśalā dharmā niruddhā bhavanti, sarvāś ca tadanyāḥ pāramitā antargatāḥ parigṛhītā bhavanti |  
 ⏏️🆎(tad+yathā) ⏏️(api) ⏏️(nāma) 🚹⨀⓪(subhūti) 🚹⨀⑥(puruṣa) 🚻⨀⑦🆎(jīvita+indriya) 🚻⨀⑦🔽(ta)(niruddha) *️⃣🤟🚻⨂①(sarva) 🚻⨂①(indriya) 🚻⨂①🔽(ta)(niruddha) 🟢⨂🤟▶️(bhavati) ⏏️(evam) ⏏️(eva) 🚹⨀⓪(subhūti) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) 🚺⨀⑦🆎(prajñā+pāramitā) 🚻⨀⑦🆎(śikṣa+mānasī+ājñāna) 🚻⨀⑦🔽(ta)(niruddha) *️⃣🤟🚹⨂①(sarva) 🚹⨂①(akuśala) 🚹⨂①(dharma) 🚹⨂①🔽(ta)(niruddha) 🟢⨂🤟▶️(bhavati) *️⃣🤟🚺⨂①(sarva) ⏏️(ca) 🚺⨂①🆎(tad+anya) 🚺⨂①(pāramitā) 🚺⨂①🆎(antar+gata) 🚺⨂①🔽(ta)(parigṛhīta) 🟢⨂🤟▶️(bhavati)  
 just as | even | indeed | Subhūti | of a man | in the faculty of life | ceased | all | faculty | ceased | they become | thus | indeed | Subhūti | of a bodhisattva | of a mahāsattva | in the perfection of wisdom | in the ignorance of one training | ceased | all | unwholesome | qualities | ceased | they become | all | and | other than that | perfections | included | embraced | they become  
-Even as, for instance, Subhūti, when a man's life indriya has ceased, all indriyas have ceased, even so indeed, Subhūti, for a bodhisattva mahāsattva training in the prajñāpāramitā, when non-knowledge has ceased, all unwholesome qualities have ceased, and all the other pāramitās are included and embraced.
+Even as, for instance, Subhūti, when a man's life indriya has ceased, all indriyas have ceased, even so indeed, Subhūti, for a bodhisattva mahāsattva progressing in the prajñāpāramitā, when non-knowledge has ceased, all unwholesome qualities have ceased, and all the other pāramitās are included and embraced.
 
 963.1 tasmāt tarhi subhūte bodhisattvena mahāsattvena sarvāḥ pāramitāḥ parigrahītukāmena prajñāpāramitāyāṃ śikṣitavyam |  
 ⏏️(tasmāt) ⏏️(tarhi) 🚹⨀⓪(subhūti) 🚹⨀③(bodhisattva) 🚹⨀③(mahāsattva) *️⃣🤟🚺⨂②(sarva) 🚺⨂②(pāramitā) 🚹⨀③🆎(parigrahi+tuka+āma) 🚺⨀⑦🆎(prajñā+pāramitā) 🚻⨀①🔽(tavya)(śikṣitavya)  
@@ -25811,12 +25811,12 @@ therefore | then | Subhūti | by a bodhisattva | by a mahāsattva | all | perfec
 963.2 prajñāpāramitāyāṃ śikṣamāṇaḥ subhūte bodhisattvo mahāsattvaḥ sarvasattvānām agratāyāṃ śikṣate |  
 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨂⑥🆎(sarva+sattva) 🚺⨀⑦🔽(tā)(agratā) 🔵⨀🤟▶️(śikṣate)  
 in the perfection of wisdom | training | Subhūti | bodhisattva | mahāsattva | of all beings | in the foremost state | trains  
-Training in the prajñāpāramitā, Subhūti, a bodhisattva mahāsattva trains in being the foremost of all sattvas.
+Progressing in the prajñāpāramitā, Subhūti, a bodhisattva mahāsattva trains in being the foremost of all sattvas.
 
 963.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of the primary cause  
-What is the hetu of that?
+Why is that?
 
 963.4 puṇyāgratvāt |  
 🚻⨀⑤🔽(tva)🆎(puṇya+agra)  
@@ -25856,7 +25856,7 @@ Bhagavān said: "Even more puṇya than that, Subhūti, does that bodhisattva ma
 964.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of the primary cause  
-What is the hetu of that?
+Why is that?
 
 964.5 evaṃ mahārthikā hi subhūte prajñāpāramitā bodhisattvasya mahāsattvasyānuttarāyāḥ samyaksaṃbodher āhārikā |  
 ⏏️(evam) 🚺⨀①🆎(maha+arthika) ⏏️(hi) 🚹⨀⓪(subhūti) 🚺⨀①🆎(prajñā+pāramitā) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) 🚺⨀⑥🆎(na+uttara) 🚺⨀⑥🆎(samyak+saṃbodhi) 🚺⨀①🔽(ika)(āhārika)  
@@ -25871,7 +25871,7 @@ Therefore, then, Subhūti, a bodhisattva mahāsattva wishing to fully awaken to 
 964.7 prajñāpāramitāyāṃ subhūte śikṣamāṇasya bodhisattvasya mahāsattvasya nāhaṃ tāṃ saṃpattiṃ samanupaśyāmi, yā tena na śikṣitā bhavati |  
 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀⓪(subhūti) 🚹⨀⑥🔽(māna)(śikṣamāṇa) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) 🚹⨀②(nāha) *️⃣🤟🚺⨀②(tad) 🚺⨀②(saṃpatti) 🟢⨀👆▶️(samanupaśyati) *️⃣🤟🚺⨀①(yad) *️⃣🤟🚹⨀③(tad) ⏏️(na) 🚺⨀①🔽(ta)(śikṣita) 🟢⨀🤟▶️(bhavati)  
 in the perfection of wisdom | Subhūti | of one training | of a bodhisattva | of a mahāsattva | not I | that | accomplishment | I perceive | which | by him | not | practised | is  
-For a bodhisattva mahāsattva training in the prajñāpāramitā, Subhūti, I do not see any accomplishment that has not been trained in by him."
+For a bodhisattva mahāsattva progressing in the prajñāpāramitā, Subhūti, I do not see any accomplishment that has not been trained in by him."
 
 965.1 subhūtir āha - kiṃ punar bhagavan śrāvakasaṃpattir api tena bodhisattvena mahāsattvena śikṣitā bhavati?  
 🚹⨀①(subhūti) 🟢⨀🤟🔄(āha) ⏏️(kim) ⏏️(punar) 🚹⨀⓪(bhagavat) 🚺⨀①🆎(śrāvaka+saṃpatti) ⏏️(api) *️⃣🤟🚹⨀③(tad) 🚹⨀③(bodhisattva) 🚹⨀③(mahāsattva) 🚺⨀①🔽(ta)(śikṣita) 🟢⨀🤟▶️(bhavati)  
@@ -25901,17 +25901,17 @@ And thus he considers, and does not reject them; he trains thinking, 'By me too 
 965.6 evaṃ śikṣamāṇaḥ subhūte bodhisattvo mahāsattvaḥ sadevamānuṣāsurasya lokasya dakṣiṇīyatāṃ gacchati |  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨀⑥🆎(sa+deva+mānuṣa+āsura) 🚹⨀⑥(loka) 🚺⨀②🔽(tā)(dakṣiṇīyatā) 🟢⨀🤟▶️(gacchati)  
 thus | training | Subhūti | bodhisattva | mahāsattva | of that with gods, humans, and asuras | of the world | worthiness of veneration | reaches  
-Training thus, Subhūti, a bodhisattva mahāsattva attains worthiness of offerings from the loka with its devas, humans, and titans.
+Progressing thus, Subhūti, a bodhisattva mahāsattva attains worthiness of offerings from the loka with its devas, humans, and titans.
 
 965.7 evaṃ śikṣamāṇaḥ subhūte bodhisattvo mahāsattvaḥ sarvāṃstato 'nyān dakṣiṇīyān śrāvakapratisaṃyuktān pratyekabuddhapratisaṃyuktāṃś cābhibhavati, sarvajñatā cāsya āsannībhavati |  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) *️⃣🤟🚹⨂②(sarva) ⏏️(tatas) *️⃣🤟🚹⨂②(anya) 🚹⨂②(dakṣiṇīya) 🚹⨂②🔽(ta)🆎(śrāvaka+pratisaṃyukta) 🚹⨂②🔽(ta)🆎(pratyeka+buddha+pratisaṃyukta) ⏏️(ca) 🟢⨀🤟▶️(abhibhavati) 🚺⨀①🔽(tā)(sarvajñatā) ⏏️(ca) *️⃣🤟🚹⨀⑥(idam) 🚻⨀①🆎(āsanna+bhavati)  
 thus | training | Subhūti | bodhisattva | mahāsattva | all | than that | other | those worthy of veneration | connected with disciples | connected with pratyekabuddhas | and | surpasses | state of All Knowing | and | to him | comes near  
-Training thus, Subhūti, a bodhisattva mahāsattva surpasses all others worthy of offerings connected with śrāvakas and connected with pratyekabuddhas, and all-knowingness draws near to him.
+Progressing thus, Subhūti, a bodhisattva mahāsattva surpasses all others worthy of offerings connected with śrāvakas and connected with pratyekabuddhas, and all-knowingness draws near to him.
 
 965.8 evaṃ śikṣamāṇaḥ subhūte  
 ⏏️(evam) 🚹⨀①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(subhūti)  
 thus | training | Subhūti  
-Training thus, Subhūti.
+Progressing thus, Subhūti.
 
 966.1 bodhisattvo mahāsattvo na riñcati, prajñāpāramitāṃ carati prajñāpāramitāyām avirahitaḥ prajñāpāramitāvihāreṇa |  
 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) ⏏️(na) 🚻⨀①(riñcati) 🚺⨀②🆎(prajñā+pāramitā) 🟢⨀🤟▶️(carati) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀①🔽(ta)🆎(na+virahita) 🚹⨀③🆎(prajñā+pāramitā+vihāra)  
@@ -25946,7 +25946,7 @@ If a bodhisattva mahāsattva practises thus, he practises in the prajñāpārami
 967.1 āryāṣṭasāhasrikāyāṃ prajñāpāramitāyāṃ śikṣāparivarto nāma pañcaviṃśatitamaḥ ||  
 🚺⨀⑦🆎(ārya+aṣṭa+sāhasrika) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀①🆎(śikṣā+parivarta) ⏏️(nāma) 🚹⨀①(pañcaviṃśatitama)  
 in the liberated of eight thousand | in the perfection of wisdom | chapter on training | by name | twenty-fifth  
-In the ārya prajñāpāramitā in Eight Thousand Lines, the twenty-fifth chapter, by name the Chapter on Training.
+In the ārya prajñāpāramitā in Eight Thousand Lines, the twenty-fifth chapter, by name the Chapter on Progress.
 
 ## Chapter 26: Like an Illusion
 
@@ -25998,7 +25998,7 @@ Rather, beholding these `duḥkhas` (dissatisfactions) of sattvas belonging to t
 971.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the `hetu` (primary cause) of that?
+Why is that?
 
 971.5 tayā mahākaruṇayā arthakāmā hitakāmā hi te sadevamānuṣāsurasya lokasyānukampakāḥ, ye imair evaṃrūpaiś cittotpādaiḥ samanvāgatāḥ kim iti vayaṃ tīrṇāḥ sattvāṃs tārayema, muktā mocayema, āśvastā āśvāsayema, parinirvṛtāḥ parinirvāpayema, ity etaiś cittotpādair viharanti |  
 *️⃣🤟🚺⨀③(tad) 🚺⨀③🆎(mahā+karuṇā) 🚹⨂①🆎(artha+kāma) 🚹⨂①🆎(hita+kāma) ⏏️(hi) *️⃣🤟🚹⨂①(tad) 🚹⨀⑥🆎(sa+deva+mānuṣa+āsura) 🚹⨀⑥(loka) 🚹⨂①(anukampaka) *️⃣🤟🚹⨂①(yad) 🚹⨂③(ima) 🚹⨂③(evaṃrūpa) 🚹⨂③🆎(citta+utpāda) 🚹⨂①🔽(ta)(samanvāgata) ⏏️(kim) ⏏️(iti) *️⃣👆⚧⨂①(asmad) 🚹⨂①🔽(ta)(tīrṇa) 🚹⨂②(sattva) 🟢⨂👆⏯(tārayati) 🚹⨂①🔽(ta)(mukta) 🟢⨂👆⏯(mocayati) 🚹⨂①🔽(ta)(āśvasta) 🟢⨂👆⏯(āśvāsayati) 🚹⨂①(parinirvṛta) 🟢⨂👆⏯(parinirvājayati) ⏏️(iti) *️⃣🤟🚹⨂③(etad) 🚹⨂③🆎(citta+utpāda) 🟢⨂🤟▶️(viharati)  
@@ -26053,7 +26053,7 @@ And, Bhagavan, those sattvas will have fallen from the abodes of Māra who will 
 974.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 974.5 mārabhavanavidhvaṃsanakarā hi tair bhagavan ime cittotpādā abhinirhṛtāḥ, yair amī cittotpādā anuttarāyāṃ samyaksaṃbodhau pariṇāmitāḥ, anumoditā vā amī cittopādāḥ |  
 🚹⨂①🆎(māra+bhavana+vidhvaṃsana+kara) ⏏️(hi) *️⃣🤟🚹⨂③(tad) 🚹⨀⓪(bhagavat) *️⃣🤟🚹⨂①(idam) 🚹⨂①🆎(citta+utpāda) 🚹⨂①🔽(ta)(abhinirhṛta) *️⃣🤟🚹⨂③(yad) *️⃣🤟🚹⨂①(adas) 🚹⨂①🆎(citta+utpāda) 🚺⨀⑦🆎(na+uttara) 🚺⨀⑦🆎(samyak+saṃbodhi) 🚹⨂①🔽(ta)(pariṇāmita) 🚹⨂①(anumodita) ⏏️(vā) *️⃣🤟🚹⨂①(adas) 🚺⨀①🔽(ta)(citta) 🟢⨀🤘⏮(upadadāti)  
@@ -26133,7 +26133,7 @@ Rebirth in a heavenly realm is to be expected for them.
 977.8 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 977.9 tathā hi taiḥ kulaputraiḥ kuladuhitṛbhir vā sarvasattvasukhāvahāny aprameyāṇām asaṃkhyeyānāṃ sattvānāṃ kuśalamūlāny anumoditāni yair api bhagavaṃś chandam utpādya bodhaye bodhisattvayānikānāṃ pudgalānāṃ te cittotpādā anumoditāḥ, teṣāṃ te cittotpādā vivardhamānā anuttarāyāḥ samyaksaṃbodher āhārakā bhaviṣyanti |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨂③(tad) 🚹⨂③🆎(kula+putra) 🚺⨂③🆎(kula+duhitṛ) ⏏️(vā) 🚻⨂①🆎(sarva+sattva+sukhāvaha) 🚹⨂⑥🔽(ya)🆎(na+prameya) 🚹⨂⑥🔽(ya)🆎(na+saṃkhyeya) 🚹⨂⑥(sattva) 🚻⨂①🆎(kuśala+mūla) 🚻⨂①(anumodita) *️⃣🤟🚹⨂③(yad) ⏏️(api) 🚹⨀⓪(bhagavat) 🚹⨀②(chanda) 🔽(ya)(utpādayati) 🚺⨀④(bodhi) 🚹⨂⑥🆎(bodhisattva+yānika) 🚹⨂⑥(pudgala) *️⃣🤟🚹⨂①(tad) 🚹⨂①🆎(citta+utpāda) 🚹⨂①(anumodita) *️⃣🤟🚹⨂⑥(tad) *️⃣🤟🚹⨂①(tad) 🚹⨂①🆎(citta+utpāda) 🚹⨂①🔽(māna)(vivardhamāna) 🚺⨀⑥🆎(na+uttara) 🚺⨀⑥🆎(samyak+saṃbodhi) 🚹⨂①(āhāraka) 🟢⨂🤟⏭(bhavati)  
@@ -26218,7 +26218,7 @@ Moreover, whatever phenomenon is isolated in an absolute sense does not fully aw
 980.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 980.6 na hi bhagavan asaṃvidyamāno dharmo 'nuttarāṃ samyaksaṃbodhim abhisaṃbudhyate |  
 ⏏️(na) ⏏️(hi) 🚹⨀⓪(bhagavat) 🚹⨀①🔽(māna)🆎(na+saṃvidāna) 🚹⨀①(dharma) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔵⨀🤟▶️(abhisaṃbudhyate)  
@@ -26323,7 +26323,7 @@ Subhūti said: "As I understand the meaning of what has been spoken by the Bhaga
 984.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 984.3 tathā hi bhagavan sa eva dharmo nopalabhyate yaḥ sākṣātkuryāt, so 'pi dharmo nopalabhyate yaḥ sākṣātkriyate, so 'pi dharmo nopalabhyate yena sākṣātkriyeta |  
 ⏏️(tathā) ⏏️(hi) 🚹⨀⓪(bhagavat) *️⃣🤟🚹⨀①(tad) ⏏️(eva) 🚹⨀①(dharma) ⏏️(na) 🔵⨀🤟▶️(upalambhyate) *️⃣🤟🚹⨀①(yad) 🚹⨀⑤(sākṣātkṛ) ⏏️(yāt) *️⃣🤟🚹⨀①(tad) ⏏️(api) 🚹⨀①(dharma) ⏏️(na) 🔵⨀🤟▶️(upalambhyate) *️⃣🤟🚹⨀①(yad) 🚹⨀④🔽(at)🆎(sākṣātkṛ+iyat) *️⃣🤟🚹⨀①(tad) ⏏️(api) 🚹⨀①(dharma) ⏏️(na) 🔵⨀🤟▶️(upalambhyate) *️⃣🤟🚹⨀③(yad) 🚺⨀①(sākṣātkriyā) ⏏️(itas)  
@@ -26358,7 +26358,7 @@ Even just as, for example, Bhagavan, it does not occur to `ākāśa` (space), 'I
 985.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 985.4 avikalpatvād bhagavan ākāśasya |  
 🚻⨀⑤🔽(tva)🆎(na+vikalpa) 🚹⨀⓪(bhagavat) 🚹⨀⑥(ākāśa)  
@@ -26373,7 +26373,7 @@ Even so indeed, Bhagavan, it does not occur to a bodhisattva, mahāsattva, who c
 985.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 985.7 nirvikalpatvād bhagavan prajñāpāramitāyāḥ |  
 🚻⨀⑤🔽(tva)(nirvikalpatva) 🚹⨀⓪(bhagavat) 🚺⨀⑥🆎(prajñā+pāramitā)  
@@ -26388,7 +26388,7 @@ Even just as, for example, Bhagavan, it does not occur to an illusory man, 'The 
 986.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 986.2 avikalpatvād bhagavan māyāpuruṣasya |  
 🚻⨀⑤🔽(tva)🆎(na+vikalpa) 🚹⨀⓪(bhagavat) 🚹⨀⑥🆎(māyā+puruṣa)  
@@ -26403,7 +26403,7 @@ Even so indeed, Bhagavan, it does not occur to a bodhisattva, mahāsattva, who c
 986.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 986.5 avikalpatvād bhagavan prajñāpāramitāyāḥ |  
 🚻⨀⑤🔽(tva)🆎(na+vikalpa) 🚹⨀⓪(bhagavat) 🚺⨀⑥🆎(prajñā+pāramitā)  
@@ -26418,7 +26418,7 @@ Even just as, for example, Bhagavan, it does not occur to a reflection, 'The obj
 986.7 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 986.8 avikalpatvād bhagavan pratibhāsasya |  
 🚻⨀⑤🔽(tva)🆎(na+vikalpa) 🚹⨀⓪(bhagavat) 🚹⨀⑥(pratibhāsa)  
@@ -26433,7 +26433,7 @@ Even so indeed, Bhagavan, it does not occur to a bodhisattva, mahāsattva, who c
 987.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 987.2 avikalpatvād bhagavan prajñāpāramitāyāḥ |  
 🚻⨀⑤🔽(tva)🆎(na+vikalpa) 🚹⨀⓪(bhagavat) 🚺⨀⑥🆎(prajñā+pāramitā)  
@@ -26443,7 +26443,7 @@ Because the prajñāpāramitā is free from discrimination, Bhagavan.
 987.3 tadyathāpi nāma bhagavaṃs tathāgatasya kaścit priyo vā apriyo vā na saṃvidyate, tat kasya hetoḥ?  
 ⏏️🆎(tad+yathā) ⏏️(api) ⏏️(nāma) 🚹⨀⓪(bhagavat) 🚹⨀⑥(tathāgata) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(priya) ⏏️(vā) 🚹⨀①🆎(na+priya) ⏏️(vā) ⏏️(na) 🔵⨀🤟▶️(saṃvidyate) *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 just as | even | namely | Bhagavaṃs | for the Tathāgata | anyone | dear | or | disliked | or | not | exists | that | of what | of primary cause  
-Even just as, for example, Bhagavan, for the Tathāgata there exists no one who is dear or not dear — what is the hetu of that?
+Even just as, for example, Bhagavan, for the Tathāgata there exists no one who is dear or not dear — why is that?
 
 987.4 sarvakalpavikalpaprahīṇatvāt tathāgatasya, evam eva bhagavan prajñāpāramitāyāṃ carato bodhisattvasya mahāsattvasya na kaścit priyo vā apriyo vā saṃvidyate |  
 🚻⨀⑤🔽(tva)🆎(sarva+kalpa+vikalpa+prahīṇa) 🚹⨀⑥(tathāgata) ⏏️(evam) ⏏️(eva) 🚹⨀⓪(bhagavat) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀⑥🔽(at)(carat) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) ⏏️(na) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(priya) ⏏️(vā) 🚹⨀①🆎(na+priya) ⏏️(vā) 🔵⨀🤟▶️(saṃvidyate)  
@@ -26453,7 +26453,7 @@ Because all conceptualisation and discrimination have been `prahīṇa` (given u
 987.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 987.6 avikalpatvād bhagavan prajñāpāramitāyāḥ |  
 🚻⨀⑤🔽(tva)🆎(na+vikalpa) 🚹⨀⓪(bhagavat) 🚺⨀⑥🆎(prajñā+pāramitā)  
@@ -26473,7 +26473,7 @@ Even just as, for example, Bhagavan, to a created figure created by the Tathāga
 988.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 988.2 avikalpatvād bhagavan nirmitasya |  
 🚻⨀⑤🔽(tva)🆎(na+vikalpa) 🚹⨀⓪(bhagavat) 🚹⨀⑥🔽(ta)(nirmita)  
@@ -26488,7 +26488,7 @@ Even so indeed, Bhagavan, it does not occur to a bodhisattva, mahāsattva, who c
 988.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 988.5 avikalpatvād eva bhagavan prajñāpāramitāyāḥ |  
 🚻⨀⑤🔽(tva)🆎(na+vikalpa) ⏏️(eva) 🚹⨀⓪(bhagavat) 🚺⨀⑥🆎(prajñā+pāramitā)  
@@ -26508,7 +26508,7 @@ and that created figure is free from discrimination.
 988.8 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 988.9 avikalpatvād eva nirmitasya |  
 🚻⨀⑤🔽(tva)🆎(na+vikalpa) ⏏️(eva) 🚹⨀⑥🔽(ta)(nirmita)  
@@ -26523,7 +26523,7 @@ Even so indeed, Bhagavan, for the sake of whatever task a bodhisattva, mahāsatt
 989.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 989.2 avikalpatvād eva bhagavan prajñāpāramitāyāḥ |  
 🚻⨀⑤🔽(tva)🆎(na+vikalpa) ⏏️(eva) 🚹⨀⓪(bhagavat) 🚺⨀⑥🆎(prajñā+pāramitā)  
@@ -26548,7 +26548,7 @@ and that assemblage of wood is free from discrimination.
 989.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 989.7 avikalpatvād eva bhagavan dārusaṃghātasya |  
 🚻⨀⑤🔽(tva)🆎(na+vikalpa) ⏏️(eva) 🚹⨀⓪(bhagavat) 🚹⨀⑥🆎(dāru+saṃghāta)  
@@ -26563,7 +26563,7 @@ Even so indeed, Bhagavan, for the sake of whatever task a bodhisattva, mahāsatt
 989.9 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 989.10 avikalpatvād eva bhagavan asyāḥ prajñāpāramitāyā iti ||  
 🚻⨀⑤🔽(tva)🆎(na+vikalpa) ⏏️(eva) 🚹⨀⓪(bhagavat) *️⃣🤟🚺⨀⑥(idam) 🚺⨀⑥🆎(prajñā+pāramitā) ⏏️(iti)  
@@ -26635,7 +26635,7 @@ And thus bodhisattvas, mahāsattvas, have set out to fully awaken to unsurpassed
 994.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the `hetu` (primary cause) of that?
+Why is that?
 
 994.6 ākāśaviviktatayā hi devaputrāḥ sattvaviviktatā veditavyā |  
 🚺⨀③🔽(tā)🆎(ākāśa+vivikta) ⏏️(hi) 🚹⨂⓪🆎(deva+putra) 🚺⨀①🔽(tā)🆎(sattva+vivikta) 🚺⨀①🔽(tavya)(veditavya)  
@@ -26675,7 +26675,7 @@ If, when this is being spoken thus here, a bodhisattva mahāsattva does not lose
 995.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 995.7 sattvaviviktatayā hi rūpaviviktatā veditavyā |  
 🚺⨀③🔽(tā)🆎(sattva+vivikta) ⏏️(hi) 🚺⨀①🔽(tā)🆎(rūpa+vivikta) 🚺⨀①🔽(tavya)(veditavya)  
@@ -26735,7 +26735,7 @@ Nor even, Bhagavān, does any phenomenon lose heart.
 997.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 997.6 na hi bhagavan kaścid dharma upalabhyate, yaḥ saṃsīdet |  
 ⏏️(na) ⏏️(hi) 🚹⨀⓪(bhagavat) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(dharma) 🔵⨀🤟▶️(upalambhyate) *️⃣🤟🚹⨀①(yad) 🟢⨀🤟⏯(saṃsīdati)  
@@ -26800,7 +26800,7 @@ And no obstacles will arise for them, whether from Māra or from another.
 1000.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"What is the hetu of that?
+"Why is that?
 
 1000.2 ye subhūte trisāhasramahāsāhasre lokadhātau sattvāḥ, te sarve mārāḥ pāpīyāṃso bhaveyuḥ |  
 *️⃣🤟🚹⨂①(yad) 🚹⨀⓪(subhūti) 🚹⨀⑦🆎(tri+sāhasra+mahā+sāhasra) 🚹⨀⑦🆎(loka+dhātu) 🚹⨂①(sattva) *️⃣🤟🚹⨂①(tad) *️⃣🤟🚹⨂①(sarva) 🚹⨂①(māra) 🚻⨀①(pāpin) 🟢⨀🤘⏯(eti) 🚹⨀①(aṃsa) 🟢⨂🤟⏯(bhavati)  
@@ -26880,7 +26880,7 @@ Therefore then, kulaputra, dwell indeed in this very dwelling, namely in the dwe
 1002.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1002.6 etenaiva hi tvaṃ kulaputra vihāreṇa viharan anāthānāṃ sattvānāṃ nātho bhaviṣyasi, atrāṇānāṃ sattvānāṃ trātā bhaviṣyasi, aśaraṇānāṃ sattvānāṃ śaraṇaṃ bhaviṣyasi, alayanānāṃ sattvānāṃ layanaṃ bhaviṣyasi, aparāyaṇānāṃ sattvānāṃ parāyaṇaṃ bhaviṣyasi, advīpānāṃ sattvānāṃ dvīpo bhaviṣyasi, andhānāṃ sattvānām āloko bhaviṣyasi, apariṇāyakānāṃ sattvānāṃ pariṇāyako bhaviṣyasi, agatikānāṃ sattvānāṃ gatirbhaviṣyasi, mārgapranaṣṭānāṃ sattvānām apratiśaraṇānāṃ mārgapraṇetā pratiśaraṇaṃ bhaviṣyasi |  
 *️⃣🤟🚹⨀③(etad) ⏏️(eva) ⏏️(hi) *️⃣🤘⚧⨀①(yuṣmad) 🚹⨀⓪🆎(kula+putra) 🚹⨀③(vihāra) 🚹⨀①🔽(at)(viharat) 🚹⨂⑥🆎(na+nātha) 🚹⨂⑥(sattva) 🚹⨀①(nātha) 🟢⨀🤘⏭(bhavati) 🚹⨂⑥🔽(ta)🆎(na+trāṇa) 🚹⨂⑥(sattva) 🚺⨀①(trāta) 🟢⨀🤘⏭(bhavati) 🚹⨂⑥🆎(na+śaraṇa) 🚹⨂⑥(sattva) 🚻⨀①(śaraṇa) 🟢⨀🤘⏭(bhavati) 🚹⨂⑥🆎(na+layana) 🚹⨂⑥(sattva) 🚻⨀①(layana) 🟢⨀🤘⏭(bhavati) 🚹⨂⑥🆎(na+parāyaṇa) 🚹⨂⑥(sattva) 🚻⨀①(parāyaṇa) 🟢⨀🤘⏭(bhavati) 🚹⨂⑥🆎(na+dvīpa) 🚹⨂⑥(sattva) 🚹⨀①(dvīpa) 🟢⨀🤘⏭(bhavati) 🚹⨂⑥(andha) 🚹⨂⑥(sattva) 🚹⨀①(āloka) 🟢⨀🤘⏭(bhavati) 🚹⨂⑥🆎(na+pariṇāyaka) 🚹⨂⑥(sattva) 🚹⨀①(pariṇāyaka) 🟢⨀🤘⏭(bhavati) 🚹⨂⑥🆎(na+gatika) 🚹⨂⑥(sattva) 🚺⨀①(gati) 🟢⨀🤘⏭(bhavati) 🚹⨂⑥🆎(mārga+pranaṣṭa) 🚹⨂⑥(sattva) 🚹⨂⑥🆎(na+pratiśaraṇa) 🚹⨀①🆎(mārga+praṇetṛ) 🚻⨀①(pratiśaraṇa) 🟢⨀🤘⏭(bhavati)  
@@ -26895,7 +26895,7 @@ thus | those | sons of gods | of that | of the bodhisattva | of the mahāsattva 
 1003.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1003.3 etena hi subhūte prajñāpāramitāvihāreṇa viharato bodhisattvasya mahāsattvasya ye te 'prameyeṣv asaṃkhyeyeṣu lokadhātuṣu buddhā bhagavantas tiṣṭhanti dhriyante yāpayanti, te 'pi bhikṣusaṃghaparivṛtā bodhisattvagaṇapuraskṛtāḥ prajñāpāramitāyāṃ carato viharatas tasya bodhisattvasya mahāsattvasya ebhir evaṃrūpair guṇaiḥ samanvāgatasya yad uta prajñāpāramitāviharaṇaguṇaiḥ, buddhā bhagavanto nāma ca gotraṃ ca balaṃ ca rūpaṃ ca parikīrtayamānarūpā dharmaṃ deśayanti, udānaṃ codānayanti tasya bodhisattvasya mahāsattvasya |  
 *️⃣🤟🚹⨀③(etad) ⏏️(hi) 🚹⨀⓪(subhūti) 🚹⨀③🆎(prajñā+pāramitā+vihāra) 🚹⨀⑥🔽(at)(viharat) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) *️⃣🤟🚹⨂①(yad) *️⃣🤟🚹⨂①(tad) 🚹⨂⑦🔽(ya)🆎(na+prameya) 🚹⨂⑦🔽(ya)🆎(na+saṃkhyeya) 🚹⨂⑦🆎(loka+dhātu) 🚹⨂①(buddha) 🚹⨂①(bhagavat) 🟢⨂🤟▶️(tiṣṭhati) 🔵⨂🤟▶️(dhriyate) 🟢⨂🤟▶️(yāpayati) *️⃣🤟🚹⨂①(tad) ⏏️(api) 🚹⨂①🆎(bhikṣu+saṃgha+parivṛta) 🚹⨂①🆎(bodhisattva+gaṇa+puras+kṛta) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨀⑥🔽(at)(carat) 🚹⨀⑥🔽(at)(viharat) *️⃣🤟🚹⨀⑥(tad) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) *️⃣🤟🚹⨂③(idam) 🚹⨂③(evaṃrūpa) 🚹⨂③(guṇa) 🚹⨀⑥🔽(ta)(samanvāgata) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚹⨂③🆎(prajñā+pāramitā+viharaṇa+guṇa) 🚹⨂①(buddha) 🚹⨂①(bhagavat) 🚻⨀②(nāman) ⏏️(ca) 🚻⨀②(gotra) ⏏️(ca) 🚻⨀②(bala) ⏏️(ca) 🚻⨀②(rūpa) ⏏️(ca) 🚹⨂①🆎(parikīrt+aya+māna+rūpa) 🚹⨀②(dharma) 🟢⨂🤟▶️(deśayati) 🚹⨀②(udāna) ⏏️(ca) 🟢⨂🤟▶️(udānayati) *️⃣🤟🚹⨀⑥(tad) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva)  
@@ -26945,12 +26945,12 @@ And who are they?
 1006.4 ye etarhi akṣobhyasya tathāgatasyārhataḥ samyaksaṃbuddhasya bodhisattvacaryām anuśikṣamāṇarūpā bodhisattvacārikāṃ caranti, anuśikṣamāṇarūpā viharanti, ime te subhūte bodhisattvayānikāḥ pudgalā avinivartanīyān bodhisattvān mahāsattvān sthāpayitvā yeṣāṃ te buddhā bhagavanto nāma ca gotraṃ ca balaṃ ca varṇaṃ ca rūpaṃ ca parikīrtayamānarūpā dharmaṃ deśayanti, udānaṃ codānayanti |  
 *️⃣🤟🚹⨂①(yad) ⏏️(etarhi) 🚹⨀⑥🔽(ya)🆎(na+kṣobhya) 🚹⨀⑥(tathāgata) 🚹⨀⑥(arhat) 🚹⨀⑥(samyaksaṃbuddha) 🚺⨀②🆎(bodhi+sattva+caryā) 🚹⨂①🆎(anuśikṣ+na+māna+rūpa) 🚺⨀②🆎(bodhisattva+cārikā) 🟢⨂🤟▶️(carati) 🚹⨂①🆎(anuśikṣ+na+māna+rūpa) 🟢⨂🤟▶️(viharati) *️⃣🤟🚹⨂①(idam) *️⃣🤟🚹⨂①(tad) 🚹⨀⓪(subhūti) 🚹⨂①🆎(bodhisattva+yānika) 🚹⨂①(pudgala) 🚹⨂②🔽(anīya)🆎(na+vinivartanīya) 🚹⨂②(bodhisattva) 🚹⨂②(mahāsattva) 🔽(tvā)(sthāpayati) *️⃣🤟🚹⨂⑥(yad) *️⃣🤟🚹⨂①(tad) 🚹⨂①(buddha) 🚹⨂①(bhagavat) 🚻⨀②(nāman) ⏏️(ca) 🚻⨀②(gotra) ⏏️(ca) 🚻⨀②(bala) ⏏️(ca) 🚹⨀②(varṇa) ⏏️(ca) 🚻⨀②(rūpa) ⏏️(ca) 🚹⨂①🆎(parikīrt+aya+māna+rūpa) 🚹⨀②(dharma) 🟢⨂🤟▶️(deśayati) 🚹⨀②(udāna) ⏏️(ca) 🟢⨂🤟▶️(udānayati)  
 who | now | of Akṣobhya | of the Tathāgata | of the arhataḥ | of the Samyaksaṃbuddha | course of a bodhisattva | having the form of training | practice of a bodhisattva | practise | having the form of training | dwell | these | those | Subhūti | belonging to the vehicle of bodhisattvas | persons | irreversible | bodhisattvas | mahāsattvas | having set aside | of whom | those | Buddhas | Bhagavāns | name | and | lineage | and | strength | and | complexion | and | form | and | having the form of proclaiming | teaching | teach | inspired utterance | and | utter joyfully  
-Those who at present follow the course of a bodhisattva while actively training in the conduct of a bodhisattva of Akṣobhya, the Tathāgata, the arhataḥ, the Samyaksaṃbuddha, and who dwell actively training in it — these, Subhūti, setting aside irreversible bodhisattvas, mahāsattvas, are the pudgalas belonging to the bodhisattva vehicle whose name, lineage, strength, complexion, and rūpa those Buddhas, Bhagavāns, actively proclaim while teaching the teaching and uttering an inspired utterance.
+Those who at present follow the course of a bodhisattva while actively progressing in the conduct of a bodhisattva of Akṣobhya, the Tathāgata, the arhataḥ, the Samyaksaṃbuddha, and who dwell actively progressing in it — these, Subhūti, setting aside irreversible bodhisattvas, mahāsattvas, are the pudgalas belonging to the bodhisattva vehicle whose name, lineage, strength, complexion, and rūpa those Buddhas, Bhagavāns, actively proclaim while teaching the teaching and uttering an inspired utterance.
 
 1007.1 ye 'pi te subhūte ratnaketor bodhisattvasya mahāsattvasya bodhisattvacaryām anuśikṣamāṇarūpā bodhisattvacaryāṃ caranti, anuśikṣamāṇā viharanti, ime 'pi te subhūte bodhisattvā mahāsattvā avinivartanīyān bodhisattvān mahāsattvān sthāpayitvā yeṣāṃ te buddhā bhagavanto nāma ca gotraṃ ca balaṃ ca varṇaṃ ca rūpaṃ ca parikīrtayamānarūpā dharmaṃ deśayanti, udānaṃ codānayanti ||  
 *️⃣🤟🚹⨂①(yad) ⏏️(api) *️⃣🤟🚹⨂①(tad) 🚹⨀⓪(subhūti) 🚹⨀⑥🆎(ratna+ketu) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) 🚺⨀②🆎(bodhi+sattva+caryā) 🚹⨂①🆎(anuśikṣ+na+māna+rūpa) 🚺⨀②🆎(bodhi+sattva+caryā) 🟢⨂🤟▶️(carati) 🚹⨂①🔽(māna)(anuśikṣamāṇa) 🟢⨂🤟▶️(viharati) *️⃣🤟🚹⨂①(idam) ⏏️(api) *️⃣🤟🚹⨂①(tad) 🚹⨀⓪(subhūti) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) 🚹⨂②🔽(anīya)🆎(na+vinivartanīya) 🚹⨂②(bodhisattva) 🚹⨂②(mahāsattva) 🔽(tvā)(sthāpayati) *️⃣🤟🚹⨂⑥(yad) *️⃣🤟🚹⨂①(tad) 🚹⨂①(buddha) 🚹⨂①(bhagavat) 🚻⨀②(nāman) ⏏️(ca) 🚻⨀②(gotra) ⏏️(ca) 🚻⨀②(bala) ⏏️(ca) 🚹⨀②(varṇa) ⏏️(ca) 🚻⨀②(rūpa) ⏏️(ca) 🚹⨂①🆎(parikīrt+aya+māna+rūpa) 🚹⨀②(dharma) 🟢⨂🤟▶️(deśayati) 🚹⨀②(udāna) ⏏️(ca) 🟢⨂🤟▶️(udānayati)  
 who | also | those | Subhūti | of Ratnaketu | of the bodhisattva | of the mahāsattva | conduct of a bodhisattva | earnestly training | conduct of a bodhisattva | practise | training | dwell | these | also | those | Subhūti | bodhisattvas | mahāsattvas | irreversible | bodhisattvas | mahāsattvas | setting aside | of whom | those | Buddhas | Bhagavāns | name | and | lineage | and | strength | and | praise | and | form | and | earnestly proclaiming | the Dharma | teach | inspired utterance | and | utter  
-"Those too, Subhūti, who practise the conduct of a bodhisattva while actively training in the conduct of a bodhisattva of the bodhisattva mahāsattva Ratnaketu, and who dwell training in it — these too, Subhūti, setting aside irreversible bodhisattvas, mahāsattvas, are the bodhisattvas, mahāsattvas, whose name, lineage, strength, complexion, and rūpa those Buddhas, Bhagavāns, actively proclaim while teaching the teaching and uttering an inspired utterance.
+"Those too, Subhūti, who practise the conduct of a bodhisattva while actively progressing in the conduct of a bodhisattva of the bodhisattva mahāsattva Ratnaketu, and who dwell progressing in it — these too, Subhūti, setting aside irreversible bodhisattvas, mahāsattvas, are the bodhisattvas, mahāsattvas, whose name, lineage, strength, complexion, and rūpa those Buddhas, Bhagavāns, actively proclaim while teaching the teaching and uttering an inspired utterance.
 
 1008.1 punar aparaṃ subhūte ye bodhisattvā mahāsattvāḥ prajñāpāramitāyāṃ carantaḥ sarvadharmā anutpattikā ity adhimuñcanti, na ca tāvad anutpattikadharmakṣāntipratilabdhā bhavanti |  
 ⏏️(punar) *️⃣🤟🚻⨀②🆎(na+para) 🚹⨀⓪(subhūti) *️⃣🤟🚹⨂①(yad) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨂①🔽(at)(carat) 🚹⨀①🆎(sarva+dharman) 🚹⨂①🔽(ka)🆎(na+utpatti) ⏏️(iti) 🟢⨂🤟▶️(adhimuñcati) ⏏️(na) ⏏️(ca) ⏏️(tāvat) 🚹⨂①🔽(ta)🆎(na+utpatti+ka+dharma+kṣānti+pratilabdha) 🟢⨂🤟▶️(bhavati)  
@@ -26985,7 +26985,7 @@ They too will be predicted to unsurpassed samyaksaṃbodhi.
 1009.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1009.4 yeṣāṃ hi subhūte bodhisattvānāṃ mahāsattvānāṃ evaṃ prajñāpāramitāyāṃ caratāṃ te buddhā bhagavanto nāma ca gotraṃ ca balaṃ ca varṇaṃ na rūpaṃ ca parikīrtayamānarūpā dharmaṃ deśayanti, udānaṃ codānayanti, te 'py avinivartanīyatāyāṃ sthāsyanti ||  
 *️⃣🤟🚹⨂⑥(yad) ⏏️(hi) 🚹⨀⓪(subhūti) 🚹⨂⑥(bodhisattva) 🚹⨂⑥(mahāsattva) ⏏️(evam) 🚺⨀⑦🆎(prajñā+pāramitā) 🚹⨂⑥🔽(at)(carat) *️⃣🤟🚹⨂①(tad) 🚹⨂①(buddha) 🚹⨂①(bhagavat) 🚻⨀②(nāman) ⏏️(ca) 🚻⨀②(gotra) ⏏️(ca) 🚻⨀②(bala) ⏏️(ca) 🚹⨀②(varṇa) ⏏️(na) 🚻⨀②(rūpa) ⏏️(ca) 🚹⨂①🆎(parikīrt+aya+māna+rūpa) 🚹⨀②(dharma) 🟢⨂🤟▶️(deśayati) 🚹⨀②(udāna) ⏏️(ca) 🟢⨂🤟▶️(udānayati) *️⃣🤟🚹⨂①(tad) ⏏️(api) 🚺⨀⑦🔽(tā)(avinivartanīyatā) 🟢⨂🤟⏭(tiṣṭhati)  
@@ -27075,7 +27075,7 @@ Bodhisattvas, mahāsattvas, who desire to fully awaken to unsurpassed samyaksa�
 1012.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1012.4 na ca nāma bhagavan kaścid dharmas tathatāyāṃ tiṣṭhati, nāpi kaścid dharmo 'nuttarāṃ samyaksaṃbodhim abhisaṃbudhyate, nāpi kaścid dharmaṃ deśayati |  
 ⏏️(na) ⏏️(ca) ⏏️(nāma) 🚹⨀⓪(bhagavat) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(dharma) 🚺⨀⑦(tathatā) 🟢⨀🤟▶️(tiṣṭhati) ⏏️(na) ⏏️(api) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(dharma) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔵⨀🤟▶️(abhisaṃbudhyate) ⏏️(na) ⏏️(api) *️⃣🤟🚹⨀①(kaścit) 🚹⨀②(dharma) 🟢⨀🤟▶️(deśayati)  
@@ -27130,7 +27130,7 @@ Speaking thus and expounding thus, you are one who speaks what has been spoken b
 1014.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1014.5 yad yad eva hi kauśika subhūteḥ sthavirasya pratibhāti, tat tad eva kauśika śūnyatām ārabhya pratibhāti |  
 *️⃣🤟🚻⨀①(yad) *️⃣🤟🚻⨀①(yad) ⏏️(eva) ⏏️(hi) 🚹⨀⓪(kauśika) 🚹⨀⑥(subhūti) 🚹⨀⑥(sthavira) 🟢⨀🤟▶️(pratibhāti) *️⃣🤟🚻⨀①(tad) *️⃣🤟🚻⨀①(tad) ⏏️(eva) 🚹⨀⓪(kauśika) 🚺⨀②(śūnyatā) 🔽(ya)(ārabhate) 🟢⨀🤟▶️(pratibhāti)  
@@ -27140,7 +27140,7 @@ For whatever indeed, Kauśika, occurs to the sthavira Subhūti, all that indeed,
 1014.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1014.7 subhūtir hi kauśika sthaviraḥ prajñāpāramitām api tāvan na samanupaśyati, nopalabhate, kutaḥ punar yaḥ prajñāpāramitāyāṃ carati |  
 🚹⨀①(subhūti) ⏏️(hi) 🚹⨀⓪(kauśika) 🚹⨀①(sthavira) 🚺⨀②🆎(prajñā+pāramitā) ⏏️(api) ⏏️(tāvat) ⏏️(na) 🟢⨀🤟▶️(samanupaśyati) ⏏️(na) 🔵⨀🤟▶️(upalabhate) ⏏️(kutas) ⏏️(punar) *️⃣🤟🚹⨀①(yad) 🚺⨀⑦🆎(prajñā+pāramitā) 🟢⨀🤟▶️(carati)  
@@ -27287,7 +27287,7 @@ Then indeed āyuṣmān Ānanda, rising from his seat, arranging his upper robe 
 1022.2 ko bhagavan hetuḥ, kaḥ pratyayaḥ smitasya prāduṣkaraṇāya?  
 *️⃣🤟🚹⨀①(kim) 🚹⨀⓪(bhagavat) 🚹⨀①(hetu) *️⃣🤟🚹⨀①(kim) 🚹⨀①(pratyaya) 🚻⨀⑥(smita) 🚻⨀④(prāduṣkaraṇa)  
 what | Bhagavan | primary cause | what | cause | of the smile | for the manifestation  
-What, Bhagavān, is the `hetu` (primary cause), what is the pratyaya, for the manifestation of a smile?"
+What, Bhagavān, is the primary cause, what is the cause, for the manifestation of a smile?"
 
 1022.3 evam ukte bhagavān āyuṣmantam ānandam etad avocat - idam ānanda bhikṣūṇāṃ ṣaṣṭhaṃ śatam anāgate 'dhvani tārakopame kalpe anuttarāṃ samyaksaṃbodhim abhisaṃbhotsyate, abhisaṃbudhya ca sattvebhyo dharmaṃ deśayiṣyati |  
 ⏏️(evam) 🚻⨀⑦🔽(ta)(ukta) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) *️⃣🤟🚻⨀①(idam) 🚹⨀⓪(ānanda) 🚹⨂⑥(bhikṣu) 🚻⨀①(ṣaṣṭha) 🚻⨀①(śata) 🚹⨀⑦🔽(ta)🆎(na+āgata) 🚹⨀⑦(adhvan) 🚺⨀⑦🆎(tāraka+upamā) 🚹⨀⑦(kalpa) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔵⨀🤟⏭(abhisaṃbudhyate) 🔽(ya)(abhisaṃbudhyate) ⏏️(ca) 🚹⨂④(sattva) 🚹⨀②(dharma) 🟢⨀🤟⏭(deśayati)  
@@ -27352,7 +27352,7 @@ and been reborn here, or else they will have passed away indeed from the hosts o
 1024.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1024.6 tathā hi manuṣyeṣu tuṣiteṣu ca deveṣu iyaṃ prajñāpāramitā vistareṇa pracariṣyatīti |  
 ⏏️(tathā) ⏏️(hi) 🚹⨂⑦(manuṣya) 🚹⨂⑦(tuṣita) ⏏️(ca) 🚹⨂⑦(deva) *️⃣🤟🚺⨀①(idam) 🚺⨀①🆎(prajñā+pāramitā) 🚻⨀③(vistara) 🟢⨀🤟⏭(pracarati) ⏏️(iti)  
@@ -27427,7 +27427,7 @@ Moreover, if, Ānanda, having taken up the prajñāpāramitā, you were to lose 
 1029.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1029.4 uktam etad ānanda tathāgatena - prajñāpāramitā atītānāgatapratyutpannānāṃ tathāgatānām arhatāṃ samyaksaṃbuddhānāṃ mātā jananī janayitrī sarvajñatāyā āhāriketi |  
 🚻⨀①🔽(ta)(ukta) *️⃣🤟🚻⨀①(etad) 🚹⨀⓪(ānanda) 🚹⨀③(tathāgata) 🚺⨀①🆎(prajñā+pāramitā) 🚹⨂⑥🔽(ta)🆎(atīta+na+āgata+pratyutpanna) 🚹⨂⑥(tathāgata) 🚹⨂⑥(arhat) 🚹⨂⑥(samyaksaṃbuddha) 🚺⨀①(mātṛ) 🚺⨀①(jananī) 🚺⨀①(janayitrī) 🚺⨀⑥🔽(tā)(sarvajñatā) 🚺⨀①🔽(ika)(āhārika) ⏏️(iti)  
@@ -27457,7 +27457,7 @@ And it should be taken up well explained, with thoroughly clear syllables, words
 1030.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1030.4 atītānāgatapratyutpannānāṃ  
 🚹⨂⑥🔽(ta)🆎(atīta+na+āgata+pratyutpanna)  
@@ -27537,7 +27537,7 @@ For, Ānanda, whoever upholds this prajñāpāramitā when it is falling apart, 
 1034.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1034.4 prajñāpāramitānirjātā hi ānanda buddhānāṃ bhagavatāṃ bodhiḥ |  
 🚺⨀①🆎(prajñā+pāramitā+nirjāta) ⏏️(hi) 🚹⨀⓪(ānanda) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚺⨀①(bodhi)  
@@ -27577,7 +27577,7 @@ to be undertaken
 1036.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1036.3 eṣā hi ānanda prajñāpāramitā bodhisattvānāṃ mahāsattvānāṃ mātā jananī janayitrī |  
 *️⃣🤟🚺⨀①(etad) ⏏️(hi) 🚹⨀⓪(ānanda) 🚺⨀①🆎(prajñā+pāramitā) 🚹⨂⑥(bodhisattva) 🚹⨂⑥(mahāsattva) 🚺⨀①(mātṛ) 🚺⨀①(jananī) 🚺⨀①(janayitrī)  
@@ -27597,7 +27597,7 @@ And all of them have been born into the six pāramitās relying on this very pra
 1036.6 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1036.7 prajñāpāramitānirjātā hi ānanda sarvāḥ pāramitāḥ āhārikā bhavanty anuttarāyāḥ samyaksaṃbodheḥ |  
 🚺⨂①🆎(prajñā+pāramitā+nirjāta) ⏏️(hi) 🚹⨀⓪(ānanda) *️⃣🤟🚺⨂①(sarva) 🚺⨂①(pāramitā) 🚺⨂①🔽(ika)(āhārika) 🟢⨂🤟▶️(bhavati) 🚺⨀⑥🆎(na+uttara) 🚺⨀⑥🆎(samyak+saṃbodhi)  
@@ -27617,7 +27617,7 @@ this | for | Ānanda | of the Tathāgata | of the arhat | of the Samyaksaṃbudd
 1037.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1037.3 yo hi ānandātīte 'dhvani anavarāgre saṃsāre sattvānāṃ buddhair bhagavadbhir dharmo deśitaḥ, sarvaḥ sa ita eva dharmakoṣāt, yad uta prajñāpāramitātaḥ |  
 *️⃣🤟🚹⨀①(yad) ⏏️(hi) 🚹⨀⑦🔽(ta)🆎(ānanda+atīta) 🚹⨀⑦(adhvan) 🚹⨀⑦🆎(na+avara+agra) 🚹⨀⑦(saṃsāra) 🚹⨂⑥(sattva) 🚹⨂③(buddha) 🚹⨂③(bhagavat) 🚹⨀①(dharma) 🚹⨀①🔽(ta)(deśita) *️⃣🤟🚹⨀①(sarva) *️⃣🤟🚹⨀①(tad) ⏏️(itas) ⏏️(eva) 🚹⨀⑤🆎(dharma+koṣa) *️⃣🤟🚻⨀①(yad) ⏏️(uta) ⏏️(prajñāpāramitātas)  
@@ -27787,7 +27787,7 @@ And all those bodhisattvas, mahāsattvas, and those mahāśrāvakas, and that Bu
 1043.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1043.5 pratisaṃhṛto hi tathāgatenārhatā samyaksaṃbuddhena sa ṛddhyabhisaṃskāraḥ |  
 🚹⨀①🔽(ta)(pratisaṃhṛta) ⏏️(hi) 🚹⨀③(tathāgata) 🚹⨀③(arhat) 🚹⨀③(samyaksaṃbuddha) *️⃣🤟🚹⨀①(tad) 🚹⨀①(ṛddhyabhisaṃskāra)  
@@ -27807,7 +27807,7 @@ Then indeed Bhagavān addressed āyuṣmān Ānanda: "In this way, Ānanda, all 
 1044.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1044.3 sarvadharmā hi ānandājānakā apaśyakāḥ, na kāryasamarthāḥ |  
 🚹⨀①🆎(sarva+dharman) ⏏️(hi) 🚺⨀①🆎(ānanda+na+jānaka) 🚹⨂①🆎(na+paśyaka) ⏏️(na) 🚹⨂①🆎(kārya+samartha)  
@@ -27817,7 +27817,7 @@ For, Ānanda, all dharmas are non-knowing and non-seeing, and incapable of perfo
 1044.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1044.5 nirīhakā hi ānanda sarvadharmā agrāhyā ākāśanirīhakatayā |  
 🚹⨂①(nirīhaka) ⏏️(hi) 🚹⨀⓪(ānanda) 🚹⨀①🆎(sarva+dharman) 🚹⨂①🔽(ya)🆎(na+grāhya) 🚺⨀③🔽(tā)🆎(ākāśa+nirīhaka)  
@@ -27847,27 +27847,27 @@ They do not settle into any dharma.
 1044.10 evaṃ śikṣamāṇā ānanda bodhisattvā mahāsattvāḥ śikṣante prajñāpāramitāyām |  
 ⏏️(evam) 🚹⨂①🔽(māna)(śikṣamāṇa) 🚹⨀⓪(ānanda) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) 🔵⨂🤟▶️(śikṣate) 🚺⨀⑦🆎(prajñā+pāramitā)  
 thus | training | Ānanda | bodhisattvas | mahāsattvas | train | in the perfection of wisdom  
-Training in this way, Ānanda, bodhisattvas, mahāsattvas train in the prajñāpāramitā.
+Progressing in this way, Ānanda, bodhisattvas, mahāsattvas train in the prajñāpāramitā.
 
 1045.1 sarvaśikṣāparamapāramitāṃ mahābodhiṃ prāptukāmena bodhisattvena mahāsattvena prajñāpāramitāyāṃ śikṣitavyam |  
 🚺⨀②🆎(sarva+śikṣā+parama+pāramitā) 🚹⨀②🆎(mahā+bodhi) 🚺⨀①🆎(praaptu+kāma) 🚹⨀①(ina) 🚹⨀③(bodhisattva) 🚹⨀③(mahāsattva) 🚺⨀⑦🆎(prajñā+pāramitā) 🚻⨀①🔽(tavya)(śikṣitavya)  
 supreme perfection of all trainings | great awakening | wishing to attain | by | by a bodhisattva | by a mahāsattva | in the perfection of wisdom | should be trained  
-"A bodhisattva, a mahāsattva, who wishes to attain the great bodhi, the highest pāramitā of all trainings, should train in the prajñāpāramitā.
+"A bodhisattva, a mahāsattva, who wishes to attain the great bodhi, the highest pāramitā of all forms of progress, should train in the prajñāpāramitā.
 
 1045.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1045.3 eṣā hy ānanda śikṣā sarvaśikṣāṇāmagrā ākhyāyate, śreṣṭhā ākhyāyate, jyeṣṭhā ākhyāyate, varā ākhyāyate, pravarā ākhyāyate, praṇītā ākhyāyate, uttamā ākhyāyate, anuttamā ākhyāyate, niruttarā ākhyāyate, asamā ākhyāyate, asamasamā ākhyāyate, sarvalokahitāvahā sarvalokasukhāvahā anāthānāṃ nāthakarī buddhānujñātā buddhapraśastā |  
 *️⃣🤟🚺⨀①(etad) ⏏️(hi) 🚹⨀⓪(ānanda) 🚺⨀①(śikṣā) 🚹⨀①🆎(sarva+śikṣā+nāma+gras) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①(śreṣṭha) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①(jyeṣṭha) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①(vara) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①(pravara) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①🔽(ta)(praṇīta) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①(uttama) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①🆎(na+uttama) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①(niruttara) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①🆎(na+sama) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①🆎(asama+sama) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①🆎(sarva+loka+hita+āvaha) 🚺⨀①🆎(sarva+loka+sukhāvaha) 🚹⨂⑥🆎(na+nātha) ⏏️(na) 🚹⨀①🆎(atha+karin) 🚺⨀①🆎(buddha+anujñāta) 🚺⨀①🔽(ta)🆎(buddha+praśasta)  
 this | for | Ānanda | training | foremost of all trainings | is declared | best | is declared | pre-eminent | is declared | choice | is declared | most excellent | is declared | superior | is declared | highest | is declared | unsurpassed | is declared | unexcelled | is declared | unequalled | is declared | equal to the unequalled | is declared | bringing welfare to the whole world | bringing happiness to the whole world | of the unprotected | protector | providing | approved by Buddhas | praised by Buddhas  
-For, Ānanda, this training is declared foremost of all trainings, is declared best, is declared chief, is declared choice, is declared pre-eminent, is declared sublime, is declared highest, is declared unsurpassed, is declared peerless, is declared unequalled, is declared equal to the unequalled, bringing welfare to the whole loka, bringing happiness to the whole loka, providing a protector for the unprotected, approved by the Buddhas, and praised by the Buddhas.
+For, Ānanda, this progress is declared foremost of all forms of progress, is declared best, is declared chief, is declared choice, is declared pre-eminent, is declared sublime, is declared highest, is declared unsurpassed, is declared peerless, is declared unequalled, is declared equal to the unequalled, bringing welfare to the whole loka, bringing happiness to the whole loka, providing a protector for the unprotected, approved by the Buddhas, and praised by the Buddhas.
 
 1045.4 asyām ānanda prajñāpāramitāyāṃ śikṣitvā atra śikṣāyāṃ sthitvā tathāgatā arhantaḥ samyaksaṃbuddhā imaṃ trisāhasramahāsāhasraṃ lokadhātum ekena padāṅguṣṭhenotkṣipya punar eva nikṣipeyuḥ |  
 *️⃣🤟🚺⨀⑦(idam) 🚹⨀⓪(ānanda) 🚺⨀⑦🆎(prajñā+pāramitā) 🔽(tvā)(śikṣate) ⏏️(atra) 🚺⨀⑦(śikṣā) 🔽(tvā)(tiṣṭhati) 🚹⨂①(tathāgata) 🚹⨂①(arhat) 🚹⨂①(samyaksaṃbuddha) *️⃣🤟🚹⨀②(idam) 🚹⨀②🆎(tri+sāhasra+mahā+sāhasra) 🚹⨀②🆎(loka+dhātu) *️⃣🤟🚹⨀③(eka) 🚹⨀③(padāṅguṣṭha) 🔽(ya)(utkṣipati) ⏏️(punar) ⏏️(eva) 🟢⨂🤟⏯(nikṣipati)  
 in this | Ānanda | in the perfection of wisdom | having trained | in this | in the training | having stood | Tathāgatas | arhats | Samyaksaṃbuddhas | this | threefold great thousandfold | world system | with one | with the big toe | having lifted up | back | indeed | could set down  
-Having trained in this prajñāpāramitā, Ānanda, and having stood in this training, Tathāgatas, arhats, Samyaksaṃbuddhas could lift up this threefold-thousand great-thousand lokadhātu with a single big toe and set it down once again.
+Having trained in this prajñāpāramitā, Ānanda, and having stood in this progress, Tathāgatas, arhats, Samyaksaṃbuddhas could lift up this threefold-thousand great-thousand lokadhātu with a single big toe and set it down once again.
 
 1046.1 na ca teṣāṃ buddhānāṃ bhagavatām evaṃ syāt - utkṣipto vāyaṃ trisāhasramahāsāhasro lokadhātuḥ nikṣipto veti |  
 ⏏️(na) ⏏️(ca) *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) ⏏️(evam) 🟢⨀🤟⏯(asti) 🚹⨀①🔽(ta)(utkṣipta) 🚹⨀②(vāpa) 🚹⨀①🆎(tri+sāhasra+mahā+sāhasra) 🚹⨀①🆎(loka+dhātu) 🚹⨀①🔽(ta)(nikṣipta) 🟢⨀🤟▶️(veti)  
@@ -27877,7 +27877,7 @@ not | and | of those | of Buddhas | of Bhagavāns | thus | would be | lifted up 
 1046.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1046.3 aprameyāsaṃkhyeyaguṇasamanvāgatā hi prajñāpāramitā |  
 🚺⨀①🔽(ta)🆎(na+prameya+na+saṃkhyeya+guṇa+samanvāgata) ⏏️(hi) 🚺⨀①🆎(prajñā+pāramitā)  
@@ -27887,12 +27887,12 @@ For the prajñāpāramitā is endowed with immeasurable, innumerable qualities.
 1046.4 asyām ānanda prajñāpāramitāśikṣāyāṃ śikṣitvā buddhā bhagavanto 'tītānāgatapratyutpanneṣu dharmeṣv asaṅgatām anuprāptāḥ |  
 *️⃣🤟🚺⨀⑦(idam) 🚹⨀⓪(ānanda) 🚺⨀⑦🆎(prajñā+pāramitā+śikṣā) 🔽(tvā)(śikṣate) 🚹⨂①(buddha) 🚹⨂①(bhagavat) 🚹⨂⑦🔽(ta)🆎(atīta+na+āgata+pratyutpanna) 🚹⨂⑦(dharma) 🚺⨀②🔽(ta)🆎(na+saṃgata) 🚹⨂①(anuprāpta)  
 in this | Ānanda | in the training in the perfection of wisdom | having trained | Buddhas | Bhagavāns | in past, future, and present | in phenomena | non-attachment | attained  
-Having trained in this training of the prajñāpāramitā, Ānanda, the Buddhas, Bhagavāns, have attained non-obstruction in regard to past, future, and present dharmas.
+Having advanced in this progress of the prajñāpāramitā, Ānanda, the Buddhas, Bhagavāns, have attained non-obstruction in regard to past, future, and present dharmas.
 
 1046.5 yāvatya ānanda kāścic chikṣāḥ atītānāgatapratyutpanne 'dhvani, sarvāsāṃ tāsām ānanda śikṣāṇām iyam eva prajñāpāramitāśikṣā agrā ākhyāyate, śreṣṭhā ākhyāyate, jyeṣṭhā ākhyāyate, varā ākhyāyate, pravarā ākhyāyate, praṇītā ākhyāyate, uttamā ākhyāyate, anuttamā ākhyāyate, niruttarā ākhyāyate, asamā ākhyāyate, asamasamā ākhyāyate |  
 🚺⨂①(yāvat) 🚹⨀⓪(ānanda) ?(kāścic) 🚺⨂①(śikṣā) 🚹⨀⑦🔽(ta)🆎(atīta+na+āgata+pratyutpanna) 🚹⨀⑦(adhvan) *️⃣🤟🚺⨂⑥(sarva) *️⃣🤟🚺⨂⑥(tad) 🚹⨀⓪(ānanda) 🚺⨂⑥(śikṣā) *️⃣🤟🚺⨀①(idam) ⏏️(eva) 🚺⨀①🆎(prajñā+pāramitā+śikṣā) 🚺⨀①(agra) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①(śreṣṭha) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①(jyeṣṭha) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①(vara) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①(pravara) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①🔽(ta)(praṇīta) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①(uttama) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①🆎(na+uttama) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①(niruttara) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①🆎(na+sama) 🔵⨀🤟▶️(ākhyāyate) 🚺⨀①🆎(asama+sama) 🔵⨀🤟▶️(ākhyāyate)  
 as many as | Ānanda | whatever | trainings | in past, future, and present | in time | of all | of those | Ānanda | of trainings | this | indeed | training in the perfection of wisdom | foremost | is declared | best | is declared | pre-eminent | is declared | choice | is declared | most excellent | is declared | superior | is declared | highest | is declared | unsurpassed | is declared | unexcelled | is declared | unequalled | is declared | equal to the unequalled | is declared  
-Whatever trainings there are, Ānanda, in the past, future, and present time, of all those trainings, Ānanda, this very training of the prajñāpāramitā is declared foremost, is declared best, is declared chief, is declared choice, is declared pre-eminent, is declared sublime, is declared highest, is declared unsurpassed, is declared peerless, is declared unequalled, is declared equal to the unequalled.
+Whatever forms of progress there are, Ānanda, in the past, future, and present time, of all those forms of progress, Ānanda, this very progress of the prajñāpāramitā is declared foremost, is declared best, is declared chief, is declared choice, is declared pre-eminent, is declared sublime, is declared highest, is declared unsurpassed, is declared peerless, is declared unequalled, is declared equal to the unequalled.
 
 1047.1 apramāṇā hy ānanda prajñāpāramitā |  
 🚺⨀①🔽(māna)🆎(na+pramāṇa) ⏏️(hi) 🚹⨀⓪(ānanda) 🚺⨀①🆎(prajñā+pāramitā)  
@@ -27912,7 +27912,7 @@ For, Ānanda, the prajñāpāramitā is boundless.
 1047.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1047.5 asattvād eva prajñāpāramitāyāḥ |  
 🚻⨀⑤🆎(na+sattva) ⏏️(eva) 🚺⨀⑥🆎(prajñā+pāramitā)  
@@ -27927,7 +27927,7 @@ For, Ānanda, he would think that the measure, or the exhaustion, or the boundar
 1047.7 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1047.8 apramāṇā hy ānanda prajñāpāramitā |  
 🚺⨀①🔽(māna)🆎(na+pramāṇa) ⏏️(hi) 🚹⨀⓪(ānanda) 🚺⨀①🆎(prajñā+pāramitā)  
@@ -27962,7 +27962,7 @@ This prajñāpāramitā, Ānanda, is not bound by measure.
 1047.14 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1047.15 na hy ānanda nāmakāyapadakāyavyañjanakāyāḥ prajñāpāramitā |  
 ⏏️(na) ⏏️(hi) 🚹⨀⓪(ānanda) 🚺⨀⑤🔽(ka)🆎(nāma+kāya+pada+kāya+vyañjana) 🚺⨀①🆎(prajñā+pāramitā)  
@@ -28052,7 +28052,7 @@ And yet, Ānanda, this prajñāpāramitā is neither diminished nor exhausted.
 1049.7 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1049.8 ākāśaṃ hi sa ānanda kṣayayitavyaṃ manyeta, yaḥ prajñāpāramitāṃ kṣayayitavyāṃ manyeta |  
 🚻⨀②(ākāśa) ⏏️(hi) *️⃣🤟🚹⨀①(tad) 🚹⨀⓪(ānanda) 🚻⨀②(kṣayayitavya) 🟢⨀🤟⏯(manyate) *️⃣🤟🚹⨀①(yad) 🚺⨀②🆎(prajñā+pāramitā) 🚺⨀②(kṣayayitavya) 🟢⨀🤟⏯(manyate)  
@@ -28237,7 +28237,7 @@ When this had been said, Bhagavān said this to āyuṣmān Subhūti: "At the ti
 1057.3 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1057.4 prajñāpāramitāvihāreṇa hi viharato 'sya subhūte bodhisattvasya mahāsattvasya sadevamānuṣāsuro loko 'vatāraṃ na labhate grahaṇāya, gādhaṃ na labhate, yatrainaṃ gṛhītvā viheṭhayed vā vivartayed vā anuttarāyāḥ samyaksaṃbodheḥ |  
 🚹⨀③🆎(prajñā+pāramitā+vihāra) ⏏️(hi) 🚹⨀⑥🔽(at)(viharat) *️⃣🤟🚹⨀⑥(idam) 🚹⨀⓪(subhūti) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) 🚹⨀①🆎(sa+deva+mānuṣa+asura) 🚹⨀①(loka) 🚹⨀②(avatāra) ⏏️(na) 🔵⨀🤟▶️(labhate) 🚻⨀④(grahaṇa) 🚻⨀②(gādha) ⏏️(na) 🔵⨀🤟▶️(labhate) ⏏️(yatra) *️⃣🤟🚹⨀②(ena) 🔽(tvā)(gṛhṇāti) 🟢⨀🤟⏯(viheṭhayati) ⏏️(vā) 🟢⨀🤟⏯(vivartayati) ⏏️(vā) 🚺⨀⑤🆎(na+uttara) 🚺⨀⑤🆎(samyak+saṃbodhi)  
@@ -28252,7 +28252,7 @@ therefore | then | Subhūti | by a bodhisattva | by a mahāsattva | unsurpassed 
 1058.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1058.3 prajñāpāramitāyāṃ hi subhūte carato bodhisattvasya mahāsattvasya dānapāramitā bhāvanāparipūriṃ gacchati, evaṃ śīlapāramitā kṣāntipāramitā vīryapāramitā dhyānapāramitā bhāvanāparipūriṃ gacchati |  
 🚺⨀⑦🆎(prajñā+pāramitā) ⏏️(hi) 🚹⨀⓪(subhūti) 🚹⨀⑥🔽(at)(carat) 🚹⨀⑥(bodhisattva) 🚹⨀⑥(mahāsattva) 🚺⨀①🆎(dāna+pāramitā) 🚺⨀②🆎(bhāvanā+paripūri) 🟢⨀🤟▶️(gacchati) ⏏️(evam) 🚺⨀①🆎(śīla+pāramitā) 🚺⨀①🆎(kṣānti+pāramitā) 🚺⨀①🆎(vīrya+pāramitā) 🚺⨀①🆎(dhyāna+pāramitā) 🚺⨀②🆎(bhāvanā+paripūri) 🟢⨀🤟▶️(gacchati)  
@@ -28484,7 +28484,7 @@ Through all phenomena being without place and without location, the prajñāpār
 1067.9 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the `hetu` (primary cause) of that?
+Why is that?
 
 1067.10 rūpaṃ hi subhūte adeśam apradeśaṃ prakṛtisvabhāvataḥ |  
 🚻⨀①(rūpa) ⏏️(hi) 🚹⨀⓪(subhūti) 🚹⨀②🆎(na+deśa) 🚹⨀②🆎(na+pradeśa) 🚻⨀①🆎(prakṛti+svap) ⏏️(hāvatas)  
@@ -28514,7 +28514,7 @@ Through being neither impassioned nor dispassioned, the prajñāpāramitā shoul
 1068.4 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1068.5 rūpaṃ hi subhūte satattvena svabhāvena na rajyate na virajyate |  
 🚻⨀①(rūpa) ⏏️(hi) 🚹⨀⓪(subhūti) 🚹⨀③🆎(sa+tattva) 🚹⨀③🆎(sva+bhāva) ⏏️(na) 🔵⨀🤟▶️(rajyate) ⏏️(na) 🔵⨀🤟▶️(virajyate)  
@@ -28689,7 +28689,7 @@ Through the unshakeability of all phenomena, the unshakeability of the prajñāp
 1072.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1072.6 rūpaṃ hi subhūte samudrasamam |  
 🚻⨀①(rūpa) ⏏️(hi) 🚹⨀⓪(subhūti) 🚻⨀①🆎(sa+mudra)  
@@ -29191,7 +29191,7 @@ When this had been said, the bodhisattva mahāsattva Sadāprarudita said this to
 1083.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the `hetu` (primary cause) of that?
+Why is that?
 
 1083.3 ahaṃ hi sarvasattvānām ālokaṃ kartukāmo buddhadharmān samudānetukāma iti |  
 *️⃣👆⚧⨀①(asmad) ⏏️(hi) 🚹⨂⑥🆎(sarva+sattva) 🚹⨀②(āloka) 🚹⨀①🆎(kartu+kāma) 🚹⨂②🆎(buddha+dharma) ?(samudānetukāma) ⏏️(iti)  
@@ -29306,7 +29306,7 @@ instead, you should give rise to a citta thinking thus: "I do not know that skil
 1086.7 eṣa sattvavinayena sattvānāṃ kuśalamūlaparigraham upādāya enān dharmān pratisevate bhajate paryupāste |  
 *️⃣🤟🚹⨀①(etad) 🚹⨀③🆎(sattva+vinaya) 🚹⨂⑥(sattva) 🚹⨀②🆎(kuśala+mūla+parigraha) 🔽(ya)(upādadāti) *️⃣🤟🚹⨂②(ena) 🚹⨂②(dharma) 🔵⨀🤟▶️(pratisevate) 🔵⨀🤟▶️(bhajati) 🔵⨀🤟▶️(paryupāste)  
 this one | through training of beings | of beings | embracing of roots of wholesome merit | having taken up | these | phenomena | continually partakes of | enjoys | attends to  
-It is for the training of sattvas, taking hold of the roots of wholesome merit of sattvas, that he enjoys, engages with, and attends upon these things."
+It is for the guidance of sattvas, taking hold of the roots of wholesome merit of sattvas, that he enjoys, engages with, and attends upon these things."
 
 1087.1 na hi kvacid bodhisattvānāṃ mahāsattvānāṃ saṅgo vā ārambaṇaṃ vā saṃvidyate |  
 ⏏️(na) ⏏️(hi) ⏏️(kvacit) 🚹⨂⑥(bodhisattva) 🚹⨂⑥(mahāsattva) 🚹⨀①(saṅga) ⏏️(vā) 🚻⨀①(ārambaṇa) ⏏️(vā) 🔵⨀🤟▶️(saṃvidyate)  
@@ -29331,7 +29331,7 @@ Namely, that all phenomena are without defilement and without purification.
 1087.5 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1087.6 sarvadharmā hi svabhāvena śūnyāḥ |  
 🚹⨀①🆎(sarva+dharman) ⏏️(hi) 🚹⨀③🆎(sva+bhāva) 🚹⨂①(śūnya)  
@@ -30181,7 +30181,7 @@ Even so,, what that kulaputra has done would still not indeed be repaid by you.
 1109.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the hetu of that?
+Why is that?
 
 1109.3 tasya hi kulaputra kulaputrasyānubhāvena tavaiṣām evaṃrūpāṇāṃ samādhīnāṃ pratilambhaḥ saṃvṛttaḥ |  
 *️⃣🤟🚹⨀⑥(tad) ⏏️(hi) 🚹⨀⓪🆎(kula+putra) 🚹⨀⑥🆎(kula+putra) 🚹⨀③(anubhāva) *️⃣🤘⚧⨀⑥(yuṣmad) *️⃣🤟🚹⨂⑥(idam) 🚹⨂⑥(evaṃrūpa) 🚹⨂⑥(samādhi) 🚹⨀①(pratilambha) 🚹⨀①🔽(ta)(saṃvṛtta)  
@@ -30286,7 +30286,7 @@ For over a long time thousands of my ātmabhāvas have been broken, worn out, ce
 1112.4 punaḥ punar aparimāṇe saṃsāre aparimāṇāni ca nirayaduḥkhāni mayā kāmahetoḥ kāmanidānam anubhūtāni |  
 ⏏️(punar) ⏏️(punar) 🚹⨀⑦🆎(na+parimāṇa) 🚹⨀⑦(saṃsāra) 🚻⨂①🆎(na+parimāṇa) ⏏️(ca) 🚻⨂①🆎(niraya+duḥkha) *️⃣👆⚧⨀③(asmad) 🚹⨀⑤🆎(kāma+hetu) 🚻⨀②🆎(kāma+nidāna) 🚻⨂①🔽(ta)(anubhūta)  
 again | again | in immeasurable | in the cycle of rebirth | immeasurable | and | dissatisfactions of hell | by me | from the primary cause of desire | having desire as origin | experienced  
-Again and again in the immeasurable saṃsāra, immeasurable duḥkhas of hell have been experienced by me with sensual desire as hetu and sensual desire as origin
+Again and again in the immeasurable saṃsāra, immeasurable duḥkhas of hell have been experienced by me because of sensual desire, with sensual desire as origin
 
 1112.5 na punar evaṃrūpāṇāṃ dharmāṇāṃ kṛtaśa evaṃrūpāṇāṃ vā sattvānāṃ satkārāyeti |  
 ⏏️(na) ⏏️(punar) 🚹⨂⑥(evaṃrūpa) 🚹⨂⑥(dharma) 🚻⨀②🆎(kṛt+aśan) 🚹⨂⑥(evaṃrūpa) ⏏️(vā) 🚹⨂⑥(sattva) 🚹⨀④🆎(sat+kāra) ⏏️(iti)  
@@ -30491,7 +30491,7 @@ And in that we shall train.
 1120.4 tatra vayaṃ śikṣamāṇāḥ sarvasattvānāṃ pratiśaraṇaṃ bhaviṣyāmaḥ |  
 ⏏️(tatra) *️⃣👆⚧⨂①(asmad) 🚹⨂①🔽(māna)(śikṣamāṇa) 🚹⨂⑥🆎(sarva+sattva) 🚻⨀①(pratiśaraṇa) 🟢⨂👆⏭(bhavati)  
 in that | we | training | of all beings | refuge | we shall become  
-Training in that, we shall become a refuge for all sattvas.
+Progressing in that, we shall become a refuge for all sattvas.
 
 1120.5 anuttarāṃ samyaksaṃbodhim abhisaṃbudhya suvarṇavarṇaṃ ca kāyaṃ pratilapsyāmahe |  
 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔽(ya)(abhisaṃbudhyate) 🚹⨀②🆎(suvarṇa+varṇa) ⏏️(ca) 🚹⨀②(kāya) 🔵⨂👆⏭(pratilabhate)  
@@ -30786,7 +30786,7 @@ Then he spoke thus to me: 'I will give blood, heart, bone, and marrow to this yo
 1131.1 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-"'What is the hetu of that?
+"'Why is that?
 
 1131.2 na mamānyat kiṃcid dhanaṃ saṃvidyate |  
 ⏏️(na) *️⃣👆⚧⨀⑥(asmad) *️⃣🤟🚻⨀①(anya) *️⃣🤟🚻⨀①(kaścit) 🚻⨀①(dhana) 🔵⨀🤟▶️(saṃvidyate)  
@@ -31041,7 +31041,7 @@ When this had been said, Śakra, Indra of the devas, said this to Sadāprarudita
 1141.7 eṣā hi sā prajñāpāramitā bodhisattvānāṃ mahāsattvānāṃ mātā pariṇāyikā, yatra śikṣamāṇā bodhisattvā mahāsattvāḥ sarvaguṇapāramitānugatān sarvabuddhadharmān sarvākārajñatāṃ ca kṣipram anuprāpnuvantīti |  
 *️⃣🤟🚺⨀①(etad) ⏏️(hi) *️⃣🤟🚺⨀①(tad) 🚺⨀①🆎(prajñā+pāramitā) 🚹⨂⑥(bodhisattva) 🚹⨂⑥(mahāsattva) 🚺⨀①(mātṛ) 🚺⨀①🔽(ka)🆎(pariṇāyi+ka) ⏏️(yatra) 🚹⨂①🔽(māna)(śikṣamāṇa) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) 🚹⨂②🆎(sarva+guṇa+pāramitā+anugata) 🚹⨂②🆎(sarva+buddha+dharma) 🚺⨀②(sarvākārajñatā) ⏏️(ca) ⏏️(kṣipram) 🟢⨂🤟▶️(anuprāpnoti) ⏏️(iti)  
 this | indeed | that | perfection of wisdom | of bodhisattvas | of mahāsattvas | mother | guide | in which | training | bodhisattvas | mahāsattvas | accompanied by the perfection of all qualities | all dharmas of a Buddha | knowledge of all aspects | and | quickly | they attain | thus  
-For this is that prajñāpāramitā, the mother and guide of bodhisattvas, mahāsattvas, training in which bodhisattvas, mahāsattvas swiftly attain all the qualities of a Buddha endowed with the pāramitā of all attributes, and knowledge of all modes."
+For this is that prajñāpāramitā, the mother and guide of bodhisattvas, mahāsattvas, progressing in which bodhisattvas, mahāsattvas swiftly attain all the qualities of a Buddha endowed with the pāramitā of all attributes, and knowledge of all modes."
 
 1142.1 evam ukte sadāprarudito bodhisattvo mahāsattvaḥ śakraṃ devānām indram etad avocat - kvāsau kauśika prajñāpāramitā, yā bodhisattvānāṃ mahāsattvānāṃ mātā pariṇāyikā?  
 ⏏️(evam) 🚻⨀⑦🔽(ta)(ukta) 🚹⨀①🔽(ta)🆎(sat+āpra+rudita) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨀②(śakra) 🚹⨂⑥(deva) 🚹⨀②(indra) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) ⏏️(kva) *️⃣🤟🚺⨀①(adas) 🚹⨀⓪(kauśika) 🚺⨀①🆎(prajñā+pāramitā) *️⃣🤟🚺⨀①(yad) 🚹⨂⑥(bodhisattva) 🚹⨂⑥(mahāsattva) 🚺⨀①(mātṛ) 🚺⨀①🔽(ka)🆎(pariṇāyi+ka)  
@@ -31593,7 +31593,7 @@ Nor do they arise without a primary cause.
 1160.6 hetupratyayakāraṇādhīnāni pratītyasamutpannāni |  
 🚻⨂①🆎(hetu+pratyaya+kāraṇa+adhīna) 🚹⨀②🆎(pratīti+as) 🚻⨂①🔽(ta)(utpanna)  
 dependent on primary causes, causes, and reasons | dependently together | arisen  
-They are dependent on `hetus` (primary cause), `pratyayas` (causes), and factors, and are contingently coarisen.
+They are dependent on `hetus` (primary causes), `pratyayas` (causes), and factors, and are contingently coarisen.
 
 1160.7 nirudhyamānāni ca tāni ratnāni ca kvacid daśadiśi loke saṃkrāmanti |  
 🚻⨂①(nirudhyamāna) ⏏️(ca) *️⃣🤟🚻⨂①(tad) 🚻⨂①(ratna) ⏏️(ca) ⏏️(kvacit) 🚺⨀⑦🆎(daśa+diś) 🚹⨀⑦(loka) 🟢⨂🤟▶️(saṃkrāmati)  
@@ -31743,7 +31743,7 @@ Through your power, kulaputra, we have today heard a discourse being taught that
 1166.1 atha khalu sadāprarudito bodhisattvo mahāsattvo dharmodgataṃ bodhisattvaṃ mahāsattvam etad avocat - kaḥ punaḥ kulaputrātra hetuḥ, kaḥ pratyayo 'sya mahataḥ pṛthivīcālasya loke prādurbhāvāya?  
 ⏏️(atha) ⏏️(khalu) 🚹⨀①🔽(ta)🆎(sat+āpra+rudita) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨀②🔽(ta)🆎(dharma+udgata) 🚹⨀②(bodhisattva) 🚹⨀②(mahāsattva) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) *️⃣🤟🚹⨀①(kim) ⏏️(punar) 🚹⨂⓪🆎(kula+putra) ⏏️(atra) 🚹⨀①(hetu) *️⃣🤟🚹⨀①(kim) 🚹⨀①(pratyaya) *️⃣🤟🚹⨀⑥(idam) 🚹⨀⑥(mahat) 🚹⨀⑥🆎(pṛthivī+cāla) 🚹⨀⑦(loka) 🚹⨀④🆎(prādur+bhāva)  
 then | indeed | Sadāprarudita | bodhisattva | mahāsattva | Dharmodgata | bodhisattva | mahāsattva | this | said | what | now | kulaputrā | here | primary cause | what | cause | of this | great | of the earthquake | in the world | for the manifestation  
-Then indeed the bodhisattva mahāsattva Sadāprarudita spoke thus to the bodhisattva mahāsattva Dharmodgata: "What, kulaputra, is the hetu here, what is the pratyaya for the manifestation in the loka of this great earthquake?"
+Then indeed the bodhisattva mahāsattva Sadāprarudita spoke thus to the bodhisattva mahāsattva Dharmodgata: "What, kulaputra, is the primary cause here, what is the cause for the manifestation in the loka of this great earthquake?"
 
 1166.2 dharmodgato bodhisattvo mahāsattva āha - imaṃ kulaputra tathāgatānām anāgatyagamananirdeśaṃ tava ca pṛcchato mama ca nirdiśato 'ṣṭānāṃ prāṇisahasrāṇām anutpattikadharmakṣāntipratilambho 'bhūt |  
 🚹⨀①🔽(ta)🆎(dharma+udgata) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🟢⨀🤟🔄(āha) *️⃣🤟🚹⨀②(idam) 🚹⨀⓪🆎(kula+putra) 🚹⨂⑥(tathāgata) 🚺⨀⓪🆎(na+āgati) 🟢⨀🤟⏮(gacchati) 🚹⨀②🆎(na+nirdeśa) *️⃣🤘⚧⨀⑥(yuṣmad) ⏏️(ca) 🚹⨀⑥🔽(at)(pṛcchat) *️⃣👆⚧⨀⑥(asmad) ⏏️(ca) 🚹⨀⑥🔽(at)(nirdiśat) 🚻⨂⑥(aṣṭan) 🚻⨂⑥🆎(prāṇi+sa+hasra) 🚹⨀①🆎(na+utpatti+ka+dharma+kṣānti+pratilambha) 🟢⨀🤟⏮(bhavati)  
@@ -32003,7 +32003,7 @@ Better indeed that this body of mine perish through an action of this kind, rath
 1179.7 api ca kāmahetoḥ kāmanidānaṃ bahūni me ātmabhāvasahasrāṇi punaḥ punaḥ saṃsāre saṃsarato bhinnāni, na punar evaṃrūpeṣu sthāneṣu saddharmaparigrahasya kṛtaśaḥ |  
 ⏏️(api) ⏏️(ca) 🚹⨀⑤🆎(kāma+hetu) 🚻⨀②🆎(kāma+nidāna) 🚻⨂①(bahu) *️⃣👆⚧⨀⑥(asmad) 🚻⨂①🆎(ātmabhāva+sa+hasra) ⏏️(punar) ⏏️(punar) 🚹⨀⑦(saṃsāra) 🚹⨀⑥🔽(at)(saṃsarat) 🚻⨂①🔽(ta)(bhinna) ⏏️(na) ⏏️(punar) 🚻⨂⑦(evaṃrūpa) 🚻⨂⑦(sthāna) 🚹⨀⑥🆎(sad+dharma+parigraha) 🚻⨀①(kṛtaśas)  
 moreover | and | from the primary cause of desire | having desire as origin | many | of me | thousands of bodily forms | again | again | in the cycle of rebirth | of one wandering | broken | not | however | in such | in occasions | of upholding the True Dharma | for the sake of  
-Moreover, with sensual desire as the hetu and sensual desire as the source, many thousands of my ātmabhāvas have broken apart again and again while wandering in the saṃsāra, yet not on occasions of this kind for the sake of upholding the `saddharma` (True Dharma).
+Moreover, because of sensual desire, with sensual desire as the source, many thousands of my ātmabhāvas have broken apart again and again while wandering in the saṃsāra, yet not on occasions of this kind for the sake of upholding the `saddharma` (True Dharma).
 
 1179.8 yadi punar bhidyante, kāmam evaṃrūpeṣu bhidyantām iti |  
 ⏏️(yadi) ⏏️(punar) 🔵⨂🤟▶️(bhidyate) ⏏️(kāmam) 🚻⨂⑦(evaṃrūpa) 🔵⨂🤟⏹(bhidyate) ⏏️(iti)  
@@ -32345,7 +32345,7 @@ this | of us | from the presence | Ānanda, instruction
 1194.2 tat kasya hetoḥ?  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑥(hetu)  
 that | of what | of primary cause  
-What is the `hetu` (primary cause) of that?
+Why is that?
 
 1194.3 atra hi prajñāpāramitāyāṃ sarvajñajñānapariniṣpattir bhaviṣyati |  
 ⏏️(atra) ⏏️(hi) 🚺⨀⑦🆎(prajñā+pāramitā) 🚺⨀①🆎(sarva+jña+jñāna+pariniṣpatti) 🟢⨀🤟⏭(bhavati)  
@@ -32420,7 +32420,7 @@ In the ārya Eight-Thousand prajñāpāramitā is the thirty-second chapter, Ent
 1198.1 samāptā ceyaṃ bhagavatyā āryāṣṭasāhasrikāyāḥ prajñāpāramitā sarvatathāgatajananī bodhisattvapratyekajinaśrāvakāṇāṃ mātā, dharmamudrā dharmolkā dharmanābhir dharmabherī dharmanetrī dharmaratnanidhānam akṣayo dharmaḥ acintyādbhutadarśananakṣatramālā sadevamānuṣāsuragandharvalokavanditā sarvasukhahetur iti ||  
 🚺⨀①🔽(ta)(samāpta) 🚻⨀①🔽(ya)(ceya) 🚺⨀⑥(bhagavatī) 🚺⨀⑥🆎(ārya+aṣṭa+sāhasrika) 🚺⨀①🆎(prajñā+pāramitā) 🚺⨀①🆎(sarva+tathāgata+jananī) 🚹⨂⑥🆎(bodhisattva+pratyeka+jina+śrāvaka) 🚺⨀①(mātṛ) 🚺⨀①🆎(dharma+mudrā) 🚺⨀①(dharmolkā) 🚺⨀①🆎(dharma+nābhi) 🚺⨀①🆎(dharma+bherī) 🚺⨀①🆎(dharma+netrī) 🚻⨀①🆎(dharmaratna+nidhāna) 🚹⨀①🆎(na+kṣaya) 🚹⨀①(dharma) 🚺⨀①🆎(na+cintya+adbhuta+darśana+nakṣatra+mālā) 🚺⨀①🔽(ta)🆎(sa+deva+mānuṣa+asura+gandharva+loka+vandita) 🚹⨀①🆎(sarva+sukha+hetu) ⏏️(iti)  
 completed | and this | of Bhagavatī | of the liberated eight thousand | perfection of wisdom | progenitress of all Tathāgatas | of bodhisattvas, solitary conquerors, and hearers | mother | seal of the Dharma | torch of the Dharma | hub of the Dharma | drum of the Dharma | guide of the Dharma | treasury of jewels of the Dharma | inexhaustible | Dharma | garland of stars of inconceivable and wondrous appearance | saluted by the world with gods, humans, asuras, and gandharvas | primary cause of all happiness | thus  
-And completed is this prajñāpāramitā of the revered ārya Eight-Thousand, the progenitor of all Tathāgatas, the mother of bodhisattvas, pratyekajinas, and śrāvakas, the seal of the Dharma, the torch of the Dharma, the hub of the Dharma, the drum of the Dharma, the guide of the Dharma, the treasury of the jewels of the Dharma, the inexhaustible Dharma, the garland of stars of inconceivable and marvellous appearance, saluted by the loka together with its devas, humans, asuras, and gandharvas, and the hetu of all `sukha` (happiness).
+And completed is this prajñāpāramitā of the revered ārya Eight-Thousand, the progenitor of all Tathāgatas, the mother of bodhisattvas, pratyekajinas, and śrāvakas, the seal of the Dharma, the torch of the Dharma, the hub of the Dharma, the drum of the Dharma, the guide of the Dharma, the treasury of the jewels of the Dharma, the inexhaustible Dharma, the garland of stars of inconceivable and marvellous appearance, saluted by the loka together with its devas, humans, asuras, and gandharvas, and the primary cause of all `sukha` (happiness).
 
 1199.1 prajñāpāramitāṃ samyagudgṛhya paryavāpya ca dhārayitvā pravartya enāṃ viharantu sadārthina iti ||  
 🚺⨀②🆎(prajñā+pāramitā) ⏏️(samyak) 🔽(ya)(udgṛhṇāti) 🔽(ya)(paryavāpnoti) ⏏️(ca) 🔽(tvā)(dhārayati) 🔽(ya)(pravartayati) *️⃣🤟🚺⨀②(ena) 🟢⨂🤟⏹(viharati) ⏏️(sadā) 🚹⨂①(arthin) ⏏️(iti)  
@@ -32430,7 +32430,7 @@ Having properly taken up and mastered the prajñāpāramitā, and having retaine
 1200.1 ye dharmā hetuprabhāvā hetus teṣāṃ tathāgato hy avadat |  
 *️⃣🤟🚹⨂①(yad) 🚹⨂①(dharma) 🚹⨂①🆎(hetu+prabhāva) 🚹⨀①(hetu) *️⃣🤟🚹⨂⑥(tad) 🚹⨀①(tathāgata) ⏏️(hi) 🟢⨀🤟↩️(vadati)  
 which | phenomena | arising from a primary cause | primary cause | of them | Tathāgata | indeed | declared  
-Whatever phenomena arise from a hetu, the Tathāgata indeed has declared their hetu.
+Whatever phenomena arise from a `hetu` (primary cause), the Tathāgata indeed has declared their hetu.
 
 1201.1 teṣāṃ ca yo nirodha evaṃvādī mahāśramaṇaḥ ||  
 *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚹⨀①(yad) 🚹⨀①(nirodha) 🚹⨀①🆎(evam+vādin) 🚹⨀①🆎(mahā+śramaṇa)  

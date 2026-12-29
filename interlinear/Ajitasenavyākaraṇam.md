@@ -204,7 +204,7 @@ Likewise, in the great city of Śrāvastī, a great crowd of people gathered.
 12.5 atha sa janakāyaḥ saṃśayajāto babhūva ko hetuḥ kaḥ pratyayaḥ nagarasya śubhanimittaṃ prādurabhūt* |  
 ⏏️(atha) *️⃣🤟🚹⨀①(tad) 🚹⨀①🆎(jana+kāya) 🚹⨀①🔽(ta)🆎(saṃśaya+jāta) 🟢⨀🤟🔄(bhavati) *️⃣🤟🚹⨀①(kim) 🚹⨀①(hetu) *️⃣🤟🚹⨀①(kim) 🚹⨀①(pratyaya) 🚻⨀⑥(nagara) 🚻⨀①🆎(śubha+nimitta) 🟢⨀🤟⏮(prādurbhavati)  
 then | that | crowd of people | filled with doubt | became | what | primary cause | what | cause | of the city | auspicious sign | appeared  
-Then that crowd of people became filled with doubt: "What is the `hetu` (primary cause), what is the `pratyaya` (cause) that this `śubhanimitta` (auspicious sign) of the city has appeared?
+Then that crowd of people became filled with doubt: "What is the primary cause, what is the cause that this `śubhanimitta` (auspicious sign) of the city has appeared?
 
 12.6 mā cedaṃ nagaraṃ bhasmapralayaṃ syāt* |  
 ⏏️(mā) ⏏️(ca) *️⃣🤟🚻⨀①(idam) 🚻⨀①(nagara) 🚻⨀①🆎(bhasman+pralaya) 🟢⨀🤟⏯(asti)  
@@ -450,7 +450,7 @@ Then that girl, having heard that sound of the bowl stand, became filled with do
 27.9 ko hetuḥ kaḥ pratyayaḥ |  
 *️⃣🤟🚹⨀①(kim) 🚹⨀①(hetu) *️⃣🤟🚹⨀①(kim) 🚹⨀①(pratyaya)  
 what | primary cause | what | cause  
-"What is the `hetu` (primary cause), what is the `pratyaya` (cause)?
+"What is the primary cause, what is the cause?
 
 27.10 mama gṛhe na kadācit piṇḍapātika āgato 'bhūt* |  
 *️⃣👆⚧⨀⑥(asmad) 🚻⨀⑦(gṛha) ⏏️(na) ⏏️(kadācit) 🚹⨀①🆎(piṇḍa+pātika) 🚹⨀①🔽(ta)(āgata) 🟢⨀🤟⏮(bhavati)  
@@ -1370,7 +1370,7 @@ where | you | bhikṣo | go
 62.10 ko hetuḥ kaḥ pratyayaḥ |  
 *️⃣🤟🚹⨀①(kim) 🚹⨀①(hetu) *️⃣🤟🚹⨀①(kim) 🚹⨀①(pratyaya)  
 what | primary cause | what | cause  
-What is the `hetu` (primary cause), what is the `pratyaya` (cause)?"
+What is the primary cause, what is the cause?"
 
 62.11 atha nandimitro mahāśrāvako rājānam ajitasenam evam āha |  
 ⏏️(atha) 🚹⨀①🆎(nandi+mitra) 🚹⨀①🆎(mahā+śrāvaka) 🚹⨀②(rājan) 🚹⨀②🆎(na+jita+sena) ⏏️(evam) 🟢⨀🤟🔄(āha)  
@@ -3108,7 +3108,7 @@ Such is the gati of one who rejects the True Dharma."
 133.18 kena hetunā bhagavan saddharmaḥ  
 *️⃣🤟🚹⨀③(kim) 🚹⨀③(hetu) 🚹⨀⓪(bhagavat) 🚹⨀①🆎(sad+dharma)  
 by what | by primary cause | bhagavan | True Dharma  
-"By what `hetu` (primary cause), Bhagavan, is the saddharma
+"For what reason, Bhagavan, is the saddharma
 
 134.1 pratikṣipto bhavati |  
 🚹⨀①🔽(ta)(pratikṣipta) 🟢⨀🤟▶️(bhavati)  

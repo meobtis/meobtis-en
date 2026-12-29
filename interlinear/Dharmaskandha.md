@@ -14,7 +14,7 @@ contributors:
   - "initial normalization and conversion to legacy GRETIL formats: Reinhold Grünendahl"
   - "normalization and conversion to TEI-conformant markup: Maximilian Mehner"
 licence: Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
-summary: Surviving portions of a Sarvāstivāda Abhidharma treatise that analyse the links of contingent coarising, the five fears, faults, and enmities, the qualities and five training rules of a lay follower, and focus of mind on goodwill, compassion, happiness for others, and equanimity.
+summary: Surviving portions of a Sarvāstivāda Abhidharma treatise that analyse the links of contingent coarising, the five fears, faults, and enmities, the qualities and five precepts of a lay follower, and focus of mind on goodwill, compassion, happiness for others, and equanimity.
 parallels:
   - tradition: chinese
     ref: T 1537
@@ -39,14 +39,14 @@ Building on Frauwallner's comparison, Johannes Bronkhorst traced how early lists
 
 ### Summary
 
-The surviving Sanskrit text consists of nineteen numbered sections that move from a link-by-link analysis of contingent coarising (sections 1–14) to a discourse on five fears, faults, and enmities (section 15), an account of the lay follower (*upāsaka*) and the five training rules (sections 16–17), and a guide to developing focus of mind through the four immeasurables (sections 18–19), where the text breaks off. There is no single framing narrative; instead, most sections open with a summary verse (*uddāna*) or a guiding question, quote passages spoken by Bhagavān or āyuṣmān Ānanda, and explain each term in turn. Within those quoted passages, Bhagavān addresses the bhikṣus—with section 15 set in Śrāvastī, at Jetavana in the park of Anāthapiṇḍada—and speaks with āyuṣmān Ānanda, Phalguna, Mahānāman Licchavi, and Nādikā, as well as speaking about the bhikṣu Svāti, formerly a fisherman; in section 8, āyuṣmān Ānanda instructs the householder Ghoṣila.
+The surviving Sanskrit text consists of nineteen numbered sections that move from a link-by-link analysis of contingent coarising (sections 1–14) to a discourse on five fears, faults, and enmities (section 15), an account of the lay follower (*upāsaka*) and the five precepts (sections 16–17), and a guide to developing focus of mind through the four immeasurables (sections 18–19), where the text breaks off. There is no single framing narrative; instead, most sections open with a summary verse (*uddāna*) or a guiding question, quote passages spoken by Bhagavān or āyuṣmān Ānanda, and explain each term in turn. Within those quoted passages, Bhagavān addresses the bhikṣus—with section 15 set in Śrāvastī, at Jetavana in the park of Anāthapiṇḍada—and speaks with āyuṣmān Ānanda, Phalguna, Mahānāman Licchavi, and Nādikā, as well as speaking about the bhikṣu Svāti, formerly a fisherman; in section 8, āyuṣmān Ānanda instructs the householder Ghoṣila.
 
 - **Ignorance and mental constructions (section 1):** Ignorance is defined as utter delusion and linked to passion, hatred, shamelessness, lack of scruple, and the eightfold wrong path. Quoting the discourse with the simile of the pot, the text divides mental constructions into three kinds: non-meritorious actions leading to arising in the hells, among animals, or among hungry ghosts; meritorious actions—good conduct, the mental dispositions (*dhyāna*), and the attainment without apperception—leading to arising among humans or devas; and immovable mental constructions (the four formless states) leading to the four formless sense bases.
 - **Consciousness, phenomenal objects, and the six sense bases (sections 2–5):** Consciousness arises with mental constructions as cause—whether accompanied by greed, hatred, or delusion, produced through the sense faculties and their objects, or directed toward meritorious, non-meritorious, or immovable destinations. Phenomenal objects (*nāmarūpa*) and consciousness are analysed as mutual causes through quotations from the discourses to Nādikā, Phalguna, Svāti, and the Great Cause discourse to Ānanda: the final mind-consciousness of an incoming being acts as the immediate antecedent for an embryo to coagulate in the womb (when mother and father unite, the mother is fertile, and an incoming being is present), and consciousness in turn requires a footing in phenomenal objects. The six sense bases arise with phenomenal objects as cause, illustrated by bodily changes from cold, heat, food, drink, anointing, and bathing in a cool lotus pond, as well as by the formation of the six faculties in the womb and across different realms.
 - **Contact, feeling, craving, and fuel (sections 6–10):** Contact is defined as the coming together of sense faculty, object, and consciousness, examined both with phenomenal objects (including appellation-contact and resistance-contact from the Great Cause discourse) and with the six sense bases as its cause. Feeling arises with contact as cause as pleasant, dissatisfactory, or neither, illustrated by Ānanda's dialogue with the householder Ghoṣila. Craving arises with feeling as cause when settled non-aversion toward the gratification in the five collections of fuel and the six sense bases builds into passion and longing, supported by quotations including the discourses to Mahānāman Licchavi and Ānanda. Fuel (*upādāna*) arises with craving as cause when an initial obsession grows more intense and extensive; it is divided into four kinds: fuel of sensual enjoyments, fuel of views (views of personal identity, holding to extremes such as whether the world is eternal or finite, false views denying the Buddha, Dharma, Sangha, or the four realisations, and adherence to views), fuel of virtue and observances, and fuel of the doctrine of self.
 - **Existence, birth, ageing and death, and the collection of dissatisfaction (sections 11–14):** Existence (*bhava*) is explained under three designations: the five collections belonging to the sensual, form, and formless realms; action that brings about appearing again; and the five collections as factors of arising. Birth is traced from unwholesome and wholesome action-existence across the states of deprivation, the human and sensual deva realms, the Brahmā and form realms reached through the four mental dispositions and non-apperception, and the four formless sense bases. Ageing, death, sorrow, lamentation, dissatisfaction (unpleasant feeling linked to the five sense consciousnesses), displeasure (unpleasant feeling linked to mind-consciousness), and despair are each defined in detail with birth as their cause, followed by a brief chain presenting each link as a collection of dissatisfaction giving rise to the next.
 - **Five fears, faults, and enmities (section 15):** In a discourse set at Jetavana in Śrāvastī and rounded off with verses, Bhagavān states that a person who does not abstain from taking life, taking what is not given, sexual misconduct, false speech, and intoxicants that lead to heedlessness lives with five unappeased fears, faults, and enmities, incurs blame and remorse, and arises in the hells, whereas one who abstains from all five is praised by the wise, feels no remorse, and arises in a heavenly realm.
-- **The lay follower and the five training rules (sections 16–17):** A lay follower (*upāsaka*) is defined as a white-clad householder who goes to the Buddha, Dharma, and Sangha for refuge, and is graded across five levels according to how many of the five trainings are kept. Numerical sets of qualities (5, 10, and 15; 8, 16, and 24; and 10, 20, 30, and 40) distinguish a lay follower who practises only for personal welfare from one who also encourages others, delights in their practice, and praises it, alongside the ten unwholesome and ten wholesome courses of action. Section 17 then analyses the lay follower's lifelong training rules word by word—covering intentional killing and what counts as a breathing being, taking what belongs to another, wrong conduct in sensual pleasures (including seven kinds of wives and the categories of protected women), and false speech when questioned as a witness in a council, assembly, royal court, or family gathering—breaking off before the fifth rule.
+- **The lay follower and the five precepts (sections 16–17):** A lay follower (*upāsaka*) is defined as a white-clad householder who goes to the Buddha, Dharma, and Sangha for refuge, and is graded across five levels according to how many of the five precepts are kept. Numerical sets of qualities (5, 10, and 15; 8, 16, and 24; and 10, 20, 30, and 40) distinguish a lay follower who practises only for personal welfare from one who also encourages others, delights in their practice, and praises it, alongside the ten unwholesome and ten wholesome courses of action. Section 17 then analyses the lay follower's lifelong precepts word by word—covering intentional killing and what counts as a breathing being, taking what belongs to another, wrong conduct in sensual pleasures (including seven kinds of wives and the categories of protected women), and false speech when questioned as a witness in a council, assembly, royal court, or family gathering—breaking off before the fifth rule.
 - **Focus of mind on the four immeasurables (sections 18–19):** The closing sections explain focus of mind (*samādhi*) accompanied by goodwill (*maitrī*), compassion (*karuṇā*), happiness for others (*muditā*), and equanimity (*upekṣā*), listing the mental factors that co-arise with each. Each practice is divided into a limited stage directed toward dear relatives and friends, where the practitioner repeatedly brings back a wandering mind until it settles into unity, and a measureless stage pervading the eastern, southern, western, and northern directions. Under equanimity, the practitioner resolves to view close relatives simply as "a being", just as one looks at different trees without distinguishing among them; the surviving text breaks off midway through the account of limited equanimity.
 
 ### About this edition
@@ -55,7 +55,7 @@ The text is based on Siglinde Dietz's edition of the Gilgit fragments (Göttinge
 
 ### About this translation
 
-Complete English translation of the surviving Gilgit Sanskrit fragments in the [GRETIL edition](https://meobtis.github.io/read/gretil/sa_dharmaskandha/) (Dietz 1984 with Matsuda 1986), covering the twelve links of contingent coarising, the five dangers and enmities, the lay follower’s five training rules, and the immeasurables up to the point where the manuscript breaks off in equanimity. Produced with kavi; core Sanskrit technical terms are retained and glossed on first occurrence in each section, and a four-line interlinear grammatical analysis is available.
+Complete English translation of the surviving Gilgit Sanskrit fragments in the [GRETIL edition](https://meobtis.github.io/read/gretil/sa_dharmaskandha/) (Dietz 1984 with Matsuda 1986), covering the twelve links of contingent coarising, the five dangers and enmities, the lay follower’s five precepts, and the immeasurables up to the point where the manuscript breaks off in equanimity. Produced with kavi; core Sanskrit technical terms are retained and glossed on first occurrence in each section, and a four-line interlinear grammatical analysis is available.
 
 [^willemen1998]: Willemen, C., Dessein, B., & Cox, C. (1998). *Sarvāstivāda Buddhist scholasticism* (pp. 181–189). Brill.
 [^frauwallner1995]: Frauwallner, E. (1995). *Studies in Abhidharma literature and the origins of Buddhist philosophical systems* (S. F. Kidd, Trans.; E. Steinkellner, Ed.). State University of New York Press.
@@ -4762,52 +4762,52 @@ to that extent he becomes an upāsaka.
 246.1 kiyatā upāsakaḥ śikṣāsv ekadeśakārī bhavati |  
 🚻⨀③(kiyat) 🚹⨀①(upāsaka) 🚺⨂⑦(śikṣā) 🚺⨀①🆎(eka+deśakārī) 🟢⨀🤟▶️(bhavati)  
 by how much | upāsaka | in the trainings | Ekadeśakārī | becomes  
-To what extent is an upāsaka an Ekadeśakārī in the trainings?
+To what extent is an upāsaka an Ekadeśakārī in the precepts?
 
 246.2 yataś copāsakaḥ buddhaṃ śaraṇaṃ gato bhavati dharmaṃ saṃghaṃ śaraṇaṃ gato bhavati prāṇātipātāt prativirataḥ adattādānāt kāmamithyācārān mṛṣāvādād aprativirataḥ iyatā upāsakaḥ śikṣāsv ekadeśakārī bhavati |  
 ⏏️(yatas) ⏏️(ca) 🚹⨀①(upāsaka) 🚹⨀②(buddha) 🚻⨀②(śaraṇa) 🚹⨀①🔽(ta)(gata) 🟢⨀🤟▶️(bhavati) 🚹⨀②(dharma) 🚹⨀②(saṃgha) 🚻⨀②(śaraṇa) 🚹⨀①🔽(ta)(gata) 🟢⨀🤟▶️(bhavati) 🚹⨀⑤(prāṇātipāta) 🚹⨀①🔽(ta)(prativirata) 🚻⨀⑤🆎(na+datta+ādāna) 🚹⨀⑤🆎(kāma+mithyā+cāra) 🚹⨀⑤🆎(mṛṣā+vāda) 🚹⨀①🆎(na+prati+virata) 🚻⨀③🔽(at)(iyat) 🚹⨀①(upāsaka) 🚺⨂⑦(śikṣā) 🚺⨀①🆎(eka+deśakārī) 🟢⨀🤟▶️(bhavati)  
 inasmuch as | and | upāsaka | the Buddha | refuge | gone | is | the Dharma | the Saṅgha | refuge | gone | is | from the destruction of life | abstaining | from the taking of what is not given | from misconduct in sensual desires | from false speech | not abstaining | by this much | upāsaka | in the trainings | Ekadeśakārī | becomes  
-And inasmuch as an upāsaka has gone to the Buddha for refuge, has gone to the Dharma and the Sangha for refuge, abstains from taking life, and does not abstain from taking what is not given, sexual misconduct, and false speech — to that extent an upāsaka is an Ekadeśakārī in the trainings.
+And inasmuch as an upāsaka has gone to the Buddha for refuge, has gone to the Dharma and the Sangha for refuge, abstains from taking life, and does not abstain from taking what is not given, sexual misconduct, and false speech — to that extent an upāsaka is an Ekadeśakārī in the precepts.
 
 247.1 kiyatā upāsakaḥ śikṣāsu pradeśakārī bhavati |  
 🚻⨀③(kiyat) 🚹⨀①(upāsaka) 🚺⨂⑦(śikṣā) 🚹⨀①🆎(pradeśa+kārin) 🟢⨀🤟▶️(bhavati)  
 by how much | upāsaka | in the trainings | doer of a portion | becomes  
-To what extent is an upāsaka a partial practitioner of the trainings?
+To what extent is an upāsaka a partial practitioner of the precepts?
 
 247.2 yataś copāsakaḥ buddhaṃ śaraṇaṃ gato bhavati dharmaṃ saṃghaṃ śaraṇaṃ gato bhavati prāṇātipātād adattādānāt prativirataḥ kāmamithyācārān mṛṣāvādāt surāmaireyamadyapramādasthānād aprativirataḥ iyatā upāsakaḥ śikṣāsu pradeśakārī bhavati |  
 ⏏️(yatas) ⏏️(ca) 🚹⨀①(upāsaka) 🚹⨀②(buddha) 🚻⨀②(śaraṇa) 🚹⨀①🔽(ta)(gata) 🟢⨀🤟▶️(bhavati) 🚹⨀②(dharma) 🚹⨀②(saṃgha) 🚻⨀②(śaraṇa) 🚹⨀①🔽(ta)(gata) 🟢⨀🤟▶️(bhavati) 🚹⨀⑤(prāṇātipāta) 🚻⨀⑤🆎(na+datta+ādāna) 🚹⨀①🔽(ta)(prativirata) 🚹⨀⑤🆎(kāma+mithyā+cāra) 🚹⨀⑤🆎(mṛṣā+vāda) 🚻⨀⑤🆎(surāma+aireya+madya+pramāda+sthāna) 🚹⨀①🆎(na+prati+virata) 🚻⨀③🔽(at)(iyat) 🚹⨀①(upāsaka) 🚺⨂⑦(śikṣā) 🚹⨀①🆎(pradeśa+kārin) 🟢⨀🤟▶️(bhavati)  
 inasmuch as | and | upāsaka | the Buddha | refuge | gone | is | the Dharma | the Saṅgha | refuge | gone | is | from the destruction of life | from the taking of what is not given | abstaining | from misconduct in sensual desires | from false speech | from fermented liquor, spirits, and intoxicants as a basis of negligence | not abstaining | by this much | upāsaka | in the trainings | doer of a portion | becomes  
-And inasmuch as an upāsaka has gone to the Buddha for refuge, has gone to the Dharma and the Sangha for refuge, abstains from taking life and from taking what is not given, and does not abstain from sexual misconduct, false speech, and liquor, wine, and intoxicants that are an occasion for heedlessness — to that extent an upāsaka is a partial practitioner of the trainings.
+And inasmuch as an upāsaka has gone to the Buddha for refuge, has gone to the Dharma and the Sangha for refuge, abstains from taking life and from taking what is not given, and does not abstain from sexual misconduct, false speech, and liquor, wine, and intoxicants that are an occasion for heedlessness — to that extent an upāsaka is a partial practitioner of the precepts.
 
 248.1 kiyatā upāsakaḥ śikṣāsu yadbhūyaskārī bhavati |  
 🚻⨀③(kiyat) 🚹⨀①(upāsaka) 🚺⨂⑦(śikṣā) 🚹⨀①🆎(yad+bhūyas+kārin) 🟢⨀🤟▶️(bhavati)  
 by how much | upāsaka | in the trainings | doer of the greater part | becomes  
-To what extent is an upāsaka a practitioner of the greater part of the trainings?
+To what extent is an upāsaka a practitioner of the greater part of the precepts?
 
 248.2 yataś copāsakaḥ buddhaṃ śaraṇaṃ gato bhavati dharmaṃ saṃghaṃ śaraṇaṃ gato bhavati prāṇātipātād adattādānāt kāmamithyācārāt prativirataḥ mṛṣāvādāt surāmaireyamadyapramādasthānād aprativirataḥ iyatā upāsakaḥ śikṣāsu yadbhūyaskāri bhavati |  
 ⏏️(yatas) ⏏️(ca) 🚹⨀①(upāsaka) 🚹⨀②(buddha) 🚻⨀②(śaraṇa) 🚹⨀①🔽(ta)(gata) 🟢⨀🤟▶️(bhavati) 🚹⨀②(dharma) 🚹⨀②(saṃgha) 🚻⨀②(śaraṇa) 🚹⨀①🔽(ta)(gata) 🟢⨀🤟▶️(bhavati) 🚹⨀⑤(prāṇātipāta) 🚻⨀⑤🆎(na+datta+ādāna) 🚹⨀⑤🆎(kāma+mithyā+cāra) 🚹⨀①🔽(ta)(prativirata) 🚹⨀⑤🆎(mṛṣā+vāda) 🚻⨀⑤🆎(surāma+aireya+madya+pramāda+sthāna) 🚹⨀①🆎(na+prati+virata) 🚻⨀③🔽(at)(iyat) 🚹⨀①(upāsaka) 🚺⨂⑦(śikṣā) 🚻⨀①🆎(yad+bhūyas+kārin) 🟢⨀🤟▶️(bhavati)  
 inasmuch as | and | upāsaka | the Buddha | refuge | gone | is | the Dharma | the Saṅgha | refuge | gone | is | from the destruction of life | from the taking of what is not given | from misconduct in sensual desires | abstaining | from false speech | from fermented liquor, spirits, and intoxicants as a basis of negligence | not abstaining | by this much | upāsaka | in the trainings | doer of the greater part | becomes  
-And inasmuch as an upāsaka has gone to the Buddha for refuge, has gone to the Dharma and the Sangha for refuge, abstains from taking life, taking what is not given, and sexual misconduct, and does not abstain from false speech and liquor, wine, and intoxicants that are an occasion for heedlessness — to that extent an upāsaka is a practitioner of the greater part of the trainings.
+And inasmuch as an upāsaka has gone to the Buddha for refuge, has gone to the Dharma and the Sangha for refuge, abstains from taking life, taking what is not given, and sexual misconduct, and does not abstain from false speech and liquor, wine, and intoxicants that are an occasion for heedlessness — to that extent an upāsaka is a practitioner of the greater part of the precepts.
 
 249.1 kiyatā upāsakaḥ śikṣāsv aparipūrṇakārī bhavati |  
 🚻⨀③(kiyat) 🚹⨀①(upāsaka) 🚺⨂⑦(śikṣā) 🚹⨀①🆎(na+paripūrṇa+kārin) 🟢⨀🤟▶️(bhavati)  
 by how much | upāsaka | in the trainings | doer of what is not complete | becomes  
-To what extent is an upāsaka an incomplete practitioner of the trainings?
+To what extent is an upāsaka an incomplete practitioner of the precepts?
 
 249.2 yataś copāsakaḥ buddhaṃ śaraṇaṃ gato bhavati dharmaṃ saṃghaṃ śaraṇaṃ gato bhavati prāṇātipātād adattādānāt kāmamithyācārān mṛṣāvādāt prativirataḥ surāmaireyamadyapramādasthānād aprativirataḥ iyatā upāsakaḥ śikṣāsv aparipūrṇakārī bhavati |  
 ⏏️(yatas) ⏏️(ca) 🚹⨀①(upāsaka) 🚹⨀②(buddha) 🚻⨀②(śaraṇa) 🚹⨀①🔽(ta)(gata) 🟢⨀🤟▶️(bhavati) 🚹⨀②(dharma) 🚹⨀②(saṃgha) 🚻⨀②(śaraṇa) 🚹⨀①🔽(ta)(gata) 🟢⨀🤟▶️(bhavati) 🚹⨀⑤(prāṇātipāta) 🚻⨀⑤🆎(na+datta+ādāna) 🚹⨀⑤🆎(kāma+mithyā+cāra) 🚹⨀⑤🆎(mṛṣā+vāda) 🚹⨀①🔽(ta)(prativirata) 🚻⨀⑤🆎(surāma+aireya+madya+pramāda+sthāna) 🚹⨀①🆎(na+prati+virata) 🚻⨀③🔽(at)(iyat) 🚹⨀①(upāsaka) 🚺⨂⑦(śikṣā) 🚹⨀①🆎(na+paripūrṇa+kārin) 🟢⨀🤟▶️(bhavati)  
 inasmuch as | and | upāsaka | the Buddha | refuge | gone | is | the Dharma | the Saṅgha | refuge | gone | is | from the destruction of life | from the taking of what is not given | from misconduct in sensual desires | from false speech | abstaining | from fermented liquor, spirits, and intoxicants as a basis of negligence | not abstaining | by this much | upāsaka | in the trainings | doer of what is not complete | becomes  
-And inasmuch as an upāsaka has gone to the Buddha for refuge, has gone to the Dharma and the Sangha for refuge, abstains from taking life, taking what is not given, sexual misconduct, and false speech, and does not abstain from liquor, wine, and intoxicants that are an occasion for heedlessness — to that extent an upāsaka is an incomplete practitioner of the trainings.
+And inasmuch as an upāsaka has gone to the Buddha for refuge, has gone to the Dharma and the Sangha for refuge, abstains from taking life, taking what is not given, sexual misconduct, and false speech, and does not abstain from liquor, wine, and intoxicants that are an occasion for heedlessness — to that extent an upāsaka is an incomplete practitioner of the precepts.
 
 250.1 kiyatā upāsakaḥ śikṣāsu paripūrṇakārī bhavati |  
 🚻⨀③(kiyat) 🚹⨀①(upāsaka) 🚺⨂⑦(śikṣā) 🚹⨀①🆎(paripūrṇa+kārin) 🟢⨀🤟▶️(bhavati)  
 by how much | upāsaka | in the trainings | doer of what is complete | becomes  
-To what extent is an upāsaka a paripūrṇa practitioner of the trainings?
+To what extent is an upāsaka a paripūrṇa practitioner of the precepts?
 
 250.2 yataś copāsakaḥ buddhaṃ śaraṇaṃ gato bhavati dharmaṃ saṃghaṃ śaraṇaṃ gato bhavati prāṇātipātāt prativirataḥ adattādānāt kāmamithyācārān mṛṣāvādāt surāmaireyamadyapramādasthānāt prativirataḥ iyatā upāsakaḥ śikṣāsu paripūrṇakārī bhavati ||  
 ⏏️(yatas) ⏏️(ca) 🚹⨀①(upāsaka) 🚹⨀②(buddha) 🚻⨀②(śaraṇa) 🚹⨀①🔽(ta)(gata) 🟢⨀🤟▶️(bhavati) 🚹⨀②(dharma) 🚹⨀②(saṃgha) 🚻⨀②(śaraṇa) 🚹⨀①🔽(ta)(gata) 🟢⨀🤟▶️(bhavati) 🚹⨀⑤(prāṇātipāta) 🚹⨀①🔽(ta)(prativirata) 🚻⨀⑤🆎(na+datta+ādāna) 🚹⨀⑤🆎(kāma+mithyā+cāra) 🚹⨀⑤🆎(mṛṣā+vāda) 🚻⨀⑤🆎(surāma+aireya+madya+pramāda+sthāna) 🚹⨀①🔽(ta)(prativirata) 🚻⨀③🔽(at)(iyat) 🚹⨀①(upāsaka) 🚺⨂⑦(śikṣā) 🚹⨀①🆎(paripūrṇa+kārin) 🟢⨀🤟▶️(bhavati)  
 inasmuch as | and | upāsaka | the Buddha | refuge | gone | is | the Dharma | the Saṅgha | refuge | gone | is | from the destruction of life | abstaining | from the taking of what is not given | from misconduct in sensual desires | from false speech | from fermented liquor, spirits, and intoxicants as a basis of negligence | abstaining | by this much | upāsaka | in the trainings | doer of what is complete | becomes  
-And inasmuch as an upāsaka has gone to the Buddha for refuge, has gone to the Dharma and the Sangha for refuge, abstains from taking life, and abstains from taking what is not given, sexual misconduct, false speech, and liquor, wine, and intoxicants that are an occasion for heedlessness — to that extent an upāsaka is a paripūrṇa practitioner of the trainings.
+And inasmuch as an upāsaka has gone to the Buddha for refuge, has gone to the Dharma and the Sangha for refuge, abstains from taking life, and abstains from taking what is not given, sexual misconduct, false speech, and liquor, wine, and intoxicants that are an occasion for heedlessness — to that extent an upāsaka is a paripūrṇa practitioner of the precepts.
 
 251.1 paṃcabhir dharmaiḥ samanvāgataḥ upāsakaḥ ātmahitāya pratipanno bhavati na parahitāya |  
 🚹⨂③(paṃcan) 🚹⨂③(dharma) 🚹⨀①🔽(ta)(samanvāgata) 🚹⨀①(upāsaka) 🚻⨀④(ātmahita) 🚹⨀①🔽(ta)(pratipanna) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚻⨀④🆎(para+hita)  
@@ -5254,27 +5254,27 @@ Upon seeing one who holds samyagdṛṣṭi, he becomes delighted, and speaks in
 with these | with forty | with qualities | endowed | upāsaka | of the body | from the breakup | in a good destination | in the world of heaven | deva | is reborn  
 Endowed with these forty qualities, an upāsaka, upon the breaking up of the body, arises in a good destination, in the heavenly loka, among the devas.
 
-## 17. The five training rules of an upāsaka
+## 17. The five precepts of an upāsaka
 
 267.1 paṃcopāsakasya śikṣāpadāni |  
 🚹⨀⑥🆎(pañca+upāsaka) 🚻⨂①🆎(śikṣā+pada)  
 five, of a lay follower | rules of training  
-The five training rules of an upāsaka.
+The five precepts of an upāsaka.
 
 267.2 yāvajjīvaṃ prāṇātipātād viratir upāsakasya śikṣāpadaṃ |  
 🚻⨀②(yāvajjīva) 🚹⨀⑤(prāṇātipāta) 🚺⨀①(virati) 🚹⨀⑥(upāsaka) 🚻⨀①🆎(śikṣā+pada)  
 as long as life lasts | from destruction of life | abstinence | of a upāsaka | rule of training  
-Lifelong abstention from destroying life is a training rule of an upāsaka.
+Lifelong abstention from destroying life is a precept of an upāsaka.
 
 267.3 yāvajjīvam adattādānāt kāmamithyācārān mṛṣāvādāt surāmaireyamadyapramādasthānād vairamaṇir upāsakasya śikṣāpadaṃ ||  
 🚻⨀②(yāvajjīva) 🚻⨀⑤🆎(na+datta+ādāna) 🚹⨀⑤🆎(kāma+mithyā+cāra) 🚹⨀⑤🆎(mṛṣā+vāda) 🚻⨀⑤🆎(surāma+aireya+madya+pramāda+sthāna) 🚹⨀①🆎(vaira+maṇi) 🚹⨀⑥(upāsaka) 🚻⨀①🆎(śikṣā+pada)  
 as long as life lasts | from taking of what is not given | from wrong conduct in sensual pleasures | from false speech | from liquor, fermented drinks, and intoxicants that are a basis for heedlessness | abstention | of a upāsaka | rule of training  
-Lifelong abstention from taking what is not given, from wrong conduct in sensual pleasures, from false speech, and from fermented drink, distilled liquor, and intoxicants that are occasions for heedlessness is a training rule of an upāsaka.
+Lifelong abstention from taking what is not given, from wrong conduct in sensual pleasures, from false speech, and from fermented drink, distilled liquor, and intoxicants that are occasions for heedlessness is a precept of an upāsaka.
 
 268.1 yāvajjīvaṃ prāṇātipātād viratir upāsakasya śikṣāpadam iti |  
 🚻⨀②(yāvajjīva) 🚹⨀⑤(prāṇātipāta) 🚺⨀①(virati) 🚹⨀⑥(upāsaka) 🚻⨀①🆎(śikṣā+pada) ⏏️(iti)  
 as long as life lasts | from destruction of life | abstinence | of a upāsaka | rule of training | thus  
-"Lifelong abstention from destroying life is a training rule of an upāsaka."
+"Lifelong abstention from destroying life is a precept of an upāsaka."
 
 268.2 tatra kataraḥ prāṇātipātaḥ |  
 ⏏️(tatra) *️⃣🤟🚹⨀①(katara) 🚹⨀①(prāṇātipāta)  
@@ -5294,7 +5294,7 @@ What is abstention from destroying life,
 268.5 yad ucyate prāṇātipātād vairamaṇir upāsakasya śikṣāpadam ity āha |  
 *️⃣🤟🚻⨀①(yad) 🔵⨀🤟▶️(ucyate) 🚹⨀⑤(prāṇātipāta) 🚹⨀①🆎(vaira+maṇi) 🚹⨀⑥(upāsaka) 🚻⨀①🆎(śikṣā+pada) ⏏️(iti) 🟢⨀🤟🔄(āha)  
 what | is said | from destruction of life | abstention | of a upāsaka | rule of training | thus | says  
-when it is said, "Abstention from destroying life is a training rule of an upāsaka"? He said.
+when it is said, "Abstention from destroying life is a precept of an upāsaka"? He said.
 
 269.1 evaṃ hy uktaṃ bhagavatā |  
 ⏏️(evam) ⏏️(hi) 🚻⨀①🔽(ta)(ukta) 🚹⨀③(bhagavat)  
@@ -5644,12 +5644,12 @@ therefore he said,
 279.6 yāvajjīvaṃ prāṇātipātād vairamaṇīr upāsakasya śikṣāpadam iti ||  
 🚻⨀②(yāvajjīva) 🚹⨀⑤(prāṇātipāta) 🚺⨂②🆎(vaira+manī) 🚹⨀⑥(upāsaka) 🚻⨀①🆎(śikṣā+pada) ⏏️(iti)  
 for life | from destruction of life | abstinence | of a upāsaka | precept of training | thus  
-"Lifelong abstention from destroying life is a training rule of an upāsaka."
+"Lifelong abstention from destroying life is a precept of an upāsaka."
 
 280.1 yāvajjīvam adattādānād vairamaṇīr upāsakasya śikṣāpadam iti |  
 🚻⨀②(yāvajjīva) 🚻⨀⑤🆎(na+datta+ādāna) 🚺⨂②🆎(vaira+manī) 🚹⨀⑥(upāsaka) 🚻⨀①🆎(śikṣā+pada) ⏏️(iti)  
 for life | from taking what is not given | abstinence | of a upāsaka | precept of training | thus  
-"Lifelong abstention from taking what is not given is a training rule of an upāsaka."
+"Lifelong abstention from taking what is not given is a precept of an upāsaka."
 
 280.2 adattādānaṃ katamat |  
 🚻⨀①🆎(na+datta+ādāna) *️⃣🤟🚻⨀①(katama)  
@@ -5684,7 +5684,7 @@ Taking what is not given.
 283.2 yāvajjīvam adattādānād vairamaṇir upāsakasya śikṣāpadam iti tatra katarad adattaṃ katarad adattādānaṃ katamā adattādānād vairamaṇiḥ yā ucyate yāvajjīvam adattādānād vairamaṇir upāsakasya śikṣāpadam iti adattaṃ ....  
 🚻⨀②(yāvajjīva) 🚻⨀⑤🆎(na+datta+ādāna) 🚹⨀①🆎(vaira+maṇi) 🚹⨀⑥(upāsaka) 🚻⨀①🆎(śikṣā+pada) ⏏️(iti) ⏏️(tatra) *️⃣🤟🚻⨀①(katara) 🚻⨀①🔽(ta)🆎(na+datta) *️⃣🤟🚻⨀①(katara) 🚻⨀①🆎(na+datta+ādāna) *️⃣🤟🚺⨀①(katama) 🚻⨀⑤🆎(na+datta+ādāna) 🚹⨀①🆎(vaira+maṇi) *️⃣🤟🚺⨀①(yad) 🔵⨀🤟▶️(ucyate) 🚻⨀②(yāvajjīva) 🚻⨀⑤🆎(na+datta+ādāna) 🚹⨀①🆎(vaira+maṇi) 🚹⨀⑥(upāsaka) 🚻⨀①🆎(śikṣā+pada) ⏏️(iti) 🚻⨀①🔽(ta)🆎(na+datta)  
 for life | from taking what is not given | abstinence | of a upāsaka | precept of training | thus | therein | which | not given | which | taking what is not given | which | from taking what is not given | abstinence | which | is called | for life | from taking what is not given | abstinence | of a upāsaka | precept of training | thus | not given  
-"Lifelong abstention from taking what is not given is a training rule of an upāsaka": regarding this, what is what is not given? What is taking what is not given? What is the abstention from taking what is not given which is called, "Lifelong abstention from taking what is not given is a training rule of an upāsaka"? What is not given...
+"Lifelong abstention from taking what is not given is a precept of an upāsaka": regarding this, what is what is not given? What is taking what is not given? What is the abstention from taking what is not given which is called, "Lifelong abstention from taking what is not given is a precept of an upāsaka"? What is not given...
 
 284.1 ...te adattaṃ |  
 *️⃣🤟🚹⨂①(tad) 🚻⨀①🔽(ta)🆎(na+datta)  
@@ -5749,7 +5749,7 @@ reckoned | restrained | therein | which | non-action | non-doing | non-misconduc
 290.1 ...mithyācārād vairamaṇir upāsakasya śikṣāpadam iti kāmamithyācāraḥ katamaḥ |  
 🚹⨀⑤🆎(mithyā+cāra) 🚹⨀①🆎(vaira+maṇi) 🚹⨀⑥(upāsaka) 🚻⨀①🆎(śikṣā+pada) ⏏️(iti) 🚹⨀①🆎(kāma+mithyā+cāra) *️⃣🤟🚹⨀①(katama)  
 from wrong conduct | abstinence | of a upāsaka | precept of training | thus | wrong conduct in sensual pleasures | which  
-"... abstention from wrong conduct is a training rule of an upāsaka." What is wrong conduct in sensual pleasures?
+"... abstention from wrong conduct is a precept of an upāsaka." What is wrong conduct in sensual pleasures?
 
 290.2 evaṃ hy uktaṃ bhagavatā kāmamithyācārī khalv ihaiko bhavati sa yās tā bhavanti parastriyaḥ parabhāryās tadyathā mātṛrakṣitā vā pitṛrākṣitā vā ....  
 ⏏️(evam) ⏏️(hi) 🚻⨀①🔽(ta)(ukta) 🚹⨀③(bhagavat) 🚹⨀①🆎(kāma+mithyā+cārin) ⏏️(khalu) ⏏️(iha) *️⃣🤟🚹⨀①(eka) 🟢⨀🤟▶️(bhavati) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚺⨂①(yad) *️⃣🤟🚺⨂①(tad) 🟢⨂🤟▶️(bhavati) 🚺⨂①🆎(para+strī) 🚺⨂①🔽(ya)🆎(para+bhārya) ⏏️🆎(tad+yathā) 🚺⨂①🔽(ta)🆎(mātṛ+rakṣita) ⏏️(vā) ?(pitṛrākṣitā) ⏏️(vā)  
@@ -6029,7 +6029,7 @@ becomes | ceased | abstaining | restrained | therein | which | non-action | non-
 315.1 ...mithyācārād vairamaṇiḥ śikṣāpadam iti ||  
 🚹⨀⑤🆎(mithyā+cāra) 🚹⨀①🆎(vaira+maṇi) 🚻⨀①🆎(śikṣā+pada) ⏏️(iti)  
 from wrong conduct | abstention | precept of training | thus  
-"... abstention from wrong conduct is a training rule."
+"... abstention from wrong conduct is a precept."
 
 315.2 ṛ ||  
 ⏏️(ṛ)  
@@ -6039,7 +6039,7 @@ fragment
 315.3 yāvajjīvaṃ mṛṣāvādād vairamaṇir upāsakasya śikṣāpadam iti mṛṣāvādaḥ katamaḥ evaṃ hy uktaṃ bhagavatā ....  
 🚻⨀②(yāvajjīva) 🚹⨀⑤🆎(mṛṣā+vāda) 🚹⨀①🆎(vaira+maṇi) 🚹⨀⑥(upāsaka) 🚻⨀①🆎(śikṣā+pada) ⏏️(iti) 🚹⨀①🆎(mṛṣā+vāda) *️⃣🤟🚹⨀①(katama) ⏏️(evam) ⏏️(hi) 🚻⨀①🔽(ta)(ukta) 🚹⨀③(bhagavat)  
 for life | from false speech | abstention | of a upāsaka | precept of training | thus | false speech | which | thus | indeed | spoken | by Bhagavān  
-"Lifelong abstention from false speech is a training rule of an upāsaka." What is false speech? For thus it was said by Bhagavān...
+"Lifelong abstention from false speech is a precept of an upāsaka." What is false speech? For thus it was said by Bhagavān...
 
 316.1 sa sabhāgato vā parṣanmadhyagato vā rājakulamadhyagato vā yuktakulamadhyagato vā jñātikulamadhyagato vā sākṣīpṛṣṭaḥ san haṃ bhoḥ puruṣa yaj jānīṣe tad vada yan na jānīṣe tan mā vocaḥ ....  
 *️⃣🤟🚹⨀①(tad) 🚹⨀①🆎(sabhā+gata) ⏏️(vā) 🚺⨀①(parṣad) 🚹⨀①🆎(madhya+gata) ⏏️(vā) 🚹⨀①🆎(rāja+kula+madhya+gata) ⏏️(vā) 🚹⨀①🆎(yukta+kula+madhya+gata) ⏏️(vā) 🚹⨀①🆎(jñāti+kula+madhya+gata) ⏏️(vā) ⏏️(sa) 🚹⨀①🔽(ta)🆎(akṣi+pṛṣṭa) 🚹⨀①🔽(at)(sat) ⏏️(ham) ⏏️(bhoḥ) 🚹⨀⓪(puruṣa) *️⃣🤟🚻⨀②(yad) 🟢⨀🤘▶️(jānāti) *️⃣🤟🚻⨀②(tad) 🟢⨀🤘⏹(vadati) 🚹⨀①🔽(at)(yat) ⏏️(na) 🟢⨀🤘▶️(jānāti) 🚹⨀⓪(tan) 🚺⨀①(mā) ⏏️(vā) 🚹⨀①(uca)  
@@ -6059,7 +6059,7 @@ Being one who indeed does not see, he says, 'I see.'
 317.3 jānann ena san na jānāmīty āha paśyann eva san na paśyāmīty āha ity ātmaheto paraheto āmiṣakiṃcitka ....  
 🚹⨀①🔽(at)(jānat) ⏏️(ā) 🚹⨀①🔽(at)(sat) ⏏️(na) 🟢⨀👆▶️(jānāti) ⏏️(iti) 🟢⨀🤟🔄(āha) 🚹⨀①🔽(at)(paśyat) ⏏️(eva) 🚹⨀①🔽(at)(sat) ⏏️(na) 🟢⨀👆▶️(paśyati) ⏏️(iti) 🟢⨀🤟🔄(āha) ⏏️(iti) 🚹⨀⓪🆎(ātman+hetu) 🚹⨀⓪🆎(para+hetu) 🚻⨀⓪🆎(āmiṣa+kiṃcitka)  
 knowing | indeed | being | not | I know | thus | says | seeing | indeed | being | not | I see | thus | says | thus | for the primary cause of self | for the primary cause of another | trifle of material gain  
-Being one who indeed knows, he says, 'I do not know.' Being one who indeed sees, he says, 'I do not see.' Thus, with oneself as hetu, with another as primary cause, or with some trifling worldly gain...
+Being one who indeed knows, he says, 'I do not know.' Being one who indeed sees, he says, 'I do not see.' Thus, for one's own sake, for another's sake, or for some trifling worldly gain...
 
 318.1 mṛṣāvādād aprativirato bhavatīty asmān mṛṣāvādād anārato bhavaty anuparataḥ avirato 'prativirataḥ tatrasthas tena samanvāgataḥ tenāha mṛṣāvādī khalu bhavatīti |  
 🚹⨀⑤🆎(mṛṣā+vāda) 🚹⨀①🆎(na+prati+virata) 🟢⨀🤟▶️(bhavati) ⏏️(iti) *️⃣🤟🚹⨀⑤(idam) 🚹⨀⑤🆎(mṛṣā+vāda) 🚹⨀①🔽(ta)🆎(na+ārata) 🟢⨀🤟▶️(bhavati) 🚹⨀①🔽(ta)🆎(na+uparata) 🚹⨀①🔽(ta)🆎(na+virata) 🚹⨀①🆎(na+prati+virata) 🚹⨀①🆎(tatra+stha) *️⃣🤟🚹⨀③(tad) 🚹⨀①🔽(ta)(samanvāgata) *️⃣🤟🚻⨀③(tad) 🟢⨀🤟🔄(āha) 🚹⨀①🆎(mṛṣā+vādin) ⏏️(khalu) 🟢⨀🤟▶️(bhavati) ⏏️(iti)  

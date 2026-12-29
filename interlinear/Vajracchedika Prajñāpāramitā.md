@@ -25,7 +25,7 @@ keywords:
 1.1 namo śākyamunaye tathāgatāyārhate samyaksaṃbuddhāya |  
 🚻⨀②(namas) 🚹⨀④(śākyamuni) 🚹⨀④(tathāgata) 🚹⨀④(arhat) 🚹⨀④(samyaksaṃbuddha)  
 reverential salutation | to Śākyamuni | to the thus-gone one | to the liberated one | to the Samyaksaṃbuddha  
-Homage to Śākyamuni, the `tathāgata` (thus-gone one), the `arhat` (liberated one), the Samyaksaṃbuddha.
+Homage to Śākyamuni, the `tathāgata` (thus-gone one), the `arhat` (liberated one), the `Samyaksaṃbuddha` (Perfectly and Completely Awake One).
 
 1.2 evaṃ mayā śrutam ekasmin samaye bhagavān |  
 ⏏️(evam) *️⃣👆⚧⨀③(asmad) 🚻⨀①🔽(ta)(śruta) *️⃣🤟🚹⨀⑦(eka) 🚹⨀⑦(samaya) 🚹⨀①(bhagavat)  
@@ -92,7 +92,7 @@ Then the āyuṣmān Subhūti, having risen from his seat, arranged his upper ga
 2.3 āścaryaṃ bhagavan yāvad eva tathāgatenārhatā samyaksaṃbuddhena bodhisatvā mahāsatvā anuparigṛhītāḥ parameṇānugraheṇa |  
 🚻⨀①(āścarya) 🚹⨀⓪(bhagavat) ⏏️(yāvat) ⏏️(eva) 🚹⨀③(tathāgata) 🚹⨀③(arhat) 🚹⨀③(samyaksaṃbuddha) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) 🚹⨂①🔽(ta)🆎(anu+parigṛhīta) 🚻⨀③(parama) 🚹⨀③(anugraha)  
 wonderful | Bhagavān | how much | indeed | by the thus-gone one | by the liberated one | by the Samyaksaṃbuddha | the bodhisattvas | the mahāsattva | are sustained | by the supreme | by favour  
-It is wonderful, Bhagavān, how much the thus-gone one, the liberated one, the Samyaksaṃbuddha, has sustained the `bodhisattva` (bodhisattvas), the great beings, with the highest favour.
+It is wonderful, Bhagavān, how much the thus-gone one, the liberated one, the `Samyaksaṃbuddha` (Perfectly and Completely Awake One), has sustained the `bodhisattva` (bodhisattvas), the great beings, with the highest favour.
 
 2.4 yāvad eva tathāgatena bodhisatvāḥ parittāḥ paramayā parindanayā |  
 ⏏️(yāvat) ⏏️(eva) 🚹⨀③(tathāgata) 🚹⨂①(bodhisattva) 🚹⨂①(paritta) 🚺⨀③(parama) 🚺⨀③(parindanā)  
@@ -164,7 +164,7 @@ The Bhagavān said this to them.
 3.2 iha subhūte bodhisatvayānasaṃprasthitair evaṃ cittam utpādayitavyam |  
 ⏏️(iha) 🚹⨀⓪(subhūti) 🚹⨂③🔽(ta)🆎(bodhi+sattva+yāna+saṃprasthita) ⏏️(evam) 🚻⨀①(citta) 🚻⨀①🔽(tavya)(utpādayitavya)  
 here | O Subhūti | by those who have set out in the vehicle of the bodhisattvas | thus | mind | should be produced  
-Here, Subhūti, those who have set out in the vehicle of the bodhisattvas should produce a mind in this way.
+Here, Subhūti, those who have set out in the vehicle of the `bodhisattvas` (awakening-beings) should produce a mind in this way.
 
 3.3 yāvaṃtaḥ satvāḥ satvasaṃgraheṇa saṃgṛhītāḥ aṇḍajā vā jarāyujā vā saṃsvedajā vā upapādukā vā rūpiṇo vā arūpiṇo  vā saṃjñino vā asaṃjñino vā naiva saṃjñino nāsaṃjñinaḥ yāvat satvadhātuḥ prajñapyamānaḥ prajñapyate te mayā sarve anupadhiśeṣe nirvāṇadhātau parinirvāpayitavyāḥ |  
 🚹⨂①(yāvat) 🚹⨂①(sattva) 🚹⨀③🆎(sattva+saṃgraha) 🚹⨂①🔽(ta)(saṃgṛhīta) 🚹⨂①🆎(aṇḍa+ja) ⏏️(vā) 🚺⨀①🆎(jarāyu+ja) ⏏️(vā) 🚺⨀①🆎(saṃsveda+ja) ⏏️(vā) 🚺⨀①(upapāduka) ⏏️(vā) 🚹⨀⑤(rūpin) ⏏️(vā) 🚹⨀⑤🆎(na+rūpin) ⏏️(vā) 🚹⨀⑤(saṃjñin) ⏏️(vā) 🚹⨀⑤🆎(na+saṃjñin) ⏏️(vā) ⏏️(naiva) 🚹⨀⑤(saṃjñin) ⏏️(na) 🚹⨀⑤🆎(na+saṃjñin) ⏏️(yāvat) 🚹⨀①🆎(sattva+dhātu) 🚹⨀①🔽(māna)🆎(prajña+paya) 🔵⨀🤟▶️(prajñapyate) *️⃣🤟🚹⨂①(tad) *️⃣👆⚧⨀③(asmad) *️⃣🤟🚹⨀⑦(sarva) 🚹⨀⑦🆎(na+upadhi+śeṣa) 🚹⨀⑦🆎(nirvāṇa+dhātu) 🚹⨂①🔽(tavya)(parinirvāpayitavya)  
@@ -201,7 +201,7 @@ Subhūti, he should not be called a bodhisattva whose apperception of a being ar
 4.1 api tu  khalu punaḥ subhūte bodhisatvena na vastupratiṣṭhitena dānaṃ dātavyam |  
 ⏏️(api) ⏏️(tu) ⏏️(khalu) ⏏️(punar) 🚹⨀⓪(subhūti) 🚹⨀③(bodhisattva) ⏏️(na) 🚹⨀③🔽(ta)🆎(vastu+pratiṣṭhita) 🚻⨀①(dāna) 🚻⨀①🔽(tavya)(dātavya)  
 even | but | now | again | Subhūti | by a bodhisattva | not | abiding in an object | a gift | should be given  
-But indeed, Subhūti, a bodhisattva should not give a `dāna` (gift) while abiding in an object.
+But indeed, Subhūti, a `bodhisattva` (awakening-being) should not give a `dāna` (gift) while abiding in an object.
 
 4.2 na kvacitpratiṣṭhitena dānaṃ dātavyam |  
 ⏏️(na) 🚹⨀③🔽(ta)🆎(kva+cit+pratiṣṭhita) 🚻⨀①(dāna) 🚻⨀①🔽(tavya)(dātavya)  
@@ -211,7 +211,7 @@ A gift should not be given by one who is not established anywhere.
 4.3 na rūpapratiṣṭhitena dānaṃ dātavyaṃ na śabdagandharasaspraṣṭavyeṣu na dharmapratiṣṭhitena dānaṃ dātavyam |  
 ⏏️(na) 🚹⨀③🔽(ta)🆎(rūpa+pratiṣṭhita) 🚻⨀①(dāna) 🚻⨀①🔽(tavya)(dātavya) ⏏️(na) 🚹⨂⑦🔽(tavya)🆎(śabda+gandha+rasa+spraṣṭavya) ⏏️(na) 🚹⨀③🔽(ta)🆎(dharma+pratiṣṭhita) 🚻⨀①(dāna) 🚻⨀①🔽(tavya)(dātavya)  
 not | by one who is established in form | a gift | should be given | not | in sounds, smells, tastes, and tangibles | not | by one who is established in dharmas | a gift | should be given  
-A gift should not be given by one who is established in form, nor in sounds, smells, tastes, and tangibles, nor should a gift be given by one who is established in dharmas.
+A gift should not be given by one who is established in form, nor in sounds, smells, tastes, and tangibles, nor should a gift be given by one who is established in `dharmas` (mental-objects/phenomena).
 
 4.4 evaṃ hi subhūte bodhisatvena dānaṃ dātavyam |  
 ⏏️(evam) ⏏️(hi) 🚹⨀⓪(subhūti) 🚹⨀③(bodhisattva) 🚻⨀①(dāna) 🚻⨀①🔽(tavya)(dātavya)  
@@ -365,7 +365,7 @@ Are there some beings who will exist in the future time, who will produce a true
 6.6 api tu khalu punaḥ subhūte bhaviṣyaṃty anāgate ’dhvani bodhisatvā mahāsatvā paścimāyāṃ paṃcāśatyāṃ saddharmavipralope   vartamāne śīlavaṃto guṇavaṃtaḥ prajñāvaṃto bhaviṣyaṃti |  
 ⏏️(api) ⏏️(tu) ⏏️(khalu) ⏏️(punar) 🚹⨀⓪(subhūti) 🟢⨂🤟⏭(bhavati) 🚹⨀⑦🔽(ta)🆎(na+āgata) 🔴⨀🤟⏮(dhvanyate) 🚹⨂①(bodhisattva) 🚹⨂①(mahāsattva) 🚺⨀⑦(paścima) 🚺⨀⑦(pañcāśati) 🚹⨀⑦🆎(sad+dharma+vipralopa) 🚹⨀⑦🔽(māna)(vartamāna) 🚹⨂①(śīlavat) 🚹⨂①(guṇavat) 🚹⨂①(prajñāvat) 🟢⨂🤟⏭(bhavati)  
 even | but | indeed | again | Subhūti | will exist | in the future | time | Bodhisattvas | mahāsattva | in the last | five-hundred-year period | during the disappearance of the true dharma | occurring | virtuous | endowed with good qualities | wise | will exist  
-But indeed, Subhūti, there will again be Bodhisattvas, great beings, who in the future time, during the last five-hundred-year period when the true dharma is disappearing, will be virtuous, endowed with good qualities, and wise.
+But indeed, Subhūti, there will again be `Bodhisattvas` (awakening-beings), great beings, who in the future time, during the last five-hundred-year period when the true `dharma` (mental-objects/phenomena) is disappearing, will be virtuous, endowed with good qualities, and wise.
 
 6.7 na khalu punaḥ subhūte bodhisatvā ekabuddhaparyupāsitā bhaviṣyaṃti |  
 ⏏️(na) ⏏️(khalu) ⏏️(punar) 🚹⨀⓪(subhūti) 🚹⨂①(bodhisattva) 🚺⨀①🔽(ta)🆎(eka+buddha+paryupāsita) 🟢⨂🤟⏭(bhavati)  
@@ -462,7 +462,7 @@ What do you think, Subhūti, has any `samyaksaṃbodhi` (perfect awakening) been
 7.3 kaścid vā dharmas tathāgatena deśitaḥ ||  
 *️⃣🤟🚹⨀①(kaścit) ⏏️(vā) 🚹⨀①(dharma) 🚹⨀③(tathāgata) 🚹⨀①🔽(ta)(deśita)  
 any | or | dharma | by the thus-gone one | taught  
-or any dharma has been taught by the thus-gone one.
+or any `dharma` (mental-objects/phenomena) has been taught by the thus-gone one.
 
 7.4 subhūtir āha |  
 🚹⨀①(subhūti) 🟢⨀🤟🔄(āha)  
@@ -589,7 +589,7 @@ Why is that?
 8.16 buddhadharmāḥ buddhadharmā iti subhūte abuddhadharmāś caiva te |  
 🚹⨂①🆎(buddha+dharma) 🚹⨂①🆎(buddha+dharma) ⏏️(iti) 🚹⨀⓪(subhūti) 🚹⨂①🆎(na+buddha+dharma) ⏏️(ca) ⏏️(eva) *️⃣🤟🚹⨂①(tad)  
 Buddha-dharmas | Buddha-dharmas | thus | O Subhūti | non-Buddha-dharmas | and | indeed | they  
-O Subhūti, those which are called 'Buddha-dharmas' are indeed non-Buddha-dharmas.
+O Subhūti, those which are called 'Buddha-`dharmas` (mental-objects/phenomena)' are indeed non-Buddha-dharmas.
 
 ## §9
 
@@ -686,7 +686,7 @@ Why is that?
 9.19 na hi sa kaścid dharmaḥ yaḥ sakṛdāgāmitvam āpannaḥ |  
 ⏏️(na) ⏏️(hi) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(dharma) *️⃣🤟🚹⨀①(yad) 🚻⨀①(sakṛdāgāmitva) 🚹⨀①🔽(ta)(āpanna)  
 not | for | that | any | dharma | which | the state of being a once-returner | has attained  
-For there is no such dharma which has attained the state of being a once-returner.
+For there is no such `dharma` (mental-objects/phenomena) which has attained the state of being a once-returner.
 
 9.20 tenocyate sakṛdāgāmīti |  
 *️⃣🤟🚹⨀③(tad) 🔵⨀🤟▶️(ucyate) 🚹⨀①🆎(sakṛd+āgāmin) ⏏️(iti)  
@@ -781,7 +781,7 @@ I am, Bhagavān.
 9.38 tathāgatenārhatā samyaksaṃbuddhenāraṇavihāriṇām agryo nirdiṣṭaḥ |  
 🚹⨀③(tathāgata) 🚹⨀③(arhat) 🚹⨀③(samyaksaṃbuddha) 🚹⨂⑥🆎(na+raṇa+vihārin) 🚹⨀①(agrya) 🚹⨀①🔽(ta)(nirdiṣṭa)  
 by the thus-gone one | by the liberated one | by the Samyaksaṃbuddha | of those who dwell in peace | the foremost | was designated  
-He was designated by the thus-gone one, the liberated one, the Samyaksaṃbuddha, as the foremost of those who dwell in peace.
+He was designated by the thus-gone one, the liberated one, the `Samyaksaṃbuddha` (Perfectly and Completely Awake One), as the foremost of those who dwell in peace.
 
 9.39 aham asmi bhagavann arhan vigatarāgaḥ |  
 *️⃣👆⚧⨀①(asmad) 🟢⨀👆▶️(asti) 🚹⨀⓪(bhagavat) 🚹⨀①(arhat) 🚹⨀①🆎(vigata+rāga)  
@@ -838,7 +838,7 @@ What do you think of that, Subhūti?
 10.3 kaścid dharmas tathāgatena dīpaṃkarāt tathāgatād arhataḥ samyaksaṃbuddhād udgṛhītaḥ |  
 *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(dharma) 🚹⨀③(tathāgata) 🚹⨀⑤(dīpaṃkara) 🚹⨀⑤(tathāgata) 🚹⨀⑤(arhat) 🚹⨀⑤(samyaksaṃbuddha) 🚹⨀①🔽(ta)(udgṛhīta)  
 some | dharma | by the thus-gone one | from Dīpaṃkara | from the thus-gone one | from the liberated one | Samyaksaṃbuddha | taken up  
-Some dharma was taken up by the thus-gone one from the thus-gone one Dīpaṃkara, the liberated one, the Samyaksaṃbuddha.
+Some `dharma` (mental-objects/phenomena) was taken up by the thus-gone one from the thus-gone one Dīpaṃkara, the liberated one, the `Samyaksaṃbuddha` (Perfectly and Completely Awake One).
 
 10.4 subhūtir āha |  
 🚹⨀①(subhūti) 🟢⨀🤟🔄(āha)  
@@ -868,7 +868,7 @@ The Bhagavān said:
 10.9 yaḥ kaścit subhūte bodhisatvo evaṃ vaded ahaṃ kṣetravyūhān niṣpādayiṣyāmīti sa vitathaṃ vadet |  
 *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀①(kaścit) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) ⏏️(evam) 🟢⨀🤟⏯(vadati) *️⃣👆⚧⨀①(asmad) 🚹⨂②🆎(kṣetra+vyūha) 🟢⨀👆⏭(niṣpādayati) ⏏️(iti) *️⃣🤟🚹⨀①(tad) 🚻⨀①(vitatha) 🟢⨀🤟⏯(vadati)  
 whoever | any | Subhūti | bodhisattva | thus | should say | I | the arrays of fields | will accomplish | thus | he | untruthfully | should say  
-Subhūti, whoever a bodhisattva should say, 'I will accomplish the arrays of fields,' he would be speaking falsely.
+Subhūti, whoever a `bodhisattva` (awakening-being) should say, 'I will accomplish the arrays of fields,' he would be speaking falsely.
 
 10.10 tat kasya hetoḥ |  
 *️⃣🤟🚻⨀①(tad) 🚻⨀⑥(ka) 🚹⨀⑤(hetu)  
@@ -1114,7 +1114,7 @@ That is the non-perfection.
 13.9 tat kiṃ manyase subhūte  api nu sa kaścid dharmo tathāgatena bhāṣitaḥ |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚻⨀①(kim) 🔵⨀🤘▶️(manyate) 🚹⨀⓪(subhūti) ⏏️(api) ⏏️(nu) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(dharma) 🚹⨀③(tathāgata) 🚹⨀①🔽(ta)(bhāṣita)  
 that | what | do you think | Subhūti | even | now | that | any | dharma | by the thus-gone one | spoken  
-What do you think, Subhūti, has any dharma been spoken by the thus-gone one?
+What do you think, Subhūti, has any `dharma` (mental-objects/phenomena) been spoken by the thus-gone one?
 
 13.10 subhūtir āha |  
 🚹⨀①(subhūti) 🟢⨀🤟🔄(āha)  
@@ -1179,7 +1179,7 @@ The Bhagavān said:
 13.22 tat kiṃ manyase subhūte dvātṛṃśadbhir mahāpuruṣalakṣaṇaiḥ tathāgato ’rhan samyaksaṃbuddho draṣṭavyaḥ |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚻⨀①(kim) 🔵⨀🤘▶️(manyate) 🚹⨀⓪(subhūti) 🚺⨂③🆎(dvā+triṃśat) 🚻⨂③🆎(mahā+puruṣa+lakṣaṇa) 🚹⨀①(tathāgata) 🚹⨀①(arhat) 🚹⨀①(samyaksaṃbuddha) 🚹⨀①🔽(tavya)(draṣṭavya)  
 this | what | do you think | Subhūti | by thirty-two | characteristic of a great man | thus-gone one | liberated one | Samyaksaṃbuddha | to be seen  
-What do you think, Subhūti, is a thus-gone one, a liberated one, a Samyaksaṃbuddha to be seen by the thirty-two characteristics of a great man?
+What do you think, Subhūti, is a thus-gone one, a liberated one, a `Samyaksaṃbuddha` (Perfectly and Completely Awake One) to be seen by the thirty-two characteristics of a great man?
 
 13.23 subhūtir āha |  
 🚹⨀①(subhūti) 🟢⨀🤟🔄(āha)  
@@ -1416,7 +1416,7 @@ There was no apperception of a being, no apperception of a life-force, and no ap
 14.39 tasmāt tarhi subhūte bodhisatvena mahāsatvena sarvasaṃjñā vivarjayitvānuttarāyāṃ samyaksaṃbodhau cittam utpādayitavyam |  
 ⏏️(tasmāt) ⏏️(tarhi) 🚹⨀⓪(subhūti) 🚹⨀③(bodhisattva) 🚹⨀③(mahāsattva) 🚺⨂①🆎(sarva+saṃjñā) 🔽(tvā)(vivarjati) 🚺⨀⑦🆎(na+uttara) 🚺⨀⑦🆎(samyak+saṃbodhi) 🚻⨀①(citta) 🚻⨀①🔽(tavya)(utpādayitavya)  
 therefore | then | Subhūti | by a bodhisattva | mahāsattva | all apperceptions | having abandoned | in the unsurpassed | perfect awakening | mind | should be produced  
-Therefore, Subhūti, a bodhisattva `mahāsattva` (mahāsattva) should abandon all apperceptions and produce the mind for unsurpassed perfect awakening.
+Therefore, Subhūti, a `bodhisattva` (awakening-being) `mahāsattva` (mahāsattva) should abandon all apperceptions and produce the mind for unsurpassed perfect awakening.
 
 14.40 na rūpapratiṣṭhitaṃ cittam utpādayitavyam |  
 ⏏️(na) 🚻⨀②🔽(ta)🆎(rūpa+pratiṣṭhita) 🚻⨀②(citta) 🚻⨀①🔽(tavya)(utpādayitavya)  
@@ -1431,7 +1431,7 @@ The mind should not be produced as abiding in sound, smell, taste, and touch.
 14.42 na dharmapratiṣṭhitaṃ cittam utpādayitavyam |  
 ⏏️(na) 🚻⨀②🔽(ta)🆎(dharma+pratiṣṭhita) 🚻⨀②(citta) 🚻⨀①🔽(tavya)(utpādayitavya)  
 not | abiding in the dharma | mind | should be produced  
-The mind should not be produced as abiding in the dharma.
+The mind should not be produced as abiding in the `dharma` (mental-objects/phenomena).
 
 14.43 nādharmapratiṣṭhitaṃ cittam utpādayitavyam |  
 ⏏️(na) 🚻⨀②🔽(ta)🆎(na+dharma+pratiṣṭhita) 🚻⨀①(citta) 🚻⨀①🔽(tavya)(utpādayitavya)  
@@ -1648,7 +1648,7 @@ Why is that?
 15.23 na hi śakyaṃ subhūte ayaṃ dharmo hīnādhimuktikaiḥ  śrotum |  
 ⏏️(na) ⏏️(hi) 🚻⨀①🔽(ya)(śaknoti) 🚹⨀⓪(subhūti) *️⃣🤟🚹⨀①(idam) 🚹⨀①(dharma) 🚹⨂③🆎(hīna+adhimuktika) 🔽(tum)(śṛṇoti)  
 not | for | possible | Subhūti | this | dharma | by those of inferior resolve | to hear  
-For indeed, Subhūti, it is not possible for those of inferior resolve to hear this dharma.
+For indeed, Subhūti, it is not possible for those of inferior resolve to hear this `dharma` (mental-objects/phenomena).
 
 15.24 nātmadṛṣṭikaiḥ na satvadṛṣṭikaiḥ na jīvadṛṣṭikaiḥ na pudgaladṛṣṭikaiḥ śakyaṃ śrotum udgrahītuṃ vā dhārayituṃ vā vācayituṃ vā paryavāptuṃ vā nedaṃ sthānaṃ vidyate |  
 ⏏️(na) 🚹⨂③🆎(ātman+dṛṣṭika) ⏏️(na) 🚹⨂③🆎(sattva+dṛṣṭika) ⏏️(na) 🚹⨂③🆎(jīva+dṛṣṭika) ⏏️(na) 🚹⨂③🆎(pudgala+dṛṣṭika) 🚻⨀①🔽(ya)(śaknoti) 🔽(tum)(śṛṇoti) 🔽(tum)(udgṛhṇāti) ⏏️(vā) 🔽(tum)(dhārayati) ⏏️(vā) 🔽(tum)(vācayati) ⏏️(vā) 🔽(tum)(paryavāpnoti) ⏏️(vā) ⏏️(na) *️⃣🤟🚻⨀①(idam) 🚻⨀①(sthāna) 🔵⨀🤟▶️(vidyate)  
@@ -1700,7 +1700,7 @@ And they will obtain the awakening of a Buddha.
 16.5 abhijānāmy ahaṃ subhūte atīte  ’dhvani asaṃkhyeye kalpe asaṃkhyeyatare dīpaṃkarasya tathāgatasyārhataḥ samyaksaṃbuddhasya pareṇa parataraṃ caturaśītibuddhakoṭīnayutaśatasahasrāṇy abhūvan ye mayā ārādhitā ārādhayetvā na virādhitā |  
 🟢⨀👆▶️(abhijānāti) *️⃣👆⚧⨀①(asmad) 🚹⨀⓪(subhūti) 🚹⨀⑦🔽(ta)(atīta) 🚹⨀⑦(adhvan) 🚹⨀⑦🔽(ya)🆎(na+saṃkhyeya) 🚹⨀⑦(kalpa) 🚹⨀⑦🔽(tara)🆎(na+saṃkhyeya) 🚹⨀⑥(dīpaṃkara) 🚹⨀⑥(tathāgata) 🚹⨀⑥(arhat) 🚹⨀⑥(samyaksaṃbuddha) *️⃣🤟🚹⨀③(para) 🚻⨀①(paratara) 🚻⨂①🆎(catur+aśīti+buddha+koṭī+na+yuta+śata+sahasra) 🟢⨂🤟⏮(bhavati) *️⃣🤟🚹⨂①(yad) *️⃣👆⚧⨀③(asmad) 🚹⨂①🔽(ta)(ārādhita) 🔽(tvā)(ārādhayati) ⏏️(na) 🚹⨂①🔽(ta)(virādhita)  
 I remember | I | Subhūti | in the past | time | innumerable | aeon | even more innumerable | of Dīpaṃkara | thus-gone one | of the liberated one | Samyaksaṃbuddha | beyond | further | eighty-four hundred thousand nayutas of millions of Buddhas | there were | who | by me | honoured | having honoured | not | disrespected  
-I remember, Subhūti, in a past time, in an innumerable and even more innumerable aeon ago, beyond the time of the thus-gone one, worthy one, Samyaksaṃbuddha Dīpaṃkara, there were eighty-four hundred thousand nayutas of millions of Buddhas who were honoured by me and never disrespected.
+I remember, Subhūti, in a past time, in an innumerable and even more innumerable aeon ago, beyond the time of the thus-gone one, worthy one, `Samyaksaṃbuddha` (Perfectly and Completely Awake One) Dīpaṃkara, there were eighty-four hundred thousand nayutas of millions of Buddhas who were honoured by me and never disrespected.
 
 16.6 yac ca mayā subhūte buddhā bhagavaṃtaḥ ārāgitā ārāgayetvā na virāgitā yac ca carime kāle paścimikāyaṃ paṃcāśatyāṃ vartamānāyām imaṃ sūtrāṃtam udgrahīṣyaṃti dhārayiṣyaṃti vācayiṣyaṃti paryavāpsyaṃti |  
 *️⃣🤟🚻⨀①(yad) ⏏️(ca) *️⃣👆⚧⨀③(asmad) 🚹⨀⓪(subhūti) 🚹⨂①(buddha) 🚹⨂①(bhagavat) 🚹⨂①🔽(ta)(ārāgita) 🔽(tvā)(ārāgayati) ⏏️(na) 🚹⨂①🔽(ta)(virāgita) *️⃣🤟🚻⨀①(yad) ⏏️(ca) 🚹⨀⑦(carima) 🚻⨀⑦(kāla) 🚺⨀⑦🔽(ika)(paścimika) 🚺⨀⑦(pañcāśati) 🚺⨀⑦🔽(māna)(vartamāna) *️⃣🤟🚹⨀②(idam) 🚹⨀②(sūtrānta) 🟢⨂🤟⏭(udgṛhṇāti) 🟢⨂🤟⏭(dhārayati) 🟢⨂🤟⏭(vācayati) 🟢⨂🤟⏭(paryavāpnoti)  

@@ -86,11 +86,11 @@ Then this thought occurred to two deities of Brahmā's retinue.
 
 ### 1.2
 
-"This Buddha, the Bhagavān, is dwelling at Urubilvā, on the bank of the river Nairaṃjanā, at the foot of the tree of bodhi. Having recently awakened to bodhi, having entered the fire dhātu, he is spending seven days in a single cross-legged posture, and no one is offering him a morsel of food. What if we were to go to him and each in turn praise him with `gāthā` (verses)?"
+"This Buddha, the Bhagavān, is dwelling at Urubilvā, on the bank of the river Nairaṃjanā, at the foot of the tree of `bodhi` (awakening). Having recently awakened to bodhi, having entered the fire `dhātu` (component), he is spending seven days in a single cross-legged posture, and no one is offering him a morsel of food. What if we were to go to him and each in turn praise him with `gāthā` (verses)?"
 
 ### 1.3
 
-Then, just as a strong man might extend a bent arm or bend an extended arm, even so those two deities of Brahmā's retinue vanished from the loka of Brahmā and stood before the Bhagavān.
+Then, just as a strong man might extend a bent arm or bend an extended arm, even so those two deities of Brahmā's retinue vanished from the `loka` (world) of Brahmā and stood before the Bhagavān.
 
 ### 1.4
 
@@ -111,7 +111,7 @@ The second deity of Brahmā's retinue spoke a gāthā at that time.
 
 Arise, vijitasaṃgrāma,  
 `pūrṇalopa` (one of complete elimination),[^purnalopa] free from evil, please wander in the world!  
-For your citta is thoroughly pure,  
+For your `citta` (mind) is thoroughly pure,  
 like the full moon on the fifteenth day.
 
 ### 1.8
@@ -133,7 +133,7 @@ of the happiness of the destruction of craving.
 
 For having laid down a heavy burden,  
 one should not take up another again;  
-taking up a burden is duḥkha,  
+taking up a burden is `duḥkha` (dissatisfaction),  
 laying down a burden is sukha.
 
 ### 1.12
@@ -147,7 +147,7 @@ they do not come to `punarbhava` (appearing again).
 
 ### 2.1
 
-Experiencing the joy and sukha of liberation, the Buddha, the Bhagavān, spent seven days in a single cross-legged posture; he was not offered a morsel of food by anyone.
+Experiencing the joy and `sukha` (happiness) of liberation, the Buddha, the Bhagavān, spent seven days in a single cross-legged posture; he was not offered a morsel of food by anyone.
 
 ### 2.2
 
@@ -159,7 +159,7 @@ Then this thought occurred to a certain deity who had been a former friend, comp
 
 ### 2.4
 
-"This Buddha, the Bhagavān, is dwelling at Urubilvā, on the bank of the river Nairaṃjanā, at the foot of the tree of bodhi, recently fully awakened, experiencing the joy and sukha of liberation. The Buddha, the Bhagavān, is spending seven days in a single cross-legged posture; he has not been offered a morsel of food by anyone. If the two merchants Tripusa and Bhallika were to offer him a morsel of food first of all, that would be for the benefit, welfare, and sukha of the two merchants Tripusa and Bhallika for a long time. What if I myself indeed were to exert myself for the hetu of offering `piṇḍapāta` (alms-food)?"
+"This Buddha, the Bhagavān, is dwelling at Urubilvā, on the bank of the river Nairaṃjanā, at the foot of the tree of `bodhi` (awakening), recently fully awakened, experiencing the joy and sukha of liberation. The Buddha, the Bhagavān, is spending seven days in a single cross-legged posture; he has not been offered a morsel of food by anyone. If the two merchants Tripusa and Bhallika were to offer him a morsel of food first of all, that would be for the benefit, welfare, and sukha of the two merchants Tripusa and Bhallika for a long time. What if I myself indeed were to exert myself for the `hetu` (primary cause) of offering `piṇḍapāta` (alms-food)?"
 
 ### 2.5
 
@@ -191,7 +191,7 @@ Then this thought occurred to the Bhagavān: "It would not be fitting for me to 
 
 ### 2.12
 
-Deities informed the Bhagavān: "In a bowl, Bhadanta, piṇḍapāta was accepted by previous Samyaksaṃbuddhas for the welfare of living beings." And for the Bhagavān too, having directed his attention, jñāna and vision arose: "In a bowl piṇḍapāta was accepted by previous Samyaksaṃbuddhas for the welfare of living beings."
+Deities informed the Bhagavān: "In a bowl, Bhadanta, piṇḍapāta was accepted by previous Samyaksaṃbuddhas for the welfare of living beings." And for the Bhagavān too, having directed his attention, `jñāna` (wisdom) and vision arose: "In a bowl piṇḍapāta was accepted by previous Samyaksaṃbuddhas for the welfare of living beings."
 
 ### 2.13
 
@@ -213,7 +213,7 @@ Standing to one side, the four great rulers spoke thus to the Bhagavān.
 
 ### 3.4
 
-"Here, Bhadanta, knowing that the Bhagavān had need of a bowl, four stone bowls, not made by humans, not fashioned by humans, clear, clean, and without odour, have been brought by us from a certain rocky mountain. In these may the Bhagavān accept the piṇḍapāta of the two merchants Tripusa and Bhallika for the welfare of living beings."
+"Here, Bhadanta, knowing that the Bhagavān had need of a bowl, four stone bowls, not made by humans, not fashioned by humans, clear, clean, and without odour, have been brought by us from a certain rocky mountain. In these may the Bhagavān accept the `piṇḍapāta` (alms-food) of the two merchants Tripusa and Bhallika for the welfare of living beings."
 
 ### 3.5
 
@@ -256,8 +256,8 @@ for one who has done merit.
 ### 3.13
 
 For if he exerts himself,  
-generous, with the `prajñā` (wisdom) of the āryas,  
-indeed for making an `anta` (extreme) of duḥkha  
+generous, with the `prajñā` (wisdom) of the `āryas` (liberated ones),  
+indeed for making an `anta` (extreme) of `duḥkha` (dissatisfaction)  
 there is ease for one who sees clearly.
 
 ### 3.14
@@ -268,7 +268,7 @@ Then the two merchants Tripusa and Bhallika, having delighted in and rejoiced at
 
 ### 4.1
 
-Then the Bhagavān, having taken the piṇḍapāta from the presence of the two merchants Tripusa and Bhallika, performed the meal-duty in a certain place.
+Then the Bhagavān, having taken the `piṇḍapāta` (alms-food) from the presence of the two merchants Tripusa and Bhallika, performed the meal-duty in a certain place.
 
 ### 4.2
 
@@ -288,7 +288,7 @@ Then Māra Pāpīyan, knowing that a wind-affliction illness had arisen in the B
 
 ### 4.6
 
-"I will not yet pass into final extinguishment, Pāpīyan, as long as my śrāvakas—bhikṣus, bhikṣuṇīs, upāsakas, and upāsikās—are not learned, accomplished, intelligent, able to refute with the Dharma rival teachers who have arisen, able to clarify their own doctrine, and as long as my brahmacarya has not become widespread, for many people, extensive, and well and rightly proclaimed to devas and humans."
+"I will not yet pass into final extinguishment, Pāpīyan, as long as my śrāvakas—bhikṣus, bhikṣuṇīs, upāsakas, and upāsikās—are not learned, accomplished, intelligent, able to refute with the Dharma rival teachers who have arisen, able to clarify their own doctrine, and as long as my `brahmacarya` (the optimal life) has not become widespread, for many people, extensive, and well and rightly proclaimed to devas and humans."
 
 ### 4.7
 
@@ -314,17 +314,17 @@ The Bhagavān ate them; eaten by the Bhagavān, they regulated the wind and alla
 
 ### 6.1
 
-Then the Bhagavān, having dwelt at the foot of the tree of bodhi as long as he wished, approached where the dwelling of Mucalinda, the nāga king, was.
+Then the Bhagavān, having dwelt at the foot of the tree of `bodhi` (awakening) as long as he wished, approached where the dwelling of Mucalinda, the nāga king, was.
 
 Having approached, leaning against the foot of a certain tree, he sat down, folded his legs crosswise, set his body upright, and established awareness in front of him.
 
 ### 6.2
 
-At that `kāla` (time) indeed, a seven-day unseasonable raincloud arrived at the dwelling of Mucalinda, the nāga king.
+At that time indeed, a seven-day unseasonable raincloud arrived at the dwelling of Mucalinda, the nāga king.
 
 ### 6.3
 
-Then Mucalinda, the nāga king, knowing that a seven-day unseasonable raincloud had arrived, came up out of his dwelling, coiled his body seven kālas around the body of the Bhagavān, spread his great hood above, and stood there, thinking: "May cold not afflict the Bhagavān during these seven days, nor heat, nor the contact of gadflies, mosquitoes, wind, sun, and creeping things torment his body."
+Then Mucalinda, the nāga king, knowing that a seven-day unseasonable raincloud had arrived, came up out of his dwelling, coiled his body seven times around the body of the Bhagavān, spread his great hood above, and stood there, thinking: "May cold not afflict the Bhagavān during these seven days, nor heat, nor the contact of gadflies, mosquitoes, wind, sun, and creeping things torment his body."
 
 ### 6.4
 
@@ -336,13 +336,13 @@ Then Mucalinda, the nāga king, knowing that that seven-day unseasonable rainclo
 
 ### 6.6
 
-Then the Bhagavān spoke gāthās at that time.
+Then the Bhagavān spoke `gāthās` (verses) at that time.
 
 ### 6.7
 
 Happy is seclusion for one who is content,  
 who has heard the Dharma and sees;  
-non-harming is sukha in the loka,  
+non-harming is `sukha` (happiness) in the `loka` (world),  
 restraint towards living beings.
 
 ### 6.8
@@ -356,7 +356,7 @@ that indeed is the supreme sukha.
 
 ### 7.1
 
-Then the Bhagavān, having dwelt at the dwelling of Mucalinda, the nāga king, as long as he wished, approached where the foot of the tree of bodhi was.
+Then the Bhagavān, having dwelt at the dwelling of Mucalinda, the nāga king, as long as he wished, approached where the foot of the tree of `bodhi` (awakening) was.
 
 ### 7.2
 
@@ -364,15 +364,15 @@ Having approached, he sat down on the prepared grass mat, folded his legs crossw
 
 ### 7.3
 
-Namely, when this exists, that comes to be; from the `utpāda` (arising) of this, that arises. Namely, with avidyā as `pratyaya` (cause), saṃskāras; with saṃskāras as pratyaya, `vijñāna` (consciousness); with vijñāna as pratyaya, `nāmarūpa` (phenomenal objects); with nāmarūpa as pratyaya, `ṣaḍāyatana` (the six sense bases); with the ṣaḍāyatanas as pratyaya, `sparśa` (contact); with sparśa as pratyaya, `vedanā` (feeling); with vedanā as pratyaya, `tṛṣṇā` (craving); with tṛṣṇā as pratyaya, `upādāna` (fuel); with upādāna as pratyaya, bhava; with bhava as pratyaya, jāti; with jāti as pratyaya, `jarāmaraṇa` (ageing and death), sorrow, lamentation, duḥkha, `daurmanasya` (displeasure), and `upāyāsa` (despair) come into being. Thus is the samudaya of this entire great `duḥkhaskandha` (collection of dissatisfaction).
+Namely, when this exists, that comes to be; from the `utpāda` (arising) of this, that arises. Namely, with `avidyā` (ignorance) as `pratyaya` (cause), `saṃskāras` (mental constructions); with saṃskāras as pratyaya, `vijñāna` (consciousness); with vijñāna as pratyaya, `nāmarūpa` (phenomenal objects); with nāmarūpa as pratyaya, `ṣaḍāyatana` (the six sense bases); with the ṣaḍāyatanas as pratyaya, `sparśa` (contact); with sparśa as pratyaya, `vedanā` (feeling); with vedanā as pratyaya, `tṛṣṇā` (craving); with tṛṣṇā as pratyaya, `upādāna` (fuel); with upādāna as pratyaya, `bhava` (existence); with bhava as pratyaya, `jāti` (birth); with jāti as pratyaya, `jarāmaraṇa` (ageing and death), sorrow, lamentation, `duḥkha` (dissatisfaction), `daurmanasya` (displeasure), and `upāyāsa` (despair) come into being. Thus is the `samudaya` (origin) of this entire great `duḥkhaskandha` (collection of dissatisfaction).
 
 ### 7.4
 
-Namely, when this does not exist, that does not come to be; from the nirodha of this, that ceases. Namely, from the nirodha of avidyā, the nirodha of saṃskāras; from the nirodha of saṃskāras, the nirodha of vijñāna; from the nirodha of vijñāna, the nirodha of nāmarūpa; from the nirodha of nāmarūpa, the nirodha of the ṣaḍāyatanas; from the nirodha of the ṣaḍāyatanas, the nirodha of sparśa; from the nirodha of sparśa, the nirodha of vedanā; from the nirodha of vedanā, the nirodha of tṛṣṇā; from the nirodha of tṛṣṇā, the nirodha of upādāna; from the nirodha of upādāna, the nirodha of bhava; from the nirodha of bhava, the nirodha of jāti; from the nirodha of jāti, jarāmaraṇa, sorrow, lamentation, duḥkha, daurmanasya, and upāyāsa cease. Thus is the nirodha of this entire great duḥkhaskandha.
+Namely, when this does not exist, that does not come to be; from the `nirodha` (cessation) of this, that ceases. Namely, from the nirodha of avidyā, the nirodha of saṃskāras; from the nirodha of saṃskāras, the nirodha of vijñāna; from the nirodha of vijñāna, the nirodha of nāmarūpa; from the nirodha of nāmarūpa, the nirodha of the ṣaḍāyatanas; from the nirodha of the ṣaḍāyatanas, the nirodha of sparśa; from the nirodha of sparśa, the nirodha of vedanā; from the nirodha of vedanā, the nirodha of tṛṣṇā; from the nirodha of tṛṣṇā, the nirodha of upādāna; from the nirodha of upādāna, the nirodha of bhava; from the nirodha of bhava, the nirodha of jāti; from the nirodha of jāti, jarāmaraṇa, sorrow, lamentation, duḥkha, daurmanasya, and upāyāsa cease. Thus is the nirodha of this entire great duḥkhaskandha.
 
 ### 7.5
 
-Then the Bhagavān, at the passing of those very seven days, having emerged from that samādhi, spoke gāthās at that time.
+Then the Bhagavān, at the passing of those very seven days, having emerged from that `samādhi` (focus), spoke `gāthās` (verses) at that time.
 
 ### 7.6
 
@@ -407,7 +407,7 @@ when he understands the destruction of causes.
 When these phenomena become manifest  
 to the ardent, contemplating brāhmaṇa,  
 then all his doubts vanish,  
-when he understands the destruction of āsrava.
+when he understands the destruction of `āsrava` (defilements).
 
 ### 7.11
 
@@ -435,11 +435,11 @@ Then this thought occurred to the Bhagavān.
 
 ### 8.3
 
-"And if I were to proclaim it to others, and others were not to understand it, that would be a hindrance to me, that would be weariness, that would indeed be a lack of uplift of mind. What if I were to dwell alone in a sloping forest, devoted to dwelling in sukha in the present state?"
+"And if I were to proclaim it to others, and others were not to understand it, that would be a hindrance to me, that would be weariness, that would indeed be a lack of uplift of mind. What if I were to dwell alone in a sloping forest, devoted to dwelling in `sukha` (happiness) in the present state?"
 
 ### 8.4
 
-Thus then the citta of the Bhagavān inclined to dwelling at little trouble, not to teaching the Dharma.
+Thus then the `citta` (mind) of the Bhagavān inclined to dwelling at little trouble, not to teaching the Dharma.
 
 ### 8.5
 
@@ -447,7 +447,7 @@ Then this thought occurred to Brahmā Sabhāpati.
 
 ### 8.6
 
-"Alas, this loka is perishing! Alas, this loka is utterly perishing! For now, only occasionally and rarely do Tathāgatas, arhats, Samyaksaṃbuddhas arise in the loka, like the udumbara flower, and today the citta of that Bhagavān inclines to dwelling at little trouble, not to teaching the Dharma. What if I were to go and entreat him?"
+"Alas, this `loka` (world) is perishing! Alas, this loka is utterly perishing! For now, only occasionally and rarely do Tathāgatas, arhats, Samyaksaṃbuddhas arise in the loka, like the udumbara flower, and today the citta of that Bhagavān inclines to dwelling at little trouble, not to teaching the Dharma. What if I were to go and entreat him?"
 
 ### 8.7
 
@@ -455,7 +455,7 @@ Then, just as a strong man might extend a bent arm or bend an extended arm, even
 
 ### 8.8
 
-Then Brahmā Sabhāpati spoke a gāthā at that time.
+Then Brahmā Sabhāpati spoke a `gāthā` (verses) at that time.
 
 ### 8.9
 
@@ -472,7 +472,7 @@ Then the Bhagavān spoke a gāthā at that time.
 
 With difficulty it was attained by me,  
 the obstructions, Brahmā, were shattered;  
-for by those overcome by rāga for existence  
+for by those overcome by `rāga` (passion) for existence  
 this Dharma is not easily awakened to.
 
 ### 8.12
@@ -484,7 +484,7 @@ shrouded in a mass of darkness.
 
 ### 8.13
 
-"There are, Bhadanta, sattva born in the loka and grown up in the loka, with sharp faculties, with medium faculties, and with dull faculties, of good disposition, easy to train, with little dust in their eyes, of the nature of having little dust, who are falling away from not hearing the Dharma. May the Bhagavān teach the Dharma, may the Sugata teach the Dharma; there will be those who understand the jewel of the Dharma."
+"There are, Bhadanta, `sattva` (beings) born in the loka and grown up in the loka, with sharp faculties, with medium faculties, and with dull faculties, of good disposition, easy to train, with little dust in their eyes, of the nature of having little dust, who are falling away from not hearing the Dharma. May the Bhagavān teach the Dharma, may the Sugata teach the Dharma; there will be those who understand the jewel of the Dharma."
 
 ### 8.14
 
@@ -519,7 +519,7 @@ Then this thought occurred to the Bhagavān.
 
 ### 9.2
 
-Then this thought occurred to the Bhagavān: "What if I were to teach the Dharma first to Ārāḍakālāma, who, being indeed my former `ācārya` (teacher), honoured me with the highest honour, revered me with the highest reverence, and was both satisfied in mind and pleased with the highest pratyayas?"
+Then this thought occurred to the Bhagavān: "What if I were to teach the Dharma first to Ārāḍakālāma, who, being indeed my former `ācārya` (teacher), honoured me with the highest honour, revered me with the highest reverence, and was both satisfied in mind and pleased with the highest `pratyayas` (causes)?"
 
 ### 9.3
 
@@ -527,7 +527,7 @@ Deities informed the Bhagavān: "Ārāḍakālāma died seven days ago."
 
 ### 9.4
 
-For the Bhagavān too, having directed his attention, jñāna and vision arose: "Ārāḍakālāma died seven days ago."
+For the Bhagavān too, having directed his attention, `jñāna` (wisdom) and vision arose: "Ārāḍakālāma died seven days ago."
 
 ### 9.5
 
@@ -547,7 +547,7 @@ For the Bhagavān too, having directed his attention, jñāna and vision arose: 
 
 ### 9.9
 
-Then this thought occurred to the Bhagavān: "To whom should I teach the Dharma first?" Then this thought occurred to the Bhagavān: "What if I were to teach the Dharma first to the group of five bhikṣus, who formerly attended on me with respect, with affection and with reverence, when I was dwelling devoted to giving up duḥkha?"
+Then this thought occurred to the Bhagavān: "To whom should I teach the Dharma first?" Then this thought occurred to the Bhagavān: "What if I were to teach the Dharma first to the group of five bhikṣus, who formerly attended on me with respect, with affection and with reverence, when I was dwelling devoted to giving up `duḥkha` (dissatisfaction)?"
 
 ### 9.10
 
@@ -555,7 +555,7 @@ Then this thought occurred to the Bhagavān: "Where are the group of five bhik�
 
 ### 9.11
 
-And having seen them, having dwelt at the foot of the tree of bodhi as long as he wished, he set out on a wandering towards Bārāṇasī, the market town of the Kāśīs.
+And having seen them, having dwelt at the foot of the tree of `bodhi` (awakening) as long as he wished, he set out on a wandering towards Bārāṇasī, the market town of the Kāśīs.
 
 ## Section 10: Meeting Upaga the Ājīvika
 
@@ -571,13 +571,13 @@ Upaga the Ājīvika saw the Bhagavān from afar, and having seen him, spoke thus
 
 ### 10.3
 
-Then the Bhagavān spoke gāthās at that time.
+Then the Bhagavān spoke `gāthās` (verses) at that time.
 
 ### 10.4
 
-I have no ācārya at all,  
+I have no `ācārya` (teacher) at all,  
 one like me is not found;  
-alone in the loka I am fully awakened,  
+alone in the `loka` (world) I am fully awakened,  
 having attained supreme `saṃbodhi` (full awakening).
 
 ### 10.5
@@ -590,7 +590,7 @@ having known by experiential understanding myself, to whom should I point?
 ### 10.6
 
 To whom should I point, being indeed unequalled and incomparable,  
-myself a proclaimer, having attained bodhi,  
+myself a proclaimer, having attained `bodhi` (awakening),  
 a Tathāgata, Śāstṛ of devas and humans,  
 `sarvajña` (All Knowing), endowed with the powers of the All Knowing?
 
@@ -670,11 +670,11 @@ Then the Bhagavān addressed the group of five bhikṣus: "Do not, bhikṣus, ad
 
 ### 11.10
 
-"For what hetu? Whoever, bhikṣus, repeatedly addresses the Tathāgata by name, by clan, and with the term āyuṣman, that is for the harm, disadvantage, and duḥkha of that deluded man for a long time."
+"For what `hetu` (primary cause)? Whoever, bhikṣus, repeatedly addresses the Tathāgata by name, by clan, and with the term āyuṣman, that is for the harm, disadvantage, and `duḥkha` (dissatisfaction) of that deluded man for a long time."
 
 ### 11.11
 
-They spoke thus: "Even by that former deportment, conduct, and austere observance, āyuṣman Gautama, you did not attain any superhuman state, any distinction in jñāna and vision worthy of the āryas, or a comfortable dwelling. How much less now, when you are lax, living in abundance, of abundant livelihood, fallen away from striving, and now take coarse food, boiled rice and sour gruel, anoint your limbs with ghee and oil, and bathe your body with warm water?"
+They spoke thus: "Even by that former deportment, conduct, and austere observance, āyuṣman Gautama, you did not attain any superhuman state, any distinction in `jñāna` (wisdom) and vision worthy of the `āryas` (liberated ones), or a comfortable dwelling. How much less now, when you are lax, living in abundance, of abundant livelihood, fallen away from striving, and now take coarse food, boiled rice and sour gruel, anoint your limbs with ghee and oil, and bathe your body with warm water?"
 
 ### 11.12
 
@@ -686,15 +686,15 @@ Then the Bhagavān spoke thus to the group of five bhikṣus: "Do you not see, b
 
 ### 11.14
 
-"These two antas, bhikṣus, are not to be pursued, not to be followed, not to be cultivated by one who has gone forth: devotion to the happiness of sensual pleasures in sensual desires, which is low, vulgar, coarse, belonging to `pṛthagjana` (an ordinary person); and devotion to self-mortification, which is duḥkha, not of the ārya, and connected with harm.
+"These two `antas` (extremes), bhikṣus, are not to be pursued, not to be followed, not to be cultivated by one who has gone forth: devotion to the happiness of sensual pleasures in sensual desires, which is low, vulgar, coarse, belonging to `pṛthagjana` (an ordinary person); and devotion to self-mortification, which is duḥkha, not of the ārya, and connected with harm.
 
 ### 11.15
 
-"Without approaching either of these two antas, there is the middle way, making for vision, making for jñāna, making for calm, leading to calm, which leads to abhijñā, to saṃbodhi, to `nirvāṇa` (extinguishment).
+"Without approaching either of these two antas, there is the middle way, making for vision, making for jñāna, making for calm, leading to calm, which leads to `abhijñā` (experiential understanding), to `saṃbodhi` (full awakening), to `nirvāṇa` (extinguishment).
 
 ### 11.16
 
-"What is the middle way? The eightfold mārga of the āryas, namely: samyagdṛṣṭi, `samyaksaṃkalpa` (right resolve), `samyagvāc` (right speech), `samyakkarmānta` (right action), `samyagājīva` (right livelihood), `samyagvyāyāma` (right effort), `samyaksmṛti` (right awareness), and `samyaksamādhi` (right focus) indeed as the eighth."
+"What is the middle way? The eightfold `mārga` (path) of the āryas, namely: `samyagdṛṣṭi` (right view), `samyaksaṃkalpa` (right resolve), `samyagvāc` (right speech), `samyakkarmānta` (right action), `samyagājīva` (right livelihood), `samyagvyāyāma` (right effort), `samyaksmṛti` (right awareness), and `samyaksamādhi` (right focus) indeed as the eighth."
 
 ### 11.17
 
@@ -702,7 +702,7 @@ The Bhagavān was able to convince the group of five bhikṣus with this persuas
 
 ### 11.18
 
-After the meal the Bhagavān instructed three of the group of five bhikṣus while two entered the village for alms, and the five lived on what the two brought back; the Tathāgata habitually eats at the proper kāla.
+After the meal the Bhagavān instructed three of the group of five bhikṣus while two entered the village for alms, and the five lived on what the two brought back; the Tathāgata habitually eats at the proper time.
 
 ## Section 12: The Four Realisations in Three Turnings
 
@@ -712,15 +712,15 @@ Then the Bhagavān addressed the group of five bhikṣus.
 
 ### 12.2
 
-"'This is the āryasatya of duḥkha': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, `vidyā` (knowledge), and understanding arose.
+"'This is the `āryasatya` (realisation) of `duḥkha` (dissatisfaction)': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, `jñāna` (wisdom), `vidyā` (knowledge), and understanding arose.
 
 ### 12.3
 
-"'This is the samudaya of duḥkha, this is the nirodha of duḥkha, this is the āryasatya of the path leading to the nirodha of duḥkha': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
+"'This is the `samudaya` (origin) of duḥkha, this is the `nirodha` (cessation) of duḥkha, this is the āryasatya of the path leading to the nirodha of duḥkha': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
 
 ### 12.4
 
-"'That āryasatya of duḥkha indeed is to be thoroughly understood by abhijñā': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
+"'That āryasatya of duḥkha indeed is to be thoroughly understood by `abhijñā` (experiential understanding)': thus, bhikṣus, regarding phenomena unheard of before, as I attended thoroughly, vision arose, jñāna, vidyā, and understanding arose.
 
 ### 12.5
 
@@ -752,7 +752,7 @@ Then the Bhagavān addressed the group of five bhikṣus.
 
 ### 12.12
 
-"And as long, bhikṣus, as vision had not arisen in me, nor jñāna, nor vidyā, nor understanding, in this way in three turnings and twelve aspects regarding these four āryasatyas, so long, bhikṣus, I did not dwell abundantly released, escaped, detached, completely freed, with a mind free from distortion, from this loka with its devas, with its Māras, with its Brahmās, from this generation with its śramaṇas and brāhmaṇas, with its devas and humans; nor so long, bhikṣus, did I claim to have fully awakened to unsurpassed `samyaksaṃbodhi` (perfect awakening).
+"And as long, bhikṣus, as vision had not arisen in me, nor jñāna, nor vidyā, nor understanding, in this way in three turnings and twelve aspects regarding these four āryasatyas, so long, bhikṣus, I did not dwell abundantly released, escaped, detached, completely freed, with a mind free from distortion, from this `loka` (world) with its devas, with its Māras, with its Brahmās, from this generation with its śramaṇas and brāhmaṇas, with its devas and humans; nor so long, bhikṣus, did I claim to have fully awakened to unsurpassed `samyaksaṃbodhi` (perfect awakening).
 
 ### 12.13
 
@@ -794,7 +794,7 @@ The Dharma was understood by āyuṣman Kauṇḍinya; therefore the designation
 
 ### 13.9
 
-"Here, colleagues, by the Bhagavān at Bārāṇasī, in Ṛṣivadana, in the Deer Park, the lawful wheel of the Dharma in three turnings and twelve aspects has been turned not to be turned back in accordance with the Dharma by a śramaṇa, or by a brāhmaṇa, or by a deva, or by Māra, or by a Brahmā, or by anyone in the loka—for the welfare of many people, for the sukha of many people, out of compassion for the loka, for the benefit, welfare, and sukha of devas and humans! Thus the divine hosts will increase and the asura hosts will decrease!"
+"Here, colleagues, by the Bhagavān at Bārāṇasī, in Ṛṣivadana, in the Deer Park, the lawful wheel of the Dharma in three turnings and twelve aspects has been turned not to be turned back in accordance with the Dharma by a śramaṇa, or by a brāhmaṇa, or by a deva, or by Māra, or by a Brahmā, or by anyone in the `loka` (world)—for the welfare of many people, for the `sukha` (happiness) of many people, out of compassion for the loka, for the benefit, welfare, and sukha of devas and humans! Thus the divine hosts will increase and the asura hosts will decrease!"
 
 ### 13.10
 
@@ -806,7 +806,7 @@ The Brahmakāyika devas raised a cry and proclaimed a shout.
 
 ### 13.12
 
-"Here, māriṣa, by the Bhagavān at Bārāṇasī, in Ṛṣivadana, in the Deer Park, the lawful wheel of the Dharma in three turnings and twelve aspects has been turned—not to be turned back in accordance with the Dharma by a śramaṇa, or by a brāhmaṇa, or by a deva, or by Māra, or by a Brahmā, or by anyone in the loka—for the welfare of many people, for the sukha of many people, out of compassion for the loka, for the benefit, welfare, and sukha of devas and humans! Thus the divine hosts will increase and the asura hosts will decrease!"
+"Here, `māriṣa` (colleague), by the Bhagavān at Bārāṇasī, in Ṛṣivadana, in the Deer Park, the lawful wheel of the Dharma in three turnings and twelve aspects has been turned—not to be turned back in accordance with the Dharma by a śramaṇa, or by a brāhmaṇa, or by a deva, or by Māra, or by a Brahmā, or by anyone in the loka—for the welfare of many people, for the sukha of many people, out of compassion for the loka, for the benefit, welfare, and sukha of devas and humans! Thus the divine hosts will increase and the asura hosts will decrease!"
 
 ### 13.13
 
@@ -820,11 +820,11 @@ Then the Bhagavān addressed the group of five bhikṣus a second time.
 
 ### 14.2
 
-"There are these four āryasatyas, bhikṣus. Which four?
+"There are these four `āryasatyas` (realisations), bhikṣus. Which four?
 
 ### 14.3
 
-"The āryasatya of duḥkha, the samudaya of duḥkha, the nirodha of duḥkha, and the āryasatya of the path leading to the nirodha of duḥkha.
+"The āryasatya of `duḥkha` (dissatisfaction), the `samudaya` (origin) of duḥkha, the `nirodha` (cessation) of duḥkha, and the āryasatya of the path leading to the nirodha of duḥkha.
 
 ### 14.4
 
@@ -832,7 +832,7 @@ Then the Bhagavān addressed the group of five bhikṣus a second time.
 
 ### 14.5
 
-"jāti is duḥkha, ageing is duḥkha, sickness is duḥkha, death is duḥkha, separation from the pleasant is duḥkha, union with the unpleasant is duḥkha, even what one wishing and seeking does not obtain, that too is duḥkha; in brief, the five collections of upādāna are duḥkha. For the thorough understanding of that, the eightfold mārga of the āryas is to be developed.
+"`jāti` (birth) is duḥkha, ageing is duḥkha, sickness is duḥkha, death is duḥkha, separation from the pleasant is duḥkha, union with the unpleasant is duḥkha, even what one wishing and seeking does not obtain, that too is duḥkha; in brief, the five collections of `upādāna` (fuel) are duḥkha. For the thorough understanding of that, the eightfold `mārga` (path) of the `āryas` (liberated ones) is to be developed.
 
 ### 14.6
 
@@ -840,7 +840,7 @@ Then the Bhagavān addressed the group of five bhikṣus a second time.
 
 ### 14.7
 
-"tṛṣṇā, leading to appearing again, accompanied by delight and rāga, delighting here and there. For the giving up of that, the eightfold mārga of the āryas is to be developed.
+"`tṛṣṇā` (craving), leading to appearing again, accompanied by delight and `rāga` (passion), delighting here and there. For the giving up of that, the eightfold mārga of the āryas is to be developed.
 
 ### 14.8
 
@@ -856,11 +856,11 @@ Then the Bhagavān addressed the group of five bhikṣus a second time.
 
 ### 14.11
 
-"The eightfold mārga of the āryas, namely: samyagdṛṣṭi, samyaksaṃkalpa, samyagvāc, samyakkarmānta, samyagājīva, samyagvyāyāma, samyaksmṛti, and samyaksamādhi. That too is to be developed."
+"The eightfold mārga of the āryas, namely: `samyagdṛṣṭi` (right view), `samyaksaṃkalpa` (right resolve), `samyagvāc` (right speech), `samyakkarmānta` (right action), `samyagājīva` (right livelihood), `samyagvyāyāma` (right effort), `samyaksmṛti` (right awareness), and `samyaksamādhi` (right focus). That too is to be developed."
 
 ### 14.12
 
-While this dharmaparyāya was indeed being spoken, the citta of āyuṣman Ājñātakauṇḍinya was liberated from defilements without fuel, and the spotless, stainless dharmacakṣus in phenomena arose in the remaining four of the group of five bhikṣus. At that time indeed, there was one arhat in the loka, and the Bhagavān as the second.
+While this `dharmaparyāya` (method of teaching) was indeed being spoken, the `citta` (mind) of āyuṣman Ājñātakauṇḍinya was liberated from defilements without fuel, and the spotless, stainless `dharmacakṣus` (Dharma Eye) in phenomena arose in the remaining four of the group of five bhikṣus. At that time indeed, there was one arhat in the `loka` (world), and the Bhagavān as the second.
 
 ## Section 15: The Five Collections as Not-Self
 
@@ -870,7 +870,7 @@ Then the Bhagavān addressed the remaining four of the group of five bhikṣus.
 
 ### 15.2
 
-"`rūpa` (form), bhikṣus, is `anātman` (not-self). If rūpa were `ātman` (self), rūpa would not lead to affliction and duḥkha, and it would be possible to obtain regarding rūpa: 'Let my rūpa be thus, let it not be thus.'
+"`rūpa` (form), bhikṣus, is `anātman` (not-self). If rūpa were `ātman` (self), rūpa would not lead to affliction and `duḥkha` (dissatisfaction), and it would be possible to obtain regarding rūpa: 'Let my rūpa be thus, let it not be thus.'
 
 ### 15.3
 
@@ -878,7 +878,7 @@ Then the Bhagavān addressed the remaining four of the group of five bhikṣus.
 
 ### 15.4
 
-"vedanā, `saṃjñā` (apperception), saṃskāras, and vijñāna, bhikṣus, are anātman. If vijñāna, bhikṣus, were ātman, vijñāna would not lead to affliction, and it would be possible to obtain regarding vijñāna: 'Let my vijñāna be thus, let it not be thus.'
+"`vedanā` (feeling), `saṃjñā` (apperception), `saṃskāras` (mental constructions), and `vijñāna` (consciousness), bhikṣus, are anātman. If vijñāna, bhikṣus, were ātman, vijñāna would not lead to affliction, and it would be possible to obtain regarding vijñāna: 'Let my vijñāna be thus, let it not be thus.'
 
 ### 15.5
 
@@ -930,15 +930,15 @@ Then the Bhagavān addressed the remaining four of the group of five bhikṣus.
 
 ### 15.17
 
-"Likewise, whatever vedanā, whatever saṃjñā, whatever saṃskāras, whatever vijñāna there is—past, future, or present, internal or external, coarse or subtle, inferior or refined, whether far or near—all that is to be seen as it really is with right prajñā thus: 'This is not mine, this I am not, this is not my self.'
+"Likewise, whatever vedanā, whatever saṃjñā, whatever saṃskāras, whatever vijñāna there is—past, future, or present, internal or external, coarse or subtle, inferior or refined, whether far or near—all that is to be seen as it really is with right `prajñā` (wisdom) thus: 'This is not mine, this I am not, this is not my self.'
 
 ### 15.18
 
-"And when, bhikṣus, a learned āryaśrāvaka regards these five collections of upādāna neither as ātman nor as belonging to ātman, seeing thus he does not take up anything in the loka as fuel. Not taking up fuel, he is not agitated; unagitated, he attains final extinguishment right within himself: 'jāti is destroyed for me, the brahmacarya has been lived, what was to be done has been done, I know no further bhava beyond this.'"
+"And when, bhikṣus, a learned āryaśrāvaka regards these five collections of `upādāna` (fuel) neither as ātman nor as belonging to ātman, seeing thus he does not take up anything in the `loka` (world) as fuel. Not taking up fuel, he is not agitated; unagitated, he attains final extinguishment right within himself: '`jāti` (birth) is destroyed for me, the `brahmacarya` (the optimal life) has been lived, what was to be done has been done, I know no further `bhava` (existence) beyond this.'"
 
 ### 15.19
 
-While this dharmaparyāya was indeed being spoken, the cittas of the remaining four of the group of five bhikṣus were liberated from defilements without fuel. At that time indeed, there were five arhats in the loka, and the Bhagavān as the sixth.
+While this `dharmaparyāya` (method of teaching) was indeed being spoken, the `cittas` (minds) of the remaining four of the group of five bhikṣus were liberated from defilements without fuel. At that time indeed, there were five arhats in the loka, and the Bhagavān as the sixth.
 
 ## Section 16: The Going Forth of Yaśa
 
@@ -956,7 +956,7 @@ Waking from sleep in the middle of the night, Yaśa, the son of the foremost gui
 
 ### 16.4
 
-And having seen them, the saṃjñā of a charnel ground arose in him in his own inner quarters. Then Yaśa, the son of the foremost guild-master, got down from his great couch, put on a pair of jewelled sandals worth a hundred thousand, and approached the door of the inner quarters. Having approached, he made a cry of distress: "I am afflicted! I am beset, māriṣa!" Non-humans opened the door for him and suppressed the sound.
+And having seen them, the `saṃjñā` (apperception) of a charnel ground arose in him in his own inner quarters. Then Yaśa, the son of the foremost guild-master, got down from his great couch, put on a pair of jewelled sandals worth a hundred thousand, and approached the door of the inner quarters. Having approached, he made a cry of distress: "I am afflicted! I am beset, `māriṣa` (colleague)!" Non-humans opened the door for him and suppressed the sound.
 
 ### 16.5
 
@@ -988,11 +988,11 @@ Having approached and honoured the feet of the Bhagavān with his head, he stood
 
 ### 16.12
 
-Having sat down, the Bhagavān instructed, roused, inspired, and gladdened Yaśa, the son of the foremost guild-master, with a talk on the Dharma—that talk on the Dharma of Buddhas, Bhagavāns, which is to be given first at the proper kāla, namely: talk on generosity, talk on `śīla` (virtue), talk on heaven, the gratification and danger of sensual pleasures, defilement and purification, the benefit in renunciation and seclusion, and phenomena on the side of purification—he proclaimed in detail.
+Having sat down, the Bhagavān instructed, roused, inspired, and gladdened Yaśa, the son of the foremost guild-master, with a talk on the Dharma—that talk on the Dharma of Buddhas, Bhagavāns, which is to be given first at the proper time, namely: talk on generosity, talk on `śīla` (virtue), talk on heaven, the gratification and danger of sensual pleasures, defilement and purification, the benefit in renunciation and seclusion, and phenomena on the side of purification—he proclaimed in detail.
 
 ### 16.13
 
-When the Bhagavān saw him with a gladdened citta, a ready citta, a joyful citta, a citta free from hindrances, capable and able to understand the elevated teaching of the Dharma, then he proclaimed in detail that elevated teaching of the Dharma of Buddhas, Bhagavāns, namely: duḥkha, samudaya, nirodha, and mārga—the four āryasatyas.
+When the Bhagavān saw him with a gladdened `citta` (mind), a ready citta, a joyful citta, a citta free from hindrances, capable and able to understand the elevated teaching of the Dharma, then he proclaimed in detail that elevated teaching of the Dharma of Buddhas, Bhagavāns, namely: `duḥkha` (dissatisfaction), `samudaya` (origin), `nirodha` (cessation), and `mārga` (path)—the four `āryasatyas` (realisations).
 
 ### 16.14
 
@@ -1000,7 +1000,7 @@ Just as a clean cloth, free from dark spots and ready for dye, when dipped into 
 
 ### 16.15
 
-Then Yaśa, the son of the foremost guild-master—having seen the Dharma, attained the Dharma, known the Dharma, plunged into the Dharma, crossed over doubt, crossed over perplexity, not relying on another, not to be led by another, having attained self-assurance in the phenomena in the teaching of the Śāstṛ—rose from his seat, arranged his upper robe over one shoulder, extended his joined palms towards where the Bhagavān was, and spoke thus to the Bhagavān.
+Then Yaśa, the son of the foremost guild-master—having seen the Dharma, attained the Dharma, known the Dharma, plunged into the Dharma, crossed over doubt, crossed over perplexity, not relying on another, not to be led by another, having attained self-assurance in the phenomena in the teaching of the `Śāstṛ` (teacher)—rose from his seat, arranged his upper robe over one shoulder, extended his joined palms towards where the Bhagavān was, and spoke thus to the Bhagavān.
 
 ### 16.16
 
@@ -1012,7 +1012,7 @@ Then Yaśa, the son of the foremost guild-master—having seen the Dharma, attai
 
 A certain woman of the inner quarters saw that young Yaśa was not to be seen on his great couch.
 
-And having seen this, she approached the foremost guild-master, the householder. Having approached, she spoke thus to the foremost guild-master, the householder: "May ārya know indeed that young Yaśa is not to be seen on his great couch."
+And having seen this, she approached the foremost guild-master, the householder. Having approached, she spoke thus to the foremost guild-master, the householder: "May `ārya` (liberated one) know indeed that young Yaśa is not to be seen on his great couch."
 
 ### 17.2
 
@@ -1052,11 +1052,11 @@ Then this thought occurred to the foremost guild-master, the householder: "Surel
 
 ### 17.11
 
-The Bhagavān instructed, roused, inspired, and gladdened the foremost guild-master, the householder, who was seated to one side, with a talk on the Dharma—that talk on the Dharma of Buddhas, Bhagavāns, which is to be given first at the proper time, namely: talk on generosity, talk on śīla, talk on heaven, the gratification and danger of sensual pleasures, defilement and purification, the benefit in renunciation and seclusion, and phenomena on the side of purification—he proclaimed in detail. And when the Bhagavān saw him with a gladdened citta, a ready citta, a joyful citta, a citta free from hindrances, capable and able to understand the elevated teaching of the Dharma, then he proclaimed in detail that elevated teaching of the Dharma of Buddhas, Bhagavāns, namely: duḥkha, samudaya, nirodha, and mārga—the four āryasatyas. Just as a clean cloth, free from dark spots and ready for dye, when dipped into dye properly receives the dye, even so the foremost guild-master, the householder, seated on that very seat, comprehended the four āryasatyas, namely: duḥkha, samudaya, nirodha, and mārga.
+The Bhagavān instructed, roused, inspired, and gladdened the foremost guild-master, the householder, who was seated to one side, with a talk on the Dharma—that talk on the Dharma of Buddhas, Bhagavāns, which is to be given first at the proper time, namely: talk on generosity, talk on `śīla` (virtue), talk on heaven, the gratification and danger of sensual pleasures, defilement and purification, the benefit in renunciation and seclusion, and phenomena on the side of purification—he proclaimed in detail. And when the Bhagavān saw him with a gladdened `citta` (mind), a ready citta, a joyful citta, a citta free from hindrances, capable and able to understand the elevated teaching of the Dharma, then he proclaimed in detail that elevated teaching of the Dharma of Buddhas, Bhagavāns, namely: `duḥkha` (dissatisfaction), `samudaya` (origin), `nirodha` (cessation), and `mārga` (path)—the four `āryasatyas` (realisations). Just as a clean cloth, free from dark spots and ready for dye, when dipped into dye properly receives the dye, even so the foremost guild-master, the householder, seated on that very seat, comprehended the four āryasatyas, namely: duḥkha, samudaya, nirodha, and mārga.
 
 ### 17.12
 
-Then the foremost guild-master, the householder—having seen the Dharma, attained the Dharma, known the Dharma, plunged into the Dharma, crossed over doubt, crossed over perplexity, not relying on another, not to be led by another, having attained self-assurance in the phenomena in the teaching of the Śāstṛ—rose from his seat, arranged his upper robe over one shoulder, extended his joined palms towards where the Bhagavān was, and spoke thus to the Bhagavān.
+Then the foremost guild-master, the householder—having seen the Dharma, attained the Dharma, known the Dharma, plunged into the Dharma, crossed over doubt, crossed over perplexity, not relying on another, not to be led by another, having attained self-assurance in the phenomena in the teaching of the `Śāstṛ` (teacher)—rose from his seat, arranged his upper robe over one shoulder, extended his joined palms towards where the Bhagavān was, and spoke thus to the Bhagavān.
 
 ### 17.13
 
@@ -1064,11 +1064,11 @@ Then the foremost guild-master, the householder—having seen the Dharma, attain
 
 ### 17.14
 
-While that dharmaparyāya was indeed being spoken, the spotless, stainless dharmacakṣus in phenomena arose in the foremost guild-master, the householder, and the citta of young Yaśa was liberated from defilements without fuel.
+While that `dharmaparyāya` (method of teaching) was indeed being spoken, the spotless, stainless `dharmacakṣus` (Dharma Eye) in phenomena arose in the foremost guild-master, the householder, and the citta of young Yaśa was liberated from defilements without fuel.
 
 ### 17.15
 
-Then the Bhagavān, having stilled those mental constructions of psychic power, spoke a gāthā at that time.
+Then the Bhagavān, having stilled those mental constructions of psychic power, spoke a `gāthā` (verses) at that time.
 
 ### 17.16
 
@@ -1091,7 +1091,7 @@ Then the Bhagavān spoke thus to the foremost guild-master, the householder.
 
 ### 17.20
 
-"What do you think, gṛhapate: one by whom the four āryasatyas—duḥkha, samudaya, nirodha, and mārga—have now been comprehended with the jñāna of one beyond training and the vision of one beyond training, could he again dwell in a house as a householder or enjoy sensual pleasures by hoarding provisions?"
+"What do you think, gṛhapate: one by whom the four āryasatyas—duḥkha, samudaya, nirodha, and mārga—have now been comprehended with the `jñāna` (wisdom) of one beyond training and the vision of one beyond training, could he again dwell in a house as a householder or enjoy sensual pleasures by hoarding provisions?"
 
 ### 17.21
 
@@ -1115,7 +1115,7 @@ Then the foremost guild-master, the householder, knowing the Bhagavān's consent
 
 ### 17.26
 
-At that time indeed, there were six arhats in the loka, and the Bhagavān as the seventh.
+At that time indeed, there were six arhats in the `loka` (world), and the Bhagavān as the seventh.
 
 ## Section 18: Yaśa's Mother and Former Wife
 
@@ -1137,11 +1137,11 @@ Then the aged mother and former wife of āyuṣman Yaśa honoured the feet of th
 
 ### 18.5
 
-The Bhagavān instructed, roused, inspired, and gladdened the aged mother and former wife of āyuṣman Yaśa, who were seated to one side, with a talk on the Dharma—that talk on the Dharma of Buddhas, Bhagavāns, which is to be given first at the proper time, namely: talk on generosity, talk on śīla, talk on heaven, the gratification and danger of sensual pleasures, defilement and purification, the benefit in renunciation and seclusion, and phenomena on the side of purification—he proclaimed in detail.
+The Bhagavān instructed, roused, inspired, and gladdened the aged mother and former wife of āyuṣman Yaśa, who were seated to one side, with a talk on the Dharma—that talk on the Dharma of Buddhas, Bhagavāns, which is to be given first at the proper time, namely: talk on generosity, talk on `śīla` (virtue), talk on heaven, the gratification and danger of sensual pleasures, defilement and purification, the benefit in renunciation and seclusion, and phenomena on the side of purification—he proclaimed in detail.
 
 ### 18.6
 
-When the Bhagavān saw them with gladdened cittas, ready cittas, joyful cittas, cittas free from hindrances, capable and able to understand the elevated teaching of the Dharma, then he proclaimed in detail that elevated teaching of the Dharma of Buddhas, Bhagavāns, namely: duḥkha, samudaya, nirodha, and mārga—the four āryasatyas.
+When the Bhagavān saw them with gladdened `cittas` (minds), ready cittas, joyful cittas, cittas free from hindrances, capable and able to understand the elevated teaching of the Dharma, then he proclaimed in detail that elevated teaching of the Dharma of Buddhas, Bhagavāns, namely: `duḥkha` (dissatisfaction), `samudaya` (origin), `nirodha` (cessation), and `mārga` (path)—the four `āryasatyas` (realisations).
 
 ### 18.7
 
@@ -1149,7 +1149,7 @@ Just as a clean cloth, free from dark spots and ready for dye, when dipped into 
 
 ### 18.8
 
-Then the aged mother and former wife of āyuṣman Yaśa—having seen the Dharma, attained the Dharma, known the Dharma, plunged into the Dharma, crossed over doubt, crossed over perplexity, not relying on another, not to be led by another, having attained self-assurance in the phenomena in the teaching of the Śāstṛ—rose from their seats, arranged their upper robes over one shoulder, extended their joined palms towards where the Bhagavān was, and spoke thus to the Bhagavān.
+Then the aged mother and former wife of āyuṣman Yaśa—having seen the Dharma, attained the Dharma, known the Dharma, plunged into the Dharma, crossed over doubt, crossed over perplexity, not relying on another, not to be led by another, having attained self-assurance in the phenomena in the teaching of the `Śāstṛ` (teacher)—rose from their seats, arranged their upper robes over one shoulder, extended their joined palms towards where the Bhagavān was, and spoke thus to the Bhagavān.
 
 ### 18.9
 
@@ -1179,7 +1179,7 @@ Standing to one side, Pūrṇa, Vimala, Gavāṃpati, and Subāhu spoke thus to 
 
 ### 19.5
 
-"May we obtain, Bhadanta, in the well-proclaimed Dharma and discipline, the going forth, full admission, and the state of being a bhikṣu; may we live the brahmacarya in the presence of the Bhagavān."
+"May we obtain, Bhadanta, in the well-proclaimed Dharma and discipline, the going forth, full admission, and the state of being a bhikṣu; may we live the `brahmacarya` (the optimal life) in the presence of the Bhagavān."
 
 ### 19.6
 
@@ -1187,17 +1187,17 @@ Those āyuṣmans obtained in the well-proclaimed Dharma and discipline the goin
 
 ### 19.7
 
-Dwelling alone, secluded, diligent, ardent, and resolute, that unsurpassed culmination of the optimal life for whose sake sons of good families shave off their hair and beards, put on ochre robes, and rightly go forth in śraddhā from the household life into homelessness having realised it directly by their own abhijñā in this very present state and attained it, they declared: "Jāti is destroyed for us, the brahmacarya has been lived, what was to be done has been done, we know no further bhava beyond this."
+Dwelling alone, secluded, diligent, ardent, and resolute, that unsurpassed culmination of the optimal life for whose sake sons of good families shave off their hair and beards, put on ochre robes, and rightly go forth in śraddhā from the household life into homelessness having realised it directly by their own `abhijñā` (experiential understanding) in this very present state and attained it, they declared: "`Jāti` (birth) is destroyed for us, the brahmacarya has been lived, what was to be done has been done, we know no further `bhava` (existence) beyond this."
 
 ### 19.8
 
-At that time indeed, there were ten arhats in the loka, and the Bhagavān as the eleventh.
+At that time indeed, there were ten arhats in the `loka` (world), and the Bhagavān as the eleventh.
 
 ## Section 20: Fifty Village Youths
 
 ### 20.1
 
-Fifty wealthy young men of village headmen in Bārāṇasī heard that Yaśa, the son of the foremost guild-master, and the sons of the second, third, fourth, and fifth guild-masters—Pūrṇa, Vimala, Gavāṃpati, and Subāhu—having shaved off their hair and beards and put on ochre robes, had rightly gone forth in śraddhā from the household life into homelessness.
+Fifty wealthy young men of village headmen in Bārāṇasī heard that Yaśa, the son of the foremost guild-master, and the sons of the second, third, fourth, and fifth guild-masters—Pūrṇa, Vimala, Gavāṃpati, and Subāhu—having shaved off their hair and beards and put on ochre robes, had rightly gone forth in `śraddhā` (confidence) from the household life into homelessness.
 
 ### 20.2
 
@@ -1213,7 +1213,7 @@ Standing to one side, the fifty wealthy young men of village headmen spoke thus 
 
 ### 20.5
 
-"May we obtain, Bhadanta, in the well-proclaimed Dharma and discipline, the going forth, full admission, and the state of being a bhikṣu; may we live the brahmacarya in the presence of the Bhagavān."
+"May we obtain, Bhadanta, in the well-proclaimed Dharma and discipline, the going forth, full admission, and the state of being a bhikṣu; may we live the `brahmacarya` (the optimal life) in the presence of the Bhagavān."
 
 ### 20.6
 
@@ -1221,11 +1221,11 @@ Those āyuṣmans obtained in the well-proclaimed Dharma and discipline the goin
 
 ### 20.7
 
-Dwelling alone, secluded, diligent, ardent, and resolute, that unsurpassed culmination of the brahmacarya for whose sake sons of good families shave off their hair and beards, put on ochre robes, and rightly go forth in śraddhā from the household life into homelessness—having realised it directly by their own abhijñā in this very present state and attained it, they declared: "Jāti is destroyed for us, the brahmacarya has been lived, what was to be done has been done, we know no further bhava beyond this."
+Dwelling alone, secluded, diligent, ardent, and resolute, that unsurpassed culmination of the brahmacarya for whose sake sons of good families shave off their hair and beards, put on ochre robes, and rightly go forth in śraddhā from the household life into homelessness—having realised it directly by their own `abhijñā` (experiential understanding) in this very present state and attained it, they declared: "`Jāti` (birth) is destroyed for us, the brahmacarya has been lived, what was to be done has been done, we know no further `bhava` (existence) beyond this."
 
 ### 20.8
 
-At that time indeed, there were sixty arhats in the loka, and the Bhagavān as the sixty-first.
+At that time indeed, there were sixty arhats in the `loka` (world), and the Bhagavān as the sixty-first.
 
 ## Section 21: Sending Out the Sixty Arhats
 
@@ -1233,11 +1233,11 @@ At that time indeed, there were sixty arhats in the loka, and the Bhagavān as t
 
 Then the Bhagavān addressed the bhikṣus.
 
-"I am freed, bhikṣus, from all snares, both divine and human. You too, bhikṣus, are freed from all snares, both divine and human. Wander on tour, bhikṣus—we shall set out—for the welfare of many people, for the sukha of many people, out of compassion for the loka, for the benefit, welfare, and sukha of devas and humans; and let not two of you go by one road. I too will set out on tour towards the village of Senāyana in Urubilvā."
+"I am freed, bhikṣus, from all snares, both divine and human. You too, bhikṣus, are freed from all snares, both divine and human. Wander on tour, bhikṣus—we shall set out—for the welfare of many people, for the `sukha` (happiness) of many people, out of compassion for the `loka` (world), for the benefit, welfare, and sukha of devas and humans; and let not two of you go by one road. I too will set out on tour towards the village of Senāyana in Urubilvā."
 
 ### 21.2
 
-Then this thought occurred to Māra Pāpīyan: "This śramaṇa Gautama is dwelling at Bārāṇasī, in Ṛṣivadana, in the Deer Park, and is teaching the Dharma to his śrāvakas thus: 'I am freed, bhikṣus, from all snares, both divine and human. You too, bhikṣus, are freed from all snares, both divine and human. Wander on tour, bhikṣus—we shall set out—for the welfare of many people, as before, and so forth up to: I too will set out on tour towards the village of Senāyana in Urubilvā.' What if I were to approach him for the karman of causing distraction?"
+Then this thought occurred to Māra Pāpīyan: "This śramaṇa Gautama is dwelling at Bārāṇasī, in Ṛṣivadana, in the Deer Park, and is teaching the Dharma to his śrāvakas thus: 'I am freed, bhikṣus, from all snares, both divine and human. You too, bhikṣus, are freed from all snares, both divine and human. Wander on tour, bhikṣus—we shall set out—for the welfare of many people, as before, and so forth up to: I too will set out on tour towards the village of Senāyana in Urubilvā.' What if I were to approach him for the `karman` (actions) of causing distraction?"
 
 ### 21.3
 
@@ -1245,7 +1245,7 @@ Then Māra Pāpīyan, having created for himself the appearance of a young brāh
 
 ### 21.4
 
-Having approached, he spoke a gāthā at that time.
+Having approached, he spoke a `gāthā` (verses) at that time.
 
 Unfreed, imagining yourself freed,  
 why do you think, "I am freed"?  
@@ -1263,7 +1263,7 @@ you are defeated here, ender.
 
 ### 21.6
 
-Then this thought occurred to Māra Pāpīyan: "The śramaṇa Gautama knows my citta with his citta." Knowing this, dissatisfied, displeased, and regretful, he vanished right there.
+Then this thought occurred to Māra Pāpīyan: "The śramaṇa Gautama knows my `citta` (mind) with his citta." Knowing this, dissatisfied, displeased, and regretful, he vanished right there.
 
 ### 21.7
 

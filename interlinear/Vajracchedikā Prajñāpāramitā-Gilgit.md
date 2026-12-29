@@ -125,7 +125,7 @@ There is no apperception of a being, no apperception of a life-force, and no app
 5.21 tat kasya hetoḥ sarvasaṃjñāpagatāhi buddhā bhagavantaḥ bhagavān āha |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑤(hetu) 🚹⨀①🆎(sarva+saṃjñā+apagata) 🚹⨂①(buddha) 🚹⨂①(bhagavat) 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha)  
 that | of what | cause | by those who have departed from all apperceptions | Buddhas | Bhagavān | the Bhagavān | said  
-For what reason? Because the Buddhas, the Bhagavāns have departed from all apperceptions.
+For what reason? Because the `Buddhas` (awakened ones), the Bhagavāns have departed from all apperceptions.
 
 5.22 evam etat subhūte paramāścaryasamanvāgatās te bhaviṣyanti ya imaṃ dharmaparyāyaṃ śrutvā nottrasiṣyanti |  
 ⏏️(evam) *️⃣🤟🚻⨀①(etad) 🚹⨀⓪(subhūti) 🚹⨂①🔽(ta)🆎(parama+āścarya+samanvāgata) *️⃣🤟🚹⨂①(tad) 🟢⨂🤟⏭(bhavati) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀②(idam) 🚹⨀②🆎(dharma+paryāya) 🔽(tvā)(śṛṇoti) ⏏️(na) 🟢⨂🤟⏭(uttrasati)  
@@ -237,7 +237,7 @@ They will take up these discourses of such a form, and so on, until they master 
 7.11 te paribhūtā bhaviṣyanti suparibhūtāḥ yāni ca teṣāṃ satvānāṃ pūrvajanmikāny aśubhāni karmāṇy apāyasaṃvartanīyāni tāni dṛṣṭa eva dharme paribhūtatayā kṣapayiṣyanti buddabodhiṃ cānuprāpsyanti |  
 *️⃣🤟🚹⨂①(tad) 🚹⨂①🔽(ta)(paribhūta) 🟢⨂🤟⏭(bhavati) 🚹⨂①🔽(ta)🆎(su+paribhūta) *️⃣🤟🚻⨂①(yad) ⏏️(ca) *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥(sattva) 🚻⨂①🆎(pūrva+janmika) 🚻⨂①🆎(na+śubha) 🚻⨂①(karman) 🚻⨂①🆎(apāya+saṃvartanīya) *️⃣🤟🚻⨂①(tad) 🚹⨀①🔽(ta)(dṛṣṭa) ⏏️(eva) 🚹⨀⑦(dharma) 🚺⨀③🔽(tā)(paribhūtatā) 🟢⨂🤟⏭(kṣapayati) 🚺⨀②🆎(buddha+bodhi) ⏏️(ca) 🟢⨂🤟⏭(anuprāpnoti)  
 they | despised | will be | greatly despised | which | and | of them | of the beings | previous-life | unpleasant | actions | leading to the lower realms | those | in this present | very | life | by being humiliated | will exhaust | the awakening of a Buddha | and | will attain  
-They will be humiliated and greatly humiliated, and those unpleasant `karman` (actions) of those beings from previous lives which lead to the lower realms will be exhausted in this very life through that humiliation, and they will attain the awakening of a Buddha.
+They will be humiliated and greatly humiliated, and those unpleasant `karman` (actions) of those beings from previous lives which lead to the lower realms will be exhausted in this very life through that humiliation, and they will attain the awakening of a `Buddha` (awakened one).
 
 7.12 abhijānāmy ahaṃ subhūte atīte 'dhvany asaṃkhyeyaiḥ kalpair asaṃkhyeyatarair dīpaṃkarasya tathāgatasyārhataḥ samyaksaṃbuddhasya pareṇa caturaśītir buddhakoṭīniyutaśatasahasrāṇy abhūvan yāni mayā ārāgitāni ārāgya ca na virāgitāni |  
 🟢⨀👆▶️(abhijānāti) *️⃣👆⚧⨀①(asmad) 🚹⨀⓪(subhūti) 🚹⨀⑦🔽(ta)(atīta) 🚹⨀⑦(adhvan) 🚹⨂③🔽(ya)🆎(na+saṃkhyeya) 🚹⨂③(kalpa) 🚹⨂③🔽(tara)🆎(na+saṃkhyeya) 🚹⨀⑥(dīpaṃkara) 🚹⨀⑥(tathāgata) 🚹⨀⑥(arhat) 🚹⨀⑥(samyaksaṃbuddha) *️⃣🤟🚹⨀③(para) 🚺⨀①🆎(catur+aśīti) 🚻⨂①🆎(buddha+koṭī+niyuta+śata+sahasra) 🟢⨂🤟⏮(bhavati) *️⃣🤟🚻⨂①(yad) *️⃣👆⚧⨀③(asmad) 🚹⨂①🔽(ta)(ārāgita) 🔽(ya)(ārāgayati) ⏏️(ca) ⏏️(na) 🚹⨂①🔽(ta)(virāgita)  
@@ -297,7 +297,7 @@ He said:
 7.23 kathaṃ bhagavan bodhisatvayānasaṃprasthitena sthātavyaṃ kathaṃ pratipattavyaṃ kathaṃ cittaṃ pragṛhītavyaṃ |  
 ⏏️(katham) 🚹⨀⓪(bhagavat) 🚹⨀③🔽(ta)🆎(bodhi+sattva+yāna+saṃprasthita) 🚻⨀①🔽(tavya)(sthātavya) ⏏️(katham) 🚻⨀①🔽(tavya)(pratipattavya) ⏏️(katham) 🚻⨀①(citta) 🚻⨀①🆎(pra+gṛhītavya)  
 how | Bhagavān | by one who has set out in the vehicle of the bodhisattvas | should stand | how | should practice | how | the mind | should be uplifted  
-How, Bhagavān, should one who has set out in the vehicle of the bodhisattvas stand, how should they progress, and how should they uplift their `citta` (mind)?
+How, Bhagavān, should one who has set out in the vehicle of the `bodhisattvas` (awakening-being) stand, how should they progress, and how should they uplift their `citta` (mind)?
 
 7.24 bhagavān āha |  
 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha)  
@@ -307,19 +307,19 @@ The Bhagavān said:
 7.25 iha subhūte bodhisatvayānasaṃprasthitenaivaṃ cittam utpādayitavyaṃ sarvasatvā mayā anupadhiśeṣe nirvāṇadhātau parinirvāpayitavyāḥ evaṃ ca satvān parinirvāpya na kaścit satvaḥ parinirvāpito bhavati |  
 ⏏️(iha) 🚹⨀⓪(subhūti) 🚹⨀③🔽(ta)🆎(bodhisattva+yāna+saṃprasthita) ⏏️(evam) 🚻⨀①(citta) 🚻⨀①🔽(tavya)(utpādayitavya) 🚹⨂①🆎(sarva+sattva) *️⃣👆⚧⨀③(asmad) 🚹⨀⑦🆎(na+upadhi+śeṣa) 🚹⨀⑦🆎(nirvāṇa+dhātu) 🚹⨂①🔽(tavya)(parinirvāpayitavya) ⏏️(evam) ⏏️(ca) 🚹⨂②(sattva) 🔽(ya)(parinirvāpayati) ⏏️(na) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(sattva) 🚹⨀①🔽(ta)(parinirvāpita) 🟢⨀🤟▶️(bhavati)  
 here | O Subhūti | by one who has set out in the bodhisattva vehicle | thus | mind | should be produced | all beings | by me | in the extinguishment without remainder of the components | in the region of nirvāṇa | should be completely extinguished | thus | and | beings | having led to final extinguishment | not | any | being | led to final extinguishment | is  
-Here, O Subhūti, one who has set out in the vehicle of the bodhisattvas should produce this mind: 'All beings must be completely extinguished by me in the region of nirvāṇa without remainder of the components'; and yet, having thus completely extinguished existences, not a single being is actually extinguished.
+Here, O Subhūti, one who has set out in the vehicle of the bodhisattvas should produce this mind: 'All beings must be completely extinguished by me in the region of `nirvāṇa` (extinguishment) without remainder of the components'; and yet, having thus completely extinguished existences, not a single being is actually extinguished.
 
 ## §§8
 
 8.1 tat kasya hetoḥ sacet subhūte bodhisatvasya satvasaṃjñā pravarteta |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑤(hetu) ⏏️(sacet) 🚹⨀⓪(subhūti) 🚹⨀⑥(bodhisattva) 🚺⨀①🆎(sattva+saṃjñā) 🟢⨀🤟⏯(pravartate)  
 that | of what | cause | if | O Subhūti | of a bodhisattva | apperception of a being | should arise  
-For what reason? If, O Subhūti, the apperception of a being should arise in a bodhisattva,
+For what reason? If, O Subhūti, the apperception of a being should arise in a `bodhisattva` (awakening-being),
 
 8.2 jīvasaṃjñā pudgalasaṃjñā vā na sa bodhisatva iti vaktavyaḥ tat kasya hetoḥ nāsti subhūte sa dharmo yo bodhisatvayānasaṃprasthito nāma |  
 🚺⨀①🆎(jīva+saṃjñā) 🚺⨀①🆎(pudgala+saṃjñā) ⏏️(vā) ⏏️(na) *️⃣🤟🚹⨀①(tad) 🚹⨀①(bodhisattva) ⏏️(iti) 🚹⨀①🔽(tavya)(vaktavya) *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑤(hetu) ⏏️(nāsti) 🚹⨀⓪(subhūti) *️⃣🤟🚹⨀①(tad) 🚹⨀①(dharma) *️⃣🤟🚹⨀①(yad) 🚹⨀①🔽(ta)🆎(bodhi+sattva+yāna+saṃprasthita) ⏏️(nāma)  
 the apperception of a life-force | the apperception of a person | or | not | he | a bodhisattva | thus | should be called | that | of what | reason | there is not | O Subhūti | that | dharma | which | has set out in the vehicle of the bodhisattvas | by name  
-He should not be called a bodhisattva if he has the apperception of a life-force or the apperception of a person; for what reason? O Subhūti, there is no such dharma as one who has set out in the vehicle of the bodhisattvas.
+He should not be called a bodhisattva if he has the apperception of a life-force or the apperception of a person; for what reason? O Subhūti, there is no such `dharma` (teaching) as one who has set out in the vehicle of the bodhisattvas.
 
 8.3 tat kiṃ manyase subhūte asti sa kaścid dharmo yas tathāgatena dīpaṃkarasya tathāgatasyāntikād anuttarāṃ samyaksaṃbodhim abhisaṃbuddhaḥ āha |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚻⨀①(kim) 🔵⨀🤘▶️(manyate) 🚹⨀⓪(subhūti) 🟢⨀🤟▶️(asti) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(dharma) *️⃣🤟🚹⨀①(yad) 🚹⨀③(tathāgata) 🚹⨀⑥(dīpaṃkara) 🚹⨀⑥(tathāgata) 🚹⨀⑤(antika) 🚺⨀②🆎(na+uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🚹⨀①(abhisambuddha) 🟢⨀🤟🔄(āha)  
@@ -344,7 +344,7 @@ Subhūti, there is no dharma whatsoever which was fully awakened to by the thus-
 8.7 sarvadharmā buddhadharmā iti |  
 🚹⨀①🆎(sarva+dharman) 🚹⨂①🆎(buddha+dharma) ⏏️(iti)  
 all dharmas | Buddha-dharmas | thus  
-All dharmas are Buddha-dharmas.
+All dharmas are `Buddha` (awakened one)-dharmas.
 
 8.8 sarvadharmā iti subhūte sarve te adharmās tenocyante sarvadharmā iti //  
 🚹⨀①🆎(sarva+dharman) ⏏️(iti) 🚹⨀⓪(subhūti) *️⃣🤟🚹⨀⑦(sarva) *️⃣🤟🚹⨂①(tad) 🚹⨂①🆎(na+dharma) *️⃣🤟🚹⨀③(tad) 🔵⨂🤟▶️(ucyate) 🚹⨀①🆎(sarva+dharman) ⏏️(iti)  
@@ -416,7 +416,7 @@ The Bhagavān said:
 9.2 tat kiṃ manyase subhūte saṃvidyate tathāgatasya divyaṃ cakṣuḥ prajñācakṣur dharmacakṣur buddhacakṣuḥ āhaivam etad bhagavan saṃvidyate tathāgatasya divyaṃ cakṣuḥ prajñācakṣur dharmacakṣur buddhacakṣuḥ //  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚻⨀①(kim) 🔵⨀🤘▶️(manyate) 🚹⨀⓪(subhūti) 🔵⨀🤟▶️(saṃvidyate) 🚹⨀⑥(tathāgata) 🚻⨀①(divya) 🟢⨂🤟🔄(kṣāyati) 🚹⨀①🆎(prajñā+cakṣus) 🚹⨀①🆎(dharma+cakṣus) 🚻⨀①🆎(buddha+cakṣus) 🟢⨀🤟🔄(āha) ⏏️(evam) *️⃣🤟🚻⨀①(etad) 🚹⨀⓪(bhagavat) 🔵⨀🤟▶️(saṃvidyate) 🚹⨀⑥(tathāgata) 🚻⨀①(divya) 🟢⨂🤟🔄(kṣāyati) 🚹⨀①🆎(prajñā+cakṣus) 🚹⨀①🆎(dharma+cakṣus) 🚻⨀①🆎(buddha+cakṣus)  
 then | what | do you think | Subhūti | exists | of the thus-gone one | supernatural | eye | eye of wisdom | Dharma eye | eye of a Buddha | he said | thus | this | Bhagavān | exists | of the thus-gone one | supernatural | eye | eye of wisdom | Dharma eye | eye of a Buddha  
-Then what do you think, Subhūti, does the thus-gone one possess a supernatural eye, an eye of wisdom, a `dharmacakṣus` (Dharma eye), and an eye of a Buddha? He said: 'It is so, Bhagavān, the thus-gone one possesses a supernatural eye, an eye of wisdom, a Dharma eye, and an eye of a Buddha.'
+Then what do you think, Subhūti, does the thus-gone one possess a supernatural eye, an eye of wisdom, a `dharmacakṣus` (Dharma eye), and an eye of a `Buddha` (awakened one)? He said: 'It is so, Bhagavān, the thus-gone one possesses a supernatural eye, an eye of wisdom, a Dharma eye, and an eye of a Buddha.'
 
 9.3 bhagavān āha |  
 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha)  
@@ -531,7 +531,7 @@ Subhūti, he would falsely accuse me by grasping what is unreal.
 9.25 tat kasya hetor dharmadeśanā dharmadeśaneti subhūte nāsti sa kaścid dharmo yo dharmadeśanā nāmopalabhyate |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑤(hetu) 🚺⨀①🆎(dharma+deśanā) 🚺⨀①🆎(dharma+deśanā) ⏏️(iti) 🚹⨀⓪(subhūti) ⏏️(nāsti) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(dharma) *️⃣🤟🚹⨀①(yad) 🚺⨀①🆎(dharma+deśanā) ⏏️(nāma) 🔴⨀🤟▶️(upalabhyate)  
 that | of what | cause | teaching of the Dharma | teaching of the Dharma | thus | Subhūti | there is not | that | any | dharma | which | teaching of the Dharma | by name | is found  
-For what reason is it called the teaching of the Dharma, Subhūti? There is no such dharma whatsoever that can be found by the name 'teaching of the Dharma'.
+For what reason is it called the teaching of the Dharma, Subhūti? There is no such `dharma` (teaching) whatsoever that can be found by the name 'teaching of the Dharma'.
 
 9.26 āhāsti bhagavan kecit satvā bhaviṣyanty anāgate 'dhvani ya imān evaṃrūpān dharmān bhāṣyamāṇāṃ cchrutvābhiśraddadhāsyanti |  
 🟢⨀🤟🔄(āha) 🟢⨀🤟▶️(asti) 🚹⨀⓪(bhagavat) *️⃣🤟🚹⨂①(kaścit) 🚹⨂①(sattva) 🟢⨂🤟⏭(bhavati) 🚹⨀⑦🔽(ta)🆎(na+āgata) 🚹⨀⑦(adhvan) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨂②(idam) 🚹⨂②🆎(evaṃ+rūpa) 🚹⨂②(dharma) 🚺⨀②🔽(māna)(bhāṣamāṇa) 🔽(tvā)(śṛṇoti) 🟢⨂🤟⏭(abhiśraddadhāti)  
@@ -553,7 +553,7 @@ Subhūti, they are not beings, nor are they non-beings; for what reason? Subhūt
 10.1 tat kiṃ manyase subhūte api tv asti sa kaścid dharmo yas tathāgatenānuttarā samyaksaṃbodhir abhisaṃbuddhaḥ āha |  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚻⨀①(kim) 🔵⨀🤘▶️(manyate) 🚹⨀⓪(subhūti) ⏏️(api) ⏏️(tu) 🟢⨀🤟▶️(asti) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(dharma) *️⃣🤟🚹⨀①(yad) 🚹⨀③(tathāgata) 🚺⨀①🆎(na+uttara) 🚺⨀①🆎(samyak+saṃbodhi) 🚹⨀①(abhisambuddha) 🟢⨀🤟🔄(āha)  
 that | what | do you think | Subhūti | even | but | is there | that | any | dharma | which | by the thus-gone one | unsurpassed | perfect awakening | fully awakened | he said  
-What do you think, Subhūti, is there any dharma which has been fully awakened to as unsurpassed perfect awakening by the thus-gone one?
+What do you think, Subhūti, is there any `dharma` (teaching) which has been fully awakened to as unsurpassed perfect awakening by the thus-gone one?
 
 10.2 nāsti sa bhagavan kaścid dharmo yas tathāgatenānuttarā samyaksaṃbodhir abhisaṃbuddhaḥ bhagavān āha |  
 ⏏️(nāsti) *️⃣🤟🚹⨀①(tad) 🚹⨀⓪(bhagavat) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(dharma) *️⃣🤟🚹⨀①(yad) 🚹⨀③(tathāgata) 🚺⨀①🆎(na+uttara) 🚺⨀①🆎(samyak+saṃbodhi) 🚹⨀①(abhisambuddha) 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha)  
@@ -640,7 +640,7 @@ The thus-gone one is not to be seen by the physical characteristics. Then, at th
 11.1 ye māṃ rūpeṇa adrākṣur ye māṃ ghoṣeṇa anvayuḥ mithyāprahāṇaprasṛtā na māṃ drakṣyanti te janāḥ draṣṭavyo dharmato buddho dharmakāyas tathāgataḥ dharmatā cāpy avijñeyā na sā śakyaṃ vijānituṃ //  
 *️⃣🤟🚹⨂①(yad) *️⃣👆⚧⨀②(asmad) 🚻⨀③(rūpa) 🟢⨂🤟⏮(paśyati) *️⃣🤟🚹⨂①(yad) *️⃣👆⚧⨀②(asmad) 🚹⨀③(ghoṣa) 🟢⨂🤟↩️(anuyāti) 🚺⨀①🔽(ta)🆎(mithyā+prahā+ṇa+prasṛta) ⏏️(na) *️⃣👆⚧⨀②(asmad) 🟢⨂🤟⏭(paśyati) *️⃣🤟🚹⨂①(tad) 🚹⨂①(jana) 🚹⨀①🔽(tavya)(draṣṭavya) 🚹⨀⑤(dharma) 🚹⨀①(buddha) 🚹⨀①🆎(dharma+kāya) 🚹⨀①(tathāgata) 🚺⨀①🔽(tā)(dharmatā) 🚹⨀①(cāpin) 🚺⨀①🔽(ya)🆎(na+vijñeya) ⏏️(na) *️⃣🤟🚺⨀①(tad) 🚻⨀①🔽(ya)(śakya) 🚹⨀①(vijāni)  
 those who | me | by form | have seen | those who | me | by sound | have followed | those who have set out on a false path of abandonment | not | me | will see | those | people | is to be seen | by the Dharma | the Buddha | the Dharma-body | the thus-gone one | the true nature of things | and also | is unknowable | not | it | is possible | to be known  
-Those who have seen me by my `rūpa` (form), or those who have followed me by my voice, are set out on a false path of abandonment and will not see me; the Buddha is to be seen through the Dharma, for the thus-gone one is the Dharma-body, and that true nature of things is unknowable and cannot be fully understood.
+Those who have seen me by my `rūpa` (form), or those who have followed me by my voice, are set out on a false path of abandonment and will not see me; the `Buddha` (awakened one) is to be seen through the Dharma, for the thus-gone one is the Dharma-body, and that true nature of things is unknowable and cannot be fully understood.
 
 11.2 tat kiṃ manyase subhūte lakṣaṇasaṃpadā tathāgatenānuttarā samyaksaṃbodhir abhisaṃbuddhāḥ na khalu punaḥ subhūte evaṃ draṣṭavyaṃ na subhūte lakṣaṇasaṃpadā tathāgatenānuttarā samyaksaṃbodhir abhisaṃbuddhā|  
 *️⃣🤟🚻⨀①(tad) *️⃣🤟🚻⨀①(kim) 🔵⨀🤘▶️(manyate) 🚹⨀⓪(subhūti) 🚺⨀③🆎(lakṣaṇa+sampad) 🚹⨀③(tathāgata) 🚺⨀①🆎(na+uttara) 🚺⨀①🆎(samyak+saṃbodhi) 🚹⨂①(abhisambuddha) ⏏️(na) ⏏️(khalu) ⏏️(punar) 🚹⨀⓪(subhūti) ⏏️(evam) 🚻⨀①🔽(tavya)(draṣṭavya) ⏏️(na) 🚹⨀⓪(subhūti) 🚺⨀③🆎(lakṣaṇa+sampad) 🚹⨀③(tathāgata) 🚺⨀①🆎(na+uttara) 🚺⨀①🆎(samyak+saṃbodhi) 🚺⨀①(abhisambuddha)  
@@ -650,7 +650,7 @@ What do you think, Subhūti, was the unsurpassed perfect awakening fully awakene
 11.3 yat khalu punaḥ subhūte syād evaṃ bodhisatvayānasaṃprasthitaiḥ kasyacid dharmasya vināśaḥ prajñapta ucchedo vā na khalu punaḥ subhūte evaṃ draṣṭavyaṃ |  
 *️⃣🤟🚻⨀①(yad) ⏏️(khalu) ⏏️(punar) 🚹⨀⓪(subhūti) 🟢⨀🤟⏯(asti) ⏏️(evam) 🚹⨂③🔽(ta)🆎(bodhi+sattva+yāna+saṃprasthita) *️⃣🤟🚹⨀⑥(kaścit) 🚹⨀⑥(dharma) 🚹⨀①(vināśa) 🚹⨀①(prajñapta) 🚻⨀⑤(ucchedi) ⏏️(vā) ⏏️(na) ⏏️(khalu) ⏏️(punar) 🚹⨀⓪(subhūti) ⏏️(evam) 🚻⨀①🔽(tavya)(draṣṭavya)  
 that | indeed | furthermore | Subhūti | should be | thus | by those who have set out in the vehicle of the bodhisattvas | of any | dharma | destruction | designated | or annihilation | or | not | indeed | furthermore | Subhūti | thus | should be seen  
-Furthermore, Subhūti, if it should be thought that those who have set out in the vehicle of the bodhisattvas designate the destruction or annihilation of any dharma, Subhūti, you should certainly not view it in that way.
+Furthermore, Subhūti, if it should be thought that those who have set out in the vehicle of the `bodhisattvas` (awakening-being) designate the destruction or annihilation of any `dharma` (teaching), Subhūti, you should certainly not view it in that way.
 
 11.4 na bodhisatvayānasaṃprasthitaiḥ kasyacid dharmasya vināśaḥ prajñapto nocchedaḥ yaś ca khalu punaḥ subhūte kulaputro vā kuladuhitā vā gaṃgānadīvālukopamāl lokadhātūn saptaratnapratipūrṇān kṛtvā tathāgatebhyo 'rhadbhyaḥ samyaksaṃbuddhebhyo dānaṃ dadyād yaś ca bodhisatvo nirātmakeṣu dharmeṣu kṣāntiṃ pratilabheta |  
 ⏏️(na) 🚹⨂③🔽(ta)🆎(bodhi+sattva+yāna+saṃprasthita) *️⃣🤟🚹⨀⑥(kaścit) 🚹⨀⑥(dharma) 🚹⨀①(vināśa) 🚹⨀①(prajñapta) ⏏️(na) 🚻⨀⑤(ucchedi) *️⃣🤟🚹⨀①(yad) ⏏️(ca) ⏏️(khalu) ⏏️(punar) 🚹⨀⓪(subhūti) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) 🚹⨀⑤🆎(gaṅga+nadī+vāluka+upama) 🚹⨂②🆎(loka+dhātu) 🚹⨂②🔽(ta)🆎(saptaratna+pratipūrṇa) 🔽(tvā)(karoti) 🚹⨂④(tathāgata) 🚹⨂④(arhat) 🚹⨂④(samyaksaṃbuddha) 🚻⨀①(dāna) 🟢⨀🤟⏯(dadāti) *️⃣🤟🚹⨀①(yad) ⏏️(ca) 🚹⨀①(bodhisattva) 🚹⨀①(nirātmaka) *️⃣🤟🚹⨂⑦(idam) 🚹⨂⑦(dharma) 🚺⨀②(kṣānti) 🟢⨀🤟⏯(pratilabhate)  
@@ -732,7 +732,7 @@ The Bhagavān said:
 12.2 piṇḍagrāhaś caivāvyavahāro 'nabhilāpyaḥ subhūte sa dharmaḥsa bālapṛthagjanair udgṛhītaḥ tat kasya hetoḥ yaḥ kaścit subhūte evaṃ vaded ātmadṛṣṭis tathāgatena bhāṣitā satvadṛṣṭir jīvadṛṣṭiḥ pudgaladṛṣṭiḥ api nu subhūte sa samyag vadan vadet āha |  
 🚹⨀①🆎(piṇḍa+grāha) ⏏️(ca) ⏏️(eva) 🚹⨀①🆎(na+vyavahāra) 🚹⨀①🔽(ya)🆎(na+abhilāpya) 🚹⨀⓪(subhūti) *️⃣🤟🚹⨀①(tad) 🚹⨀①(dharma) *️⃣🤟🚹⨀①(tad) 🚹⨂③🆎(bāla+pṛthag+jana) 🚹⨀①🔽(ta)(udgṛhīta) *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑤(hetu) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀①(kaścit) 🚹⨀⓪(subhūti) ⏏️(evam) 🟢⨀🤟⏯(vadati) 🚺⨀①🆎(ātman+dṛṣṭi) 🚹⨀③(tathāgata) 🚺⨀①🔽(ta)(bhāṣita) 🚺⨀①🆎(sattva+dṛṣṭi) 🚺⨀①🆎(jīva+dṛṣṭi) 🚺⨀①🆎(pudgala+dṛṣṭi) ⏏️(api) ⏏️(nu) 🚹⨀⓪(subhūti) *️⃣🤟🚹⨀①(tad) ⏏️(samyak) 🚹⨀①🔽(at)(vadat) 🟢⨀🤟⏯(vadati) 🟢⨀🤟🔄(āha)  
 grasp of substance | and | indeed | not capable of discussion | inexpressible | Subhūti | that | dharma | it | by ordinary people | grasped | that | of what | reason | whoever | anyone | Subhūti | thus | should say | view of self | by the thus-gone one | spoken | view of a being | view of a life-force | view of a person | even | now | Subhūti | he | correctly | speaking | should say | said  
-And that dharma, Subhūti, which is a grasp of substance, is not capable of discussion and is inexpressible; it is grasped by ordinary people. For what reason? If anyone, Subhūti, should say that the `ātmadṛṣṭi` (view of self) was spoken by the thus-gone one, or the view of a being, the view of a life-force, or the view of a person—would he, Subhūti, be speaking correctly?
+And that `dharma` (teaching), Subhūti, which is a grasp of substance, is not capable of discussion and is inexpressible; it is grasped by ordinary people. For what reason? If anyone, Subhūti, should say that the `ātmadṛṣṭi` (view of self) was spoken by the thus-gone one, or the view of a being, the view of a life-force, or the view of a person—would he, Subhūti, be speaking correctly?
 
 12.3 no bhagavaṃs tat kasya hetoḥ yā sā bhagavann ātmadṛṣṭis tathāgatena bhāṣitā adṛṣṭiḥ sā tathāgatena bhāṣitā tenocyate ātmadṛṣṭir iti |  
 ⏏️(no) 🚹⨀⓪(bhagavat) *️⃣🤟🚻⨀①(tad) *️⃣🤟🚻⨀⑥(kim) 🚹⨀⑤(hetu) *️⃣🤟🚺⨀①(yad) *️⃣🤟🚺⨀①(tad) 🚹⨀⓪(bhagavat) 🚺⨀①🆎(ātman+dṛṣṭi) 🚹⨀③(tathāgata) 🚺⨀①(bhāṣita) 🚺⨀①🆎(na+dṛṣṭi) *️⃣🤟🚺⨀①(tad) 🚹⨀③(tathāgata) 🚺⨀①(bhāṣita) *️⃣🤟🚹⨀③(tad) 🔵⨀🤟▶️(ucyate) 🚺⨀①🆎(ātman+dṛṣṭi) ⏏️(iti)  
@@ -747,7 +747,7 @@ The Bhagavān said:
 12.5 evaṃ subhūte bodhisatvayānasaṃprasthitena sarvadharmā jñātavyā adhimoktavyās tathā cādhimoktavyā yathā na dharmasaṃjñāpi pratyupatiṣṭhet tat kasya hetoḥ dharmasaṃjñā dharmasaṃjñeti subhūte asaṃjñaiṣā tathāgatena bhāṣitā tenocyate dharmasaṃjñeti |  
 ⏏️(evam) 🚹⨀⓪(subhūti) 🚹⨀③🔽(ta)🆎(bodhi+sattva+yāna+saṃprasthita) 🚹⨀①🆎(sarva+dharman) 🚺⨀①🔽(tavya)(jñātavya) 🚹⨂①🔽(tavya)🆎(adhī+moktavya) ⏏️(tathā) ⏏️(ca) 🚺⨀①🔽(tavya)🆎(ādhi+moktavya) ⏏️(yathā) ⏏️(na) 🚺⨀①🆎(dharma+saṃjñā) ⏏️(api) 🟢⨀🤟⏯(pratyupatiṣṭhati) *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑤(hetu) 🚺⨀①🆎(dharma+saṃjñā) 🚺⨀①🆎(dharma+saṃjñā) ⏏️(iti) 🚹⨀⓪(subhūti) 🚺⨀①🆎(na+saṃjñā) *️⃣🤟🚺⨀①(etad) 🚹⨀③(tathāgata) 🟢⨀🤟⏩(bhāṣate) *️⃣🤟🚹⨀③(tad) 🔵⨀🤟▶️(ucyate) 🚺⨀①🆎(dharma+saṃjñā) ⏏️(iti)  
 thus | Subhūti | by one who has set out in the vehicle of the bodhisattvas | all dharmas | are to be known | are to be resolved upon | and in that way | and | are to be resolved upon | so that | not | the apperception of dharmas | even | should arise | that | of what | reason | the apperception of dharmas | the apperception of dharmas | thus | Subhūti | a non-apperception | this | by the thus-gone one | was spoken | therefore | it is called | the apperception of dharmas | thus  
-In this way, Subhūti, all dharmas are to be known and resolved upon by one who has set out in the vehicle of the bodhisattvas, and they are to be resolved upon in such a way that even the apperception of dharmas does not arise. For what reason? Subhūti, that which is called the apperception of dharmas is spoken of by the thus-gone one as a non-apperception; therefore it is called the apperception of dharmas.
+In this way, Subhūti, all dharmas are to be known and resolved upon by one who has set out in the vehicle of the `bodhisattvas` (awakening-being), and they are to be resolved upon in such a way that even the apperception of dharmas does not arise. For what reason? Subhūti, that which is called the apperception of dharmas is spoken of by the thus-gone one as a non-apperception; therefore it is called the apperception of dharmas.
 
 12.6 yaś ca khalu punaḥ subhūte bodhisatvo mahāsatvaḥ aprameyāsaṃkhyeyāl lokadhātūn saptaratnaparipūrṇān kṛtvā dānaṃ dadyād yaś ca kulaputro vā kuladuhitā vā itaḥ prajñāpāramitāyā antaśaś catuṣpadikām api gāthām udgṛhya dhārayed deśayet paryavāpnuyād ayam  
 *️⃣🤟🚹⨀①(yad) ⏏️(ca) ⏏️(khalu) ⏏️(punar) 🚹⨀⓪(subhūti) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨂②🔽(ya)🆎(na+prameya) 🚹⨂②🔽(ya)🆎(na+saṃkhyeya) 🚹⨂②🆎(loka+dhātu) 🚹⨂②🆎(saptaratna+paripūrṇa) 🔽(tvā)(karoti) 🚻⨀①(dāna) 🟢⨀🤟⏯(dadāti) *️⃣🤟🚹⨀①(yad) ⏏️(ca) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) ⏏️(itas) 🚺⨀⑤🆎(prajñā+pāramitā) ⏏️🆎(anta+śas) 🚺⨀②🆎(catuṣ+padikā) ⏏️(api) 🚺⨀②(gāthā) 🔽(ya)(udgṛhṇāti) 🟢⨀🤟⏯(dhārayati) 🟢⨀🤟⏯(deśayati) 🟢⨀🤟⏯(paryavāpnoti) *️⃣🤟🚹⨀①(idam)  

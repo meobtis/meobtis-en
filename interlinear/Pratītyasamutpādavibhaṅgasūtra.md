@@ -414,7 +414,7 @@ What is death?
 46.1 yā teṣāṃ teṣāṃ satvānāṃ tasmāt tasmāt satvanikāyāt cyutiś cyavanatā bhedo 'ntarahāṇiḥ āyuṣo hāniḥ ūṣmaṇo hāniḥ jīvitendriyasya nirodhaḥ skandhānāṃ nikṣepo maraṇaṃ kālakriyā  
 *️⃣🤟🚺⨀①(yad) *️⃣🤟🚹⨂⑥(tad) *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥(sattva) ⏏️(tasmāt) ⏏️(tasmāt) 🚹⨀⑤🆎(sattva+nikāya) 🚺⨀①(cyuti) 🚺⨀①🔽(tā)(cyavanatā) 🚹⨀①(bheda) 🚺⨀①🆎(antara+hāni) 🚻⨀⑥(āyus) 🚺⨀①(hāni) 🚹⨀⑥(ūṣman) 🚺⨀①(hāni) 🚻⨀⑥🆎(jīvita+indriya) 🚹⨀①(nirodha) 🚹⨂⑥(skandha) 🚹⨀①(nikṣepa) 🚻⨀①(maraṇa) 🚺⨀①🆎(kāla+kriyā)  
 which | of those | of those | of beings | from that | from that | from the class of beings | passing away | state of falling away | breaking up | disappearance | of lifespan | decline | of warmth | decline | of the faculty of life | cessation | of collections | casting down | death | completion of time  
-It is whatever, for these and those sattvas from this and that class of sattvas, is passing away, falling away, breaking up, disappearance, loss of lifespan, loss of heat, nirodha of the life indriya, laying down of the skandhas, death, and the completion of `kāla` (time).
+It is whatever, for these and those sattvas from this and that class of sattvas, is passing away, falling away, breaking up, disappearance, loss of lifespan, loss of heat, nirodha of the life indriya, laying down of the skandhas, death, and passing away.
 
 47.1 idam ucyate maraṇam  
 *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚻⨀①(maraṇa)  

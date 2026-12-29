@@ -97,7 +97,7 @@ This having been said, the āyuṣmān Subhūti said this to the Bhagavān:
 
 The Bhagavān said:
 
-> Do not speak thus, Subhūti. There will be beings in the future time who, when these sutra-passages are being taught, will produce a true apperception. Furthermore, Subhūti, there will be in the future time, in the final five-hundred-year period, when the good dharma is disappearing, `bodhisattvas`, `mahāsattvas` who are virtuous (`śīlavaṃto`), endowed with qualities (`guṇavaṃtaḥ`), and endowed with wisdom (`prajñāvaṃto`).
+> Do not speak thus, Subhūti. There will be beings in the future time who, when these sutra-passages are being taught, will produce a true apperception. Furthermore, Subhūti, there will be in the future time, in the final five-hundred-year period, when the good `dharma` (mental-objects/phenomena) is disappearing, `bodhisattvas`, `mahāsattvas` who are virtuous (`śīlavaṃto`), endowed with qualities (`guṇavaṃtaḥ`), and endowed with wisdom (`prajñāvaṃto`).
 > 
 > Moreover, Subhūti, those `bodhisattvas` will not have served only one Buddha. They will not have planted roots of goodness (`kuśalamūlā`) under only one Buddha. Furthermore, Subhūti, they will have served many Buddhas, they will have planted roots of goodness under many Buddhas. They are the ones who, when these sutra-passages are being taught, will obtain a single moment of clear tranquillity (`ekacittaprasādamātram`).
 > 
@@ -111,7 +111,7 @@ The Bhagavān said:
 
 Furthermore, the Bhagavān said this to the āyuṣmān Subhūti:
 
-> What do you think, Subhūti? Was any `anuttarā samyaksaṃbodhiḥ` (unexcelled, perfect, complete awakening) fully awakened to by the `tathāgata`? Or was any dharma taught by the `tathāgata`?
+> What do you think, Subhūti? Was any `anuttarā samyaksaṃbodhiḥ` (unexcelled, perfect, complete awakening) fully awakened to by the `tathāgata`? Or was any `dharma` (mental-objects/phenomena) taught by the `tathāgata`?
 
 Subhūti said:
 
@@ -129,7 +129,7 @@ The Bhagavān said:
 
 > And yet, Subhūti, if a son or daughter of good family were to fill this three-thousand-great-thousand world-system with the seven precious jewels and give it as a gift, and if another were to take from this `dharmaparyāya` (method of teaching) even just a four-line verse (`gāthām`), teach it to others, and illuminate it — this latter one would produce far more merit on that account, immeasurable, incalculable.
 >
-> Why is that? Because from this, Subhūti, is born the `anuttarā samyaksaṃbodhiḥ` of the `tathāgatas`. And from this are born the Buddhas, the Bhagavāns. Why is that? 'Buddha-dharmas', 'Buddha-dharmas', Subhūti — they are indeed non-Buddha-dharmas.
+> Why is that? Because from this, Subhūti, is born the `anuttarā samyaksaṃbodhiḥ` of the `tathāgatas`. And from this are born the Buddhas, the Bhagavāns. Why is that? 'Buddha-`dharmas` (mental-objects/phenomena)', 'Buddha-dharmas', Subhūti — they are indeed non-Buddha-dharmas.
 
 ## §9
 
@@ -161,7 +161,7 @@ The Bhagavān said:
 
 The Bhagavān said:
 
-> What do you think, Subhūti? Does it occur to an arhat 'Arhatship has been attained by me'?
+> What do you think, Subhūti? Does it occur to an `arhat` (Liberated One) 'Arhatship has been attained by me'?
 
 Subhūti said:
 
@@ -219,17 +219,17 @@ Subhūti said:
 
 The Bhagavān said:
 
-> And yet, Subhūti, if someone were to fill that many world-systems with the seven precious jewels and give them as a gift, and if another were to take from this dharmaparyāya even just a four-line verse (`gāthām`) and teach it to others — this one would produce far more merit on that account, immeasurable, incalculable.
+> And yet, Subhūti, if someone were to fill that many world-systems with the seven precious jewels and give them as a gift, and if another were to take from this `dharmaparyāya` (method of teaching) even just a four-line verse (`gāthām`) and teach it to others — this one would produce far more merit on that account, immeasurable, incalculable.
 
 ## §12
 
-> Furthermore, Subhūti, whatever spot of earth where from this dharmaparyāya even just a four-line verse is spoken or taught, that spot of earth would become a `caitya` (shrine) for the world with its gods, humans, and asuras. How much more so, Subhūti, those who will uphold this `dharmaparyāya`! They will be endowed with the highest wonder. And in that spot of earth, the Teacher dwells, or someone else who is in the position of a guru.
+> Furthermore, Subhūti, whatever spot of earth where from this `dharmaparyāya` (method of teaching) even just a four-line verse is spoken or taught, that spot of earth would become a `caitya` (shrine) for the world with its gods, humans, and asuras. How much more so, Subhūti, those who will uphold this `dharmaparyāya`! They will be endowed with the highest wonder. And in that spot of earth, the Teacher dwells, or someone else who is in the position of a guru.
 
 ## §13
 
 This having been said, the āyuṣmān Subhūti said this to the Bhagavān:
 
-> What is the name of this dharmaparyāya, Bhagavān? And how should I remember it?
+> What is the name of this `dharmaparyāya` (method of teaching), Bhagavān? And how should I remember it?
 
 This having been said, the Bhagavān said this to the āyuṣmān Subhūti:
 
@@ -269,7 +269,7 @@ The Bhagavān said:
 
 Then, the āyuṣmān Subhūti, moved by the `dharma`, shed tears. Wiping away his tears, he said this to the Bhagavān:
 
-> Wonderful, Bhagavān! Supremely wonderful, *sugata*! What an extent this dharmaparyāya has been taught by the `tathāgata`! From which, Bhagavān, knowledge (`jñānam`) has arisen in me. Never before have I heard such a `dharmaparyāya`. They will be endowed, Bhagavān, with the highest wonder, who, when this `sūtra` is being taught, will produce a true apperception (`bhūtasaṃjñām`). And this 'true apperception', Bhagavān — that is itself a non-apperception (`asaṃjñā`). Therefore the `tathāgata` speaks of '`bhūtasaṃjñām`, `bhūtasaṃjñām`'.
+> Wonderful, Bhagavān! Supremely wonderful, *sugata*! What an extent this `dharmaparyāya` (method of teaching) has been taught by the `tathāgata`! From which, Bhagavān, knowledge (`jñānam`) has arisen in me. Never before have I heard such a `dharmaparyāya`. They will be endowed, Bhagavān, with the highest wonder, who, when this `sūtra` is being taught, will produce a true apperception (`bhūtasaṃjñām`). And this 'true apperception', Bhagavān — that is itself a non-apperception (`asaṃjñā`). Therefore the `tathāgata` speaks of '`bhūtasaṃjñām`, `bhūtasaṃjñām`'.
 >
 > It is no wonder to me, Bhagavān, that I understand and accept this `dharmaparyāya` as it is being taught. But those, Bhagavān, who will take up, master, and uphold this `dharmaparyāya` — they will be endowed with the highest wonder.
 > 
@@ -295,7 +295,7 @@ This having been said, the Bhagavān said this to the āyuṣmān Subhūti:
 > 
 > Furthermore, Subhūti, this `dharmaparyāya` is inconceivable (`aciṃtyo`), incomparable (`atulyo`). And this `dharmaparyāya` was taught by the `tathāgata` for the sake of beings who have set out in the highest vehicle (`agrayāna`), for the sake of beings who have set out in the best vehicle (`śreṣṭhayāna`). Those who will take up this `dharmaparyāya`, uphold it, recite it, master it — they are known, Subhūti, by the `tathāgata`; they are seen, Subhūti, by the `tathāgata`. All those beings will be endowed with an immeasurable store of merit, endowed with an inconceivable, incomparable, unmeasurable, limitless store of merit. Why is that? Because, Subhūti, this `dharma` cannot be heard by those of inferior resolve (`hīnādhimuktikaiḥ`). It cannot be heard, taken up, upheld, recited, or mastered by those with a view of self (`ātmadṛṣṭikaiḥ`), or a view of a being, or a view of a life-force, or a view of a person. This is not possible.
 > 
-> Furthermore, Subhūti, whatever spot of earth where this `sūtra` will be taught, that spot of earth will become worthy of worship (`pūjanīyaḥ`). It will become worthy of reverence and circumambulation by the world with its gods, humans, and asuras. That spot of earth will become a caitya.
+> Furthermore, Subhūti, whatever spot of earth where this `sūtra` will be taught, that spot of earth will become worthy of worship (`pūjanīyaḥ`). It will become worthy of reverence and circumambulation by the world with its gods, humans, and asuras. That spot of earth will become a `caitya` (shrine).
 
 ## §16
 

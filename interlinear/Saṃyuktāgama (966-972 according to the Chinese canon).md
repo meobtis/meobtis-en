@@ -325,7 +325,7 @@ then | of other sects | renunciants | this | said
 16.2 gṛhapate śramaṇasya gautamasya dṛṣṭiṃ vadasi.  
 🚹⨀⓪🆎(gṛha+pati) 🚹⨀⑥(śramaṇa) 🚹⨀⑥(gautama) 🚺⨀②(dṛṣṭi) 🟢⨀🤘▶️(vadati)  
 gṛhapati| of the śramaṇa | of Gautama | view | you tell  
-"Gṛhapate, tell us the dṛṣṭi of the śramaṇa Gautama.
+"Gṛhapate, tell us the `dṛṣṭi` (view) of the śramaṇa Gautama.
 
 16.3 kā gautamasya dṛṣṭiḥ kiṃ paśyati gautamaḥ.  
 *️⃣🤟🚺⨀①(kim) 🚹⨀⑥(gautama) 🚺⨀①(dṛṣṭi) *️⃣🤟🚻⨀②(kim) 🟢⨀🤟▶️(paśyati) 🚹⨀①(gautama)  
@@ -375,7 +375,7 @@ then | a certain | renunciant of another sect | Anāthapiṇḍada | gṛhapati 
 17.2 mama dṛṣṭiḥ śāsvato loka idaṃ satyaṃ moham anyat.  
 *️⃣👆⚧⨀⑥(asmad) 🚺⨀①(dṛṣṭi) 🚹⨀①(śāsa) ⏏️(atas) 🚹⨀①(loka) *️⃣🤟🚻⨀①(idam) 🚻⨀①(satya) 🚹⨀②(moha) *️⃣🤟🚻⨀①(anya)  
 my | view | eternal | lasting | world | this | truth | delusion | other  
-"My dṛṣṭi is: 'The loka is eternal; this is `satya` (truth), anything else is `moha` (delusion).'"
+"My dṛṣṭi is: 'The `loka` (world) is eternal; this is `satya` (truth), anything else is `moha` (delusion).'"
 
 17.3 apara evam āha mama dṛṣṭiṛ aśāśvato loka idaṃ satyaṃ mohaṃ anyat apara evam āha śāśvataś cāśāśvataś ca loka.  
 *️⃣🤟🚹⨀①🆎(na+para) ⏏️(evam) 🟢⨀🤟🔄(āha) *️⃣👆⚧⨀⑥(asmad) ?(dṛṣṭiṛ) 🚹⨀①🆎(na+śāśvata) 🚹⨀①(loka) *️⃣🤟🚻⨀①(idam) 🚻⨀①(satya) 🚹⨀②(moha) *️⃣🤟🚻⨀①(anya) *️⃣🤟🚹⨀①🆎(na+para) ⏏️(evam) 🟢⨀🤟🔄(āha) 🚹⨀①(śāśvata) ⏏️(ca) 🚹⨀①🆎(na+śāśvata) ⏏️(ca) 🚹⨀①(loka)  
@@ -615,7 +615,7 @@ thus | addressed | Bhagavān | Anāthapiṇḍada | householder | this | said
 25.2 sādhu sādhu gṛhapate kālena kālaṃ ..........  
 ⏏️(sādhu) ⏏️(sādhu) 🚹⨀⓪🆎(gṛha+pati) 🚹⨀③(kāla) 🚹⨀②(kāla)  
 well done | well done | gṛhapati| from time | time  
-"Well done, well done, gṛhapate! From `kāla` (time) to time..."
+"Well done, well done, gṛhapate! From time to time..."
 
 ## Sūtra 969: Dīrghanakha
 
@@ -647,7 +647,7 @@ everything | to me | bho | Gautama | not | appeals
 27.2 eṣāpi te, agnivaiśyāyana dṛṣṭir na kṣamati yeyaṃ dṛṣṭiḥ sarvaṃ me na kṣamati, eṣāpi me dṛṣṭir na kṣamati, yeyaṃ me dṛṣṭiḥ sarvaṃ me na kṣamati.  
 *️⃣🤟🚹⨀①(etad) ⏏️(api) *️⃣🤘⚧⨀④(yuṣmad) 🚹⨀⓪(agnivaiśyāyana) 🚺⨀①(dṛṣṭi) ⏏️(na) 🔵⨀🤟▶️(kṣamate) 🚻⨀①🔽(ya)(yeya) 🚺⨀①(dṛṣṭi) *️⃣🤟🚻⨀①(sarva) *️⃣👆⚧⨀④(asmad) ⏏️(na) 🔵⨀🤟▶️(kṣamate) *️⃣🤟🚹⨀①(etad) ⏏️(api) *️⃣👆⚧⨀④(asmad) 🚺⨀①(dṛṣṭi) ⏏️(na) 🔵⨀🤟▶️(kṣamate) 🚻⨀①🔽(ya)(yeya) *️⃣👆⚧⨀⑥(asmad) 🚺⨀①(dṛṣṭi) *️⃣🤟🚻⨀①(sarva) *️⃣👆⚧⨀④(asmad) ⏏️(na) 🔵⨀🤟▶️(kṣamate)  
 this | even | to you | Agnivaiśyāyana | view | not | appeals | which this | view | everything | to me | not | appeals | this | even | to me | view | not | appeals | which this | my | view | everything | to me | not | appeals  
-"Agnivaiśyāyana, is even this dṛṣṭi of yours not acceptable to you—namely, this dṛṣṭi 'Nothing is acceptable to me'?" "Even this dṛṣṭi of mine is not acceptable to me—namely, this dṛṣṭi of mine 'Nothing is acceptable to me'."
+"Agnivaiśyāyana, is even this `dṛṣṭi` (view) of yours not acceptable to you—namely, this dṛṣṭi 'Nothing is acceptable to me'?" "Even this dṛṣṭi of mine is not acceptable to me—namely, this dṛṣṭi of mine 'Nothing is acceptable to me'."
 
 28.1 969.3 api nu te agnivaiśyāyana, evaṃ jānata evaṃ paśyato 'syāś ca dṛṣṭeḥ prahāṇaṃ bhaviṣyati pratiniḥsargo vyantibhāvaḥ, anyasyāś ca dṛṣṭer apratisandhir anupādānam aprādurbhāvaḥ.  
 ⏏️(api) ⏏️(nu) *️⃣🤘⚧⨀④(yuṣmad) 🚹⨀⓪(agnivaiśyāyana) ⏏️(evam) 🚹⨀⑥🔽(at)(jānat) ⏏️(evam) 🚹⨀⑥🔽(at)(paśyat) *️⃣🤟🚺⨀⑥(idam) ⏏️(ca) 🚺⨀⑥(dṛṣṭi) 🚻⨀①(prahāṇa) 🟢⨀🤟⏭(bhavati) 🚹⨀①(pratiniḥsarga) 🚹⨀①🆎(vianti+bhāva) *️⃣🤟🚺⨀⑥(anya) ⏏️(ca) 🚺⨀⑥(dṛṣṭi) 🚹⨀①🆎(na+pratisandhi) 🚻⨀①🆎(na+upādāna) 🚹⨀①🆎(na+prādur+bhāva)  
@@ -672,7 +672,7 @@ you too would indeed be just like them. Whatever śramaṇas or brāhmaṇas, Ag
 29.3 ima ucyante śramaṇā vā brāhmaṇā vā tanubhyas tanutarā loke.  
 🟢⨂👆▶️(eti) 🔵⨂🤟▶️(ucyate) 🚹⨂①(śramaṇa) ⏏️(vā) 🚹⨂①(brāhmaṇa) ⏏️(vā) 🚹⨂⑤(tanu) 🚹⨂①(tanutara) 🚹⨀⑦(loka)  
 these | are called | śramaṇas | or | brāhmaṇas | or | than the few | fewer | in the world  
-those śramaṇas or brāhmaṇas are called even fewer than the few in the loka."
+those śramaṇas or brāhmaṇas are called even fewer than the few in the `loka` (world)."
 
 30.1 969.5 traya ime, agnivaiśyāyana dṛṣṭisaṃniśrayāḥ.  
 🚹⨂①(tri) *️⃣🤟🚹⨂①(idam) 🚹⨀⓪(agnivaiśyāyana) 🚹⨂①🆎(dṛṣṭi+saṃniśraya)  
@@ -837,7 +837,7 @@ When there is conflict, there is dispute'—as before, and so forth up to non-re
 37.1 969.12 ayaṃ khalv agnivaiśyāyana kāyo rūpī audārikaś cāturmahābhūtika āryaśrāvakeṇa, abhīkṣaṇam anityānupaśyinā vihartavyam vyayānupaśyinā virāgānupaśyinā nirodhānupaśyinā pratiniḥsargānupaśyinā vihartavyam.  
 *️⃣🤟🚹⨀①(idam) ⏏️(khalu) 🚹⨀⓪(agnivaiśyāyana) 🚹⨀①(kāya) 🚹⨀①(rūpin) 🚹⨀①(audārika) 🚹⨀⓪(cāturmahābhūtika) 🚹⨀③🆎(ārya+śrāvaka) 🚻⨀②(abhīkṣaṇa) 🚹⨀③🆎(anitya+anupaśyin) 🚻⨀①🔽(tavya)(vihartavya) 🚹⨀③🆎(vyaya+anupaśyin) 🚹⨀③🆎(virāga+anupaśyin) 🚹⨀③🆎(nirodha+anupaśyin) 🚹⨀③🆎(pratiniḥsarga+anupaśyin) 🚻⨀①🔽(tavya)(vihartavya)  
 this | indeed | Agnivaiśyāyana | body | material | coarse | composed of the four great components | by the disciple of the liberated | constantly | by one contemplating the impermanent | should be dwelt | by one contemplating vanishing | by one contemplating dispassion | by one contemplating cessation | by one contemplating relinquishment | should be dwelt  
-969.12 "Indeed, Agnivaiśyāyana, this body has form, is coarse, and consists of the four great components. An āryaśrāvaka ought constantly to dwell contemplating the anitya, contemplating passing away, contemplating dispassion, contemplating `nirodha` (cessation), and contemplating relinquishment.
+969.12 "Indeed, Agnivaiśyāyana, this body has form, is coarse, and consists of the four great components. An āryaśrāvaka ought constantly to dwell contemplating the `anitya` (impermanent), contemplating passing away, contemplating dispassion, contemplating `nirodha` (cessation), and contemplating relinquishment.
 
 37.2 yatrāryaśrāvakasyānityānupaśyino viharato vyayānupaśyino virāgānupaśyino nirodhānupaśyinaḥ pratiniḥsargānupaśyino viharato yo 'sya bhavati kāye kāyacchandaḥ kāyasnehaḥ kāyapremā kāyālayaḥ kāyaviṣaktiḥ kāyādhyavasānaṃ tac cāsya cittaṃ na paryādāya tiṣṭhati.  
 ⏏️(yatra) 🚹⨀⑥🆎(ārya+śrāvaka) 🚹⨀⑥🆎(anitya+anupaśyin) 🚹⨀⑥🔽(at)(viharat) 🚹⨀⑥🆎(vyaya+anupaśyin) 🚹⨀⑥🆎(virāga+anupaśyin) 🚹⨀⑥🆎(nirodha+anupaśyin) 🚹⨀⑥🆎(pratiniḥsarga+anupaśyin) 🚹⨀⑥🔽(at)(viharat) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀⑥(idam) 🟢⨀🤟▶️(bhavati) 🚹⨀⑦(kāya) 🚹⨀①🆎(kāya+chanda) 🚹⨀①🆎(kāya+sneha) 🚹⨀①🆎(kāya+preman) 🚺⨂①🆎(kāya+āli) 🚺⨀①🆎(kāya+viṣakti) 🚻⨀①🆎(kāya+adhyavasāna) *️⃣🤟🚻⨀①(tad) ⏏️(ca) *️⃣🤟🚹⨀⑥(idam) 🚻⨀②(citta) ⏏️(na) 🔽(ya)(paryādadāti) 🟢⨀🤟▶️(tiṣṭhati)  
@@ -857,7 +857,7 @@ Which three?
 38.3 sukhā vedanā duḥkhā vedanā, aduḥkhāsukhā vedanā ca.  
 🚺⨀①(sukha) 🚺⨀①(vedanā) 🚹⨂①(duḥkha) 🚺⨀①(vedanā) 🚺⨀①🆎(na+duḥkha) 🚺⨀①🆎(na+sukha) 🚺⨀①(vedanā) ⏏️(ca)  
 happiness | feeling | dissatisfaction | feeling | not unpleasant | not pleasant | feeling | and  
-vedanā of sukha, vedanā of duḥkha, and vedanā of neither duḥkha nor sukha.
+vedanā of `sukha` (happiness), vedanā of `duḥkha` (dissatisfaction), and vedanā of neither duḥkha nor sukha.
 
 38.4 itīmās tisro vedanāḥ kiṃnidānāḥ kiṃsamudayāḥ kiṃjātīyāḥ kiṃprabhavāḥ.  
 ⏏️(iti) *️⃣🤟🚺⨂①(idam) 🚺⨂①(tri) 🚺⨂①(vedanā) 🚺⨂①🆎(kim+nidāna) 🚺⨂①🆎(kim+samudaya) 🚺⨂①🆎(kim+jātīya) 🚺⨂①🆎(kim+prabhava)  
@@ -1346,7 +1346,7 @@ He spoke these words in the assembly:
 57.4 yo me sacet tāṃ gāthāṃ gītam anugāsyati tasyāham antike brahmacaryaṃ cariṣyāmīti.  
 *️⃣🤟🚹⨀①(yad) *️⃣👆⚧⨀④(asmad) ⏏️(sacet) *️⃣🤟🚺⨀②(tad) 🚺⨀②(gāthā) 🚻⨀②🔽(ta)(gīta) 🟢⨀🤟⏭(anugāyati) *️⃣🤟🚹⨀⑥(tad) *️⃣👆⚧⨀①(asmad) ⏏️(antike) 🚻⨀②🆎(brahma+carya) 🟢⨀👆⏭(carati) ⏏️(iti)  
 whoever | for me | if | that | verse | sung | will sing along | of him | I | under | the optimal life | I will live | thus  
-"Whoever can sing in response to that `gāthā` (verse) sung by me, in his presence I will live the brahmacarya."
+"Whoever can sing in response to that `gāthā` (verse) sung by me, in his presence I will live the `brahmacarya` (the optimal life)."
 
 58.1 971.2 atha saṃbahulā bhikṣavaḥ pūrvāhṇe nivāsya pātracīvaram ādāya rājagṛhaṃ piṇḍāya prāviśan.  
 ⏏️(atha) 🚹⨂①(saṃbahula) 🚹⨂①(bhikṣu) *️⃣🤟🚺⨀①(pūrva) 🚻⨀④(ahan) 🔽(ya)(nivāsayati) 🚻⨀②🆎(pātra+cīvara) 🔽(ya)(ādadāti) 🚻⨀②🆎(rājan+gṛha) 🚹⨀④(piṇḍa) 🟢⨂🤟↩️(praviśati)  
@@ -1461,7 +1461,7 @@ wrongdoing, restrained in the three places..."
 63.1 971.7 atha bhagavāṃ cetasā pīṭhasya parivrājakasya cittam ājñāya tasyāṃ velāyāṃ gāthāṃ babhāṣe //  
 ⏏️(atha) 🚹⨀①(bhagavat) 🚻⨀③(cetas) 🚹⨀⑥(pīṭha) 🚹⨀⑥(parivrājaka) 🚻⨀②(citta) 🔽(ya)(ājānāti) *️⃣🤟🚺⨀⑦(tad) 🚺⨀⑦(velā) 🚺⨀②(gāthā) 🟢⨀🤟🔄(bhāṣate)  
 then | Bhagavān | by mind | of Pīṭha | of the parivrājaka | mind | having known | at that | at the time | verse | spoke  
-971.7 Then the Bhagavān, knowing with his citta the citta of the parivrājaka Pīṭha, at that time recited a gāthā:
+971.7 Then the Bhagavān, knowing with his `citta` (mind) the citta of the parivrājaka Pīṭha, at that time recited a gāthā:
 
 63.2 ya + + + + + + + + + + + + + + + /  
 *️⃣🤟🚹⨀①(yad)  
@@ -1528,7 +1528,7 @@ Bhagavān | in Rājagṛha | dwells | in Veṇuvana | at Kalandakanivāpa
 66.2 atha saṃbahulānāṃ brāhmaṇaparivrājakānāṃ sumāgadhāyāḥ puṣkariṇyās tīre sanniṣaṇṇānāṃ sannipatitānām ayaṃ evaṃrūpo 'bhūd antarākathāsamudāhāra ity api brāhmaṇasatyāni.  
 ⏏️(atha) 🚹⨂⑥(saṃbahula) 🚹⨀③🆎(brāhmaṇa+parivṛ) 🚹⨂⑥(ajaka) 🚺⨀⑥🆎(sū+māgadha) 🚺⨀⑥(puṣkariṇī) 🚻⨀⑦(tīra) 🚹⨂⑥🔽(ta)(sanniṣaṇṇa) 🚹⨂⑥🔽(ta)(sannipatita) *️⃣🤟🚹⨀①(idam) 🚹⨀①(evaṃrūpa) 🟢⨀🤟⏮(bhavati) 🚹⨀①🆎(antarā+kathā+samudāhāra) ⏏️(iti) ⏏️(api) 🚻⨂①🆎(brāhmaṇa+satya)  
 then | of many | of brahmin | of renunciants | of Sumāgadhā | of the lotus pond | on the bank | of those seated together | of those assembled | this | of such kind | arose | utterance of conversation | thus | also | truths of brahmins  
-Then, among numerous brāhmaṇa parivrājakas who were seated together and assembled on the bank of the Sumāgadhā lotus pond, an exchange of conversation of this kind occurred: "Such too are the satyas of the brāhmaṇas,
+Then, among numerous brāhmaṇa parivrājakas who were seated together and assembled on the bank of the Sumāgadhā lotus pond, an exchange of conversation of this kind occurred: "Such too are the `satyas` (truths) of the brāhmaṇas,
 
 66.3 ity api brāhmaṇasatyāni.  
 ⏏️(iti) ⏏️(api) 🚻⨂①🆎(brāhmaṇa+satya)  
@@ -1628,7 +1628,7 @@ all | living beings | not to be killed | thus | saying | brāhmaṇas | truth | 
 71.3 śreyāṃsaḥ sma iti manyante sadṛśā sma iti manyante hīnā sma iti manyante yad atra satyaṃ tad anabhiniveśya sarvaloke maitrāsahagatena cittena viharanti.  
 🚹⨀①(śreyāṃsa) ⏏️(sma) ⏏️(iti) 🔵⨂🤟▶️(manyate) 🚹⨂①(sadṛśa) ⏏️(sma) ⏏️(iti) 🔵⨂🤟▶️(manyate) 🚹⨂①(hīna) ⏏️(sma) ⏏️(iti) 🔵⨂🤟▶️(manyate) *️⃣🤟🚻⨀①(yad) ⏏️(atra) 🚻⨀①(satya) *️⃣🤟🚻⨀②(tad) 🔽(ya)(anabhiniveśayati) 🚹⨀⑦🆎(sarva+loka) 🚻⨀③🆎(maitrā+saha+gata) 🚻⨀③(citta) 🟢⨂🤟▶️(viharati)  
 Śreyāṃsa | (past) | thus | think | equal | (past) | thus | think | inferior | (past) | thus | think | what | herein | truth | that | not adhering to | in the whole world | with that accompanied by friendliness | with mind | dwell  
-They think 'we are superior', they think 'we are equal', they think 'we are inferior'; not fixating upon what is satya therein, they dwell with a citta accompanied by `maitrī` (goodwill) towards the whole loka.
+They think 'we are superior', they think 'we are equal', they think 'we are inferior'; not fixating upon what is satya therein, they dwell with a `citta` (mind) accompanied by `maitrī` (goodwill) towards the whole `loka` (world).
 
 71.4 idaṃ prathamaṃ brāhmaṇasatyaṃ yan mayā svayam abhijñāya sākṣīkṛtvopasaṃpadya praveditaṃ.  
 *️⃣🤟🚻⨀①(idam) 🚻⨀①(prathama) 🚻⨀①🆎(brāhmaṇa+satya) 🚹⨀①🔽(at)(yat) *️⃣👆⚧⨀③(asmad) ⏏️(svayam) 🔽(ya)(abhijānāti) ⏏️(sa) 🚻⨀①🆎(akṣa+kṛtvan) 🔽(ya)(upasaṃpadyate) 🚻⨀①🔽(ta)(pravedita)  
@@ -1643,7 +1643,7 @@ brāhmaṇas | thus | say
 72.2 yat kiṃcit samudayadharmaṃ sarvaṃ nirodhadharmakam iti vadamānā brāhmaṇāḥ satyam āhur na mṛśā.  
 *️⃣🤟🚻⨀①(yad) *️⃣🤟🚻⨀①(kaścit) 🚻⨀①🆎(samudaya+dharma) *️⃣🤟🚻⨀①(sarva) 🚻⨀①🆎(nirodha+dharmaka) ⏏️(iti) 🚹⨂①🔽(māna)(vadamāna) 🚹⨂①(brāhmaṇa) 🚻⨀②(satya) 🟢⨂🤟▶️(bravīti) ⏏️(na) 🚹⨂①(mṛśa)  
 what | anything | having the nature of origin | all | having the nature of cessation | thus | saying | brāhmaṇas | truth | speak | not | falsely  
-'Whatever is of the nature of samudaya, all that is of the nature of nirodha.' Speaking thus, the brāhmaṇas speak satya, not falsehood.
+'Whatever is of the nature of `samudaya` (origin), all that is of the nature of `nirodha` (cessation).' Speaking thus, the brāhmaṇas speak satya, not falsehood.
 
 72.3 pūrvavad yāvad iti yad atra satyaṃ tad anabhiniviśya sarvaloke udayavyayānudarśino viharaṃti.  
 ⏏️(pūrvavat) ⏏️(yāvat) ⏏️(iti) *️⃣🤟🚻⨀①(yad) ⏏️(atra) 🚻⨀①(satya) *️⃣🤟🚻⨀②(tad) 🔽(ya)(anabhiniviśate) 🚹⨀⑦🆎(sarva+loka) 🚹⨂①🆎(udaya+vyaya) 🚹⨂①(anudarśin) 🟢⨂🤟▶️(viharati)  

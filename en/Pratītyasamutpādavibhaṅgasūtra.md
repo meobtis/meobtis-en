@@ -111,7 +111,7 @@ This is called ageing.
 
 What is death?
 
-It is whatever, for these and those sattvas from this and that class of sattvas, is passing away, falling away, breaking up, disappearance, loss of lifespan, loss of heat, nirodha of the life indriya, laying down of the skandhas, death, and the completion of `kāla` (time).
+It is whatever, for these and those sattvas from this and that class of sattvas, is passing away, falling away, breaking up, disappearance, loss of lifespan, loss of heat, nirodha of the life indriya, laying down of the skandhas, death, and passing away.
 
 This is called death.
 

@@ -335,7 +335,7 @@ When Śākyamuni the bodhisattva was born, then sons were born to four kings. In
 
 ## Asita, Nālada and the yakṣa Śākyavardhana
 
-On Mount Kiṣkindha dwelt a seer named Asita, skilled in contraction and skilled in expansion. He had a sister's son named Nālada. From time to time he told him about contraction and expansion, and he went forth in his presence. At the birth of the bodhisattva, Bhagavān, the entire world was suffused with an immense radiance. Now at that time, Nālada had entered a cave and was meditating. Seeing that radiance, he said to Asita: "upādhyāya, upādhyāya.
+On Mount Kiṣkindha dwelt a seer named Asita, skilled in contraction and skilled in expansion. He had a sister's son named Nālada. From time to time he told him about contraction and expansion, and he went forth in his presence. At the birth of the bodhisattva, Bhagavān, the entire world was suffused with an immense radiance. Now at that time, Nālada had entered a cave and was reflecting. Seeing that radiance, he said to Asita: "upādhyāya, upādhyāya.
 
 Are all the suns indeed arising here at once?  
 for the mountains with their caves seem ablaze with rays."
@@ -1183,35 +1183,35 @@ Then Bhagavān, having dwelt pleasantly as he wished at the root of the tree of 
 Then Bhagavān, having dwelt as long as he pleased at the abode of Mucilinda the Nāga king, approached where the root of the tree of awakening was. Having approached, he sat down on the very grass mat that had been prepared, folding his legs crosswise, setting his body upright, and establishing smṛti before him, and passes seven days in a single cross-legged posture, surveying this twelve-link `pratītyasamutpāda` (contingent coarising) in forward and reverse order, namely: when this exists, this comes to be; from the `utpāda` (arising) of this, this arises; namely, with `avidyā` (ignorance) as `pratyaya` (cause), mental constructions; with mental constructions as cause, `vijñāna` (consciousness); with consciousness as cause, `nāmarūpa` (phenomenal objects); with phenomenal objects as cause, `ṣaḍāyatana` (the six sense bases); with the six sense bases as cause, sparśa; with sparśa as cause, `vedanā` (feeling); with feeling as cause, tṛṣṇā; with tṛṣṇā as cause, `upādāna` (fuel); with fuel as cause, bhava; with bhava as cause, `jāti` (birth); with birth as cause, these—`jarāmaraṇa` (ageing and death), sorrow, lamentation, dissatisfaction, `daurmanasya` (displeasure), and `upāyāsa` (despair)—come to be. Thus is the `samudaya` (origin) of this entire great `duḥkhaskandha` (collection of dissatisfaction). Namely: when this does not exist, this does not come to be; from the `nirodha` (cessation) of this, this ceases; namely, from the nirodha of ignorance, the nirodha of mental constructions; from the nirodha of mental constructions, the nirodha of consciousness; from the nirodha of consciousness, the nirodha of phenomenal objects; from the nirodha of phenomenal objects, the nirodha of the six sense bases; from the nirodha of the six sense bases, the nirodha of sparśa; from the nirodha of sparśa, the nirodha of feeling; from the nirodha of feeling, the nirodha of tṛṣṇā; from the nirodha of tṛṣṇā, the nirodha of fuel; from the nirodha of fuel, the nirodha of bhava; from the nirodha of bhava, the nirodha of birth; from the nirodha of birth, ageing and death, sorrow, lamentation, dissatisfaction, displeasure, and despair cease. Thus is the nirodha of this entire great collection of dissatisfaction. Then Bhagavān, at the passing of those very seven days, rising from that samādhi, at that time speaks gāthās.
 
 When these dharmas become manifest  
-To the ardent, meditating brāhmaṇa,  
+To the ardent, contemplating brāhmaṇa,  
 Then all his doubts vanish away,  
 When he understands dharma with its primary cause.
 
-When these dharmas become manifest to the ardent, meditating brāhmaṇa, then all his doubts vanish away, when he understands dissatisfaction with its primary cause.
+When these dharmas become manifest to the ardent, contemplating brāhmaṇa, then all his doubts vanish away, when he understands dissatisfaction with its primary cause.
 
 When these dharmas become manifest  
-To the ardent, meditating brāhmaṇa,  
+To the ardent, contemplating brāhmaṇa,  
 Then all his doubts vanish away,  
 When he attains the destruction of vedanās.
 
 When these dharmas become manifest  
-To the ardent, meditating brāhmaṇa,  
+To the ardent, contemplating brāhmaṇa,  
 Then all his doubts vanish away,  
 When he attains the destruction of causes.
 
 When these dharmas become manifest  
-To the ardent, meditating brāhmaṇa,  
+To the ardent, contemplating brāhmaṇa,  
 Then all his doubts vanish away,  
 When he attains the destruction of `āsrava` (defilements).
 
 When these dharmas become manifest.
 
-To the ardent, meditating brāhmaṇa,  
+To the ardent, contemplating brāhmaṇa,  
 He stands illuminating the whole world,  
 Just like the sun risen in the sky.
 
 When these dharmas become manifest  
-To the ardent, meditating brāhmaṇa,  
+To the ardent, contemplating brāhmaṇa,  
 He stands dispelling the army of Māra,  
 For Buddha is completely freed from fetters.
 
@@ -1756,7 +1756,7 @@ Bhagavān said: "Go, Udāyin. You must not enter the royal palace abruptly; stan
 
 ## Udāyin returns
 
-He said: "Bhagavān, I am going." Bhagavān said: "Go." By word it succeeds for kings, by thought for devas, and by the mere arising of a mind everything succeeds for meditators; thus he was resolved upon by Bhagavān so that āyuṣmān Udāyin went in that very instant to the city of Kapilavastu. In āyuṣmān Udāyin intense confidence arose towards Bhagavān. Standing at the gate of the royal palace, he said: "bhavats, announce to the king that a Śākya bhikṣu has arrived." They said: "Are there other Śākya bhikṣus too?" "bhavats, there are." They announced to the king: "A Śākya bhikṣu has arrived." The king said: "Let him enter." He entered. He was seen by King Śuddhodana and asked: "Udāyin, have you gone forth?"
+He said: "Bhagavān, I am going." Bhagavān said: "Go." By word it succeeds for kings, by thought for devas, and by the mere arising of a mind everything succeeds for practitioners of dhyāna; thus he was resolved upon by Bhagavān so that āyuṣmān Udāyin went in that very instant to the city of Kapilavastu. In āyuṣmān Udāyin intense confidence arose towards Bhagavān. Standing at the gate of the royal palace, he said: "bhavats, announce to the king that a Śākya bhikṣu has arrived." They said: "Are there other Śākya bhikṣus too?" "bhavats, there are." They announced to the king: "A Śākya bhikṣu has arrived." The king said: "Let him enter." He entered. He was seen by King Śuddhodana and asked: "Udāyin, have you gone forth?"
 
 "Deva, I have gone forth." "Surely it was said by bhavat, 'I will return'; how then is this?" Udāyin said: "Deva, it was said by Bhagavān, 'Messengers of the Buddha are not of such a sort.' So I went forth because of the well-expounded nature of the Dharma and discipline; moreover, I went forth out of my own confidence." Embracing him with all his limbs, the king seated him on the very seat prepared for him; water was strained for him; roots and fruits were prepared; and he was fed with pure food. āyuṣmān Udāyin, endowed with supreme calm, restraint, and steadiness, partook of it according to the rule of instruction. Observing him, the king was filled with amazement and said: "Does the prince too have such calm?" Udāyin said: "Deva, my calm is only a tiny measure: like a mustard seed compared to Mount Sumeru, like a cow's hoofprint compared to the ocean, like a firefly compared to the sun, like a small opening compared to space."
 
@@ -3498,7 +3498,7 @@ shaven-headed and with his body wrapped in the outer robe,
 at once with calmed faculties he stood,  
 adorned by the Buddha's wish."
 
-The group-of-six bhikṣus began to mock him: "Here is a pampered one; what distinction will he attain in a teaching of striving to the anta?" Mocked by them, he approached where the Bhagavān was; having approached, he said to āyuṣmān Ānanda, "Bhadanta Ānanda, which samādhi suitable for practice has been spoken of by the Bhagavān for a bhikṣu striving to the anta?" "āyuṣmān Śroṇa, it was said by the Bhagavān that for one who practises walking meditation, unbroken samādhi will be long-lasting." Going to the Śītavana charnel ground, he resolved upon walking meditation. There āyuṣmān Śroṇa Koṭīviṃśa dwelt in Rājagṛha at the Śītavana charnel ground, applied, devoted to perseverance, prudence, and the practice of cultivation in the dharmas pertaining to saṃbodhi.
+The group-of-six bhikṣus began to mock him: "Here is a pampered one; what distinction will he attain in a teaching of striving to the anta?" Mocked by them, he approached where the Bhagavān was; having approached, he said to āyuṣmān Ānanda, "Bhadanta Ānanda, which samādhi suitable for practice has been spoken of by the Bhagavān for a bhikṣu striving to the anta?" "āyuṣmān Śroṇa, it was said by the Bhagavān that for one who walks back and forth, unbroken samādhi will be long-lasting." Going to the Śītavana charnel ground, he resolved upon walking back and forth. There āyuṣmān Śroṇa Koṭīviṃśa dwelt in Rājagṛha at the Śītavana charnel ground, applied, devoted to perseverance, prudence, and the practice of cultivation in the dharmas pertaining to saṃbodhi.
 
 ## Śroṇakoṭīviṃśa gives himself to severe penances. The example of the lute
 

@@ -1597,7 +1597,7 @@ When Śākyamuni the bodhisattva was born, then sons were born to four kings. In
 40.1 kiṣkindhe parvate asito nāma riṣiḥ prativasati saṃvartanīyakuśalo vivartanīyakuśalaś ca tasya nālado nāma bhāgineyaḥ; sa tasya kālena kālaṃ saṃvartanīyavivartanīyaṃ kathayati; sa tasya sakāśe pravrajitaḥ; bodhisatvasya bhagavato janmani sarvaloka udāreṇāvabhāsena sphuṭo 'bhūt; tena khalu samayena nālado guhāṃ praviśya dhyāyati; sa tam avabhāsaṃ dṛṣṭvā asitam uvāca; upādhyāya upādhyāya  
 🚹⨀⑦🆎(kiṣkin+dha) 🚹⨀⑦(parvata) 🚹⨀①🔽(ta)🆎(na+sita) ⏏️(nāma) 🚹⨀①(riṣi) 🟢⨀🤟▶️(prativasati) 🚹⨀①🆎(saṃvartanīya+kuśala) 🚹⨀①🆎(vivartanīya+kuśala) ⏏️(ca) *️⃣🤟🚹⨀⑥(tad) 🚹⨀①(nālada) ⏏️(nāma) 🚹⨀①(bhāgineya) ; *️⃣🤟🚹⨀①(tad) *️⃣🤟🚹⨀⑥(tad) 🚹⨀③(kāla) 🚹⨀②(kāla) 🚺⨀⓪🆎(saṃvartanīya+vivartana) *️⃣🤟🚺⨀①(idam) 🟢⨀🤟▶️(kathayati) ; *️⃣🤟🚹⨀①(tad) *️⃣🤟🚹⨀⑥(tad) 🚹⨀⑦🆎(sa+kāśa) 🚹⨀①🔽(ta)(pravrajita) ; 🚹⨀⑥(bodhisattva) 🚹⨀⑥(bhagavat) 🚻⨀⑦(janman) 🚹⨀①🆎(sarva+loka) 🚹⨀③(udāra) 🚹⨀③(avabhāsa) 🚹⨀①(sphuṭa) 🟢⨀🤟⏮(bhavati) ; *️⃣🤟🚹⨀③(tad) ⏏️(khalu) 🚹⨀③(samaya) 🚹⨀①(nālada) ⏏️(guhā) 🔽(ya)(praviśati) 🟢⨀🤟▶️(dhyāyati) ; *️⃣🤟🚹⨀①(tad) *️⃣🤟🚹⨀②(tad) 🚹⨀②(avabhāsa) 🔽(tvā)(paśyati) 🚹⨀②🔽(ta)🆎(na+sita) 🟢⨀🤟🔄(bravīti) ; 🚹⨀⓪(upādhyāya) 🚹⨀⓪(upādhyāya)  
 on Kiṣkindha | on the mountain | Asita | by name | sage | dwells | skilled in contraction | skilled in expansion | and | of him | Nālada | by name | nephew | ; | he | to him | from time | time | contraction and expansion | this | explains | ; | he | of him | in the presence | gone forth | ; | of the bodhisattva | of the Bhagavān | at birth | whole world | with lofty | with radiance | suffused | became | ; | at that | indeed | at time | Nālada | cave | having entered | meditates | ; | he | that | radiance | having seen | Asita | spoke | ; | upādhyāya | upādhyāya  
-On Mount Kiṣkindha dwelt a seer named Asita, skilled in contraction and skilled in expansion. He had a sister's son named Nālada. From time to time he told him about contraction and expansion, and he went forth in his presence. At the birth of the bodhisattva, Bhagavān, the entire world was suffused with an immense radiance. Now at that time, Nālada had entered a cave and was meditating. Seeing that radiance, he said to Asita: "upādhyāya, upādhyāya.
+On Mount Kiṣkindha dwelt a seer named Asita, skilled in contraction and skilled in expansion. He had a sister's son named Nālada. From time to time he told him about contraction and expansion, and he went forth in his presence. At the birth of the bodhisattva, Bhagavān, the entire world was suffused with an immense radiance. Now at that time, Nālada had entered a cave and was reflecting. Seeing that radiance, he said to Asita: "upādhyāya, upādhyāya.
 
 41.1 utpadyante hi kiṃ sarve yugapat bhāskarā iha /  
 🔵⨂🤟▶️(utpadyate) ⏏️(hi) ⏏️(kim) *️⃣🤟🚹⨂①(sarva) 🚻⨀②🆎(yuga+pat) 🚹⨂①🆎(bhās+kara) ⏏️(iha)  
@@ -4575,14 +4575,14 @@ then | of him | doubts | vanish | all
 when | discerns | phenomenon with its primary cause
 
 When these dharmas become manifest  
-To the ardent, meditating brāhmaṇa,  
+To the ardent, contemplating brāhmaṇa,  
 Then all his doubts vanish away,  
 When he understands dharma with its primary cause.
 
 30.1 yadā ime prādurbhavanti dharmā ātāpino dhyāyato brāhmaṇasya /  
 ⏏️(yadā) *️⃣🤟🚹⨂①(idam) 🟢⨂🤟▶️(prādurbhavati) 🚹⨂①(dharma) 🚹⨀⑥(ātāpin) 🚹⨀⑥🔽(at)(dhyāyat) 🚹⨀⑥(brāhmaṇa)  
 when | these | become manifest | phenomena | of the ardent | of the meditating | of the brāhmaṇa  
-When these dharmas become manifest to the ardent, meditating brāhmaṇa,
+When these dharmas become manifest to the ardent, contemplating brāhmaṇa,
 
 30.2 athāsya kāṅkṣā vyapayānti sarvā yadā prajānāti sahetuduḥkam //  
 ⏏️(atha) *️⃣🤟🚹⨀⑥(idam) 🚺⨂①(kāṅkṣā) 🟢⨂🤟▶️(vyapayāti) *️⃣🤟🚺⨂①(sarva) ⏏️(yadā) 🟢⨀🤟▶️(prajānāti) 🚻⨀②🆎(sa+hetu+duḥka)  
@@ -4606,7 +4606,7 @@ then | of him | doubts | vanish | all
 when | destruction | of feelings | reaches
 
 When these dharmas become manifest  
-To the ardent, meditating brāhmaṇa,  
+To the ardent, contemplating brāhmaṇa,  
 Then all his doubts vanish away,  
 When he attains the destruction of vedanās.
 
@@ -4627,7 +4627,7 @@ then | of him | doubts | vanish | all
 when | destruction | of causes | reaches
 
 When these dharmas become manifest  
-To the ardent, meditating brāhmaṇa,  
+To the ardent, contemplating brāhmaṇa,  
 Then all his doubts vanish away,  
 When he attains the destruction of causes.
 
@@ -4648,7 +4648,7 @@ then | of him | doubts | vanish | all
 when | destruction | of defilements | reaches
 
 When these dharmas become manifest  
-To the ardent, meditating brāhmaṇa,  
+To the ardent, contemplating brāhmaṇa,  
 Then all his doubts vanish away,  
 When he attains the destruction of `āsrava` (defilements).
 
@@ -4669,7 +4669,7 @@ illuminating | stands | the whole world
 🚹⨀①(sūrya) 🚹⨀①🔽(ta)🆎(yathā+eva+abhyudita) 🚻⨀⑦(antarikṣa)  
 sun | just as risen | in the sky
 
-To the ardent, meditating brāhmaṇa,  
+To the ardent, contemplating brāhmaṇa,  
 He stands illuminating the whole world,  
 Just like the sun risen in the sky.
 
@@ -4690,7 +4690,7 @@ scattering | stands | army of Māra
 Buddha | for | freed from fetters
 
 When these dharmas become manifest  
-To the ardent, meditating brāhmaṇa,  
+To the ardent, contemplating brāhmaṇa,  
 He stands dispelling the army of Māra,  
 For Buddha is completely freed from fetters.
 
@@ -6414,7 +6414,7 @@ of a week | after the passing | thus
 53.1 sa kathayati: bhagavan gacchāmīti; bhagavān āha: gaccheti; vacasā mahīpatīnāṃ samṛddhyati, cittena devānāṃ, cittotpādena tathā samṛddhyati dhyāyināṃ sarvam iti, sa bhagavatā tathādhiṣṭhito yathāyuṣmān udāyī tatkṣaṇād eva kapilavastu nagaraṃ gataḥ; āyuṣmata udāyinaḥ bhagavato 'ntike tīvraḥ prasādo jātaḥ; sa rājakuladvāre sthitvā kathayati, bhavanta rājño nivedayata śākyabhikṣur āgata iti, te kathayanti: kim anye 'pi santi śākyabhikṣavaḥ; bhavantaḥ santi; tai rājño niveditaṃ, śākyabhikṣur āgata iti; rājā kathayati: praviśatu; sa praviṣṭaḥ; rājñā śuddhodanena dṛṣṭa uktaś ca; udāyin pravrajito 'si?  
 *️⃣🤟🚹⨀①(tad) 🟢⨀🤟▶️(kathayati) : 🚹⨀⓪(bhagavat) 🟢⨀👆▶️(gacchati) ⏏️(iti) ; 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha) : 🟢⨀🤘⏹(gacchati) ⏏️(iti) ; 🚻⨀③(vacas) 🚹⨂⑥🆎(mahī+pati) 🟢⨀🤟▶️(samṛdhyati) , 🚻⨀③(citta) 🚹⨂⑥(deva) , 🚹⨀③🆎(citta+utpāda) ⏏️(tathā) 🟢⨀🤟▶️(samṛdhyati) 🚹⨂⑥(dhyāyin) *️⃣🤟🚻⨀①(sarva) ⏏️(iti) , *️⃣🤟🚹⨀①(tad) 🚹⨀③(bhagavat) ⏏️(tathā) 🚹⨀①🔽(ta)(adhiṣṭhita) ⏏️(yathā) 🚹⨀①(āyuṣmat) 🚹⨀①(udāyin) ⏏️(tatkṣaṇāt) ⏏️(eva) 🚻⨀②(kapilavastu) 🚻⨀②(nagara) 🚹⨀①🔽(ta)(gata) ; 🚹⨀⑥(āyuṣmat) 🚻⨀⑤🆎(udāi+e) 🚹⨀⑥(bhagavat) ⏏️(antike) 🚹⨀①(tīvra) 🚹⨀①(prasāda) 🚹⨀①🔽(ta)(jāta) ; *️⃣🤟🚹⨀①(tad) 🚻⨀⑦🆎(rāja+kula+dvāra) 🔽(tvā)(tiṣṭhati) 🟢⨀🤟▶️(kathayati) , 🚹⨂⓪(bhavat) 🚹⨀⑥(rājan) 🟢⨂🤘⏹(nivedayati) 🚹⨀①🆎(śākya+bhikṣu) 🚹⨀①🔽(ta)(āgata) ⏏️(iti) , *️⃣🤟🚹⨂①(tad) 🟢⨂🤟▶️(kathayati) : ⏏️(kim) *️⃣🤟🚹⨂①(anya) ⏏️(api) 🟢⨂🤟▶️(asti) 🚹⨂①🆎(śākya+bhikṣu) ; 🚹⨂⓪(bhavat) 🟢⨂🤟▶️(asti) ; 🚺⨀④(tā) 🚹⨀⑥(rājan) 🚻⨀①🔽(ta)(nivedita) , 🚹⨀①🆎(śākya+bhikṣu) 🚹⨀①🔽(ta)(āgata) ⏏️(iti) ; 🚹⨀①(rājan) 🟢⨀🤟▶️(kathayati) : 🟢⨀🤟⏹(praviśati) ; *️⃣🤟🚹⨀①(tad) 🚹⨀①🔽(ta)(praviṣṭa) ; 🚹⨀③(rājan) 🚹⨀①🆎(śuddhodana+ina) 🚹⨀①🔽(ta)(dṛṣṭa) 🚹⨀①🔽(ta)(ukta) ⏏️(ca) ; 🚹⨀⓪(udāyin) 🚹⨀①🔽(ta)(pravrajita) 🟢⨀🤘▶️(asti)  
 he | says | : | bhagavan | I go | thus | ; | Bhagavān | said | : | go | thus | ; | by speech | of lords of the earth | succeeds | , | by mind | of deva | , | by the arising of thought | so | succeeds | of meditators | everything | thus | , | he | by Bhagavān | so | empowered | that | āyuṣmān | Udāyin | at that very moment | indeed | Kapilavastu | city | went | ; | of āyuṣmān | of Udāyin | of Bhagavān | towards | intense | serene confidence | arose | ; | he | at the gate of the royal palace | having stood | says | , | bhavanta | to the king | report | bhikṣu of the Śākyas | arrived | thus | , | they | say | : | whether | other | also | are | bhikṣus of the Śākyas | ; | bhavantaḥ | there are | ; | by them | to the king | reported | , | bhikṣu of the Śākyas | arrived | thus | ; | king | says | : | let him enter | ; | he | entered | ; | by the king | by Śuddhodana | seen | spoken to | and | ; | Udāyin | gone forth | you are  
-He said: "Bhagavān, I am going." Bhagavān said: "Go." By word it succeeds for kings, by thought for devas, and by the mere arising of a mind everything succeeds for meditators; thus he was resolved upon by Bhagavān so that āyuṣmān Udāyin went in that very instant to the city of Kapilavastu. In āyuṣmān Udāyin intense confidence arose towards Bhagavān. Standing at the gate of the royal palace, he said: "bhavats, announce to the king that a Śākya bhikṣu has arrived." They said: "Are there other Śākya bhikṣus too?" "bhavats, there are." They announced to the king: "A Śākya bhikṣu has arrived." The king said: "Let him enter." He entered. He was seen by King Śuddhodana and asked: "Udāyin, have you gone forth?"
+He said: "Bhagavān, I am going." Bhagavān said: "Go." By word it succeeds for kings, by thought for devas, and by the mere arising of a mind everything succeeds for practitioners of dhyāna; thus he was resolved upon by Bhagavān so that āyuṣmān Udāyin went in that very instant to the city of Kapilavastu. In āyuṣmān Udāyin intense confidence arose towards Bhagavān. Standing at the gate of the royal palace, he said: "bhavats, announce to the king that a Śākya bhikṣu has arrived." They said: "Are there other Śākya bhikṣus too?" "bhavats, there are." They announced to the king: "A Śākya bhikṣu has arrived." The king said: "Let him enter." He entered. He was seen by King Śuddhodana and asked: "Udāyin, have you gone forth?"
 
 54.1 ⟨deva⟩ pravrajito 'smi; nanu bhavatābhihitam āgamiṣyāmīti, tat katham etat; udāyī kathayati; deva uktaṃ bhagavatā nedṛśā buddhadūtā bhavantīti; so 'haṃ svākhyātatvād dharmavinayasya pravrajitaṃ; api tv ahaṃ svaśraddhayā pravrajitaḥ; rājñā sarvāṅgair anupariṣvajya prajñapta evāsane niṣāditaḥ; tadarthaṃ ca pānīyaṃ parisrāvitam; mūlaphalāni kalpitāni; śucināhāreṇa bhojitaḥ; āyuṣmatā udāyinā paramopaśamadamasthitiyuktena yathānuśāsanīvidhānena paribhuktam; rājā tam upalakṣya vismayam āpannaḥ kathayati: kiṃ kumārasyāpy evaṃvidha upaśamaḥ?  
 🚹⨀⓪(deva) 🚹⨀①🔽(ta)(pravrajita) 🟢⨀👆▶️(asti) ; ⏏️(nanu) 🚹⨀⑥(bhavat) 🚻⨀①🔽(ta)(abhihita) 🟢⨀👆⏭(āgacchati) ⏏️(iti) , *️⃣🤟🚻⨀①(tad) ⏏️(katham) *️⃣🤟🚻⨀①(etad) ; 🚹⨀①(udāyin) 🟢⨀🤟▶️(kathayati) ; 🚹⨀⓪(deva) 🚻⨀①🔽(ta)(ukta) 🚹⨀③(bhagavat) ⏏️(na) 🚹⨂①(edṛśa) 🚹⨂①🆎(buddha+dūta) 🟢⨂🤟▶️(bhavati) ⏏️(iti) ; *️⃣🤟🚹⨀①(tad) *️⃣👆⚧⨀①(asmad) 🚻⨀⑤🔽(tva)(svākhyātatva) 🚹⨀⑥🆎(dharma+vinaya) 🚻⨀①🔽(ta)(pravrajita) ; ⏏️(api) ⏏️(tu) *️⃣👆⚧⨀①(asmad) 🚺⨀③🆎(suna+śraddha) 🚹⨀①🔽(ta)(pravrajita) ; 🚹⨀③(rājan) 🚻⨂③(sarvāṅga) 🚹⨀①🆎(anu+pariṣvajya) 🚹⨀①(prajñapta) ⏏️(eva) 🚻⨀⑦(āsana) 🚹⨀①🔽(ta)(niṣādita) ; ⏏️(tadartham) ⏏️(ca) 🚻⨀①(pānīya) 🚻⨀①🔽(ta)(parisrāvita) ; 🚻⨂①🆎(mūla+phala) 🚻⨂①🔽(ta)(kalpita) ; 🚹⨀③(śuci) 🚹⨀③🆎(na+hāra) 🚹⨀①🔽(ta)(bhojita) ; 🚹⨀③(āyuṣmat) 🚻⨀③🆎(udāi+e) 🚹⨀③🔽(ta)🆎(parama+upaśama+dama+sthiti+yukta) ⏏️(yathā) 🚻⨀③🆎(anuśāsana+vidhāna) 🚻⨀①(paribhukta) ; 🚹⨀①(rājan) *️⃣🤟🚹⨀②(tad) 🔽(ya)(upalakṣayati) 🚹⨀②(vismaya) 🚹⨀①🔽(ta)(āpanna) 🟢⨀🤟▶️(kathayati) : ⏏️(kim) 🚻⨀①🆎(kumāra+sya+āpi) 🚹⨀①(evaṃvidha) 🚹⨀①(upaśama)  
@@ -12985,7 +12985,7 @@ adorned by the Buddha's wish."
 119.1 ṣaḍvargīyās tad avasphaṇḍayitum ārabdhāḥ; ayaṃ tāvan nītapiṇḍakaḥ; ekāntaghaṭake śāsane kiṃ viśeṣam adhigamiṣyati iti sa tair avasphaṇḍito yena bhagavāṃs tenopasaṃkrāntaḥ; upasaṃkramya āyuṣmantam ānandam idam avocat: kataro bhadanta ānanda bhagavatā ekāntaghaṭakasya bhikṣoḥ yogānukūlas samādhir uktaḥ āyuṣman śroṇa bhagavatoktaṃ caṅkramata avigatasamādhiś cirasthitiko bhaviṣyatīti tena śītavanaṃ śmaśānaṃ gatvā caṅkramo 'dhiṣṭhitaḥ iti; tatrāyuṣmān śroṇaḥ koṭīviṃśaḥ rājagṛhe viharati śītavane śmaśāne yuktaḥ; sātatye naipakye saṃbodhipakṣikeṣu dharmeṣu bhāvanāyogam anuyukto bhavati  
 🚹⨂①(ṣaḍvargīya) *️⃣🤟🚻⨀②(tad) 🔽(tum)🆎(ava+sphaṇṭ+ayate) 🚹⨂①🔽(ta)(ārabdha) *️⃣🤟🚹⨀①(idam) ⏏️(tāvat) 🚹⨀①🆎(nīta+piṇḍaka) *️⃣🤟🚹⨀①(eka) 🚻⨀⑦🆎(anta+ghaṭaka) 🚻⨀⑦(śāsana) *️⃣🤟🚻⨀②(kim) 🚹⨀②(viśeṣa) 🟢⨀🤟⏭(adhigacchati) ⏏️(iti) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚹⨂③(tad) ?(avasphaṇḍito) ⏏️(yena) 🚹⨀①(bhagavat) ⏏️(tena) 🚹⨀①🔽(ta)(upasaṃkrānta) 🔽(ya)(upasaṃkrāmati) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) *️⃣🤟🚻⨀②(idam) 🟢⨀🤟⏮(vakti) *️⃣🤟🚹⨀①(katara) 🚹⨀⓪(bhadanta) 🚹⨀⓪(ānanda) 🚹⨀③(bhagavat) *️⃣🤟🚹⨀①(eka) 🚹⨀⑥🆎(anta+ghaṭaka) 🚹⨀⑥(bhikṣu) 🚹⨀①🆎(yoga+anukūla) 🚹⨀①(samādhi) 🚹⨀①🔽(ta)(ukta) 🚹⨀⓪(āyuṣmat) 🚹⨀⓪(śroṇa) 🚹⨀③(bhagavat) 🚻⨀①🔽(ta)(ukta) 🚹⨀⑥🔽(at)(caṅkramat) 🚹⨀①🆎(na+vigata+samādhi) 🚹⨀①🆎(cira+sthitika) 🟢⨀🤟⏭(bhavati) ⏏️(iti) *️⃣🤟🚹⨀③(tad) 🚻⨀②🆎(śīta+vana) 🚻⨀②(śmaśāna) 🔽(tvā)(gacchati) 🚹⨀①(caṅkrama) 🚹⨀①🔽(ta)(adhiṣṭhita) ⏏️(iti) ⏏️(tatra) 🚹⨀①(āyuṣmat) 🚹⨀①(śroṇa) 🚹⨀①(koṭīviṃśa) 🚻⨀⑦🆎(rājan+gṛha) 🟢⨀🤟▶️(viharati) 🚻⨀⑦🆎(śīta+vana) 🚻⨀⑦(śmaśāna) 🚹⨀①🔽(ta)(yukta) 🚻⨀⑦(sātatya) 🚻⨀⑦🔽(ya)(naipakya) 🚺⨀①🆎(saṃbodhi+pakṣika) 🚻⨀①(iṣu) 🚹⨂⑦(dharma) 🚺⨀①(bhāvanā) 🚹⨀②🆎(na+yoga) 🚹⨀①🔽(ta)(anuyukta) 🟢⨀🤟▶️(bhavati)  
 monks of the group of six | him | to mock | began | this one | for his part | one with brought morsels | single | of extreme striving | in the teaching | what | distinction | will attain | thus | he | by them | mocked | where | Bhagavān | there | approached | having approached | āyuṣmān | Ānanda | this | said | which | bhadanta | Ānanda | by Bhagavān | single | of extreme striving | of a bhikṣu | suitable for exertion | focus | spoken of | āyuṣman | Śroṇa | by Bhagavān | said | of one walking | unlost focus | long-lasting | will be | thus | by him | Śītavana | charnel ground | having gone | walking meditation | undertaken | thus | there | āyuṣmān | Śroṇa | Koṭīviṃśa | in Rājagṛha | dwells | in Śītavana | in the charnel ground | engaged | in perseverance | in prudence | pertaining to full awakening | in | in qualities | cultivation | application | devoted | is  
-The group-of-six bhikṣus began to mock him: "Here is a pampered one; what distinction will he attain in a teaching of striving to the anta?" Mocked by them, he approached where the Bhagavān was; having approached, he said to āyuṣmān Ānanda, "Bhadanta Ānanda, which samādhi suitable for practice has been spoken of by the Bhagavān for a bhikṣu striving to the anta?" "āyuṣmān Śroṇa, it was said by the Bhagavān that for one who practises walking meditation, unbroken samādhi will be long-lasting." Going to the Śītavana charnel ground, he resolved upon walking meditation. There āyuṣmān Śroṇa Koṭīviṃśa dwelt in Rājagṛha at the Śītavana charnel ground, applied, devoted to perseverance, prudence, and the practice of cultivation in the dharmas pertaining to saṃbodhi.
+The group-of-six bhikṣus began to mock him: "Here is a pampered one; what distinction will he attain in a teaching of striving to the anta?" Mocked by them, he approached where the Bhagavān was; having approached, he said to āyuṣmān Ānanda, "Bhadanta Ānanda, which samādhi suitable for practice has been spoken of by the Bhagavān for a bhikṣu striving to the anta?" "āyuṣmān Śroṇa, it was said by the Bhagavān that for one who walks back and forth, unbroken samādhi will be long-lasting." Going to the Śītavana charnel ground, he resolved upon walking back and forth. There āyuṣmān Śroṇa Koṭīviṃśa dwelt in Rājagṛha at the Śītavana charnel ground, applied, devoted to perseverance, prudence, and the practice of cultivation in the dharmas pertaining to saṃbodhi.
 
 ## Śroṇakoṭīviṃśa gives himself to severe penances. The example of the lute
 

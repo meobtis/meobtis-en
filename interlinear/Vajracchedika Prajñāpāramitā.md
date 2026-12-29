@@ -107,7 +107,7 @@ How, Bhagavān, should one who has set out in the bodhisattva vehicle stand?
 2.6 kathaṃ pratipattavyam |  
 ⏏️(katham) 🚻⨀①🔽(tavya)(pratipattavya)  
 how | should be practised  
-How should it be practised?
+How should one progress?
 
 2.7 kathaṃ cittaṃ pratigṛhītavyam |  
 ⏏️(katham) 🚻⨀②(citta) 🚻⨀①(pratigṛhītavya)  
@@ -142,7 +142,7 @@ As one who has set out in the vehicle of the bodhisattvas should stand.
 2.13 yathā pratipattavyam |  
 ⏏️(yathā) 🚻⨀①🔽(tavya)(pratipattavya)  
 as | to be practised  
-As it should be practised.
+As one should progress.
 
 2.14 yathā cittaṃ pratigṛhītavyam |  
 ⏏️(yathā) 🚻⨀②(citta) 🚻⨀②(pratigṛhītavya)  

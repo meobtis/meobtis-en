@@ -32,31 +32,31 @@ technical_details:
 
 *Note on the Sanskrit:* Varga E follows the Digital Sanskrit Buddhist Canon text (Ernst Waldschmidt's revised edition via TITUS, with parentheses removed; about 85 per cent of its letters stand in parentheses in the [TITUS text](https://meobtis.github.io/read/titus/cps/)). Sections 1–21 follow the [TITUS text](https://meobtis.github.io/read/titus/cps/) of Waldschmidt's revised edition with the manuscript-restoration parentheses removed.
 
-## Section E
+## Section E: The Night of Awakening
 
-The bodhisattva Bhagavān, dwelling at Urubilvā on the bank of the river Nairañjanā at the root of `bodhi` (awakening), acting continuously and prudently, dwells devoted to the practice of cultivation in the qualities pertaining to bodhi.
+The bodhisattva Bhagavān, dwelling at Urubilvā on the bank of the river Nairañjanā at the root of `bodhi` (awakening), acting continuously and prudently, dwells devoted to cultivation in the qualities pertaining to bodhi.
 
 In the first watch of the night, he directs his `citta` (mind) to the `abhijñā` (experiential understanding) of the direct realisation of the `jñāna` (wisdom) of the domain of extraordinary abilities, and he experiences the manifold domain of extraordinary abilities. Namely, having been one, he becomes many; having been many, he becomes one; he becomes manifest, and through jñāna and vision he experiences disappearance. Through walls, through rocks, and through ramparts he goes unhindered with his body, just as in `ākāśa` (space); he rises up and sinks down in the earth just as in water. He goes unhindered on water with his body just as on the earth. He moves cross-legged through ākāśa just as a winged bird. Even these moon and sun, so greatly powerful, of such great might, he touches and strokes with his hand, and he exercises mastery with his body even up to the `loka` (world) of Brahmā.
 
-Thus the bodhisattva Bhagavān, dwelling at Uruvilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to the practice of cultivation in the qualities pertaining to bodhi, experiences the manifold domain of extraordinary abilities in the first watch of the night. Then the bodhisattva Bhagavān, dwelling at Uruvilvā, as before, and so forth up to, dwells devoted.
+Thus the bodhisattva Bhagavān, dwelling at Uruvilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to cultivation in the qualities pertaining to bodhi, experiences the manifold domain of extraordinary abilities in the first watch of the night. Then the bodhisattva Bhagavān, dwelling at Uruvilvā, as before, and so forth up to, dwells devoted.
 
 In the first watch of the night, he directs his citta to the abhijñā of the direct realisation of the jñāna of the recollection of past abodes, and he recollects manifold past abodes. Namely, he recollects one `jāti` (birth), two, three, four, and so forth up to even many aeons of contraction.
 
-Thus the bodhisattva Bhagavān, dwelling at Uruvilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to the practice of cultivation in the qualities pertaining to bodhi, recollects past abodes in the first watch of the night. Then the bodhisattva Bhagavān, dwelling at Uruvilvā, as before, and so forth up to, dwells devoted.
+Thus the bodhisattva Bhagavān, dwelling at Uruvilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to cultivation in the qualities pertaining to bodhi, recollects past abodes in the first watch of the night. Then the bodhisattva Bhagavān, dwelling at Uruvilvā, as before, and so forth up to, dwells devoted.
 
 In the middle watch of the night, he directs his citta to the abhijñā of the direct realisation of the jñāna of the celestial ear; with the purified celestial ear that surpasses the human, he hears both kinds of sounds, human and non-human, whether those far away or those nearby.[^sounds]
 
-Thus the bodhisattva Bhagavān, dwelling at Uruvilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to the practice of cultivation in the qualities pertaining to bodhi, experiences the jñāna of the celestial ear in the middle watch of the night.
+Thus the bodhisattva Bhagavān, dwelling at Uruvilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to cultivation in the qualities pertaining to bodhi, experiences the jñāna of the celestial ear in the middle watch of the night.
 
 Then the bodhisattva Bhagavān, dwelling at Uruvilvā, as before, and so forth up to, dwells devoted.
 
-In the middle watch of the night, he directs his citta to the knowledge of the direct realisation of the knowledge of the celestial eye. With the purified celestial eye that surpasses the human, he sees `sattva` (beings) passing away and rearising, fair and ugly, inferior and superior, going to a good destination and to a bad destination too; he understands as they really are sattvas faring according to their actions. Thus: these worthy sattvas endowed with misconduct of body, endowed with misconduct of speech and mind, revilers of the `āryas` (liberated ones), holders of wrong `dṛṣṭi` (view), because of the `hetu` (primary cause) of undertaking `karman` (actions) and practices of wrong dṛṣṭi, with that as hetu and with that as cause, upon the breakup of the body, after death, rearise in a place of deprivation, a bad destination, a downfall, in the hells. Or again, these worthy sattvas endowed with good conduct of body, endowed with good conduct of speech and mind, not revilers of the āryas, holders of `samyagdṛṣṭi` (right view), because of the hetu of undertaking karmans and practices of right dṛṣṭi, with that as hetu and with that as cause, upon the breakup of the body, rearise in a good destination, in the heavenly loka, among the devas.
+In the middle watch of the night, he directs his citta to the knowledge of the direct realisation of the knowledge of the celestial eye. With the purified celestial eye that surpasses the human, he sees `sattva` (beings) passing away and rearising, fair and ugly, inferior and superior, going to a good destination and to a bad destination too; he understands as they really are sattvas faring according to their actions. Thus: these worthy sattvas endowed with misconduct of body, endowed with misconduct of speech and mind, revilers of the `āryas` (liberated ones), holders of wrong `dṛṣṭi` (view), because of the `hetu` (primary cause) of undertaking `karman` (actions) and observances of wrong dṛṣṭi, with that as hetu and with that as cause, upon the breakup of the body, after death, rearise in a place of deprivation, a bad destination, a downfall, in the hells. Or again, these worthy sattvas endowed with good conduct of body, endowed with good conduct of speech and mind, not revilers of the āryas, holders of `samyagdṛṣṭi` (right view), because of the hetu of undertaking karmans and observances of right dṛṣṭi, with that as hetu and with that as cause, upon the breakup of the body, rearise in a good destination, in the heavenly loka, among the devas.
 
-Thus the bodhisattva Bhagavān, dwelling at Urubilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to the practice of cultivation in the qualities pertaining to bodhi, experiences the jñāna of the celestial eye in the middle watch of the night.
+Thus the bodhisattva Bhagavān, dwelling at Urubilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to cultivation in the qualities pertaining to bodhi, experiences the jñāna of the celestial eye in the middle watch of the night.
 
 Then the bodhisattva Bhagavān, dwelling at Urubilvā, as before, and so forth up to, dwells devoted. In the last watch of the night, he directs his citta to the abhijñā of the direct realisation of the jñāna of the ways of others' cittas. He understands as it really is what is thought, what is deliberated, and the mental state by citta of other sattva and of other `pudgala` (persons); he understands as it really is a citta with `rāga` (passion) as a citta with rāga. He understands as it really is a mind free of rāga as free of rāga; and likewise a mind with `dveṣa` (hatred), free of dveṣa, with `moha` (delusion), free of moha, distracted, contracted, sluggish, exerted. Agitated, not agitated, unquieted, quieted, focused, unfocused, uncultivated, cultivated, and an unliberated citta he understands as it really is as an unliberated citta.
 
-Thus the bodhisattva Bhagavān, dwelling at Urubilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to the practice of cultivation in the qualities pertaining to bodhi, experiences the jñāna of the ways of others' minds in the last watch of the night. Then the bodhisattva Bhagavān, dwelling at Urubilvā, as before, and so forth up to, dwells devoted.
+Thus the bodhisattva Bhagavān, dwelling at Urubilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to cultivation in the qualities pertaining to bodhi, experiences the jñāna of the ways of others' minds in the last watch of the night. Then the bodhisattva Bhagavān, dwelling at Urubilvā, as before, and so forth up to, dwells devoted.
 
 In the last watch of the night, he directs his citta to the abhijñā of the direct realisation of the jñāna of the destruction of the `āsrava` (defilements). He understands as it really is:
 
@@ -78,7 +78,7 @@ The citta of him who thus knows and thus sees is liberated from the āsrava of s
 
 Thus Bhagavān, dwelling at Urubilvā on the bank of the river Nairañjanā at the root of bodhi, having accomplished what was to be accomplished, having done what had to be done, having fully awakened to bodhi, entered into the fire `dhātu` (component).
 
-## Section 1
+## Section 1: Praise by Two Brahmā Deities
 
 ### 1.1
 
@@ -143,7 +143,7 @@ from the complete destruction of all `saṃskāra` (mental constructions),
 from the thorough knowledge of all acquisitions,  
 they do not come to `punarbhava` (appearing again).
 
-## Section 2
+## Section 2: The Merchants Tripusa and Bhallika
 
 ### 2.1
 
@@ -197,7 +197,7 @@ Deities informed the Bhagavān: "In a bowl, Bhadanta, piṇḍapāta was accepte
 
 Then the Bhagavān had need of a bowl.
 
-## Section 3
+## Section 3: The Four Stone Bowls and the Offering of Food
 
 ### 3.1
 
@@ -264,7 +264,7 @@ there is ease for one who sees clearly.
 
 Then the two merchants Tripusa and Bhallika, having delighted in and rejoiced at the speech of the Bhagavān, and having honoured the feet of the Bhagavān with their heads, departed from the presence of the Bhagavān.
 
-## Section 4
+## Section 4: Illness and Māra's Request
 
 ### 4.1
 
@@ -294,7 +294,7 @@ Then Māra Pāpīyan, knowing that a wind-affliction illness had arisen in the B
 
 Then this thought occurred to Māra Pāpīyan: "The śramaṇa Gautama will not pass into final extinguishment."[^na-parinirvasyate] Knowing this, dissatisfied, displeased, and regretful, he vanished right there.
 
-## Section 5
+## Section 5: Śakra's Myrobalan Fruits
 
 ### 5.1
 
@@ -310,7 +310,7 @@ Standing to one side, Śakra, lord of devas, spoke thus to the Bhagavān: "Here,
 
 The Bhagavān ate them; eaten by the Bhagavān, they regulated the wind and allayed the wind-affliction illness, and thereby the Bhagavān became more comfortable and more at ease.
 
-## Section 6
+## Section 6: Mucalinda, the Nāga King
 
 ### 6.1
 
@@ -352,7 +352,7 @@ the overcoming of sensual pleasures;
 whatever is the subduing of the conceit 'I am',  
 that indeed is the supreme sukha.
 
-## Section 7
+## Section 7: Contemplation of Contingent Coarising
 
 ### 7.1
 
@@ -423,7 +423,7 @@ to the ardent, contemplating brāhmaṇa,
 he stands routing the army of Māra,  
 for the Buddha is completely freed from bonds.
 
-## Section 8
+## Section 8: Brahmā's Request to Teach
 
 ### 8.1
 
@@ -435,7 +435,7 @@ Then this thought occurred to the Bhagavān.
 
 ### 8.3
 
-"And if I were to proclaim it to others, and others were not to understand it, that would be a hindrance to me, that would be weariness, that would indeed be a lack of uplift of mind. What if I were to dwell alone in a sloping forest, devoted to the practice of dwelling in sukha in the present state?"
+"And if I were to proclaim it to others, and others were not to understand it, that would be a hindrance to me, that would be weariness, that would indeed be a lack of uplift of mind. What if I were to dwell alone in a sloping forest, devoted to dwelling in sukha in the present state?"
 
 ### 8.4
 
@@ -509,7 +509,7 @@ the refined Dharma among humans, Brahmā.
 
 Then this thought occurred to Brahmā Sabhāpati: "The Bhagavān will teach the Dharma, the Sugata will teach the Dharma." Knowing this, glad, content, delighted, elated, filled with joy and gladness, he honoured the feet of the Bhagavān with his head, circumambulated the Bhagavān three times to the right, and vanished right there.
 
-## Section 9
+## Section 9: Choosing Whom to Teach First
 
 ### 9.1
 
@@ -547,7 +547,7 @@ For the Bhagavān too, having directed his attention, jñāna and vision arose: 
 
 ### 9.9
 
-Then this thought occurred to the Bhagavān: "To whom should I teach the Dharma first?" Then this thought occurred to the Bhagavān: "What if I were to teach the Dharma first to the group of five bhikṣus, who formerly attended on me with respect, with affection and with reverence, when I was dwelling devoted to the practice of giving up duḥkha?"
+Then this thought occurred to the Bhagavān: "To whom should I teach the Dharma first?" Then this thought occurred to the Bhagavān: "What if I were to teach the Dharma first to the group of five bhikṣus, who formerly attended on me with respect, with affection and with reverence, when I was dwelling devoted to giving up duḥkha?"
 
 ### 9.10
 
@@ -557,7 +557,7 @@ Then this thought occurred to the Bhagavān: "Where are the group of five bhik�
 
 And having seen them, having dwelt at the foot of the tree of bodhi as long as he wished, he set out on a wandering towards Bārāṇasī, the market town of the Kāśīs.
 
-## Section 10
+## Section 10: Meeting Upaga the Ājīvika
 
 ### 10.1
 
@@ -630,7 +630,7 @@ having crossed over attachment to the world.
 
 Saying, "You say 'Jina', āyuṣman Gautama," Upaga the Ājīvika turned off the road.
 
-## Section 11
+## Section 11: Arrival at Bārāṇasī and the Middle Way
 
 ### 11.1
 
@@ -674,7 +674,7 @@ Then the Bhagavān addressed the group of five bhikṣus: "Do not, bhikṣus, ad
 
 ### 11.11
 
-They spoke thus: "Even by that former deportment, practice, and austere practice, āyuṣman Gautama, you did not attain any superhuman state, any distinction in jñāna and vision worthy of the āryas, or a comfortable dwelling. How much less now, when you are lax, living in abundance, of abundant livelihood, fallen away from striving, and now take coarse food, boiled rice and sour gruel, anoint your limbs with ghee and oil, and bathe your body with warm water?"
+They spoke thus: "Even by that former deportment, conduct, and austere observance, āyuṣman Gautama, you did not attain any superhuman state, any distinction in jñāna and vision worthy of the āryas, or a comfortable dwelling. How much less now, when you are lax, living in abundance, of abundant livelihood, fallen away from striving, and now take coarse food, boiled rice and sour gruel, anoint your limbs with ghee and oil, and bathe your body with warm water?"
 
 ### 11.12
 
@@ -704,7 +704,7 @@ The Bhagavān was able to convince the group of five bhikṣus with this persuas
 
 After the meal the Bhagavān instructed three of the group of five bhikṣus while two entered the village for alms, and the five lived on what the two brought back; the Tathāgata habitually eats at the proper kāla.
 
-## Section 12
+## Section 12: The Four Realisations in Three Turnings
 
 ### 12.1
 
@@ -758,7 +758,7 @@ Then the Bhagavān addressed the group of five bhikṣus.
 
 "And when, bhikṣus, vision arose in me, and jñāna, vidyā, and understanding, in this way in three turnings and twelve aspects regarding these four āryasatyas, then I dwelt abundantly released, escaped, detached, completely freed, with a mind free from distortion, from this loka with its devas, with its Māras, with its Brahmās, from this generation with its śramaṇas and brāhmaṇas, with its devas and humans; and then, bhikṣus, I claimed to have fully awakened to unsurpassed samyaksaṃbodhi."
 
-## Section 13
+## Section 13: Kauṇḍinya's Understanding and the Proclamation of the Devas
 
 ### 13.1
 
@@ -812,7 +812,7 @@ The Brahmakāyika devas raised a cry and proclaimed a shout.
 
 The lawful wheel of the Dharma in three turnings and twelve aspects was turned by the Bhagavān at Bārāṇasī, in Ṛṣivadana, in the Deer Park; therefore the designation of this dharmaparyāya is "The Turning of the Wheel of the Dharma".
 
-## Section 14
+## Section 14: Second Teaching of the Four Realisations
 
 ### 14.1
 
@@ -862,7 +862,7 @@ Then the Bhagavān addressed the group of five bhikṣus a second time.
 
 While this dharmaparyāya was indeed being spoken, the citta of āyuṣman Ājñātakauṇḍinya was liberated from defilements without fuel, and the spotless, stainless dharmacakṣus in phenomena arose in the remaining four of the group of five bhikṣus. At that time indeed, there was one arhat in the loka, and the Bhagavān as the second.
 
-## Section 15
+## Section 15: The Five Collections as Not-Self
 
 ### 15.1
 
@@ -940,7 +940,7 @@ Then the Bhagavān addressed the remaining four of the group of five bhikṣus.
 
 While this dharmaparyāya was indeed being spoken, the cittas of the remaining four of the group of five bhikṣus were liberated from defilements without fuel. At that time indeed, there were five arhats in the loka, and the Bhagavān as the sixth.
 
-## Section 16
+## Section 16: The Going Forth of Yaśa
 
 ### 16.1
 
@@ -1006,7 +1006,7 @@ Then Yaśa, the son of the foremost guild-master—having seen the Dharma, attai
 
 "I have come forward, Bhadanta, I have come forward! Here I go to the Bhagavān for refuge, and to the Dharma, and to the Saṃgha of bhikṣus. Accept me as an upāsaka from this day onward for as long as life lasts, gone for refuge with life intact, filled with confidence."
 
-## Section 17
+## Section 17: Yaśa's Father Meets the Buddha
 
 ### 17.1
 
@@ -1072,7 +1072,7 @@ Then the Bhagavān, having stilled those mental constructions of psychic power, 
 
 ### 17.16
 
-Even if adorned, if he practises the Dharma,  
+Even if adorned, if he lives by the Dharma,  
 tamed, peaceful, restrained, living the optimal life,  
 having laid aside the rod towards all beings,  
 he is a brāhmaṇa, he is a śramaṇa, he is a bhikṣu.
@@ -1117,7 +1117,7 @@ Then the foremost guild-master, the householder, knowing the Bhagavān's consent
 
 At that time indeed, there were six arhats in the loka, and the Bhagavān as the seventh.
 
-## Section 18
+## Section 18: Yaśa's Mother and Former Wife
 
 ### 18.1
 
@@ -1159,7 +1159,7 @@ Then the aged mother and former wife of āyuṣman Yaśa—having seen the Dharm
 
 Then the Bhagavān, having instructed, roused, inspired, and gladdened the aged mother and former wife of āyuṣman Yaśa with a talk on the Dharma, rose from his seat and departed.
 
-## Section 19
+## Section 19: Yaśa's Four Friends
 
 ### 19.1
 
@@ -1193,7 +1193,7 @@ Dwelling alone, secluded, diligent, ardent, and resolute, that unsurpassed culmi
 
 At that time indeed, there were ten arhats in the loka, and the Bhagavān as the eleventh.
 
-## Section 20
+## Section 20: Fifty Village Youths
 
 ### 20.1
 
@@ -1227,7 +1227,7 @@ Dwelling alone, secluded, diligent, ardent, and resolute, that unsurpassed culmi
 
 At that time indeed, there were sixty arhats in the loka, and the Bhagavān as the sixty-first.
 
-## Section 21
+## Section 21: Sending Out the Sixty Arhats
 
 ### 21.1
 

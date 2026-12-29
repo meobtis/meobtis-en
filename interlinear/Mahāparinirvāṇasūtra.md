@@ -18,7 +18,9 @@ keywords:
 - Sanskrit -- Religious Literature -- Buddhist
 ---
 
-# Mahāparinirvāṇasūtra 1.1
+# Mahāparinirvāṇasūtra
+
+## Section 1: Varṣākāra and the Vṛjis
 
 1.1 1.1 evaṃ mayā śrutam ||  
 ⏏️(evam) *️⃣👆⚧⨀③(asmad) 🚻⨀①🔽(ta)(śruta)  
@@ -325,6 +327,8 @@ of which | now | Varṣākāra | time | you think
 then | Varṣākāra | brahman great minister of Magadha | of Bhagavān | speech | having delighted in | having rejoiced in | of Bhagavān | from the presence | departed  
 1.43 Then Varṣākāra, the brāhmaṇa chief minister of Magadha, having delighted in and appreciated the Bhagavān's words, departed from the presence of the Bhagavān.
 
+## Section 2: Seven Principles of Non-Decline for the Bhikṣus
+
 17.1 2.1 tatra bhagavān āyuṣmantam ānandam āmantrayate ||  
 ⏏️(tatra) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) 🔵⨀🤟▶️(āmantrati)  
 there | Bhagavān | āyuṣmān | Ānanda | addresses  
@@ -605,6 +609,8 @@ here | in the | Tibetan
 summary  
 Uddāna.)
 
+## Section 3: Journey to Pāṭaligrāmaka
+
 30.1 3.1 tatra bhagavān āyuṣmantam ānandam āmantrayate ||  
 ⏏️(tatra) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) 🔵⨀🤟▶️(āmantrati)  
 there | Bhagavān | āyuṣmān | Ānanda | addresses  
@@ -697,6 +703,8 @@ there is not | now | appearing again
 
 The cycle of rebirth through birth is exhausted,  
 there is now no punarbhava.
+
+## Section 4: At Pāṭaligrāmaka
 
 37.1 4.1 tatra bhagavān āyuṣmantam ānandam āmantrayate ||  
 ⏏️(tatra) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) 🔵⨀🤟▶️(āmantrati)  
@@ -933,6 +941,8 @@ The Bhagavān consented to Pāṭaligrāmīyaka brahmins and householders by rem
 then | of Pāṭaligrāmīyaka | brahmins and householders | of Bhagavān | by silence | acceptance | having known | feet of Bhagavān | with the head | having paid homage | of Bhagavān | from the presence | departed  
 4.20 Then Pāṭaligrāmīyaka brāhmaṇas and householders, knowing the Bhagavān's consent by his silence, paid homage with their heads at the feet of the Bhagavān and departed from the presence of the Bhagavān.
 
+## Section 5: Prophecy of Pāṭaliputra
+
 54.1 5.1 atha bhagavān aciraprakrāntān pāṭaligrāmīyakān brāhmaṇagṛhapatīn viditvā bahir āvasathasya pādau prakṣālyāvasathaṃ praviśya nyaṣīdat ||  
 ⏏️(atha) 🚹⨀①(bhagavat) 🚹⨂②🔽(ta)🆎(na+cira+prakrānta) 🚹⨂②(pāṭaligrāmīyaka) 🚹⨂②🆎(brāhmaṇa+gṛha+pati) 🔽(tvā)(vindati) ⏏️(bahis) 🚹⨀⑥(āvasatha) 🚹⨁②(pāda) 🔽(ya)(prakṣālayati) 🚹⨀②(āvasatha) 🔽(ya)(praviśati) 🟢⨀🤟↩️(niṣīdati)  
 then | Bhagavān | recently departed | of Pāṭaligrāmīyaka | brahmins and householders | having known | outside | of the rest-house | feet | having washed | rest-house | having entered | sat down  
@@ -1017,6 +1027,8 @@ as far as | indeed | Ānanda, liberated | dwellings | āryas | conventions | lib
 *️⃣🤟🚻⨀⑥(tad) 🚹⨂①(tri) 🚹⨂①🆎(antar+āya) 🚹⨂①🔽(tavya)(veditavya) ⏏️(agnitas) ⏏️(api) 🚻⨀⑤🔽(at)🆎(unna+kat) ⏏️(api) ⏏️(abhyantaratas) ⏏️(api) 🚹⨀⑤🆎(mitha+bheda)  
 of it | three | dangers | to be known | from fire | also | from water | also | from within | also | from mutual dissension  
 5.13 Three dangers to it are to be known: from `agni` (fire), from water, and from internal dissension."
+
+## Section 6: Varṣākāra's Meal at Pāṭaligrāmaka
 
 65.1 6.1 aśrauṣīd varṣākāro brāhmaṇamagadhamahāmātraḥ ||  
 🟢⨀🤟⏮(śṛṇoti) 🚹⨀①(varṣākāra) 🚹⨀①🆎(brāhmaṇa+magadha+mahā+mātra)  
@@ -1176,6 +1188,8 @@ happy | bhadras | sees
 A person shown compassion by the devas,  
 bhadrāṇi, sees bhadrāṇi things.
 
+## Section 7: Crossing the Ganges
+
 83.1 7.1 atha bhagavān varṣākāraṃ brāhmaṇamagadhamahāmātraṃ dhārmyā kathayā sandarśayitvā samādāpayitvā samuttejayitvā saṃpraharṣayitvotthāyāsanāt prakrāntaḥ ||  
 ⏏️(atha) 🚹⨀①(bhagavat) 🚻⨀①🆎(varṣa+ākāra) 🚹⨀②🆎(brāhmaṇa+magadha+mahā+mātra) 🚺⨀③(dhārmī) 🚺⨀③(kathā) 🔽(tvā)(saṃdarśayati) 🔽(tvā)(samādāpayati) 🔽(tvā)(samuttejayati) 🔽(tvā)(saṃpraharṣayati) 🔽(ya)(uttiṣṭhati) 🚻⨀⑤(āsana) 🚹⨀①🔽(ta)(prakrānta)  
 then | Bhagavān | Varṣākāra | brahmin chief minister of Magadha | with Dharma | with talk | having instructed | having encouraged | having inspired | having gladdened | having risen | from the seat | departed  
@@ -1284,6 +1298,8 @@ of what | search | would one pursue
 Having cut the root of tṛṣṇā here,  
 in search of what would one wander?
 
+## Section 8: At Koṭigrāmaka
+
 98.1 8.1 tatra bhagavān āyuṣmantam ānandam āmantrayate ||  
 ⏏️(tatra) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) 🔵⨀🤟▶️(āmantrati)  
 there | Bhagavān | āyuṣmān | Ānanda | addresses  
@@ -1338,6 +1354,8 @@ thus | with mind rightly and well liberated | disciple of the liberated | rightl
 🚺⨀①🔽(ta)(kṣīṇa) *️⃣👆⚧⨀⑥(asmad) 🚺⨀①(jāti) 🚻⨀①🔽(ta)(uṣita) 🚻⨀①🆎(brahma+carya) 🚻⨀①🔽(ta)(kṛta) 🚻⨀①🔽(anīya)(karaṇīya) ⏏️(na) *️⃣🤟🚹⨀②🆎(na+para) *️⃣🤟🚹⨀⑤(idam) 🚹⨀②(bhava) 🟢⨀👆▶️(prajānāti)  
 exhausted | my | birth | lived | the optimal life | done | what is to be done | not | further | beyond this | existence | I understand  
 'jāti is exhausted for me, the `brahmacarya` (the optimal life) has been lived, what had to be done has been done, I know no further bhava beyond this.'"
+
+## Section 9: At Nādikā
 
 105.1 9.1 tatra bhagavān āyuṣmantam ānandam āmantrayate ||  
 ⏏️(tatra) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) 🔵⨀🤟▶️(āmantrati)  
@@ -1504,6 +1522,8 @@ This is called the dharmaparyāya, the Mirror of the Dhamma.
 mirror of dharma | method of teaching | thus | by me | what | spoken | to you | bhikṣavas | that | spoken  
 What was spoken by me to you, bhikṣus, as the dharmaparyāya, the Mirror of the Dhamma, that has been spoken."
 
+## Section 10: Arrival at Vaiśālī and Āmrapālī
+
 116.1 10.1 tatra bhagavān āyuṣmantam ānandam āmantrayate ||  
 ⏏️(tatra) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) 🔵⨀🤟▶️(āmantrati)  
 there | Bhagavān | āyuṣmān | Ānanda | addresses  
@@ -1668,6 +1688,8 @@ accepts | Bhagavān | by silence
 ⏏️(atha) 🚺⨀①🆎(āmra+pāli) 🚹⨀⑥(bhagavat) 🚹⨀③(tūṣṇīṃbhāva) 🚺⨀②(adhivāsanā) 🔽(tvā)(vindati) 🚹⨁②🆎(bhagavat+pāda) 🚻⨀③(śiras) 🔽(tvā)(vandate) 🚹⨀⑥(bhagavat) 🚻⨀⑤(antika) 🚺⨀①🔽(ta)(prakrānta)  
 then | Āmrapālī | of Bhagavān | by silence | acceptance | having understood | two feet of Bhagavān | with the head | having paid homage | of Bhagavān | from the presence | departed  
 Then Āmrapālī, knowing the Bhagavān's consent by his silence, paid homage with her head at the feet of the Bhagavān and departed from the presence of the Bhagavān.
+
+## Section 11: The Licchavis of Vaiśālī
 
 131.1 11.1 aśrauṣur vaiśālakā licchavayaḥ ||  
 🟢⨂🤟⏮(śṛṇoti) ⏏️(vā) 🚹⨂①🆎(na+īśa+alaka) 🚹⨂①(licchavi)  
@@ -1843,6 +1865,8 @@ good | this | vāsiṣṭha (also written vāśiṣṭha) relating or belonging 
 then | or | of Vaiśālī | Licchavis | of Bhagavān | utterance | having delighted in | having rejoiced in | two feet of Bhagavān | with the head | having paid homage | of Bhagavān | from the presence | departed  
 11.27 Then the Licchavis of Vaiśālī, having delighted in and appreciated the Bhagavān's words, paid homage with their heads at the feet of the Bhagavān and departed from the presence of the Bhagavān.
 
+## Section 12: Āmrapālī's Meal and Gift of the Grove
+
 142.1 12.1 athāmrapālis tām eva rātriṃ śuciṃ praṇītaṃ khādanīyabhojanīyaṃ samudānīya kālyam evotthāya āsanakāni prajñapyodakamaṇiṃ pratiṣṭhāpya bhagavato dūtena kālam ārocayati ||  
 ⏏️(atha) 🚺⨀①🆎(āmra+pāli) *️⃣🤟🚺⨀②(tad) ⏏️(eva) 🚺⨀②(rātri) 🚹⨀②(śuci) 🚻⨀②(praṇīta) 🚺⨀⓪🆎(khādanīya+bhojana) *️⃣🤟🚺⨀①(idam) 🔽(ya)(samudānayati) ⏏️(kālyam) ⏏️(eva) 🔽(ya)(uttiṣṭhati) 🚻⨂②(āsanaka) 🔽(ya)(prajñapayati) 🚹⨀②🆎(udaka+maṇi) 🔽(ya)(pratiṣṭhāpayati) 🚹⨀⑥(bhagavat) 🚹⨀③(dūta) 🚹⨀②(kāla) 🟢⨀🤟▶️(ārocayati)  
 then | Āmrapālī | that | very | night | pure | choice | hard and soft food | this | having prepared | at daybreak | indeed | having risen | seats | having arranged | water-pot | having set up | of Bhagavān | by a messenger | time | announces  
@@ -1942,6 +1966,8 @@ the śrāvakas of the Sugata delight in heaven.
 then | Bhagavān | Āmrapālī | with Dharma-related | with a discourse | having instructed | having roused | having inspired | having gladdened | having risen | from the seat | departed  
 12.10 Then the Bhagavān, having instructed, roused, inspired, and gladdened Āmrapālī with a talk on the Dhamma, rose from his seat and departed.
 
+## Section 13: Journey to Veṇugrāmaka
+
 152.1 13.1 tatra bhagavān āyuṣmantam ānandam āmantrayate ||  
 ⏏️(tatra) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) 🔵⨀🤟▶️(āmantrati)  
 there | Bhagavān | āyuṣmān | Ānanda | addresses  
@@ -1996,6 +2022,8 @@ Do not all of you indeed suffer hardship for alms-food."
 ⏏️(evam) 🚹⨂①(bhadanta) ⏏️(iti) *️⃣🤟🚹⨂①(tad) 🚹⨂①(bhikṣu) 🚹⨀⑥(bhagavat) 🔽(ya)(pratiśṛṇoti) ⏏️(yathā) 🚺⨀③🔽(ka)🆎(na+saṃstuti) ?(yathāsaṃlaptikayā) 🚺⨀③🆎(yathā+sampremika) 🚹⨀③🔽(ka)🆎(vaiśālī+samanta+ka) 🚹⨂⑦🆎(vṛji+grāmaka) 🚺⨀②(varṣā) 🚹⨂①🔽(ta)(upagata)  
 thus | Bhadantas | thus | those | bhikṣus | to Bhagavān | having assented | according to | without acquaintance | according to familiarity | according to intimacy | around Vaiśālī | in the villages of Vṛji | rains retreat | entered upon  
 13.10 "So be it, Bhadanta," those bhikṣus replied to the Bhagavān, 13.11 and according to acquaintance, according to familiarity, and according to friendship, they entered the rains retreat in the Vṛji villages around Vaiśālī.
+
+## Section 14: Illness at Veṇugrāmaka and the Island of Self
 
 1.1 14.1 bhagavān tatraiva veṇugrāmake varṣām upagata ānandena bhikṣuṇopasthāyakena ||  
 🚹⨀①(bhagavat) ⏏️(tatra) ⏏️(eva) 🚻⨀⑦🆎(veṇu+grāmaka) 🚺⨀②(varṣā) 🚹⨀①🔽(ta)(upagata) 🚻⨀③(ānandā) 🚹⨀③(bhikṣu) 🚹⨀③(upasthāyaka)  
@@ -2226,6 +2254,8 @@ thus | indeed | bhikṣu | having self as island | becomes | having self as refu
 
 \<Hier im Tib. Uddāna>
 
+## Section 15: At the Cāpāla Shrine
+
 10.1 15.1 tatra bhagavān āyuṣmantam ānandam āmantrayate ||  
 ⏏️(tatra) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) 🔵⨀🤟▶️(āmantrati)  
 there | Bhagavān | āyuṣmān | Ānanda | addresses  
@@ -2284,12 +2314,12 @@ Variegated is Jambudvīpa, and sweet is the life of human beings.
 19.1 15.10 yasya kasyacic catvāra ṛddhipādā āsevitā bhāvitā bahulīkṛtā ākāṃkṣamāṇaḥ sa kalpaṃ vā tiṣṭhet kalpāvaśeṣaṃ vā ||  
 *️⃣🤟🚹⨀⑥(yad) 🚹⨀⑦(kas) 🚹⨀①🆎(na+cit) 🚹⨂①(catur) 🚹⨂①🆎(ṛddhi+pāda) 🚹⨂①🔽(ta)(āsevita) 🚹⨂①🔽(ta)(bhāvita) 🚹⨂①🆎(bahulī+kṛta) 🚹⨀①🔽(māna)(ākāṅkṣamāṇa) *️⃣🤟🚹⨀①(tad) 🚹⨀②(kalpa) ⏏️(vā) 🟢⨀🤟⏯(tiṣṭhati) 🚹⨁②(kalpa) 🚹⨀②🆎(na+śeṣa) ⏏️(vā)  
 by whom | anyone | ever | four | bases of psychic power | cultivated | developed | practised repeatedly | wishing | he | aeon | or | could remain | of an aeon | remainder | or  
-15.10 Whoever has cultivated, developed, and practised repeatedly the four bases of psychic power could, if wishing, remain for an aeon or for the remainder of an aeon.
+15.10 Whoever has cultivated, developed, and repeated frequently the four bases of psychic power could, if wishing, remain for an aeon or for the remainder of an aeon.
 
 19.2 tathāgatasyānanda catvāra ṛddhipādā āsevitā bhāvitā bahulīkṛtāḥ ||  
 🚹⨀⓪🆎(tathāgata+sya+ānanda) 🚹⨂①(catur) 🚹⨂①🆎(ṛddhi+pāda) 🚹⨂①🔽(ta)(āsevita) 🚹⨂①🔽(ta)(bhāvita) 🚹⨂①🆎(bahulī+kṛta)  
 of the Tathāgatasyānanda | four | bases of psychic power | practised | developed | cultivated repeatedly  
-Ānanda, by the Tathāgata the four bases of psychic power have been cultivated, developed, and practised repeatedly.
+Ānanda, by the Tathāgata the four bases of psychic power have been cultivated, developed, and repeated frequently.
 
 19.3 ākāṃkṣamāṇas tathāgataḥ kalpaṃ vā tiṣṭhet kalpāvaśeṣaṃ vā ||  
 🚹⨀①🔽(māna)(ākāṅkṣamāṇa) 🚹⨀①(tathāgata) 🚹⨀②(kalpa) ⏏️(vā) 🟢⨀🤟⏯(tiṣṭhati) 🚹⨁②(kalpa) 🚹⨀②🆎(na+śeṣa) ⏏️(vā)  
@@ -2319,12 +2349,12 @@ Variegated is Jambudvīpa, and sweet is the life of human beings.
 21.3 15.13 yasya kasyacic catvāra ṛddhipādā āsevitā bhāvitā bahulīkṛtā ākāṃkṣamāṇaḥ sa kalpaṃ vā tiṣṭhet kalpāvaśeṣaṃ vā ||  
 *️⃣🤟🚹⨀⑥(yad) 🚹⨀⑦(kas) 🚹⨀①🆎(na+cit) 🚹⨂①(catur) 🚹⨂①🆎(ṛddhi+pāda) 🚹⨂①🔽(ta)(āsevita) 🚹⨂①🔽(ta)(bhāvita) 🚹⨂①🆎(bahulī+kṛta) 🚹⨀①🔽(māna)(ākāṅkṣamāṇa) *️⃣🤟🚹⨀①(tad) 🚹⨀②(kalpa) ⏏️(vā) 🟢⨀🤟⏯(tiṣṭhati) 🚹⨁②(kalpa) 🚹⨀②🆎(na+śeṣa) ⏏️(vā)  
 of whom | of anyone | ever | four | bases of psychic power | practised | developed | cultivated repeatedly | wishing | he | an aeon | or | could remain | of an aeon | the remainder | or  
-15.13 Whoever has cultivated, developed, and practised repeatedly the four bases of psychic power could, if wishing, remain for an aeon or for the remainder of an aeon.
+15.13 Whoever has cultivated, developed, and repeated frequently the four bases of psychic power could, if wishing, remain for an aeon or for the remainder of an aeon.
 
 21.4 tathāgatasyānanda catvāra ṛddhipādā āsevitā bhāvitā bahulīkṛtāḥ ||  
 🚹⨀⓪🆎(tathāgata+sya+ānanda) 🚹⨂①(catur) 🚹⨂①🆎(ṛddhi+pāda) 🚹⨂①🔽(ta)(āsevita) 🚹⨂①🔽(ta)(bhāvita) 🚹⨂①🆎(bahulī+kṛta)  
 of the Tathāgatasyānanda | four | bases of psychic power | practised | developed | cultivated repeatedly  
-Ānanda, by the Tathāgata the four bases of psychic power have been cultivated, developed, and practised repeatedly.
+Ānanda, by the Tathāgata the four bases of psychic power have been cultivated, developed, and repeated frequently.
 
 21.5 ākāṃkṣamāṇas tathāgataḥ kalpaṃ vā tiṣṭhet kalpāvaśeṣaṃ vā ||  
 🚹⨀①🔽(māna)(ākāṅkṣamāṇa) 🚹⨀①(tathāgata) 🚹⨀②(kalpa) ⏏️(vā) 🟢⨀🤟⏯(tiṣṭhati) 🚹⨁②(kalpa) 🚹⨀②🆎(na+śeṣa) ⏏️(vā)  
@@ -2360,6 +2390,8 @@ go, Ānanda, to the root of a certain tree | having resorted to | dwell | let no
 ⏏️(evam) 🚹⨂⓪(bhadanta) ⏏️(iti) 🚹⨀①(āyuṣmat) 🟢⨀🤘↩️(ānandati) 🚹⨀⑥(bhagavat) 🔽(ya)(pratiśṛṇoti) 🚻⨀②🆎(anyatama+vṛkṣa+mūla) 🔽(ya)(niśrayati) 🚹⨀①🔽(ta)(niṣaṇṇa) 🚹⨀④🆎(divā+vihāra)  
 thus | Bhadantā | thus | āyuṣmān | Ānanda | to Bhagavān | having assented | root of a certain tree | having resorted to | sat down | for the day's abiding  
 15.18 "Yes, Bhadanta," āyuṣmān Ānanda assented to the Bhagavān, and sat down at the foot of another tree for the day's abiding.
+
+## Section 16: Māra's Request and Relinquishment of the Life-Force
 
 25.1 16.1 sa māraḥ pāpīyān yena bhagavāṃs tenopasaṃkrāntaḥ ||  
 *️⃣🤟🚹⨀①(tad) 🚹⨀⑤(mār) 🚹⨂②(pāpīya) ⏏️(yena) 🚹⨀①(bhagavat) ⏏️(tena) 🚹⨀①🔽(ta)(upasaṃkrānta)  
@@ -2434,7 +2466,7 @@ well able to refute in accordance with the Dharma rival disputants as they arise
 27.6 alaṃ svasya vādasya paryavadātāro bhikṣavo bhikṣuṇya upāsakā upāsikā vaistārikaṃ ca me brahmacaryaṃ cariṣyanti bahujanyaṃ pṛthubhūtaṃ yāvad devamanuṣyebhyaḥ samyaksaṃprakāśitam ||  
 ⏏️(alam) *️⃣🤟🚹⨀⑥(sva) 🚹⨀⑥(vāda) 🚹⨂①(paryavadātṛ) 🚹⨂①(bhikṣu) 🚺⨂①(bhikṣuṇī) 🚹⨂①(upāsaka) 🚺⨂①(upāsikā) 🚻⨀②(vaistārika) ⏏️(ca) *️⃣👆⚧⨀⑥(asmad) 🚻⨀②🆎(brahma+carya) 🟢⨂🤟⏭(carati) 🚻⨀②🆎(bahu+janya) 🚻⨀②🔽(ta)🆎(pṛthu+bhūta) ⏏️(yāvat) 🚹⨂④(devamanuṣya) 🚻⨀②🆎(samyak+samprakāśita)  
 capable | of their own | of doctrine | clarifiers | bhikṣus | bhikṣuṇīs | upāsakas | upāsikās | widespread | and | my | the optimal life | shall practise | belonging to many people | become extensive | as far as | to gods and humans | properly proclaimed  
-well able to clarify their own doctrine, and so long as they have not practised my brahmacarya so that it is widespread, for many people, extensive, and properly proclaimed to devas and human beings.'
+well able to clarify their own doctrine, and so long as they have not lived my brahmacarya so that it is widespread, for many people, extensive, and properly proclaimed to devas and human beings.'
 
 28.1 16.9 etarhi bhadanta bhagavataḥ śrāvakāḥ paṇḍitā vyaktā medhāvinaḥ ||  
 ⏏️(etarhi) 🚹⨀⓪(bhadanta) 🚹⨀⑥(bhagavat) 🚹⨂①(śrāvaka) 🚹⨂①(paṇḍita) 🚹⨂①(vyakta) 🚹⨂①(medhāvin)  
@@ -2500,6 +2532,8 @@ Relinquishing both comparable and incomparable `saṃbhava` (coming to be), the 
 🚹⨀①🔽(ta)🆎(adhyātma+rata) 🚹⨀①🔽(ta)(samāhita) ⏏️(hi) 🟢⨀🤟↩️(bhinatti) 🚹⨀②(kośa) ⏏️(iva) 🚹⨀①🆎(aṇḍa+saṃbhava)  
 delighting inwardly | focused | indeed | broke | shell | like | coming to be from an egg  
 Delighting internally and focused, he broke the shell indeed like a bird saṃbhava out of an egg.
+
+## Section 17: The Eight Causes of Earthquakes
 
 36.1 17.1 athāyuṣmān ānando yena bhagavāṃs tenopajagāma ||  
 ⏏️(atha) 🚹⨀①(āyuṣmat) 🟢⨀🤘↩️(ānandati) ⏏️(yena) 🚹⨀①(bhagavat) ⏏️(tena) 🟢⨀🤟🔄(upagacchati)  
@@ -2656,6 +2690,8 @@ At that time there is an exceedingly great earthquake, meteors fall, the quarter
 this | eighth | primary cause | eighth | cause | of great | of shaking of the earth  
 17.22 This is the eighth hetu, the eighth pratyaya of a great earthquake."
 
+## Section 18: Ānanda's Request
+
 52.1 18.1 athāyuṣmān ānando bhagavantam idam avocat ||  
 ⏏️(atha) 🚹⨀①(āyuṣmat) 🟢⨀🤘↩️(ānandati) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(idam) 🟢⨀🤟⏮(vakti)  
 then | āyuṣmān | Ānanda | Bhagavān | this | said  
@@ -2684,12 +2720,12 @@ face to face | by me | bhadanta | of Bhagavān | from the presence | heard | fac
 55.2 yasya kasyacic catvāra ṛddhipādā āsevitā bhāvitā bahulīkṛtā ākāṃkṣamāṇaḥ kalpam api tiṣṭhet kalpāvaśeṣam api ||  
 *️⃣🤟🚹⨀⑥(yad) 🚹⨀⑦(kas) 🚹⨀①🆎(na+cit) 🚹⨂①(catur) 🚹⨂①🆎(ṛddhi+pāda) 🚹⨂①🔽(ta)(āsevita) 🚹⨂①🔽(ta)(bhāvita) 🚹⨂①🆎(bahulī+kṛta) 🚹⨀①🔽(māna)(ākāṅkṣamāṇa) 🚹⨀②(kalpa) ⏏️(api) 🟢⨀🤟⏯(tiṣṭhati) 🚹⨁②(kalpa) 🚹⨀②🆎(na+śeṣa) ⏏️(api)  
 of whom | of anyone | soever | four | bases of supernatural power | cultivated | developed | repeatedly practised | wishing | aeon | even | could remain | of an aeon | remainder | even  
-'Whoever has cultivated, developed, and practised repeatedly the four bases of psychic power could, if wishing, remain even for an aeon or even for the remainder of an aeon.'
+'Whoever has cultivated, developed, and repeated frequently the four bases of psychic power could, if wishing, remain even for an aeon or even for the remainder of an aeon.'
 
 56.1 18.5 bhagavato bhadanta catvāra ṛddhipādā āsevitā bhāvitā bahulīkṛtā ākāṃkṣamāṇas tathāgatas kalpaṃ vā tiṣṭhet kalpāvaśeṣaṃ vā ||  
 🚹⨀⑥(bhagavat) 🚹⨀⓪(bhadanta) 🚹⨂①(catur) 🚹⨂①🆎(ṛddhi+pāda) 🚹⨂①🔽(ta)(āsevita) 🚹⨂①🔽(ta)(bhāvita) 🚹⨂①🆎(bahulī+kṛta) 🚹⨀①🔽(māna)(ākāṅkṣamāṇa) 🚹⨀①(tathāgata) 🚹⨀②(kalpa) ⏏️(vā) 🟢⨀🤟⏯(tiṣṭhati) 🚹⨁②(kalpa) 🚹⨀②🆎(na+śeṣa) ⏏️(vā)  
 of Bhagavān | bhadanta | four | bases of supernatural power | cultivated | developed | repeatedly practised | wishing | Tathāgata | aeon | or | could remain | of an aeon | remainder | or  
-18.5 By the Bhagavān, Bhadanta, the four bases of psychic power have been cultivated, developed, and practised repeatedly; if wishing, the Tathāgata could remain for an aeon or for the remainder of an aeon.
+18.5 By the Bhagavān, Bhadanta, the four bases of psychic power have been cultivated, developed, and repeated frequently; if wishing, the Tathāgata could remain for an aeon or for the remainder of an aeon.
 
 57.1 18.6 tiṣṭhatu bhagavān kalpaṃ tiṣṭhatu sugataḥ kalpāvaśeṣam ||  
 🟢⨀🤟⏹(tiṣṭhati) 🚹⨀①(bhagavat) 🚹⨀②(kalpa) 🟢⨀🤟⏹(tiṣṭhati) 🚹⨀①(sugata) 🚹⨁②(kalpa) 🚹⨀②🆎(na+śeṣa)  
@@ -2720,6 +2756,8 @@ good | good | Ānanda
 🚻⨀①🆎(na+sthāna) 🚹⨀①🆎(na+avakāśa) *️⃣🤟🚻⨀①(yad) ?(tahāgatas) *️⃣🤟🚺⨀②(tad) 🚺⨀②(vāc) 🟢⨀🤟⏯(bhāṣate) *️⃣🤟🚺⨀①(yad) 🟢⨀🤟⏯(asti) 🚺⨀①🔽(ya)🆎(dvaidha+vipākya)  
 impossibility | absence of opportunity | that | Tathāgata | that | speech | would speak | which | would be | having a twofold result  
 It is impossible and there is no occasion that the Tathāgata would speak speech that could have a double outcome.
+
+## Section 19: Final Assembly at Vaiśālī
 
 61.1 19.1 gaccha tvam ānanda yāvanto bhikṣavaś cāpālaṃ caityam upaniśritya viharanti tān sarvān upasthānaśālāyāṃ sannipātaya ||  
 🟢⨀🤘⏹(gacchati) *️⃣🤘⚧⨀①(yuṣmad) 🚹⨀⓪(ānanda) 🚹⨂①(yāvat) 🚹⨂①(bhikṣu) 🚹⨀②🆎(cāpa+āla) 🚻⨀②(caitya) 🔽(ya)(upaniśrayati) 🟢⨂🤟▶️(viharati) *️⃣🤟🚹⨂②(tad) *️⃣🤟🚹⨂②(sarva) 🚺⨀⑦🆎(upasthāna+śālā) 🟢⨀🤘⏹(saṃnipātayati)  
@@ -2796,6 +2834,8 @@ namely | four | applications of awareness | four | right exertions | four | base
 these | those | teachings | for welfare in the visible life | conduce | as before | up to | of gods and humans  
 19.10 These are those teachings that conduce to welfare in this visible life, as before, and so forth up to of devas and human beings."
 
+## Section 20: Leaving Vaiśālī
+
 66.1 20.1 tatra bhagavān āyuṣmantam ānandam āmantrayate ||  
 ⏏️(tatra) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) 🔵⨀🤟▶️(āmantrati)  
 there | Bhagavān | āyuṣmān | Ānanda | addresses  
@@ -2870,6 +2910,8 @@ No more will the Sugata, the Buddha, come to Vaiśālī.
 🚻⨀④(nirvāṇa) 🚹⨀①🔽(ta)(prayāta) *️⃣🤟🚹⨀①(idam) 🚹⨂⑥(malla) 🚻⨀⑦(upavartana)  
 for extinguishment | set out | this | of Mallas | in Upavartana  
 He has set out for nirvāṇa in the park of the Mallas.
+
+## Section 21: At Kuṣṭhagrāmaka and the Villages
 
 73.1 21.1 atha bhagavān vṛjiṣu janapadeṣu caryāṃ caraṅ kuṣṭhagrāmakam anuprāptaḥ kuṣṭhagrāmake viharaty uttareṇa grāmasya śiṃśapāvane ||  
 ⏏️(atha) 🚹⨀①(bhagavat) 🚹⨀①🆎(vṛji+ṣa) 🚹⨂⑦🆎(jana+pada) 🚺⨀②(caryā) ⏏️(ca) 🚹⨀①🆎(na+raṅg) 🚹⨀②(kuṣṭhagrāmaka) 🚹⨀①(anuprāpta) 🚹⨀⑦(kuṣṭhagrāmaka) 🟢⨀🤟▶️(viharati) ⏏️(uttareṇa) 🚹⨀⑥(grāma) 🚻⨀⑦🆎(śiṃśapā+vana)  
@@ -2957,6 +2999,8 @@ there | Bhagavān | bhikṣus | addresses
 thus | these | bhikṣavaḥ | virtues | as before | up to | not | other | after this | existent | I understand  
 21.9 "Thus are these śīlas, bhikṣavaḥ," as before, and so forth up to, "I know no further `bhāva` (existent) beyond this."
 
+## Section 22: Three Causes of a Great Earthquake
+
 78.1 22.1 tena khalu samayena mahāpṛthivīcālaś cābhūd ulkāpātā diśodāhā antarīkṣe devadundubhayo 'bhinadanti ||  
 *️⃣🤟🚹⨀③(tad) ⏏️(khalu) 🚹⨀③(samaya) 🚹⨀①🆎(mahā+pṛthivī+cāla) ⏏️(ca) 🟢⨀🤟⏮(bhavati) 🚹⨂①🆎(ulkā+pāta) 🚹⨂①🆎(diśas+dāha) 🚻⨀⑦(antarīkṣa) 🚹⨂①🆎(deva+dundubhi) 🟢⨂🤟▶️(abhinadati)  
 at that | indeed | at time | great shaking of earth | and | occurred | falls of meteors | burnings of directions | in sky | drums of gods | resound  
@@ -3027,6 +3071,8 @@ At that time there is an exceedingly great earthquake, meteors fall, the quarter
 this | third | primary cause | third | cause | of great | of shaking of earth  
 22.13 This is the third hetu, the third pratyaya of a great earthquake."
 
+## Section 23: The Eight Assemblies
+
 81.2 23.1 athāyuṣmān ānando bhagavantam idam avocat ||  
 ⏏️(atha) 🚹⨀①(āyuṣmat) 🟢⨀🤘↩️(ānandati) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(idam) 🟢⨀🤟⏮(vakti)  
 then | āyuṣmān | Ānanda | Bhagavān | this | said  
@@ -3096,6 +3142,8 @@ thus | also | assembly of brahmins | assembly of householders | assembly of wand
 ⏏️(evam) 🚹⨂①🔽(ta)🆎(āścarya+adbhutadharma+samanvāgata) 🚹⨂①(tathāgata) 🚹⨂①(arhat) 🚹⨂①(samyaksaṃbuddha)  
 thus | endowed with wonderful and marvellous qualities | Tathāgatas | arhats | Samyaksaṃbuddhas  
 23.8 Thus Tathāgatas, arhats, Samyaksaṃbuddhas are endowed with astonishing and marvellous qualities."
+
+## Section 24: The Four Great References
 
 85.1 24.1 tatra bhagavān āyuṣmantam ānandam āmantrayate ||  
 ⏏️(tatra) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) 🔵⨀🤟▶️(āmantrati)  
@@ -3417,6 +3465,8 @@ thus | indeed | Ānanda | by bhikṣus | by those relying on sūtrāntas | to be
 Sondertext | I | ST | I  
 Sondertext I ST.I. <CT 417ff.>.
 
+## Section 25: Journey to Rāmagrāmaka (Sondertext I)
+
 105.1 25.1 ST.I tatra bhagavān āyuṣmantam ānadam āmantrayate ||  
 ?(ST) ⏏️(i) ⏏️(tatra) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(ānada) 🔵⨀🤟▶️(āmantrati)  
 ST | I | there | Bhagavān | āyuṣmān | Ānanda | addresses  
@@ -3475,7 +3525,7 @@ for... aeons he will not go to a bad destination; having run on and cycled throu
 105.12 dharmacaritena keśaśmaśrūṇy avatārya kāṣāyāṇi vastrāṇy ācchādya samyag eva śraddhayāgārād anagārikāṃ pravrajya pratyekāṃ bodhiṃ sākṣīkariṣyati ||  
 🚻⨀③🆎(dharma+carita) 🚻⨂②🆎(keśa+śmaśru) 🔽(ya)(avatārayati) 🚻⨂②(kāṣāya) 🚻⨂②(vastra) 🟢⨀🤘⏮(ācchyati) ⏏️(adya) ⏏️(samyak) ⏏️(eva) 🚻⨀⑤🆎(śraddha+agāra) 🚺⨀②🆎(na+agārikā) 🔽(ya)(pravrajati) 🚺⨀②(pratyeka) 🚺⨀②(bodhi) *️⃣🤟🚹⨀①(tad) 🚹⨀⑦🆎(akṣīka+riṣi+anta)  
 by practice of Dharma | hair and beard | having shaved off | ochre | garments | having put on | (part of ācchādya) | rightly | indeed | with confidence from the home | homelessness | having gone forth | solitary | awakening | directly | will realise  
-through practising the Dharma, having shaved off hair and beard, having put on ochre robes, having indeed properly gone forth in `śraddhā` (confidence) from the household life into homelessness, he will directly realise solitary bodhi.
+through living by the Dharma, having shaved off hair and beard, having put on ochre robes, having indeed properly gone forth in `śraddhā` (confidence) from the household life into homelessness, he will directly realise solitary bodhi.
 
 105.13 25.6 ST.I viṣṇudvīpe ānanda śubhākṛtsno nāma brāhmaṇaḥ prativasati ||  
 ?(ST) ⏏️(i) 🚻⨀⑦🆎(viṣṇu+dvīpa) 🚹⨀⓪(ānanda) 🚺⨀①(śubha) 🚹⨀①🆎(na+kṛtsna) ⏏️(nāma) 🚹⨀①(brāhmaṇa) 🟢⨀🤟▶️(prativasati)  
@@ -3683,6 +3733,8 @@ far shore of qualities | to reach
 To reach the far shore of their qualities.
 
 <25.24 uddānam | Cf. Bl. 185 R 6: .. calakalpā viṣṇudvīpaṃ kapilavastu + rājagṛhaṃ paścimaṃ jñeyam rāmaś ca ro>
+
+## Section 26: Cunda's Meal at Pāpā
 
 130.1 26.1 tatra bhagavān āyuṣmantam ānandam āmantrayate ||  
 ⏏️(tatra) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) 🔵⨀🤟▶️(āmantrati)  
@@ -3971,6 +4023,8 @@ From the destruction of passion, hatred, and delusion comes complete coolness.
 
 \<Hier im Tib. Uddāna>
 
+## Section 27: Journey to Kuśinagarī and the River Kukusthā
+
 154.1 27.1 tatra bhagavān āyuṣmantam ānandam āmantrayate ||  
 ⏏️(tatra) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) 🔵⨀🤟▶️(āmantrati)  
 there | Bhagavān | āyuṣmān | Ānanda | addresses  
@@ -4085,6 +4139,8 @@ then | Bhagavān | with that | with water in the bowl | two feet | washes | face
 ⏏️(atas) 🚹⨀①🔽(ta)(viśrānta) 🚹⨀①(sukhita) 🔽(ya)(uttiṣṭhati) 🟢⨀🤟↩️(niṣīdati) 🚹⨀②(paryaṅka) 🔽(ya)(ābhujati) 🚹⨀②(ṛju) 🚹⨀②(kāya) 🔽(ya)(praṇidadhāti) 🚻⨀②(pratimukha) 🚺⨀②(smṛti) 🔽(ya)(upasthāpayati)  
 from that | rested | at ease | having risen | sat down | cross-legged posture | having folded | upright | body | having set | in front | awareness | having established  
 Then, rested and at ease, he rose and sat down, folding his legs crosswise, setting his body straight, and establishing smṛti before him.
+
+## Section 28: Putkasa and the Golden Cloths
 
 1.1 28.1 tena khalu samayena putkaso mallamahāmātras tatraivādhvapratipannaḥ ||  
 *️⃣🤟🚹⨀③(tad) ⏏️(khalu) 🚹⨀③(samaya) 🚹⨀①(putkasa) 🚹⨀①🆎(malla+mahā+mātra) 🚹⨀①🔽(ta)🆎(tatra+eva+adhvan+pratipanna)  
@@ -4471,6 +4527,8 @@ On the night in which a bodhisattva fully awakens to unsurpassed samyaksaṃbodh
 these | two | primary causes | two | causes | of such | of radiance of skin and colour | for manifestation  
 These are the two hetus, the two pratyayas for the manifestation of this sort of radiance of skin-complexion."
 
+## Section 29: Crossing the Hiraṇyavatī and Cunda's Offering
+
 22.1 29.1 tatra bhagavān āyuṣmantam ānandam āmantrayate ||  
 ⏏️(tatra) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) 🔵⨀🤟▶️(āmantrati)  
 there | Bhagavān | āyuṣmān | Ānanda | addresses  
@@ -4565,6 +4623,8 @@ Chanda | Ānanda | bhikṣu | of me | after the passing | with the highest penal
 🚹⨀③🆎(brahma+daṇḍa) 🚹⨀①🔽(ta)(tarjita) ⏏️(ced) 🚹⨀②🆎(vipratisāra+vaśa) 🔵⨀🤟⏭(āpadyate) ⏏️(tathā) 🚹⨀①🔽(ta)🆎(na+saṃvigna) ⏏️(ca) 🚹⨁①🆎(kātyāyana+avavāda+ina) 🚹⨀①🆎(na+vāditavya)  
 with the highest penalty | censured | if | sway of remorse | will come under | thus | deeply moved | and | with the admonition to Kātyāyana | to be admonished  
 If, disciplined with the highest penalty, he falls under the sway of remorse and is thus stirred, he is to be instructed with the instruction to Kātyāyana."
+
+## Section 30: Between the Hiraṇyavatī and Kuśinagarī
 
 28.1 30.1 tatra bhagavān āyuṣmantam ānandam āmantrayate ||  
 ⏏️(tatra) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) 🔵⨀🤟▶️(āmantrati)  
@@ -4851,6 +4911,8 @@ m | here | hearing of dharma | by the Jina | taught
 🚻⨀①(stu)  
 stu  
 ...may it be.
+
+## Section 31: The Mallas and the Great Boulder (Sondertext II)
 
 31\. = Sondertext II ST.II \<CT 136ff.>
 
@@ -5880,6 +5942,8 @@ Having received the fruitful teaching with respect, that assembly for the most p
 ST | II | then | Bhagavān | that | assembly | inclined to Buddha | sloping toward Dharma | tending toward Saṃgha | having established and risen | from seat | departed  
 Then the Bhagavān, having established that assembly as slanting towards the Buddha, sloping towards the teaching, and inclining towards the community, rose from his seat and departed.
 
+## Section 32: Lying Between the Twin Śāla Trees
+
 119.1 32.1 tatra bhagavān āyuṣmantam ānandam āmantrayate ||  
 ⏏️(tatra) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) 🔵⨀🤟▶️(āmantrati)  
 there | Bhagavān | āyuṣmān | Ānanda | addresses  
@@ -6166,6 +6230,8 @@ The assembly of upāsikās is indeed unsatisfied with hearing the teaching from 
 yet | Ānanda | bhikṣu | silent | becomes  
 and yet the bhikṣu Ānanda falls silent."
 
+## Section 33: Ānanda's Question About Kuśinagarī
+
 135.1 33.1 athāyuṣmān ānando bhagavatā saṃharṣito bhagavantam idam avocat ||  
 ⏏️(atha) 🚹⨀①(āyuṣmat) 🟢⨀🤘↩️(ānandati) 🚹⨀③(bhagavat) 🚹⨀①🔽(ta)(saṃharṣita) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(idam) 🟢⨀🤟⏮(vakti)  
 then | āyuṣmān | Ānanda | by Bhagavān | gladdened | Bhagavān | this | said  
@@ -6191,7 +6257,7 @@ do not | you | Ānanda | Kuśinagarī | petty town | consider | jungle town | or
 that | from what | from primary cause  
 For what hetu?"
 
-# Mahāparinirvāṇasūtra 1.1
+## Section 34: Kuśāvatī and King Mahāsudarśana
 
 1.1 34.1 bhūtapūrvam ānanda kuśinagarī kuśāvatī nāma rājadhānī babhūva ||  
 🚻⨀②🆎(bhūta+pūrva) 🚹⨀⓪(ānanda) 🚺⨀①🆎(kuśi+nagarī) 🚺⨀①🆎(kuśa+āvat) ⏏️(nāma) 🚺⨀①🆎(rāja+dhānī) 🟢⨀🤟🔄(bhavati)  
@@ -7417,6 +7483,8 @@ Cut off is the guide to bhava.
 exhausted | cycle of rebirth of birth | there is not | now | appearing again  
 Exhausted is the saṃsāra of jāti; now there is no punarbhava. 89.1.
 
+## Section 35: Upamāna and the Assembled Deities
+
 89.1 35.1 tena khalu samayenāyuṣmān upamāno bhagavataḥ purastāt sthito 'bhūd bhagavantaṃ vījayan ||  
 *️⃣🤟🚹⨀③(tad) ⏏️(khalu) 🚹⨀③(samaya) 🚹⨀①(āyuṣmat) 🚹⨀①🔽(māna)(upamāna) 🚹⨀⑥(bhagavat) ⏏️(purastāt) 🚹⨀①🔽(ta)(sthita) 🟢⨀🤟⏮(bhavati) 🚹⨀②(bhagavat) 🚹⨀①🔽(at)🆎(vīja+yat)  
 at that | indeed | at time | āyuṣmān | Upamāna | of Bhagavān | in front | standing | was | Bhagavān | fanning  
@@ -7481,6 +7549,8 @@ how many | bhadanta | Bhagavān | deities | perceives
 ⏏️(yāvat) 🚹⨀⓪(ānanda) 🚺⨀①🆎(kuśi+nagarī) ⏏️(yāvat) 🚺⨀①(nadī) 🚺⨀①(hiraṇyavatī) ⏏️(yāvat) 🚻⨀①🆎(yamakaśāla+vana) ⏏️(yāvat) 🚹⨂⑥(malla) 🚹⨀②🆎(makuṭa+bandhana) 🚻⨀①(caitya) ⏏️(atra) ⏏️(antarā) 🚻⨂①(dvādaśan) 🚻⨂①(yojana) ⏏️(sāmantakena) ⏏️(nāsti) 🚻⨀①(kiṃcid) 🚺⨂①🆎(mahā+śakya+mahā+śakya) *️⃣🤟🚺⨂③(idam) 🚺⨂③🔽(tā)(devatā) 🚻⨀①🆎(na+sphuṭa) 🚻⨀①🔽(anīya)(spharaṇīya) ⏏️(antatas) 🚻⨀①🆎(daṇḍa+koṭi+viṣṭambha+na+mātra) ⏏️(api)  
 as far as | Ānanda | Kuśinagarī | as far as | river | Hiraṇyavatī | as far as | Yamakaśālavana | as far as | of the Mallas | Makuṭabandhana | shrine | here | between | twelve | yojanas | all around | there is not | Kiṃcid | by very mighty | by these | by deities | unpervaded | to be pervaded | even as little as | merely the support of a staff tip | even  
 35.9 "From Kuśinagarī, Ānanda, and so forth up to the river Hiraṇyavatī, and so forth up to the twin śāla grove, and so forth up to the Makuṭabandhana shrine of the Mallas, in between for twelve yojanas all around, there is not anything left unpervaded that could be pervaded by deities of great power and very great power, not even as much as the tip of a staff could rest upon." 92.1.
+
+## Section 36: Funeral Honours and Stūpas
 
 92.1 36.1 athāyuṣmān ānando bhagavantam idam avocat ||  
 ⏏️(atha) 🚹⨀①(āyuṣmat) 🟢⨀🤘↩️(ānandati) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(idam) 🟢⨀🤟⏮(bravīti)  
@@ -7565,7 +7635,7 @@ Six hundred years after my final extinguishment, Ānanda, the teaching will have
 94.1 saptamavarṣaśataparinirvṛtasya me ānanda pratipattisārakaṃ śāsanaṃ bhaviṣyati Hs.103.3: + + + + + + + + + + paṇḍitā bhaviṣyaṃti te ca abhidharma avalokayiṣyaṃti anyatīrthikānāṃ nigrahāya ||  
 🚹⨀⑥🆎(saptama+varṣa+śata+parinirvṛta) *️⃣👆⚧⨀⑥(asmad) 🚹⨀⓪(ānanda) 🚻⨀①🆎(pratipatti+sāraka) 🚻⨀①(śāsana) 🟢⨀🤟⏭(bhavati) ?(Hs) : 🚹⨂①(paṇḍita) 🟢⨂🤟⏭(bhavati) *️⃣🤟🚹⨂①(tad) ⏏️(ca) 🚹⨀①(abhidharma) 🟢⨂🤟⏭(avalokayati) 🚹⨂⑥🆎(anya+tīrthika) 🚹⨀④(nigraha)  
 of one who has attained final extinguishment in the seventh century | of me | Ānanda | having practice as essence | teaching | will be | manuscript | : | learned | will be | they | and | abhidharma | will examine | of followers of other sects | for refutation  
-Seven hundred years after my final extinguishment, Ānanda, the teaching will have practice as its essence. Hs.103.3:... they will be learned, and they will examine the Abhidharma for the refutation of outsiders.
+Seven hundred years after my final extinguishment, Ānanda, the teaching will have conduct as its essence. Hs.103.3:... they will be learned, and they will examine the Abhidharma for the refutation of outsiders.
 
 94.2 aṣṭamavarṣaśataparinirvṛta Hs.103.4: sya me ānanda + + + + sārakaṃ śāsanaṃ bhaviṣyati śrāvakāś cānyonyāghātacittā bhaviṣyaṃti sakhilacittā aprasannacittā muṣṭasmṛtaya amaitrī Hs.103.5: + + + + + + + + + + + viṣyaṃti ||  
 🚹⨀①🆎(aṣṭama+varṣa+śata+parinirvṛta) ?(Hs) : 🚹⨀①(sya) *️⃣👆⚧⨀⑥(asmad) 🚹⨀⓪(ānanda) 🚻⨀①(sāraka) 🚻⨀①(śāsana) 🟢⨀🤟⏭(bhavati) 🚹⨂①(śrāvaka) ⏏️(ca) 🚹⨂①🆎(anyonya+āghāta+citta) 🟢⨂🤟⏭(bhavati) 🚹⨂①🆎(sa+khila+citta) 🚹⨂①🆎(na+prasanna+citta) 🚺⨂①🆎(muṣṭa+smṛti) 🚺⨀①🆎(na+maitrī) ?(Hs) : 🟢⨂🤟▶️(viṣyati)  
@@ -7581,6 +7651,8 @@ Nine hundred years after my final extinguishment, Ānanda, the teaching will hav
 *️⃣🤟🚻⨀③(tad) ⏏️(ca) 🚺⨀②(jīvikā) 🟢⨂🤟⏭(kalpayati) 🚹⨂①🔽(tara)🆎(kṣipra+tara) ⏏️(ca) 🟢⨂🤟⏭(bhavati) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚹⨂①🔽(ta)🆎(āmiṣa+pratisaṃyukta) 🚹⨀①🆎(daśama+varṣa+śata+parinirvṛta) ?(Hs) : ?(ṣyati) *️⃣🤟🚹⨂①(yad) *️⃣🤟🚹⨂①(idam) 🚹⨂①(sūtrānta) 🚹⨂①(gambhīra) 🚹⨂①(gambhīrārtha) 🚹⨂①(lokottara) 🚹⨂①🔽(ta)🆎(buddha+bhāṣita) 🚺⨀①🔽(tā)(śunyatā) 🚺⨀①🔽(tā)(aśunyatā) 🚹⨂①🔽(ta)🆎(na+pratisaṃyukta) ⏏️🆎(tad+yathā) 🚻⨀①(sūtra) 🚻⨀①(geya) ?(Hs) : 🚹⨂①🆎(iti+vṛttaka+jātaka+vaipulya+adbhutadharma+pada+īśa) 🔽(tvā)(riṇakti) 🚹⨀②🆎(anya+kathārāma+anuyoga) 🚹⨂①🔽(ta)(anuyukta) 🟢⨂🤟⏭(viharati) ⏏️🆎(tad+yathā) 🚹⨀①(rājaka) ?(Hs) : 🚺⨀⑦🆎(yuddha+kathā) 🚺⨀⑦🆎(anna+kathā) 🚺⨀⑦🆎(pāna+kathā) 🚺⨀⑦🆎(vastra+kathā) 🚺⨀⑦🆎(vīthī+kathā) 🚺⨀⑦🆎(vaiśya+kathā) 🚺⨀⑦🆎(loka+ākhyāna+kathā) 🚺⨀①(ku) *️⃣👆⚧⨀②(asmad) 🚺⨀①🆎(ākhyāna+kathā) ?(Hs) : 🚺⨀⑦🆎(jana+pada+mahā+mātra+ākhyāna+kathā) ⏏️(iti) 🚺⨀①(evaṃrūpa) *️⃣🤟🚺⨂⑦(idam) 🚺⨂⑦(kathā) ?(rātrindivaṃś) 🚻⨀②(citta) 🚹⨀⑦🆎(ap+hira+misi+anta) ?(riñciṣyaṃti) 🚻⨀②(pratisaṃlayana) ?(Hs) : 🚹⨀②(anuyoga) 🚹⨀②🔽(ta)(anuyukta) ⏏️(tasmāt) ⏏️(tarhi) 🟢⨀🤟🔄(andati) ⏏️(evam) 🚻⨀①🔽(tavya)(śikṣitavya)  
 by that | and | livelihood | will make | more hasty | and | will be | which | namely | connected with material gain | completely extinguished for the tenth hundredth year | [manuscript] | : | [fragment] | which | these | discourses | profound | of profound meaning | beyond the world | spoken by the Buddha | emptiness | emptiness | connected with | namely | discourse | mixed prose and verse | [manuscript] | : | sayings, birth stories, expanded texts, marvellous phenomena, and instructions | having abandoned | devotion to delight in other talk | devoted to | will dwell | namely | of kings | [manuscript] | : | in talk of war | in talk of food | in talk of drink | in talk of clothing | in talk of streets | in talk of merchants | in talk of tales of the world | [part of kurma] | [part of kurma] | talk of tales | [manuscript] | : | in talk of tales of country districts and great ministers | thus | in such | in these | in talks | day and night | mind | will delight | will abandon | seclusion | [manuscript] | : | devotion | devoted | therefore | then | Ānanda | thus | to be trained  
 and by that they will make their living, and they will be swifter, namely connected with material gain. One thousand years after my final extinguishment, Hs.104.1:... will..., those discourses which are profound, of profound meaning, supramundane, spoken by the Buddha, connected with emptiness of emptiness, namely: discourse, mixed prose and verse,... Hs.104.2:... tales of the past, birth-stories, extensive teachings, marvellous things, and instructions—having abandoned these, they will dwell devoted to the pursuit of delight in other talk, namely: talk of kings,... Hs.104.3:... talk of war, talk of food, talk of drink, talk of clothing, talk of streets, talk of merchants, talk of world-tales, talk of tortoise-tales,... Hs.104.4:... talk of tales of districts and chief ministers—in such kinds of talk day and night they will delight their cittas, they will abandon seclusion... Hs.104.5:... devoted to the pursuit. Therefore, Ānanda, you should train thus. 95.1.
+
+## Section 37: Summoning the Mallas of Kuśinagarī
 
 95.1 37.1 gacchānanda kauśināgarāṇāṃ mallānām ārocaya ||  
 🚹⨀①🆎(gaccha+ānanda) ?(kauśināgarāṇāṃ) 🚹⨂⑥(malla) 🟢⨀🤘⏹(ārocayati)  
@@ -7626,6 +7698,8 @@ Today, Vāsiṣṭhas, in the middle watch of the night, your Śāstṛ's final 
 *️⃣🤟🚻⨀①(yad) *️⃣🤘⚧⨂⑥(yuṣmad) 🚻⨀①🔽(ya)(kṛtya) ⏏️(vā) 🚻⨀①🔽(anīya)(karaṇīya) ⏏️(vā) *️⃣🤟🚻⨀②(tad) 🟢⨂🤘⏹(karoti) *️⃣👆⚧⨀②(asmad) *️⃣🤘⚧⨂④(yuṣmad) ⏏️(paścāt) 🚹⨀①(vipratisāra) 🟢⨀🤟⏭(bhavati) ⏏️(katham) ⏏️(idānīm) *️⃣👆⚧⨂⑥(asmad) 🚻⨀⑦🆎(grāma+kṣetra) 🚹⨀①(śāstṛ) 🚹⨀①(parinirvṛta) *️⃣🤟🚹⨀⑥(yad) *️⃣👆⚧⨂①(asmad) 🚻⨀④(darśana) 🚺⨀④🆎(pūjā+ādhikārika) ⏏️(na) 🚹⨂①🔽(ta)(samupakrānta)  
 whatever | of you | to be done | or | to be performed | or | that | do | let not | to you | afterwards | remorse | will be | how | now | of us | in the village field | Śāstṛ | completely extinguished | of whom | we | for seeing | for paying homage | not | approached  
 37.8 Whatever duty or task you have, do that, lest you have regret afterwards: 'How is it that now our Śāstṛ attained final extinguishment in our village kṣetra, whom we did not approach to see and to perform honours?'" 100.1.
+
+## Section 38: The Mallas Pay Homage
 
 100.1 38.1 evam iti kauśināgarā mallā āyuṣmantam ānandaṃ pratiśrutya saputradārāḥ sadāsīdāsakarmakarapauruṣeyāḥ samitrāmātyajñātisālohitāḥ kuśinagaryā niṣkramya yena yamakaśālavanaṃ tenopajagmuḥ ||  
 ⏏️(evam) ⏏️(iti) ?(kauśināgarā) 🚹⨂①(malla) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) 🔽(ya)(pratiśṛṇoti) 🚹⨂①🆎(sa+putra+dāra) ⏏️(sadā) 🟢⨀🤘⏹(āsīdati) 🚹⨂①🆎(asan+karmakara+pauruṣeya) 🚹⨂①🆎(sa+mitra+amātya+jñāti+sālohita) 🚺⨀⑤🆎(kuśi+nagarī) 🔽(ya)(niṣkrāmati) ⏏️(yena) 🚻⨀①🆎(yamakaśāla+vana) ⏏️(tena) 🟢⨂🤟🔄(upagacchati)  
@@ -7707,7 +7781,11 @@ And moreover, before the middle watch had passed, āyuṣmān Ānanda had those 
 then | of Kuśinagarī | Mallas | of Bhagavān | what was spoken | having delighted in | having rejoiced in | the two feet of Bhagavān | with the head | having paid homage | of Bhagavān | from the presence | departed  
 38.9 Then the Kauśināgara Mallas, having rejoiced in and approved of what was spoken by Bhagavān, and having paid homage with their heads at the feet of Bhagavān, departed from Bhagavān's presence. 103.1.
 
+## Section 39: Tibetan–Chinese Special Text
+
 39\. Tibetisch-chinesischer Sondertext
+
+## Section 40: Subhadra, the Last Disciple
 
 103.1 40.1 tena khalu samayena kuśinagaryāṃ subhadraḥ parivrājakaḥ prativasati jīrṇo vṛddho mahallakaḥ ||  
 *️⃣🤟🚹⨀③(tad) ⏏️(khalu) 🚹⨀③(samaya) 🚺⨀⑦🆎(kuśi+nagarī) 🚹⨀①(subhadra) 🚹⨀①(parivrājaka) 🟢⨀🤟▶️(prativasati) 🚹⨀①(jīrṇa) 🚹⨀①🔽(ta)(vṛddha) 🚹⨀①(mahallaka)  
@@ -8136,6 +8214,8 @@ namely | discourse | mixed prose and verse | exposition | verses, inspired utter
 these | those | teachings | for welfare in the visible world | conduce | as before | up to | of gods and humans  
 These are those teachings that conduce to welfare in this visible Dhamma, as before, and so forth up to: of devas and human beings."
 
+## Section 41: Final Instructions and the Four Pilgrimage Sites
+
 1.1 41.1 syāt khalu yuṣmākaṃ bhikṣavo mamātyayāt ||  
 🟢⨀🤟⏯(asti) ⏏️(khalu) *️⃣🤘⚧⨂⑥(yuṣmad) 🚹⨂⓪(bhikṣu) *️⃣👆⚧⨀⑥(asmad) 🚹⨀⑤🔽(ya)(ātyaya)  
 might be | indeed | to you | bhikṣavo | of me | after the passing  
@@ -8295,6 +8375,8 @@ Here the Bhagavān attained final nirvāṇa in the dhātu of nirvāṇa with no
 ⏏️(atra) ⏏️(antarā) *️⃣🤟🚹⨂①(yad) *️⃣🤟🚹⨂①(kaścit) 🚹⨂①🆎(prasanna+citta) *️⃣👆⚧⨀⑥(asmad) ⏏️(antike) 🚹⨀②(kāla) 🟢⨂🤟⏭(karoti) *️⃣🤟🚹⨂①(sarva) *️⃣🤟🚹⨂①(tad) 🚹⨂①(svargopaga) *️⃣🤟🚹⨂①(yad) *️⃣🤟🚹⨂①(kaścit) 🚹⨂①🆎(sopadhi+śeṣa)  
 here | meanwhile | who | any | of serene mind | of me | in reference to | time | they will make | all | they | going to heaven | who | any | with remainder of basis  
 41.14 Meanwhile, whoever with a clear citta shall pass away in my presence, all of them who still have a remainder of substrate will go to heaven.
+
+## Section 42: Final Admonition and Attainment of Final Extinguishment
 
 11.1 42.1 tatra bhagavān bhikṣūn āmantrayate ||  
 ⏏️(tatra) 🚹⨀①(bhagavat) 🚹⨂②(bhikṣu) 🔵⨀🤟▶️(āmantrati)  
@@ -8541,6 +8623,8 @@ upon complete extinguishment as immediate antecedent | of the Buddhe | of Bhagav
 or | vigour  
 43
 
+## Section 43: Tibetan–Chinese Special Text VI
+
 25.2 43 ist ein in der Sanskritversion nicht üeberlieferter tibetisch-chinesischer Sondertext Nr. VI, in dem berichtet wird, wie König Ajātaśatru von Magadha mit Hilfe eines Gemäldes vom Tode des Buddha in Kenntnis gesetzt wird.  
 ?(ist) ?(ein) 🚹⨀①(idh) 🚹⨀①(de) ?(Sanskritversion) ?(nicht) ?(eberlieferter) ?(tibetisch-chinesischer) ?(Sondertext) ?(Nr) ⏏️(vi) , 🚹⨀①(idh) ?(dem) ?(berichtet) ?(wird) , ?(wie) 🚹⨀①(c) 🚹⨀①(nij) 🚻⨀①🆎(na+jāta+śatru) ?(von) 🚹⨀①🆎(maga+dha) 🚺⨀①(mit) ?(Hilfe) ?(eines) ?(Gem) ?(ldes) ?(vom) 🚹⨀⑦(toda) 🚹⨀①(de) 🚹⨀①(buddha) 🚹⨀①(idh) ?(Kenntnis) ?(gesetzt) ?(wird)  
 is | a | in | the | Sanskrit version | not | transmitted | Tibetan-Chinese | special text | no. | VI | , | in | which | reported | is | , | how | king | king | Ajātaśatru | of | Magadha | with | the help | of a | painting | painting | of the | death | of the | Buddha | into | knowledge | placed | is  
@@ -8550,6 +8634,8 @@ Section 43 is a Tibetan-Chinese special text No. VI not preserved in the Sanskri
 ?(Siehe) ?(unten) ?(S)  
 see | below | p.  
 See below pp. 490-494.
+
+## Section 44: Verses on the Final Extinguishment
 
 26.1 44.1 samanantaraparinirvṛte buddhe bhagavaty ubhau yamakaśālavanasya drumottamau tathāgatasya siṃhaśayyāṃ śālapuṣpair avākiratām ||  
 🚹⨀⑦🔽(ta)🆎(samanantara+parinirvṛta) 🚹⨀⑦(buddha) 🚹⨀⑦(bhagavat) *️⃣🤟🚹⨁①(ubha) 🚹⨀①🆎(yamakaśālavana+sya) 🚹⨁①🆎(druma+uttama) 🚹⨀⑥(tathāgata) 🚺⨀②🆎(siṃha+śayyā) 🚻⨂③🆎(śāla+puṣpa) 🟢⨁🤟↩️(avakirati)  
@@ -8748,6 +8834,8 @@ Some, raising their arms, cry aloud, as previously, and so forth up to 'This pos
 that | indeed | night | āyuṣmān | unceased | āyuṣmān | and | Ānanda | for the most part | with dharma | with analytical discourse | passed | spent  
 44.21 Indeed, āyuṣmān Aniruddha and āyuṣmān Ānanda spent that night mostly in lawful discourse settling the Dhamma.
 
+## Section 45: Announcing the Passing to the Mallas
+
 43.1 45.1 athāyuṣmān aniruddha āyuṣmantam ānandam āmantrayate ||  
 ⏏️(atha) 🚹⨀①(āyuṣmat) 🚹⨀①🔽(ta)🆎(na+niruddha) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) 🔵⨀🤟▶️(āmantrati)  
 then | āyuṣmān | unceased | āyuṣmān | Ānanda | addresses  
@@ -8858,6 +8946,8 @@ previously | indeed | to us | declared by Bhagavān | from all | from desired | 
 whence | this | obtainable | that | that | born | come to be | made | constructed | felt | contingently | arisen | of the nature of exhaustion | of the nature of decay | of the nature of passing away | fading away | of the nature | of the nature of cessation | of the nature of disintegration | not | breaks apart | not this | possibility | exists  
 How could it be obtained that whatever is born, come into being, made, saṃskṛta, felt, contingently coarisen, subject to wasting away, subject to decay, subject to vibhava, subject to fading of passion, subject to nirodha, subject to dissolution, should not break up? This possibility does not exist."
 
+## Section 46: Six Days of Homage
+
 50.1 46.1 atha kauśināgarā mallā yāvat kuśinagaryāṃ gandhaṃ mālyaṃ puṣpaṃ dhūpaṃ vādyaṃ tat sarvaṃ samudānīya saputradārāḥ sadāsīdāsapauruṣeyāḥ samitrāmātyajñātisālohitāḥ kuśinagaryā niṣkramya yena yamakaśālavanaṃ tenopajagmuḥ ||  
 ⏏️(atha) ?(kauśināgarā) 🚹⨂①(malla) ⏏️(yāvat) 🚺⨀⑦🆎(kuśi+nagarī) 🚻⨀②(gandha) 🚻⨀②(mālya) 🚹⨀②(puṣpa) 🚹⨀②(dhūpa) 🚻⨀②(vādya) *️⃣🤟🚻⨀②(tad) *️⃣🤟🚻⨀②(sarva) 🔽(ya)(samudānayati) 🚹⨂①🆎(sa+putra+dāra) 🚹⨂①🆎(sa+dāsī+dāsa+pauruṣeya) 🚹⨂①🆎(sa+mitra+amātya+jñāti+sālohita) 🚺⨀⑤🆎(kuśi+nagarī) 🔽(ya)(niṣkrāmati) ⏏️(yena) 🚻⨀①🆎(yamakaśāla+vana) ⏏️(tena) 🟢⨂🤟🔄(upagacchati)  
 then | of Kuśinagarī | Mallas | as much as | in Kuśinagarī | fragrance | garland | flower | incense | music | that | all | having gathered together | with sons and wives | with female servants, male servants and attendants | with friends, counsellors, kinsmen and blood relatives | from Kuśinagarī | having gone forth | where | Yamakaśālavana | there | approached  
@@ -8917,6 +9007,8 @@ thus | indeed | vāsiṣṭha (also written vāśiṣṭha) relating or belongin
 ⏏️(atas) *️⃣🤟🚻⨀⑦(uttara) 🚹⨀⑥(tathāgata) 🚹⨀⑥(arhat) 🚹⨀⑥(samyaksaṃbuddha)  
 than this | even more | of a Tathāgata | of a arhataḥ | of a Samyaksaṃbuddha  
 even beyond that for a Tathāgata, arhataḥ, Samyaksaṃbuddha."
+
+## Section 47: Preparing the Funeral Procession
 
 54.1 47.1 athānyataraḥ kauśināgaro malla āyuṣmantam ānandam idam avocat ||  
 ⏏️(atha) *️⃣🤟🚹⨀①(anyatara) ?(kauśināgaro) 🚹⨀①(malla) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) *️⃣🤟🚻⨀②(idam) 🟢⨀🤟⏮(vakti)  
@@ -9113,6 +9205,8 @@ we put aside | we | human | musical instruments | with divine | with musical ins
 they put aside | of Kuśinagarī | Mallas | human | musical instruments | with divine | with perfumes | with garlands | with flowers | with incenses | with musical instruments | of the Bhagavān | body | honouring | revering | doing | respecting | venerating | by the western | by the gate of the city | Kuśinagarī | having brought into | through the very middle | having carried around | by the eastern | by the gate of the city | having brought out | of the Mallas | at Makuṭabandhana | at the shrine | they set down  
 47.23 The Mallas of Kuśinagarī put aside human musical instruments, and honouring, revering, respecting, and worshipping the body of the Bhagavān with divine perfumes, garlands, flowers, incense, and music, having brought it into Kuśinagarī by the western city gate, having carried it through the very middle, and having taken it out by the eastern city gate, they set it down at the Makuṭabandhana shrine of the Mallas.
 
+## Section 48: Mahākāśyapa Learns of the Passing
+
 68.1 48.1 tena khalu samayena kuśinagarī divyair mandārakaiḥ puṣpair jānumātreṇaughena sphuṭā babhūva ||  
 *️⃣🤟🚹⨀③(tad) ⏏️(khalu) 🚹⨀③(samaya) 🚺⨀①🆎(kuśi+nagarī) 🚹⨂③(divya) 🚹⨂③🆎(manda+araka) 🚹⨂③(puṣpa) 🚹⨀③🆎(jānu+mātra) 🚹⨀③(ogha) 🚺⨀①(sphuṭa) 🟢⨀🤟🔄(bhavati)  
 at that | indeed | at the time | Kuśinagarī | with divine | with mandāraka | with flowers | with knee-deep | with a flood | covered | became  
@@ -9277,6 +9371,8 @@ quickly | quickly | āyuṣmanto | bhikṣavaḥ | let them press on
 🚹⨀⑥(bhagavat) 🚻⨀②(śarīra) 🚻⨀②🔽(ta)🆎(na+vigopita) 🔽(tum)(paśyati) 🟢⨂👆▶️(gacchati)  
 of Bhagavān | body | intact | to see | we go  
 we are going to see the intact body of the Bhagavān."
+
+## Section 49: Mahākāśyapa's Arrival and the Cremation
 
 80.1 49.1 atha kauśināgarā mallā bhagavataḥ śarīraṃ vihataiḥ karpāsair veṣṭayitvā pañcabhir yugaśatair veṣṭayitvā tailapūrṇāyām ayodroṇyāṃ prakṣipyānyayāyodroṇyā pracchādya sarvagandhakāṣṭhaiś citāṃ citvā prajvālayitukāmā na śaknuvanti prajvālayitum ||  
 ⏏️(atha) ?(kauśināgarā) 🚹⨂①(malla) 🚹⨀⑥(bhagavat) 🚻⨀②(śarīra) 🚻⨂③🔽(ta)(vihata) 🚻⨂③(karpāsa) 🔽(tvā)(veṣṭayati) 🚻⨂③(pañcan) 🚻⨂③🆎(yuga+śata) 🔽(tvā)(veṣṭayati) 🚺⨀⑦🔽(ta)🆎(taila+pūrṇa) 🚺⨀⑦🆎(ayas+droṇī) 🔽(ya)(prakṣipyati) *️⃣🤟🚺⨀③(anya) 🚹⨀①(āya) 🚺⨀③(droṇī) ⏏️(pracchādya) 🚻⨂③🆎(sarva+gandha+kāṣṭha) 🚺⨀②(citā) 🔽(tvā)(cinoti) ?(prajvālayitukāmā) ⏏️(na) 🟢⨂🤟▶️(śaknoti) 🔽(tum)(prajvalayati)  
@@ -9462,6 +9558,8 @@ There four trees appeared: a kāñcana tree, a wood-apple, a holy fig, and a clu
 ⏏️(atha) ?(kauśināgarā) 🚹⨂①(malla) *️⃣🤟🚻⨂②(tad) 🚻⨂①(asthi) 🚻⨀⑦(sauvarṇa) 🚻⨀⑦(kumbha) 🔽(ya)(prakṣipyati) 🚺⨀⑦(sauvarṇa) 🚺⨀⑦(śivikā) 🔽(ya)(āropayati) 🚻⨂③(gandha) 🚻⨂③(mālya) 🚹⨂③(puṣpa) 🚹⨂③(dhūpa) 🚻⨂③(vādya) 🚹⨂①🔽(at)🆎(sat+kurvat) 🚻⨀①🆎(guru+kuru) ⏏️(antaḥ) 🚹⨂①🔽(at)(mānayat) 🚹⨂①🔽(at)(pūjayat) 🚻⨀②(nagara) 🔽(ya)(praveśayati) *️⃣🤟🚻⨀⑦(tad) 🚻⨀⑦🆎(agra+āgāra) 🚻⨀⓪🆎(mahā+maṇḍala) 🔽(ya)(upanikṣipati) 🚻⨂③(gandha) 🚻⨂③(mālya) 🚹⨂③(puṣpa) 🚹⨂③(dhūpa) 🚻⨂③(vādya) 🚹⨀⑤(satkṛ) 🚻⨀①(vanti) 🚻⨀①🆎(guru+kuru) ⏏️(anti) 🟢⨂🤟▶️(mānati) 🟢⨂🤟▶️(pūjayati)  
 then | of Kuśinagarī | Mallas | those | bones | in a golden | in an urn | having placed | on a golden | on a palanquin | having placed upon | with scents | with garlands | with flowers | with incense | with music | honouring | revering | — | respecting | venerating | city | having brought into | in that | in the chief hall | in the great pavilion | having deposited | with scents | with garlands | with flowers | with incense | with music | honour | — | revere | — | respect | venerate  
 49.26 Then the Mallas of Kuśinagarī, having placed those bones in a golden urn and raised it onto a golden palanquin, honouring, revering, respecting, and worshipping it with perfumes, garlands, flowers, incense, and music, brought it into the city, set it down in that chief hall, the great pavilion, and honoured, revered, respected, and worshipped it with perfumes, garlands, flowers, incense, and music.
+
+## Section 50: Claims to the Relics
 
 93.1 50.1 aśrauṣuḥ pāpīyakā mallāḥ ||  
 🟢⨂🤟⏮(śṛṇoti) 🚹⨂①(pāpīyaka) 🚹⨂①(malla)  
@@ -9732,6 +9830,8 @@ so | let be | of Kuśinagarī | Mallas | having replied | of kings | host | troo
 ⏏️(yāvat) 🚹⨂①(pāpīyaka) 🚹⨂①(malla) 🚹⨂①(calakalpaka) 🚹⨂①(bulaka) 🚹⨀①🆎(viṣṇu+dvīpi+yakan) 🚹⨂①(brāhmaṇa) 🚺⨀②(rā) 🚺⨀②(agra) 🚹⨂①🔽(ka)(īyaka) 🚺⨀③(krauḍa) ⏏️(vā) 🚹⨂①🆎(na+īśa+alaka) 🚹⨂①(licchavi) *️⃣🤟🚺⨀①(kim) 🚹⨀⑤🆎(apilava+asta) 🚹⨂①🔽(ya)(śākya) 🚹⨀①(varṣākāra) ⏏️(ca) 🚹⨀①🆎(magadha+mahā+mātra) 🚹⨀②🆎(catur+aṅga) 🚹⨀②🆎(bala+kāya) 🔽(ya)(saṃnāhayati) 🚹⨀②🆎(hastika+āya) 🚹⨀⑦(aśvaka) 🚹⨀②🆎(ratha+kāya) 🚹⨀②🆎(patti+kāya) ?(kauśināgarāṇāṃ) 🚹⨂⑥(malla) ⏏️(purastāt) 🚹⨀④(saṃgrāma) 🚹⨂①🔽(ta)(vyūḍha) ⏏️(tāvat) ?(kauśināgarā) 🚹⨂①(malla) ?(malllikā) 🚹⨂①🆎(malla+kumāra) ⏏️(ca) 🚹⨀②🆎(catur+aṅga) 🚹⨀②🆎(bala+kāya) 🔽(ya)(saṃnāhayati) 🚹⨀②🆎(hastika+āya) 🚹⨀⑦(aśvaka) 🚹⨀②🆎(ratha+kāya) 🚹⨀②🆎(patti+kāya) ⏏️(bahis) 🚺⨀⑤(nagarī) 🚹⨀⑥(śatru) 🚹⨀⑥🆎(saptaka+bala+kāya) ⏏️(purastāt) 🚹⨀④(saṃgrāma) ⏏️(api) 🚹⨂①🔽(ta)(vyūḍha)  
 as soon as | of Pāpīyaka | Mallas | of Calakalpaka | Bulakas | of Viṣṇudvīpa | brāhmaṇas | Rāma- | -grāma- | inhabitants | Krauḍyas | Vai- | of Vaiśālī | Licchavis | Kā- | of Kapilavastu | Śākyas | Varṣākāra | and | chief minister of Magadha | four-limbed | body of an army | having marshalled | corps of elephants | corps of horses | corps of chariots | corps of infantry | of Kuśinagarī | of the Mallas | in front of | for battle | arrayed | so | of Kuśinagarī | Mallas | Malla women | Malla youths | and | four-limbed | body of an army | having marshalled | corps of elephants | corps of horses | corps of chariots | corps of infantry | outside | of the city | of the enemy | of the sevenfold body of armies | in front of | for battle | also | arrayed  
 50.25 While Pāpīyaka Mallas, Calakalpaka Bulakas, the brāhmaṇas of Viṣṇudvīpa, the Krauḍyas of Rāmagrāma, the Licchavis of Vaiśālī, the Śākyas of Kapilavastu, and Varṣākāra, the chief minister of Magadha, having equipped a fourfold army—an elephant force, a cavalry force, a chariot force, and an infantry force—were drawn up for battle in front of the Mallas of Kuśinagarī, 50.26 meanwhile the Mallas of Kuśinagarī, the Malla women, and the Malla youths, having equipped a fourfold army—an elephant force, a cavalry force, a chariot force, and an infantry force—were also drawn up for battle outside the city in front of the sevenfold army of the enemy.
+
+## Section 51: Division of the Relics and the Stūpas
 
 99.1 51.1 tena khalu samayena dhūmrasagotro brāhmaṇas tasyāṃ ca pariṣadi sanniṣaṇṇo 'bhūt sannipatitaḥ ||  
 *️⃣🤟🚹⨀③(tad) ⏏️(khalu) 🚹⨀③(samaya) 🚹⨀①🆎(dhūmra+sa+gotra) 🚹⨀①(brāhmaṇa) *️⃣🤟🚺⨀⑦(tad) ⏏️(ca) 🚺⨀⑦(pariṣad) 🚹⨀①🔽(ta)(sanniṣaṇṇa) 🟢⨀🤟⏮(bhavati) 🚹⨀①🔽(ta)(sannipatita)  

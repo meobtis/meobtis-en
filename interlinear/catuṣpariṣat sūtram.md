@@ -34,12 +34,12 @@ technical_details:
 discourse of the four assemblies  
 The Sūtra of the Four Assemblies
 
-## Section E
+## Section E: The Night of Awakening
 
 2.1 bodhisattvo bhagavān urubilvāyāṃ vihāraṃ nadyā nairañjanāyāstīre bodhimūle sātatyakārī nipako bodhipākṣikeṣu dharmeṣu bhāvanāyogam anuyuktoviharati |  
 🚹⨀①(bodhisattva) 🚹⨀①(bhagavat) 🚺⨀⑦(urubilvā) 🚹⨀②(vihāra) 🚺⨀⑥(nadī) 🚺⨀⑥(nairañjanā) 🚻⨀⑦(tīra) 🚻⨀⑦🆎(bodhi+mūla) 🚹⨀①🆎(sātatya+kārin) 🚹⨀①(nipaka) 🚹⨂⑦🆎(bodhi+pākṣika) 🚹⨂⑦(dharma) 🚹⨀②🆎(bhāvanā+yoga) 🚹⨀①🔽(ta)(anuyukta) 🟢⨀🤟▶️(viharati)  
 bodhisattva | Bhagavān | in Urubilvā | dwelling | of the river | of Nairañjanā | on the bank | at the root of awakening | acting with perseverance | prudent | in those conducive to awakening | in qualities | practice of cultivation | devoted | dwells  
-The bodhisattva Bhagavān, dwelling at Urubilvā on the bank of the river Nairañjanā at the root of `bodhi` (awakening), acting continuously and prudently, dwells devoted to the practice of cultivation in the qualities pertaining to bodhi.
+The bodhisattva Bhagavān, dwelling at Urubilvā on the bank of the river Nairañjanā at the root of `bodhi` (awakening), acting continuously and prudently, dwells devoted to cultivation in the qualities pertaining to bodhi.
 
 2.2 sa rātryāḥ prathame yāme ṛddhiviṣayajñānasākṣīkriyāyā abhijñāyāṃ cittaṃ abhinirnāmayatyanekavidham ṛddhiviṣayaṃ pratyanubhavati |  
 *️⃣🤟🚹⨀①(tad) 🚺⨀⑥(rātri) 🚹⨀⑦(prathama) 🚹⨀⑦(yāma) 🚺⨀⑥🆎(ṛddhi+viṣaya+jñāna+sākṣi+kriyā) 🚺⨀⑦(abhijñā) 🚻⨀②(citta) 🟢⨀🤟▶️(abhinirnāmayati) 🚹⨀②🆎(aneka+vidha) 🚹⨀②🆎(ṛddhi+viṣaya) 🟢⨀🤟▶️(pratyanubhavati)  
@@ -74,7 +74,7 @@ Even these moon and sun, so greatly powerful, of such great might, he touches an
 2.8 iti bodhisattvo bhagavān uruvilvāyāṃ viharaṃ nadyā nairañjanāyāstīre bodhimūle sātatyakārī nipako bodhipākṣikeṣū dharmeṣu bhāvanāyogam anuyukto viharaṃ rātryāḥ prathame yāme anekavidham ṛddhiviṣayaṃ pratyanubhavati |  
 ⏏️(iti) 🚹⨀①(bodhisattva) 🚹⨀①(bhagavat) 🚺⨀⑦(uruvilvā) 🚹⨀①🔽(at)(viharat) 🚺⨀⑥(nadī) 🚺⨀⑥(nairañjanā) 🚻⨀⑦(tīra) 🚻⨀⑦🆎(bodhi+mūla) 🚹⨀①🆎(sātatya+kārin) 🚹⨀①(nipaka) 🚹⨂⑦🆎(bodhi+pākṣika) 🚹⨂⑦(dharma) 🚹⨀②🆎(bhāvanā+yoga) 🚹⨀①🔽(ta)(anuyukta) 🚹⨀①🔽(at)(viharat) 🚺⨀⑥(rātri) 🚹⨀⑦(prathama) 🚹⨀⑦(yāma) 🚹⨀②🆎(na+eka+vidha) 🚹⨀②🆎(ṛddhi+viṣaya) 🟢⨀🤟▶️(pratyanubhavati)  
 thus | bodhisattva | Bhagavān | in Uruvilvā | dwelling | of the river | of Nairañjanā | on the bank | at the root of awakening | acting with perseverance | prudent | in those conducive to awakening | in qualities | practice of cultivation | devoted | dwelling | of the night | in the first | in the watch | manifold | range of psychic power | experiences  
-Thus the bodhisattva Bhagavān, dwelling at Uruvilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to the practice of cultivation in the qualities pertaining to bodhi, experiences the manifold domain of extraordinary abilities in the first watch of the night.
+Thus the bodhisattva Bhagavān, dwelling at Uruvilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to cultivation in the qualities pertaining to bodhi, experiences the manifold domain of extraordinary abilities in the first watch of the night.
 
 2.9 atha bodhisattvo bhagavān uruvilvāyāṃ viharaṃ pūrvavad yāvad anuyukto viharati |  
 ⏏️(atha) 🚹⨀①(bodhisattva) 🚹⨀①(bhagavat) 🚺⨀⑦(uruvilvā) 🚹⨀①🔽(at)(viharat) ⏏️(pūrvavat) ⏏️(yāvat) 🚹⨀①🔽(ta)(anuyukta) 🟢⨀🤟▶️(viharati)  
@@ -94,7 +94,7 @@ Namely, he recollects one `jāti` (birth), two, three, four, and so forth up to 
 2.12 iti bodhisattvo bhagavāṃ uruvilvāyāṃ viharaṃ nadyā nairañjanāyāstīre bodhimūle sātatyakārī nipako bodhipākṣikeṣu dharmeṣu bhāvanāyogam anuyukto viharaṃ rātryāḥ prathame yāme pūrvenivāsaṃ samanusmarati |  
 ⏏️(iti) 🚹⨀①(bodhisattva) 🚹⨀①(bhagavat) 🚺⨀⑦(uruvilvā) 🚹⨀①🔽(at)(viharat) 🚺⨀⑥(nadī) 🚺⨀⑥(nairañjanā) 🚻⨀⑦(tīra) 🚻⨀⑦🆎(bodhi+mūla) 🚹⨀①🆎(sātatya+kārin) 🚹⨀①(nipaka) 🚹⨂⑦🆎(bodhi+pākṣika) 🚹⨂⑦(dharma) 🚹⨀②🆎(bhāvanā+yoga) 🚹⨀①🔽(ta)(anuyukta) 🚹⨀①🔽(at)(viharat) 🚺⨀⑥(rātri) 🚹⨀⑦(prathama) 🚹⨀⑦(yāma) 🚹⨀②🆎(pūrve+nivāsa) 🟢⨀🤟▶️(samanusmarati)  
 thus | bodhisattva | Bhagavān | in Uruvilvā | dwelling | of the river | of Nairañjanā | on the bank | at the root of awakening | acting with perseverance | prudent | in those conducive to awakening | in qualities | practice of cultivation | devoted | dwelling | of the night | in the first | in the watch | former abode | recollects  
-Thus the bodhisattva Bhagavān, dwelling at Uruvilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to the practice of cultivation in the qualities pertaining to bodhi, recollects past abodes in the first watch of the night.
+Thus the bodhisattva Bhagavān, dwelling at Uruvilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to cultivation in the qualities pertaining to bodhi, recollects past abodes in the first watch of the night.
 
 2.13 atha bodhisattvo bhagavān uruvilvāyāṃ viharaṃ pūrvavad yāvad anuyukto viharati |  
 ⏏️(atha) 🚹⨀①(bodhisattva) 🚹⨀①(bhagavat) 🚺⨀⑦(uruvilvā) 🚹⨀①🔽(at)(viharat) ⏏️(pūrvavat) ⏏️(yāvat) 🚹⨀①🔽(ta)(anuyukta) 🟢⨀🤟▶️(viharati)  
@@ -111,7 +111,7 @@ In the middle watch of the night, he directs his citta to the abhijñā of the d
 2.15 iti bodhisattvo bhagavān uruvilvāyāṃ viharaṃ nadyā nairañjanāyāstīre bodhimūle sātatyakārī nipako bodhipākṣikeṣu dharmeṣu bhāvanāyogam anuyukto viharaṃ rātryā madhyame yāme divyaśrotrajñānaṃ pratyanubhavati |  
 ⏏️(iti) 🚹⨀①(bodhisattva) 🚹⨀①(bhagavat) 🚺⨀⑦(uruvilvā) 🚹⨀①🔽(at)(viharat) 🚺⨀⑥(nadī) 🚺⨀⑥(nairañjanā) 🚻⨀⑦(tīra) 🚻⨀⑦🆎(bodhi+mūla) 🚹⨀①🆎(sātatya+kārin) 🚹⨀①(nipaka) 🚹⨂⑦🆎(bodhi+pākṣika) 🚹⨂⑦(dharma) 🚹⨀②🆎(bhāvanā+yoga) 🚹⨀①🔽(ta)(anuyukta) 🚹⨀①🔽(at)(viharat) 🚺⨀⑥(rātri) 🚹⨀⑦(madhyama) 🚹⨀⑦(yāma) 🚻⨀②🆎(divya+śrotra+jñāna) 🟢⨀🤟▶️(pratyanubhavati)  
 thus | bodhisattva | Bhagavān | in Uruvilvā | dwelling | of the river | of Nairañjanā | on the bank | at the root of awakening | acting with perseverance | prudent | in those conducive to awakening | in qualities | practice of cultivation | devoted | dwelling | of the night | in the middle | in the watch | knowledge of the divine ear | experiences  
-Thus the bodhisattva Bhagavān, dwelling at Uruvilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to the practice of cultivation in the qualities pertaining to bodhi, experiences the jñāna of the celestial ear in the middle watch of the night.
+Thus the bodhisattva Bhagavān, dwelling at Uruvilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to cultivation in the qualities pertaining to bodhi, experiences the jñāna of the celestial ear in the middle watch of the night.
 
 2.16 atha bodhisattvo bhagavān uruvilvāyāṃ viharaṃ pūrvavad yāvad anuyukto viharati |  
 ⏏️(atha) 🚹⨀①(bodhisattva) 🚹⨀①(bhagavat) 🚺⨀⑦(uruvilvā) 🚹⨀①🔽(at)(viharat) ⏏️(pūrvavat) ⏏️(yāvat) 🚹⨀①🔽(ta)(anuyukta) 🟢⨀🤟▶️(viharati)  
@@ -130,18 +130,18 @@ With the purified celestial eye that surpasses the human, he sees `sattva` (bein
 
 2.19 itīme bhavantaḥ sattvāḥ kāyaduścaritena samanvāgatā vāṅmanoduścaritena samanvāgatā āryāṇām apavādakā mithyādṛṣṭayo mithyādṛṣṭikarmadharmasamādānahetostaddhetostatpratyayaṃ kāyasya bhedāt paraṃ maraṇād apāyadurgativinipātam narakeṣūpapadyante |  
 ⏏️(iti) *️⃣🤟🚹⨂①(idam) 🚹⨂①(bhavat) 🚹⨂①(sattva) 🚻⨀③🔽(ta)🆎(kāya+duścarita) 🚹⨂①🔽(ta)(samanvāgata) 🚻⨀③🆎(vāc+manas+duścarita) 🚹⨂①🔽(ta)(samanvāgata) 🚹⨂⑥(ārya) 🚹⨂①(apavādaka) 🚹⨂①🆎(mithyā+dṛṣṭi) 🚹⨀⑤🆎(mithyā+dṛṣṭi+karman+dharma+samādāna+hetu) 🚹⨀⑤🆎(tad+hetu) ⏏️(tatpratyayam) 🚹⨀⑥(kāya) 🚹⨀⑤(bheda) ⏏️(param) 🚻⨀⑤(maraṇa) 🚹⨀②🆎(apāya+durgati+vinipāta) 🚹⨂⑦(naraka) 🔵⨂🤟▶️(upapadyate)  
-thus | these | worthy | beings | with bodily misconduct | endowed | with misconduct of speech and mind | endowed | of the ārya | revilers | holders of wrong view | because of the primary cause of undertaking the actions and practices of wrong view | because of that primary cause | with that cause | of the body | from breakup | after | from death | state of loss, bad destination, downfall | in hells | re-arise  
-Thus: these worthy sattvas endowed with misconduct of body, endowed with misconduct of speech and mind, revilers of the `āryas` (liberated ones), holders of wrong `dṛṣṭi` (view), because of the `hetu` (primary cause) of undertaking `karman` (actions) and practices of wrong dṛṣṭi, with that as hetu and with that as cause, upon the breakup of the body, after death, rearise in a place of deprivation, a bad destination, a downfall, in the hells.
+thus | these | worthy | beings | with bodily misconduct | endowed | with misconduct of speech and mind | endowed | of the ārya | revilers | holders of wrong view | because of the primary cause of undertaking the actions and observances of wrong view | because of that primary cause | with that cause | of the body | from breakup | after | from death | state of loss, bad destination, downfall | in hells | re-arise  
+Thus: these worthy sattvas endowed with misconduct of body, endowed with misconduct of speech and mind, revilers of the `āryas` (liberated ones), holders of wrong `dṛṣṭi` (view), because of the `hetu` (primary cause) of undertaking `karman` (actions) and observances of wrong dṛṣṭi, with that as hetu and with that as cause, upon the breakup of the body, after death, rearise in a place of deprivation, a bad destination, a downfall, in the hells.
 
 2.20 ime vā punarbhavantaḥ sattvāḥ kāyasucaritena samanvāgatā vāṅmanaḥsucaritena samanvāgatā āryāṇām anapavādakāḥ samyagdṛṣṭayaḥ samyagdṛṣṭikarmadharmasamādānahetostaddhetostatpratyayaṃ kāyasya bhedāt sugatau svargaloke deveṣūpapadyante |  
 *️⃣🤟🚹⨂①(idam) ⏏️(vā) ⏏️(punar) 🚹⨂①(bhavat) 🚹⨂①(sattva) 🚻⨀③🆎(kāya+sucarita) 🚹⨂①🔽(ta)(samanvāgata) 🚻⨀③🆎(vāc+manas+sucarita) 🚹⨂①🔽(ta)(samanvāgata) 🚹⨂⑥(ārya) 🚹⨂①🆎(na+apavādaka) 🚹⨂①🆎(samyak+dṛṣṭi) 🚹⨀⑤🆎(samyak+dṛṣṭi+karman+dharma+samādāna+hetu) 🚹⨀⑤🆎(tad+hetu) ⏏️(tatpratyayam) 🚹⨀⑥(kāya) 🚹⨀⑤(bheda) 🚺⨀⑦(sugati) 🚹⨀⑦🆎(svarga+loka) 🚹⨂⑦(deva) 🔵⨂🤟▶️(upapadyate)  
-these | or | on the other hand | worthy | beings | with bodily good conduct | endowed | with good conduct of speech and mind | endowed | of the ārya | not reviling | holders of right view | because of the primary cause of undertaking the actions and practices of right view | because of that primary cause | with that cause | of the body | from breakup | in a good destination | in the heavenly world | among the devas | re-arise  
-Or again, these worthy sattvas endowed with good conduct of body, endowed with good conduct of speech and mind, not revilers of the āryas, holders of `samyagdṛṣṭi` (right view), because of the hetu of undertaking karmans and practices of right dṛṣṭi, with that as hetu and with that as cause, upon the breakup of the body, rearise in a good destination, in the heavenly loka, among the devas.
+these | or | on the other hand | worthy | beings | with bodily good conduct | endowed | with good conduct of speech and mind | endowed | of the ārya | not reviling | holders of right view | because of the primary cause of undertaking the actions and observances of right view | because of that primary cause | with that cause | of the body | from breakup | in a good destination | in the heavenly world | among the devas | re-arise  
+Or again, these worthy sattvas endowed with good conduct of body, endowed with good conduct of speech and mind, not revilers of the āryas, holders of `samyagdṛṣṭi` (right view), because of the hetu of undertaking karmans and observances of right dṛṣṭi, with that as hetu and with that as cause, upon the breakup of the body, rearise in a good destination, in the heavenly loka, among the devas.
 
 2.21 iti bodhisattvo bhagavān urubilvāyāṃ viharaṃ nadyā nairaṃjanāyāstire bodhimūle sātatyakārī nipako bodhipakṣikeṣu dharmeṣu bhāvanāyogama anuyukto viharaṃ rātryā madhyame yāme divyacakṣurjñānaṃ pratyanubhavati|  
 ⏏️(iti) 🚹⨀①(bodhisattva) 🚹⨀①(bhagavat) 🚺⨀⑦(urubilvā) 🚹⨀①🔽(at)(viharat) 🚺⨀⑥(nadī) 🚺⨀⑥(nairañjanā) 🚻⨀⑦(tīra) 🚻⨀⑦🆎(bodhi+mūla) 🚹⨀①🆎(sātatya+kārin) 🚹⨀①(nipaka) 🚹⨂⑦🆎(bodhi+pakṣika) 🚹⨂⑦(dharma) 🚹⨀②🆎(bhāvanā+yoga) 🚹⨀①🔽(ta)(anuyukta) 🚹⨀①🔽(at)(viharat) 🚺⨀⑥(rātri) 🚹⨀⑦(madhyama) 🚹⨀⑦(yāma) 🚻⨀②🆎(divya+cakṣus+jñāna) 🟢⨀🤟▶️(pratyanubhavati)  
 thus | bodhisattva | Bhagavān | in Urubilvā | dwelling | of the river | of Nairañjanā | on the bank | at the root of awakening | acting with perseverance | prudent | in those conducive to awakening | in qualities | practice of cultivation | devoted | dwelling | of the night | in the middle | in the watch | knowledge of the divine eye | experiences  
-Thus the bodhisattva Bhagavān, dwelling at Urubilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to the practice of cultivation in the qualities pertaining to bodhi, experiences the jñāna of the celestial eye in the middle watch of the night.
+Thus the bodhisattva Bhagavān, dwelling at Urubilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to cultivation in the qualities pertaining to bodhi, experiences the jñāna of the celestial eye in the middle watch of the night.
 
 2.22 atha bodhisattvo bhagavān urubilvāyāṃ viharaṃ pūrvavad yavad anuyukto viharati|  
 ⏏️(atha) 🚹⨀①(bodhisattva) 🚹⨀①(bhagavat) 🚺⨀⑦(urubilvā) 🚹⨀①🔽(at)(viharat) ⏏️(pūrvavat) ⏏️(yāvat) 🚹⨀①🔽(ta)(anuyukta) 🟢⨀🤟▶️(viharati)  
@@ -171,7 +171,7 @@ Agitated, not agitated, unquieted, quieted, focused, unfocused, uncultivated, cu
 3.2 iti bodhisattvo bhagavān urubilvāyāṃ viharaṃ nadyā nairaṃjanāyāstire bodhimūle sātatyakārī nipako bodhipakṣikeṣu dharmeṣu bhāvanāyogam anuyukto viharaṃ rātryāḥ paścime yāmecetaḥparyāyajñānaṃ pratyanubhavati|  
 ⏏️(iti) 🚹⨀①(bodhisattva) 🚹⨀①(bhagavat) 🚺⨀⑦(urubilvā) 🚹⨀①🔽(at)(viharat) 🚺⨀⑥(nadī) 🚺⨀⑥(nairañjanā) 🚻⨀⑦(tīra) 🚻⨀⑦🆎(bodhi+mūla) 🚹⨀①🆎(sātatya+kārin) 🚹⨀①(nipaka) 🚹⨂⑦🆎(bodhi+pakṣika) 🚹⨂⑦(dharma) 🚺⨀①(bhāvanā) 🚹⨀②(yoga) 🚹⨀①🔽(ta)(anuyukta) 🚹⨀①🔽(at)(viharat) 🚺⨀⑥(rātri) 🚹⨀⑦(paścima) 🚹⨀⑦(yāma) 🚻⨀②🆎(cetas+paryāya+jñāna) 🟢⨀🤟▶️(pratyanubhavati)  
 thus | bodhisattva | Bhagavān | in Urubilvā | dwelling | of the river | of Nairañjanā | on the bank | at the root of awakening | acting with perseverance | prudent | in those conducive to awakening | in qualities | cultivation | practice | devoted | dwelling | of the night | in the last | in the watch | knowledge of the ways of mind | experiences  
-Thus the bodhisattva Bhagavān, dwelling at Urubilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to the practice of cultivation in the qualities pertaining to bodhi, experiences the jñāna of the ways of others' minds in the last watch of the night.
+Thus the bodhisattva Bhagavān, dwelling at Urubilvā on the bank of the river Nairañjanā at the root of bodhi, acting continuously and prudently, dwelling devoted to cultivation in the qualities pertaining to bodhi, experiences the jñāna of the ways of others' minds in the last watch of the night.
 
 3.3 atha bodhisattvo bhagavān urubilvāyāṃ viharaṃ pūrvavad yāvad anuyukto viharati|  
 ⏏️(atha) 🚹⨀①(bodhisattva) 🚹⨀①(bhagavat) 🚺⨀⑦(urubilvā) 🚹⨀①🔽(at)(viharat) ⏏️(pūrvavat) ⏏️(yāvat) 🚹⨀①🔽(ta)(anuyukta) 🟢⨀🤟▶️(viharati)  
@@ -223,7 +223,7 @@ exhausted | my | birth | lived | the optimal life | done | what is to be done | 
 thus | Bhagavān | in Urubilvā | dwelling | of the river | of Nairañjanā | on the bank | at the root of awakening | having done what was to be done | having accomplished the duty | having fully awakened to awakening | component of fire | attained  
 Thus Bhagavān, dwelling at Urubilvā on the bank of the river Nairañjanā at the root of bodhi, having accomplished what was to be accomplished, having done what had to be done, having fully awakened to bodhi, entered into the fire `dhātu` (component).
 
-## Section 1
+## Section 1: Praise by Two Brahmā Deities
 
 ### 1.1
 
@@ -399,7 +399,7 @@ from the complete destruction of all `saṃskāra` (mental constructions),
 from the thorough knowledge of all acquisitions,  
 they do not come to `punarbhava` (appearing again).
 
-## Section 2
+## Section 2: The Merchants Tripusa and Bhallika
 
 ### 2.1
 
@@ -547,7 +547,7 @@ And for the Bhagavān too, having directed his attention, jñāna and vision aro
 there | of Bhagavān | with a bowl | need of a bowl | arose  
 Then the Bhagavān had need of a bowl.
 
-## Section 3
+## Section 3: The Four Stone Bowls and the Offering of Food
 
 ### 3.1
 
@@ -720,7 +720,7 @@ there is ease for one who sees clearly.
 then | Tripusa and Bhallika | the two merchants | of Bhagavān | what was spoken | having delighted in | having rejoiced in | feet of Bhagavān | with the head | having paid homage to | of Bhagavān | from the presence | departed  
 Then the two merchants Tripusa and Bhallika, having delighted in and rejoiced at the speech of the Bhagavān, and having honoured the feet of the Bhagavān with their heads, departed from the presence of the Bhagavān.
 
-## Section 4
+## Section 4: Illness and Māra's Request
 
 ### 4.1
 
@@ -773,7 +773,7 @@ not | so long | evil one | evil one | I will enter complete extinguishment | unt
 then | to Māra | to the evil one | this | occurred | will enter complete extinguishment | śramaṇa | Gautama | thus | having known | distressed | dejected | remorseful | there | right | vanished  
 Then this thought occurred to Māra Pāpīyan: "The śramaṇa Gautama will not pass into final extinguishment."[^na-parinirvasyate] Knowing this, dissatisfied, displeased, and regretful, he vanished right there.
 
-## Section 5
+## Section 5: Śakra's Myrobalan Fruits
 
 ### 5.1
 
@@ -806,7 +806,7 @@ here | I | Bhadaṃta | of Bhagavān | of wind-affliction | illness | arisen | h
 them | Bhagavān | partook of | by Bhagavān | partaken of | wind | and | regulate | regulate | of wind-affliction | and | illness | allay | by that | for Bhagavān | more bearable | and | became | more comfortable | and  
 The Bhagavān ate them; eaten by the Bhagavān, they regulated the wind and allayed the wind-affliction illness, and thereby the Bhagavān became more comfortable and more at ease.
 
-## Section 6
+## Section 6: Mucalinda, the Nāga King
 
 ### 6.1
 
@@ -906,7 +906,7 @@ the overcoming of sensual pleasures;
 whatever is the subduing of the conceit 'I am',  
 that indeed is the supreme sukha.
 
-## Section 7
+## Section 7: Contemplation of Contingent Coarising
 
 ### 7.1
 
@@ -1104,7 +1104,7 @@ to the ardent, contemplating brāhmaṇa,
 he stands routing the army of Māra,  
 for the Buddha is completely freed from bonds.
 
-## Section 8
+## Section 8: Brahmā's Request to Teach
 
 ### 8.1
 
@@ -1130,7 +1130,7 @@ that | and | I | to others | were to declare | that | and | others | not | were 
 73.2 yanv aham ekākī araṇye pravaṇe dṛṣṭadharmasukhavihārayogaṃ anuyukto vihareyam iti |  
 ?(yanv) *️⃣👆⚧⨀①(asmad) 🚹⨀①(ekākin) 🚻⨀⑦(araṇya) 🚻⨀⑦(pravaṇa) 🚹⨀②🆎(dṛṣṭa+dharma+sukha+vihāra+yoga) 🚹⨀①🔽(ta)(anuyukta) 🟢⨀👆⏯(viharati) ⏏️(iti)  
 what if | I | alone | in the forest | on the slope | devotion to dwelling in happiness in the seen dharma | devoted | might dwell | thus  
-What if I were to dwell alone in a sloping forest, devoted to the practice of dwelling in sukha in the present state?"
+What if I were to dwell alone in a sloping forest, devoted to dwelling in sukha in the present state?"
 
 ### 8.4
 
@@ -1331,7 +1331,7 @@ Then this thought occurred to Brahmā Sabhāpati:
 will teach | Bhagavān | dharma | will teach | Sugata | dharma | thus | having known | thrilled | pleased | delighted | elated | born of joy and gladness | feet of Bhagavān | with the head | having saluted | Bhagavān | having circumambulated three times | there | indeed | vanished  
 "The Bhagavān will teach the Dharma, the Sugata will teach the Dharma." Knowing this, glad, content, delighted, elated, filled with joy and gladness, he honoured the feet of the Bhagavān with his head, circumambulated the Bhagavān three times to the right, and vanished right there.
 
-## Section 9
+## Section 9: Choosing Whom to Teach First
 
 ### 9.1
 
@@ -1454,7 +1454,7 @@ Then this thought occurred to the Bhagavān:
 98.4 yanv ahaṃ paṃcakānāṃ bhikṣūṇāṃ prathamato dharmaṃ deśayeyaṃ ye māṃ pūrvaṃ duḥkhaprahāṇayogam anuyuktaṃ viharantaṃ satkṛtyopatasthuḥ preṃnā ca gauraveṇa ca |  
 ?(yanv) *️⃣👆⚧⨀①(asmad) 🚹⨂⑥(pañcaka) 🚹⨂⑥(bhikṣu) ⏏️(prathamatas) 🚹⨀②(dharma) 🟢⨀👆⏯(deśayati) *️⃣🤟🚹⨂①(yad) *️⃣👆⚧⨀②(asmad) ⏏️(pūrvam) 🚹⨀②🆎(duḥkha+prahāṇa+yoga) 🚹⨀②🔽(ta)(anuyukta) 🚹⨀②🔽(at)(viharat) ⏏️🆎(sat+kṛtya) 🟢⨂🤟🔄(upatiṣṭhati) 🚺⨀①(pra) 🚺⨀①(ina) ⏏️(ca) 🚻⨀③(gaurava) ⏏️(ca)  
 what if | I | to the group of five | to bhikṣus | first | Dharma | should teach | who | me | formerly | practice of abandoning dissatisfaction | devoted | dwelling | respectfully | attended upon | with | affection | and | with respect | and  
-"What if I were to teach the Dharma first to the group of five bhikṣus, who formerly attended on me with respect, with affection and with reverence, when I was dwelling devoted to the practice of giving up duḥkha?"
+"What if I were to teach the Dharma first to the group of five bhikṣus, who formerly attended on me with respect, with affection and with reverence, when I was dwelling devoted to giving up duḥkha?"
 
 ### 9.10
 
@@ -1480,7 +1480,7 @@ The Bhagavān saw with his divine eye, pure and surpassing the human, that the g
 having seen | and | again | as | pleasing | at the root of awakening | having dwelt | where | Bārāṇasī | of Kāśi | market town | there | wandering | set out  
 And having seen them, having dwelt at the foot of the tree of bodhi as long as he wished, he set out on a wandering towards Bārāṇasī, the market town of the Kāśīs.
 
-## Section 10
+## Section 10: Meeting Upaga the Ājīvika
 
 ### 10.1
 
@@ -1691,7 +1691,7 @@ having crossed over attachment to the world.
 Jina | āyuṣman | gautama pl. Gautama's family, Hariv. 1788 | say | thus | having spoken | Upaga | Ājīvaka | path | departed  
 Saying, "You say 'Jina', āyuṣman Gautama," Upaga the Ājīvika turned off the road.
 
-## Section 11
+## Section 11: Arrival at Bārāṇasī and the Middle Way
 
 ### 11.1
 
@@ -1773,7 +1773,7 @@ that | from what | from primary cause | who | anyone | bhikṣavaḥ | Tathāgat
 125.1 ta evam āhus tayā tāvat tvam āyuṣmaṃ gautama pūrvikayā īryayā caryayā duṣkaracaryayā na kiṃcid adhigatavān uttaraṃ manuṣyadharmam alamāryaviśeṣādhigamaṃ jñānaṃ vā darśanaṃ vā sparśavihāratāṃ ca |  
 *️⃣🤟🚹⨂①(tad) ⏏️(evam) 🟢⨂🤟🔄(ahnoti) *️⃣🤟🚺⨀③(tad) ⏏️(tāvat) *️⃣🤘⚧⨀①(yuṣmad) 🚹⨀②🆎(āyus+ma) 🚹⨀⓪(gautama) 🚺⨀③(pūrvika) 🚺⨀③(īryā) 🚺⨀③(caryā) 🚺⨀③🆎(duṣkara+caryā) ⏏️(na) *️⃣🤟🚻⨀②(kaścit) 🚹⨀①🔽(tavat)(adhigatavat) *️⃣🤟🚹⨀②(uttara) 🚹⨀②🆎(manuṣya+dharma) 🚹⨀②🆎(alam+ārya+viśeṣa+adhigama) 🚻⨀②(jñāna) ⏏️(vā) 🚻⨀②(darśana) ⏏️(vā) 🚺⨀②🔽(tā)🆎(sparśa+vihāra) ⏏️(ca)  
 they | thus | spoke | by that | even | you | āyuṣman | gautama pl. Gautama's family, Hariv. 1788 | by former | by deportment | by conduct | by difficult conduct | not | anything | attained | higher than | human state | attainment of distinction worthy of the liberated | knowledge | or | vision | or | state of dwelling in contact | and  
-They spoke thus: "Even by that former deportment, practice, and austere practice, āyuṣman Gautama, you did not attain any superhuman state, any distinction in jñāna and vision worthy of the āryas, or a comfortable dwelling.
+They spoke thus: "Even by that former deportment, conduct, and austere observance, āyuṣman Gautama, you did not attain any superhuman state, any distinction in jñāna and vision worthy of the āryas, or a comfortable dwelling.
 
 125.2 kutaḥ punar yas tvam etarhi śaithiliko bāhuliko bahulājīvaḥ prahāṇavibhrāṃtaḥ sa tvam etarhy audārikam cāhāram āhārayasi odanakunmāsaṃ sarpistailena gātrāṇi mrakṣayasi sukhodakena ca kāyaṃ pariṣiñcasi |  
 ⏏️(kutas) ⏏️(punar) *️⃣🤟🚹⨀①(yad) *️⃣🤘⚧⨀①(yuṣmad) ⏏️(etarhi) 🚹⨀①(śaithilika) 🚹⨀①(bāhulika) 🚹⨀①🆎(bahula+ājīva) 🚹⨀①🔽(ta)🆎(prahāṇa+vibhrānta) *️⃣🤟🚹⨀①(tad) *️⃣🤘⚧⨀①(yuṣmad) ⏏️(etarhi) 🚹⨀②(audārika) ⏏️(ca) 🚹⨀②🆎(na+hāra) 🟢⨀🤘▶️(āhārayati) ?(odanakunmāsaṃ) 🚻⨀①(sarpis) *️⃣🤟🚺⨂①(tad) 🚹⨀③(ela) 🚻⨂②(gātra) 🟢⨀🤘▶️(mrakṣayati) 🚻⨀③(sukhodaka) ⏏️(ca) 🚹⨀②(kāya) 🟢⨀🤘▶️(pariṣiñcati)  
@@ -1844,7 +1844,7 @@ The Bhagavān was able to convince the group of five bhikṣus with this persuas
 three | and | Bhagavān | of the group of five | of bhikṣus | after the meal | instructs | two | village | for almsfood | they two enter | whatever | group of two | brings back | by that | group of five | sustains itself | the Tathāgata | strictly | indeed | eater at the proper time  
 After the meal the Bhagavān instructed three of the group of five bhikṣus while two entered the village for alms, and the five lived on what the two brought back; the Tathāgata habitually eats at the proper kāla.
 
-## Section 12
+## Section 12: The Four Realisations in Three Turnings
 
 ### 12.1
 
@@ -1937,7 +1937,7 @@ as long as | and | of me | bhikṣavaḥ | in these | in four | in realisations 
 since | and | of me | bhikṣavaḥ | in these | in four | in realisations | thus | in three turnings | in twelve aspects | vision | arose | knowledge | knowledge | understanding | arose | then | I | from this | with gods | from the world | with Māra | with Brahmā | with wanderers and brahmins | from the generation | with gods and humans | freed | escaped | detached | completely released | with distortion gone | with mind | abundantly | I dwelt | then | and | I | bhikṣavaḥ | unsurpassed | perfect awakening | fully awakened to | I am | thus | I claimed  
 "And when, bhikṣus, vision arose in me, and jñāna, vidyā, and understanding, in this way in three turnings and twelve aspects regarding these four āryasatyas, then I dwelt abundantly released, escaped, detached, completely freed, with a mind free from distortion, from this loka with its devas, with its Māras, with its Brahmās, from this generation with its śramaṇas and brāhmaṇas, with its devas and humans; and then, bhikṣus, I claimed to have fully awakened to unsurpassed samyaksaṃbodhi."
 
-## Section 13
+## Section 13: Kauṇḍinya's Understanding and the Proclamation of the Devas
 
 ### 13.1
 
@@ -2035,7 +2035,7 @@ this | colleague | by Bhagavān | in Bārā- | -ṇasī | at Ṛṣivadana | in 
 set in motion | by Bhagavān | in Bārā- | -ṇasī | at Ṛṣivadana | in Mṛgadāva | of three turnings | of twelve aspects | of Dharma | wheel of Dharma | therefore | of this | of the method of teaching | setting in motion of the wheel of Dharma | thus | designation  
 The lawful wheel of the Dharma in three turnings and twelve aspects was turned by the Bhagavān at Bārāṇasī, in Ṛṣivadana, in the Deer Park; therefore the designation of this dharmaparyāya is "The Turning of the Wheel of the Dharma".
 
-## Section 14
+## Section 14: Second Teaching of the Four Realisations
 
 ### 14.1
 
@@ -2121,7 +2121,7 @@ liberated eightfold | path | namely | right view | right resolve | right speech 
 in this | indeed | in the method of teaching | being spoken | of āyuṣmān | of Ājñātakauṇḍinya | without clinging | from the outflows | mind | freed | of the remaining | of the group of five | of the bhikṣus | dustless | stainless | in phenomena | Dharma Eye | arisen | at that | indeed | at the time | one | in the world | liberated one | Bhagavān | and | second  
 While this dharmaparyāya was indeed being spoken, the citta of āyuṣman Ājñātakauṇḍinya was liberated from defilements without fuel, and the spotless, stainless dharmacakṣus in phenomena arose in the remaining four of the group of five bhikṣus. At that time indeed, there was one arhat in the loka, and the Bhagavān as the second.
 
-## Section 15
+## Section 15: The Five Collections as Not-Self
 
 ### 15.1
 
@@ -2291,7 +2291,7 @@ While this dharmaparyāya was indeed being spoken, the cittas of the remaining f
 at that | indeed | time | five | in the world | arhats | Bhagavān | and | sixth  
 At that time indeed, there were five arhats in the loka, and the Bhagavān as the sixth.
 
-## Section 16
+## Section 16: The Going Forth of Yaśa
 
 ### 16.1
 
@@ -2465,7 +2465,7 @@ Then Yaśa, the son of the foremost guild-master—having seen the Dharma, attai
 advanced | I | bhadanta | advanced | this | I | Bhagavān | refuge | I go to | Dharma | and | community of bhikṣus | and | upāsaka | and | me | accept | from today onwards | for as long as life lasts | while breath remains | refuge | gone to | deeply confident  
 "I have come forward, Bhadanta, I have come forward! Here I go to the Bhagavān for refuge, and to the Dharma, and to the Saṃgha of bhikṣus. Accept me as an upāsaka from this day onward for as long as life lasts, gone for refuge with life intact, filled with confidence."
 
-## Section 17
+## Section 17: Yaśa's Father Meets the Buddha
 
 ### 17.1
 
@@ -2620,7 +2620,7 @@ towards all | towards beings | having laid down | rod
 *️⃣🤟🚹⨀①(tad) 🚹⨀①(brāhmaṇa) *️⃣🤟🚹⨀①(tad) 🚹⨀①(śramaṇa) *️⃣🤟🚹⨀①(tad) 🚹⨀①(bhikṣu)  
 he | brāhmaṇa | he | śramaṇa | he | bhikṣu
 
-Even if adorned, if he practises the Dharma,  
+Even if adorned, if he lives by the Dharma,  
 tamed, peaceful, restrained, living the optimal life,  
 having laid aside the rod towards all beings,  
 he is a brāhmaṇa, he is a śramaṇa, he is a bhikṣu.
@@ -2700,7 +2700,7 @@ Then the foremost guild-master, the householder, knowing the Bhagavān's consent
 at that | indeed | at time | six | in the world | arhats | Bhagavān | and | seventh  
 At that time indeed, there were six arhats in the loka, and the Bhagavān as the seventh.
 
-## Section 18
+## Section 18: Yaśa's Mother and Former Wife
 
 ### 18.1
 
@@ -2787,7 +2787,7 @@ Accept us two as upāsikās from this day onward for as long as life lasts, gone
 then | Bhagavān | of āyuṣmān | of Yaśa | elder woman | former wife | and | with a dharma | with a discourse | having instructed | having encouraged | having roused | having gladdened | having risen | from the seat | departed  
 Then the Bhagavān, having instructed, roused, inspired, and gladdened the aged mother and former wife of āyuṣman Yaśa with a talk on the Dharma, rose from his seat and departed.
 
-## Section 19
+## Section 19: Yaśa's Four Friends
 
 ### 19.1
 
@@ -2860,7 +2860,7 @@ having realised it directly by their own abhijñā in this very present state an
 at that | indeed | at the time | ten | in the world | arhats | Bhagavān | eleventh  
 At that time indeed, there were ten arhats in the loka, and the Bhagavān as the eleventh.
 
-## Section 20
+## Section 20: Fifty Village Youths
 
 ### 20.1
 
@@ -2923,7 +2923,7 @@ Dwelling alone, secluded, diligent, ardent, and resolute, that unsurpassed culmi
 at that | indeed | at the time | sixty | in the world | arhats | Bhagavān | and | sixty-first  
 At that time indeed, there were sixty arhats in the loka, and the Bhagavān as the sixty-first.
 
-## Section 21
+## Section 21: Sending Out the Sixty Arhats
 
 ### 21.1
 

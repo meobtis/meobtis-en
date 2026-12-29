@@ -21,6 +21,8 @@ keywords:
 
 # Ajitasenavyākaraṇa (The Prediction of Ajitasena)
 
+## Setting and Entering Śrāvastī for Alms
+
 1.1 oṃ namaḥ sarvajñāya ||  
 ⏏️(oṃ) 🚻⨀①(namas) 🚹⨀④🆎(sarva+jña)  
 oṃ | homage | to the All Knowing  
@@ -368,6 +370,8 @@ Never will he be one who goes to a bad destination,
 whoever | of the lokanātha | indeed | name | should uphold  
 whoever indeed bears in mind the name of the lokanātha.
 
+## The Beggar Woman's Offering
+
 27.1 atha sa jīrṇakaḥ puruṣo janakāyaṃ bhagavato guṇavarṇam udīrayitvā tūṣṇīṃ sthito 'bhūt* |  
 ⏏️(atha) *️⃣🤟🚹⨀①(tad) 🚹⨀①(jīrṇaka) 🚹⨀①(puruṣa) 🚹⨀②🆎(jana+kāya) 🚹⨀⑥(bhagavat) 🚹⨀②🆎(guṇa+varṇa) 🔽(tvā)(udīrayati) ⏏️(tūṣṇīm) 🚹⨀①🔽(ta)(sthita) 🟢⨀🤟⏮(bhavati)  
 then | that | aged | man | crowd of people | of Bhagavān | praise of qualities | having proclaimed | silently | stood | became  
@@ -396,12 +400,12 @@ Then, as soon as Bhagavān had entered the great city of Śrāvastī, ninety-nin
 27.6 atha bhagavān ā[nandena saha nagarā]valambikāyā dārikāyā gṛhe samāgato 'bhūt* |  
 ⏏️(atha) 🚹⨀①(bhagavat) 🚹⨀③(ānanda) ⏏️(saha) 🚺⨀⑥🆎(nagara+avalambikā) 🚺⨀⑥(dārikā) 🚻⨀⑦(gṛha) 🚹⨀①🔽(ta)(samāgata) 🟢⨀🤟⏮(bhavati)  
 then | Bhagavān | with Ānanda | with | of the city-dependant | of the girl | at the house | arrived | became  
-Then Bhagavān, together with Ānanda, arrived at the house of the city-beggar girl.
+Then Bhagavān, together with Ānanda, arrived at the house of the city-beggar woman.
 
 27.7 atha bhagavān nagarāvalambikāyā dārikāyā gṛhe cakrikaṃ kaṭakaṭāpayām āsa |  
 ⏏️(atha) 🚹⨀①(bhagavat) 🚺⨀⑥🆎(nagara+avalambikā) 🚺⨀⑥(dārikā) 🚻⨀⑦(gṛha) 🚻⨀②(cakrika) 🚺⨀②🔽(ām)(kaṭakaṭāpayati) 🟢⨀🤟🔄(asati)  
 then | Bhagavān | of the city-dependant | of the girl | at the house | bowl stand | rattled | (auxiliary past)  
-Then Bhagavān rattled the bowl stand at the house of the city-beggar girl.
+Then Bhagavān rattled the bowl stand at the house of the city-beggar woman.
 
 27.8 atha sā dārikā taṃ cakrīśabdaṃ śrutvā saṃśayajātābhūt* |  
 ⏏️(atha) *️⃣🤟🚺⨀①(tad) 🚺⨀①(dārikā) *️⃣🤟🚹⨀②(tad) 🚹⨀②🆎(cakrī+śabda) 🔽(tvā)(śṛṇoti) 🚺⨀①🔽(ta)🆎(saṃśaya+jāta) 🟢⨀🤟⏮(bhavati)  
@@ -421,7 +425,7 @@ Never before has a piṇḍapātika come to my house."
 27.11 atha sā nagarāvalambikā dārikā śūnyākāragṛhe niṣaṇṇā aśrukaṇṭhī rudantī paridevantī sthitābhūt tīkṣṇadhāram asiṃ gaveṣantī paridevantī rudantī sthitābhūt* |  
 ⏏️(atha) *️⃣🤟🚺⨀①(tad) 🚺⨀①🆎(nagara+avalambikā) 🚺⨀①(dārikā) 🚻⨀⑦🆎(śūnya+ākāra+gṛha) 🚺⨀①🔽(ta)(niṣaṇṇa) 🚺⨀①🆎(aśru+kaṇṭhī) 🚺⨀①🔽(at)(rudat) 🚺⨀①🔽(at)(paridevat) 🚺⨀①🔽(ta)(sthita) 🟢⨀🤟⏮(bhavati) 🚹⨀②🆎(tīkṣṇa+dhāra) 🚹⨀②(asi) 🚺⨀①🔽(at)(gaveṣayati) 🚺⨀①🔽(at)(paridevat) 🚺⨀①🔽(at)(rudat) 🚺⨀①🔽(ta)(sthita) 🟢⨀🤟⏮(bhavati)  
 then | that | city-dependant | girl | in the empty-looking house | seated | with tear-choked throat | weeping | lamenting | remained | was | sharp-edged | sword | searching for | lamenting | weeping | remained | was  
-Then that city-beggar girl, seated in an empty-looking house, with throat choked with tears, weeping and lamenting, stayed there searching for a sharp-edged sword, lamenting and weeping.
+Then that city-beggar woman, seated in an empty-looking house, with throat choked with tears, weeping and lamenting, stayed there searching for a sharp-edged sword, lamenting and weeping.
 
 27.12 atha [sā] dārikā śūnyākāragṛhe niṣaṇṇā paridevantī aśru[kaṇṭhī] rudantī gāthābhir adhyabhāṣata |  
 ⏏️(atha) *️⃣🤟🚺⨀①(tad) 🚺⨀①(dārikā) 🚻⨀⑦🆎(śūnya+ākāra+gṛha) 🚺⨀①🔽(ta)(niṣaṇṇa) 🚺⨀①🔽(at)(paridevat) 🚺⨀①🆎(aśru+kaṇṭhī) 🚺⨀①🔽(at)(rudat) 🚺⨂③(gāthā) 🟢⨀🤟↩️(adhibhāṣate)  
@@ -465,7 +469,7 @@ I am indeed without a `nātha` (protector) today, since I was born in a poor hou
 31.1 atha sa nagarāvalambikā dārikā śūnyākāragṛhe [niṣaṇṇā] imā gāthā bhāṣitvā tūṣṇīṃ sthitābhūt* |  
 ⏏️(atha) *️⃣🤟🚺⨀①(tad) 🚺⨀①🆎(nagara+avalambikā) 🚺⨀①(dārikā) 🚻⨀⑦🆎(śūnya+ākāra+gṛha) 🚺⨀①🔽(ta)(niṣaṇṇa) *️⃣🤟🚺⨂②(idam) 🚺⨂②(gāthā) 🔽(tvā)(bhāṣate) ⏏️(tūṣṇīm) 🚺⨀①🔽(ta)(sthita) 🟢⨀🤟⏮(bhavati)  
 then | that | dependent on the city | girl | in the house of empty appearance | seated | these | verses | having spoken | silently | remained | became  
-Then that city-beggar girl, seated in the empty-looking house, having spoken these gāthās, remained silent.
+Then that city-beggar woman, seated in the empty-looking house, having spoken these gāthās, remained silent.
 
 31.2 atha śuddhavāsakāyiko devaputro 'ntarīkṣagataḥ sthitaś cintayati sma |  
 ⏏️(atha) 🚹⨀①🆎(śuddha+vāsa+kāyika) 🚹⨀①🆎(deva+putra) 🚹⨀①🔽(ta)🆎(antarīkṣa+gata) 🚹⨀①🔽(ta)(sthita) 🟢⨀🤟▶️(cintayati) ⏏️(sma)  
@@ -480,17 +484,17 @@ may see | if | this | Bhagavān
 31.4 anekaduṣkarakoṭiniyutaśatasahasracīrṇacaritaḥ sa śākyamunis tathāgato nagarāvalambikāyā dārikāyā gṛhe sthito 'bhūt* |  
 🚹⨀①🔽(ta)🆎(na+eka+duṣkara+koṭi+niyuta+śata+sahasra+cīrṇa+carita) *️⃣🤟🚹⨀①(tad) 🚹⨀①🆎(śākya+muni) 🚹⨀①(tathāgata) 🚺⨀⑥🆎(nagara+avalambikā) 🚺⨀⑥(dārikā) 🚻⨀⑦(gṛha) 🚹⨀①🔽(ta)(sthita) 🟢⨀🤟⏮(bhavati)  
 whose conduct has been practised through many hundred thousand niyutas of koṭis of difficult deeds | that | Śākyamuni | Tathāgata | of the one dependent on the city | of the girl | at the house | standing | became  
-That Śākyamuni, the Tathāgata, who has practised a course of many hundreds of thousands of niyutas of tens of millions of difficult deeds, has stood at the house of the city-beggar girl."
+That Śākyamuni, the Tathāgata, who has carried out a course of many hundreds of thousands of niyutas of tens of millions of difficult deeds, has stood at the house of the city-beggar woman."
 
 31.5 atha śuddhavāsakāyiko devaputraḥ śatasahasramūlyaṃ muktāhāraṃ gṛhītvā śatarasabhojanapiṭakaṃ gṛhītvā kāśikāni vastrāṇi gṛhītvā yena nagarāvalambikāyā dārikāyā gṛhaṃ tenopasaṃkrānto 'bhūt* |  
 ⏏️(atha) 🚹⨀①🆎(śuddha+vāsa+kāyika) 🚹⨀①🆎(deva+putra) 🚹⨀②🆎(śata+sahasra+mūlya) 🚹⨀②🆎(muktā+hāra) 🔽(tvā)(gṛhṇāti) 🚹⨀②🆎(śata+rasa+bhojana+piṭaka) 🔽(tvā)(gṛhṇāti) 🚻⨂②(kāśika) 🚻⨂②(vastra) 🔽(tvā)(gṛhṇāti) ⏏️(yena) 🚺⨀⑥🆎(nagara+avalambikā) 🚺⨀⑥(dārikā) 🚻⨀②(gṛha) ⏏️(tena) 🚹⨀①🔽(ta)(upasaṃkrānta) 🟢⨀🤟⏮(bhavati)  
 then | of the host of the pure abodes | son of a god | worth a hundred thousand | necklace of pearls | having taken | basket of food of a hundred flavours | having taken | of Kāśi | garments | having taken | where | of the one dependent on the city | of the girl | house | there | approached | became  
-Then the deva-son of the Pure Abodes class, taking a pearl necklace worth a hundred thousand, taking a basket of food of a hundred flavours, and taking garments from Kāśī, approached where the house of the city-beggar girl was.
+Then the deva-son of the Pure Abodes class, taking a pearl necklace worth a hundred thousand, taking a basket of food of a hundred flavours, and taking garments from Kāśī, approached where the house of the city-beggar woman was.
 
 31.6 atha śuddhavāsakāyiko devaputro nagarāvalambikāṃ dārikām evam āha |  
 ⏏️(atha) 🚹⨀①🆎(śuddha+vāsa+kāyika) 🚹⨀①🆎(deva+putra) 🚺⨀②🆎(nagara+avalambikā) 🚺⨀②(dārikā) ⏏️(evam) 🟢⨀🤟🔄(āha)  
 then | of the host of the pure abodes | son of a god | dependent on the city | girl | thus | said  
-Then the deva-son of the Pure Abodes class spoke thus to the city-beggar girl:
+Then the deva-son of the Pure Abodes class spoke thus to the city-beggar woman:
 
 31.7 prāvara dārike imāni kāśikāni vastrāṇi imāny anekaśatasahasramūlyāny ābharaṇāni |  
 🟢⨀🤘⏹(prāvṛṇoti) 🚺⨀⓪(dārikā) *️⃣🤟🚻⨂②(idam) 🚻⨂②(kāśika) 🚻⨂②(vastra) *️⃣🤟🚻⨂②(idam) 🚻⨂②🆎(na+eka+śata+sahasra+mūlya) 🚻⨂②(ābharaṇa)  
@@ -520,7 +524,7 @@ she presented them to Bhagavān.
 32.2 atha bhagavāṃs tāṃ nagarāvalambikām evam āha |  
 ⏏️(atha) 🚹⨀①(bhagavat) *️⃣🤟🚺⨀②(tad) 🚺⨀②🆎(nagara+avalambikā) ⏏️(evam) 🟢⨀🤟🔄(āha)  
 then | Bhagavān | that | dependent on the city | thus | said  
-Then Bhagavān spoke thus to that city-beggar girl:
+Then Bhagavān spoke thus to that city-beggar woman:
 
 32.3 pariṇāmaya tvaṃ dārike yathā pariṇāmitaṃ vipaśyiśikhiviśvabhukkakutsundakanakamunikāśyapaprabhṛtibhiḥ sadbhis tathāgatair arhadbhiḥ samyaksaṃbuddhaiḥ |  
 🟢⨀🤘⏹(pariṇāmayati) *️⃣🤘⚧⨀①(yuṣmad) 🚺⨀⓪(dārikā) ⏏️(yathā) 🚻⨀①🔽(ta)(pariṇāmita) 🚹⨂③🆎(vipaśyin+śikhin+viśvabhū+kakutsunda+kanakamuni+kāśyapa+prabhṛti) 🚹⨂③(sat) 🚹⨂③(tathāgata) 🚹⨂③(arhat) 🚹⨂③(samyaksaṃbuddha)  
@@ -545,12 +549,12 @@ by this | by the root of wholesome merit of alms-food | may not | in any | in a 
 32.7 atha sā nagarāvalambikā dārikā taṃ piṇḍapātaṃ pariṇāmayitvā bhagavate datvā svagṛhagamanam ārabdhā |  
 ⏏️(atha) *️⃣🤟🚺⨀①(tad) 🚺⨀①🆎(nagara+avalambikā) 🚺⨀①(dārikā) *️⃣🤟🚹⨀②(tad) 🚹⨀②🆎(piṇḍa+pāta) 🔽(tvā)(pariṇāmayati) 🚹⨀④(bhagavat) 🔽(tvā)(dadāti) 🚻⨀②🆎(sva+gṛha+gamana) 🚺⨀①🔽(ta)(ārabdha)  
 then | that | dependent on the city | girl | that | alms-food | having dedicated | to Bhagavān | having given | going to her own house | begun  
-Then that city-beggar girl, having dedicated that piṇḍapāta and given it to Bhagavān, set out to return to her own house.
+Then that city-beggar woman, having dedicated that piṇḍapāta and given it to Bhagavān, set out to return to her own house.
 
 32.8 atha bhagavāṃs tāṃ nagarāvalambikāṃ dārikām evam āha |  
 ⏏️(atha) 🚹⨀①(bhagavat) *️⃣🤟🚺⨀②(tad) 🚺⨀②🆎(nagara+avalambikā) 🚺⨀②(dārikā) ⏏️(evam) 🟢⨀🤟🔄(āha)  
 then | Bhagavān | that | dependent on the city | girl | thus | said  
-Then Bhagavān spoke thus to that city-beggar girl:
+Then Bhagavān spoke thus to that city-beggar woman:
 
 32.9 pratinivartasva dārike |  
 🔵⨀🤘⏹(pratinivartate) 🚺⨀⓪(dārikā)  
@@ -575,7 +579,7 @@ Then that girl, having turned back, prostrated herself with all her limbs before
 32.13 atha sā nagarāvalambikā dārikā bhagava[ntaṃ gā]thābhir adhyabhāṣata |  
 ⏏️(atha) *️⃣🤟🚺⨀①(tad) 🚺⨀①🆎(nagara+avalambikā) 🚺⨀①(dārikā) 🚹⨀②(bhagavat) 🚺⨂③(gāthā) 🟢⨀🤟↩️(adhibhāṣate)  
 then | that | dependent on the city | girl | Bhagavān | with verses | addressed  
-Then that city-beggar girl addressed Bhagavān in verses.
+Then that city-beggar woman addressed Bhagavān in verses.
 
 33.1 avaśyaṃ me pūrvakṛtena karmaṇā  
 ⏏️(avaśyam) *️⃣👆⚧⨀⑥(asmad) 🚻⨀③🆎(pūrva+kṛta) 🚻⨀③(karman)  
@@ -750,12 +754,12 @@ all of this will swiftly go to exhaustion.
 43.1 atha sā nagarāvalambikā dārikā bhagavantaṃ gāthā bhāṣitvā pu[nar api] gṛhagamanam ārabdhā |  
 ⏏️(atha) *️⃣🤟🚺⨀①(tad) 🚺⨀①🆎(nagara+avalambikā) 🚺⨀①(dārikā) 🚹⨀④(bhagavat) 🚺⨂②(gāthā) 🔽(tvā)(bhāṣate) ⏏️(punar) ⏏️(api) 🚻⨀②🆎(gṛha+gamana) 🚺⨀①🔽(ta)(ārabdha)  
 then | that | dependent on the city | girl | to Bhagavān | verses | having spoken | again | even | motion to the house | begun  
-Then that city-beggar girl, having spoken gāthās to Bhagavān, once again set out for her house.
+Then that city-beggar woman, having spoken gāthās to Bhagavān, once again set out for her house.
 
 43.2 atha bhagavān tāṃ nagarāvalambikāṃ (Asv 111) [dārikāṃ kala]viṅkarutasvaranirghoṣeṇaivam āha |  
 ⏏️(atha) 🚹⨀①(bhagavat) *️⃣🤟🚺⨀②(tad) 🚺⨀②🆎(nagara+avalambikā) 🚺⨀②(dārikā) 🚹⨀③🆎(kalaviṅka+ruta+svara+nirghoṣa) ⏏️(evam) 🟢⨀🤟🔄(āha)  
 then | Bhagavān | that | dependent on the city | girl | with a resonant voice like the cry of a kalaviṅka | thus | said  
-Then Bhagavān spoke thus to that city-beggar girl with a resonant voice like the cry of a kalaviṅka bird:
+Then Bhagavān spoke thus to that city-beggar woman with a resonant voice like the cry of a kalaviṅka bird:
 
 43.3 pratinivartasva [dārike pūrvajātinidānaṃ sa]manusmarāmi tad ahaṃ parikīrtayiṣyāmi |  
 🔵⨀🤘⏹(pratinivartate) 🚺⨀⓪(dārikā) 🚻⨀②🆎(pūrva+jāti+nidāna) 🟢⨀👆▶️(samanusmarati) *️⃣🤟🚻⨀②(tad) *️⃣👆⚧⨀①(asmad) 🟢⨀👆⏭(parikīrtayati)  
@@ -844,6 +848,8 @@ I bow to you, nātha, my refuge, with palms joined.
 ⏏️(atha) 🚹⨀①(bhagavat) *️⃣🤟🚺⨀②(tad) 🚺⨀②(dārikā) ⏏️(evam) 🟢⨀🤟🔄(āha)  
 then | Bhagavān | that | girl | thus | said  
 Then Bhagavān spoke thus to that girl:
+
+## Past Life and Prediction of the Beggar Woman
 
 49.2 bhūtapūrvo dārike atīte 'dhvani asaṃkhyeyaiḥ kalpaiḥ ratnaśikhī nāma tathāgato 'rhan samyaksaṃbuddho vidyācaraṇasaṃpannaḥ sugato lokavid anuttaraḥ puruṣadamyasārathiḥ śāstā devānāṃ ca manuṣyāṇāṃ ca buddho bhagavān* |  
 ⏏️🆎(bhūta+pūrvam) 🚺⨀⓪(dārikā) 🚹⨀⑦🔽(ta)(atīta) 🚹⨀⑦(adhvan) 🚹⨂③🔽(ya)🆎(na+saṃkhyeya) 🚹⨂③(kalpa) 🚹⨀①(ratnaśikhin) ⏏️(nāma) 🚹⨀①(tathāgata) 🚹⨀①(arhat) 🚹⨀①(samyaksaṃbuddha) 🚹⨀①🆎(vidyā+caraṇa+sampanna) 🚹⨀①(sugata) 🚹⨀①🆎(loka+vid) 🚹⨀①🆎(na+uttara) 🚹⨀①🆎(puruṣa+damya+sārathi) 🚹⨀①(śāstṛ) 🚹⨂⑥(deva) ⏏️(ca) 🚹⨂⑥(manuṣya) ⏏️(ca) 🚹⨀①(buddha) 🚹⨀①(bhagavat)  
@@ -1073,6 +1079,8 @@ this | method | should bear in mind | jewel of a sūtra
 In the later time after your final extinguishment,  
 there will be the ruin of the teaching;  
 one should bear in mind this method, this jewel of a sūtra.
+
+## The Sound of the Gong and Nandimitra's Mission to Magadha
 
 59.1 athāyuṣmān ānanda imā gāthā bhāṣitvā bhagavantaṃ triḥpradakṣiṇīkṛtya bhagavataḥ puratas tasthau |  
 ⏏️(atha) 🚹⨀①(āyuṣmat) 🚹⨀①(ānanda) *️⃣🤟🚺⨂②(idam) 🚺⨂②(gāthā) 🔽(tvā)(bhāṣate) 🚹⨀②(bhagavat) 🔽(ya)🆎(tri+pradakṣiṇa+karoti) 🚹⨀⑥(bhagavat) ⏏️(puratas) 🟢⨀🤟🔄(tiṣṭhati)  
@@ -1992,6 +2000,8 @@ just such as the command was given by you,
 that very beautiful walkway indeed has been made,  
 and that ground is covered with gems and jewels.
 
+## The Prince and King Ajitasena
+
 94.1 atha rājā ajitaseno yena svakā rājadhānī tenopasaṃkrāntaḥ |  
 ⏏️(atha) 🚹⨀①(rājan) 🚹⨀①🆎(na+jita+sena) ⏏️(yena) 🚺⨀①(svaka) 🚺⨀①🆎(rāja+dhānī) ⏏️(tena) 🚹⨀①🔽(ta)(upasaṃkrānta)  
 then | king | Ajitasena | where | own | royal capital | there | approached  
@@ -2398,6 +2408,8 @@ Then Nandimitra the mahāśrāvaka, having spoken gāthās to King Ajitasena, st
 ⏏️(atha) 🚹⨀①(rājan) 🚹⨀①🆎(na+jita+sena) 🚺⨀②(bherī) 🟢⨀🤟▶️(parāhanti) ⏏️(sma)  
 then | king | Ajitasena | kettledrum | strikes | (past)  
 Then King Ajitasena had the drum beaten.
+
+## King Ajitasena Meets the Buddha and Goes Forth
 
 115.3 atha tena bherīśabdena sarvās tā amātyakoṭyo rājānam evam āhuḥ |  
 ⏏️(atha) *️⃣🤟🚹⨀③(tad) 🚹⨀③🆎(bherī+śabda) *️⃣🤟🚺⨂①(sarva) *️⃣🤟🚺⨂①(tad) 🚺⨂①🆎(amātya+koṭi) 🚹⨀②(rājan) ⏏️(evam) 🟢⨂🤟🔄(āha)  
@@ -2934,7 +2946,7 @@ Bhagavān said:
 132.6 yadā mayānanda duṣkarakoṭiniyutaśatasahasrāṇi caritvā bodhir abhisaṃbuddhā tadā te satvā bodhim abhisaṃbhotsyante |  
 ⏏️(yadā) *️⃣👆⚧⨀③(asmad) 🚹⨀⓪(ānanda) 🚻⨂②🆎(duṣkara+koṭi+niyuta+śata+sahasra) 🔽(tvā)(carati) 🚺⨀①(bodhi) 🚺⨀①🔽(ta)(abhisaṃbuddha) ⏏️(tadā) *️⃣🤟🚹⨂①(tad) 🚹⨂①(sattva) 🚺⨀②(bodhi) 🔵⨂🤟⏭(abhisaṃbudhyate)  
 when | by me | Ānanda | hundreds of thousands of niyutas of tens of millions of austerities | having practised | awakening | fully awakened to | then | those | beings | awakening | will fully awaken to  
-"When bodhi has been fully awakened to by me, Ānanda, after practising hundreds of thousands of niyutas of tens of millions of difficult deeds, then those beings will fully awaken to bodhi.
+"When bodhi has been fully awakened to by me, Ānanda, after carrying out hundreds of thousands of niyutas of tens of millions of difficult deeds, then those beings will fully awaken to bodhi.
 
 132.7 ya etaddharmaparyāyāt* catuṣpadikām api gāthāṃ śroṣyanti avaivartikāś ca te satvā bhaviṣyanty anuttarāyāṃ samyaksaṃbodhau |  
 *️⃣🤟🚹⨂①(yad) *️⃣🤟🚻⨀①(etad) 🚹⨀⑤🆎(dharma+paryāya) 🚺⨀②🔽(ka)🆎(catur+pada+ka) ⏏️(api) 🚺⨀②(gāthā) 🟢⨂🤟⏭(śṛṇoti) 🚹⨂①🆎(na+vaivartika) ⏏️(ca) *️⃣🤟🚹⨂①(tad) 🚹⨂①(sattva) 🟢⨂🤟⏭(bhavati) 🚺⨀⑦🆎(na+uttara) 🚺⨀⑦🆎(samyak+saṃbodhi)  
@@ -2970,6 +2982,8 @@ Those who shall illuminate this entire, complete dharmaparyāya will be released
 🚹⨀①(ānanda) 🟢⨀🤟🔄(āha)  
 Ānanda | said  
 Ānanda said:
+
+## The Fate of Those Who Reject This Teaching
 
 133.1 ye paścime kāle paścime samaye satvā imaṃ dharmaparyāyaṃ pratikṣepsyanti na pattīyiṣyanti teṣāṃ kā gatir bhaviṣyati kaḥ parāyaṇam* |  
 *️⃣🤟🚹⨂①(yad) 🚹⨀⑦(paścima) 🚹⨀⑦(kāla) 🚹⨀⑦(paścima) 🚹⨀⑦(samaya) 🚹⨀①(sattva) *️⃣🤟🚹⨀②(idam) 🚹⨀②🆎(dharma+paryāya) 🟢⨂🤟⏭(pratikṣipati) ⏏️(na) 🟢⨂🤟⏭(pattīyati) *️⃣🤟🚹⨂⑥(tad) *️⃣🤟🚺⨀①(kim) 🚺⨀①(gati) 🟢⨀🤟⏭(bhavati) *️⃣🤟🚹⨀①(kim) 🚻⨀①(parāyaṇa)  
@@ -3126,6 +3140,8 @@ I shall protect them in the very terrifying later time.
 I will reject | not | this | profound | spoken by the Buddha  
 I shall not reject this profound utterance of the Buddha.
 
+## Verses of the Great Disciples
+
 142.1 athāyuṣmān ānando bhagavato gāthā bhāṣitvā tūṣṇīṃ sthito 'bhūt* |  
 ⏏️(atha) 🚹⨀①(āyuṣmat) 🚹⨀①(ānanda) 🚹⨀⑥(bhagavat) 🚺⨂②(gāthā) 🔽(tvā)(bhāṣate) ⏏️(tūṣṇīm) 🚹⨀①🔽(ta)(sthita) 🟢⨀🤟⏮(bhavati)  
 then | āyuṣmān | Ānanda | of Bhagavān | verses | having spoken | silently | standing | became  
@@ -3240,6 +3256,8 @@ I shall illuminate this sūtra for the benefit of all breathing beings.
 ⏏️(iti)  
 thus  
 Thus.
+
+## Verses of Brahmā and the Four Great Kings
 
 156.1 atha brahmā sahāṃpatir bhagavantaṃ gāthābhir adhyabhāṣata |  
 ⏏️(atha) 🚹⨀①(brahman) 🚹⨀①(sahāmpati) 🚹⨀②(bhagavat) 🚺⨂③(gāthā) 🟢⨀🤟↩️(adhibhāṣate)  

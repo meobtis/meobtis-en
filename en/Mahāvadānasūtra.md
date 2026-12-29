@@ -604,9 +604,9 @@ Like a hair across with an extended razor... 27.... his `saṃjñā` (appercepti
 
 ### 5. The Four Noble Truths
 
-Thereupon now the bodhisattva Vipaśyin saw jarāmaraṇa, saw the samudaya of jarāmaraṇa, the nirodha of jarāmaraṇa, and the practice leading to the nirodha of jarāmaraṇa. In the same way he saw jāti, bhava, upādāna, tṛṣṇā, vedanā, sparśa, the ṣaḍāyatanas, nāmarūpa, vijñāna, and saṃskāras; he saw the samudaya of saṃskāras, the nirodha of saṃskāras, and the practice leading to the nirodha of saṃskāras.
+Thereupon now the bodhisattva Vipaśyin saw jarāmaraṇa, saw the samudaya of jarāmaraṇa, the nirodha of jarāmaraṇa, and the way leading to the nirodha of jarāmaraṇa. In the same way he saw jāti, bhava, upādāna, tṛṣṇā, vedanā, sparśa, the ṣaḍāyatanas, nāmarūpa, vijñāna, and saṃskāras; he saw the samudaya of saṃskāras, the nirodha of saṃskāras, and the way leading to the nirodha of saṃskāras.
 
-He saw rūpa, saw the samudaya of rūpa, the nirodha of rūpa, and the practice leading to the nirodha of rūpa. He saw vedanā, saṃjñā, saṃskāras, and vijñāna; he saw the samudaya of vijñāna, the nirodha of vijñāna, and the practice leading to the nirodha of vijñāna.
+He saw rūpa, saw the samudaya of rūpa, the nirodha of rūpa, and the way leading to the nirodha of rūpa. He saw vedanā, saṃjñā, saṃskāras, and vijñāna; he saw the samudaya of vijñāna, the nirodha of vijñāna, and the way leading to the nirodha of vijñāna.
 
 And jñāna and vision arose in him regarding the qualities conducive to full awakening: "jāti is exhausted for me, the brahmacarya has been lived, what had to be done has been done, I understand there is no other bhava after this; I have awakened to unsurpassed samyaksaṃbodhi," thus he directly knew. This is the natural order here; therefore this is said.
 

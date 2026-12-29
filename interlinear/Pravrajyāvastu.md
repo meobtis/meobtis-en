@@ -505,7 +505,7 @@ Madhyadeśa | by us | not | seen | what sort | māṇava | Madhyadeśa | Madhyad
 18.3 ikṣuśālimālāgomahiṣīsaṃpanno /// vidvajjananiṣevito yatra nadī gaṅgā dhanyā puṇyā maṅgalyā śuciśauceyasaṃmatā ubhayataḥ kūlāny abhiṣyandayamānā vahaty aṣṭādaśavakro nāma ṛṣīṇām āśramapado yatra ṛṣayas tapas tapanti /// paṇḍitasaṃkhyātā iti |  
 🚺⨀①🆎(ikṣu+śāli+mālā) 🚺⨀①🆎(āgas+mahiṣī+sampad) ⏏️(no) 🚹⨀①🔽(ta)🆎(vidvas+janani+sevita) ⏏️(yatra) 🚺⨀①(nadī) 🚹⨂①(gaṅga) 🚺⨀①(dhanya) 🚺⨀①(puṇya) 🚺⨀①(maṅgalya) 🚺⨀①🔽(tā)🆎(śuci+śauceya+sama) ⏏️(ubhayatas) 🚻⨂②(kūla) 🚺⨀①🔽(māna)(abhiṣyandayamāna) 🟢⨀🤟▶️(vahati) 🚹⨀①(aṣṭādaśavakra) ⏏️(nāma) 🚹⨂⑥(ṛṣi) 🚹⨀①🆎(āśrama+pada) ⏏️(yatra) 🚹⨂①(ṛṣi) 🚻⨀②(tapas) 🟢⨂🤟▶️(tapati) 🚹⨂①🔽(ta)🆎(paṇḍita+saṃkhyāta) ⏏️(iti)  
 rows of sugarcane and rice | abundance of cows and buffaloes | endowed | frequented by learned people | where | river | Gaṅgā | blessed | full of merit | auspicious | esteemed as pure and purifying | on both sides | banks | irrigating | flows | Aṣṭādaśavakra | by name | of seers | site of a hermitage | where | seers | austerity | practise | reckoned as learned | thus  
-abounding in rows of sugarcane and rice, cows and buffaloes... frequented by learned folk, where the river Gaṅgā — fortunate, meritorious, auspicious, esteemed as pure and purifying — flows overflowing both banks, and there is a hermitage of seers named Aṣṭādaśavakra where seers practise austerity..."... "Reckoned as scholars?"
+abounding in rows of sugarcane and rice, cows and buffaloes... frequented by learned folk, where the river Gaṅgā — fortunate, meritorious, auspicious, esteemed as pure and purifying — flows overflowing both banks, and there is a hermitage of seers named Aṣṭādaśavakra where seers perform austerity..."... "Reckoned as scholars?"
 
 18.4 sa kathayati bhavantaḥ nanv ahaṃ pūrvam evāvocaṃ madhyadeśo bhavanto deśānām agram ikṣuśālimālāgomahiṣīsaṃpanno bhaikṣukaśatakalilo dasyujanavivarjito āryajanākīrṇo vidvajjananiṣevito /// upādhyāyo |  
 *️⃣🤟🚹⨀①(tad) 🟢⨀🤟▶️(kathayati) 🚹⨂⓪(bhavat) ⏏️(nanu) *️⃣👆⚧⨀①(asmad) ⏏️(pūrvam) ⏏️(eva) 🟢⨀👆⏮(vakti) 🚹⨀①🆎(madhya+deśa) 🚹⨂⓪(bhavat) 🚻⨂⑥(deśa) 🚻⨀①(agra) 🚺⨀①🆎(ikṣu+śāli+mālā) 🚺⨀①🆎(āgas+mahiṣī+sampad) ⏏️(no) 🚹⨀①🆎(bhaikṣuka+śata+kalila) 🚹⨀①🔽(ta)🆎(dasyu+jana+vivarjita) 🚹⨂①🆎(ārya+jana) 🚹⨀①🔽(ta)🆎(na+kīrṇa) 🚹⨀①🔽(ta)🆎(vidvas+janani+sevita) 🚹⨀①(upādhyāya)  
@@ -1180,7 +1180,7 @@ He spoke thus:
 40.3 aham asmi māṇavakā evaṃdṛṣṭir evaṃvādī nāsti dattaṃ nāsti /// upapāduko na santi loke 'rhantaḥ samyaggatāḥ samyakpratipannāḥ ye imaṃ ca lokaṃ paraṃ ca lokaṃ ///  
 *️⃣👆⚧⨀①(asmad) 🟢⨀👆▶️(asti) 🚹⨂⓪(māṇavaka) 🚹⨀①🆎(evam+dṛṣṭi) 🚹⨀①🆎(evam+vādin) ⏏️(nāsti) 🚻⨀①🔽(ta)(datta) ⏏️(nāsti) 🚹⨀①(upapāduka) ⏏️(na) 🟢⨂🤟▶️(asti) 🚹⨀⑦(loka) 🚹⨂①(arhat) 🚹⨂①(samyaggata) 🚹⨂①🔽(ta)🆎(samyak+pratipanna) *️⃣🤟🚹⨂①(yad) *️⃣🤟🚹⨀②(idam) ⏏️(ca) 🚹⨀②(loka) *️⃣🤟🚹⨀②(para) ⏏️(ca) 🚹⨀②(loka)  
 I | am | māṇavakāḥ | holding such a view | speaking thus | there is not | given | there is not | spontaneously born | not | exist | in the world | arhats | rightly gone | rightly practising | who | this | and | world | next | and | world  
-"Māṇavakāḥ, I hold such a `dṛṣṭi` (view) and speak such a doctrine: there is nothing given, there is no... spontaneously born; there are in the loka no arhats who have fared rightly and practised rightly, who this loka and the next loka."
+"Māṇavakāḥ, I hold such a `dṛṣṭi` (view) and speak such a doctrine: there is nothing given, there is no... spontaneously born; there are in the loka no arhats who have fared rightly and conducted themselves rightly, who this loka and the next loka."
 
 41.1 jīvo jīvati sa pretyocchidyate vinaśyati na bhavati paraṃ maraṇād atha cāturmahābhautikaḥ /// indriyāṇy anuparivartante |  
 🚹⨀①(jīva) 🟢⨀🤟▶️(jīvati) *️⃣🤟🚹⨀①(tad) 🚺⨀①🔽(ya)(pretya) 🔵⨀🤟▶️(ucchidyate) 🟢⨀🤟▶️(vinaśyati) ⏏️(na) 🟢⨀🤟▶️(bhavati) *️⃣🤟🚻⨀②(para) 🚻⨀⑤(maraṇa) ⏏️(atha) 🚹⨀①(cāturmahābhautika) 🚻⨂①(indriya) 🔵⨂🤟▶️(anuparivartate)  
@@ -1898,7 +1898,7 @@ whoever | adorned | and | even | should practise | dharma | tamed | peaceful | r
 *️⃣🤟🚻⨂⑦(sarva) 🚻⨂⑦(bhūta) 🔽(ya)(nidadhāti) 🚹⨀②(daṇḍa) *️⃣🤟🚹⨀①(tad) 🚹⨀①(brāhmaṇa) *️⃣🤟🚹⨀①(tad) 🚹⨀①(śramaṇa) *️⃣🤟🚹⨀①(tad) 🚹⨀①(bhikṣu)  
 toward all | toward beings | having laid down | rod | he | brāhmaṇa | he | śramaṇa | he | bhikṣu
 
-And even if adorned, one who practises the Dharma, tamed, calm, restrained, living the optimal life,  
+And even if adorned, one who lives by the Dharma, tamed, calm, restrained, living the optimal life,  
 having laid aside violence toward all beings—he is a brāhmaṇa, he is a śramaṇa, he is a bhikṣu.
 
 83.1 taiś śrutaṃ saṃlakṣayanti |  
@@ -2354,12 +2354,12 @@ Having understood these phenomena myself through experiential understanding and 
 114.1 tatra bhikṣur api samyakpratipadyamāna ārādhako bhavaty ārādhayati nyāyyaṃ dharmaṃ kuśalaṃ |  
 ⏏️(tatra) 🚹⨀①(bhikṣu) ⏏️(api) 🚹⨂①🆎(samyak+pratipad+yama) 🚹⨀①(āna) 🚹⨀①(ārādhaka) 🟢⨀🤟▶️(bhavati) 🟢⨀🤟▶️(ārādhayati) 🚹⨀②(nyāyya) 🚹⨀②(dharma) 🚹⨀②(kuśala)  
 therein | bhikṣu | also | rightly | practising | one who attains | becomes | attains | proper | teaching | wholesome  
-"Therein, a bhikṣu too who practises rightly succeeds and attains the proper and wholesome Dharma.
+"Therein, a bhikṣu too who fares rightly succeeds and attains the proper and wholesome Dharma.
 
 114.2 bhikṣuṇyupāsakopāsikās samyakpratipadyamānā ārādhikā bhavaṃty ārādhayanti nyāyyaṃ dharmaṃ kuśalaṃ |  
 🚺⨀⓪(bhikṣuṇī) 🚹⨂①(upāsaka) 🚺⨂①(upāsikā) 🚹⨂①🆎(samyak+pratipad+yama) 🚹⨂①(āna) 🚺⨂①🔽(ika)(ārādhika) 🟢⨂🤟▶️(bhavati) 🟢⨂🤟▶️(ārādhayati) 🚹⨀②(nyāyya) 🚹⨀②(dharma) 🚹⨀②(kuśala)  
 bhikṣuṇi | upāsakas | upāsikās | rightly | practising | ones who attain | become | attain | proper | teaching | wholesome  
-bhikṣuṇis, upāsakas, and upāsikās who practise rightly succeed and attain the proper and wholesome Dharma.
+bhikṣuṇis, upāsakas, and upāsikās who fare rightly succeed and attain the proper and wholesome Dharma.
 
 114.3 evam idaṃ brahmacaryaṃ vaistārikaṃ bāhujanyaṃ pṛthubhūtaṃ yāvad devamanuṣyebhyas samyaksuprakāśitaṃ |  
 ⏏️(evam) *️⃣🤟🚻⨀①(idam) 🚻⨀①🆎(brahma+carya) 🚻⨀①(vaistārika) 🚻⨀①🆎(bāhu+janya) 🚻⨀①🔽(ta)🆎(pṛthu+bhūta) ⏏️(yāvat) 🚹⨂④(devamanuṣya) 🚻⨀①🔽(ta)🆎(samyak+suprakāśita)  
@@ -2380,7 +2380,7 @@ whatever | here | beings | assembled | staying | on the earth | or | in the sky
 let them cultivate | goodwill | continually | towards creatures | by day | and | by night | and | let them practise | Dharma | thus
 
 Whatever beings have gathered here, standing on the earth or in the sky,  
-may they continually cultivate `maitrī` (goodwill) toward all beings, and by day and by night practise the Dharma.
+may they continually cultivate `maitrī` (goodwill) toward all beings, and by day and by night live by the Dharma.
 
 116.1 sarvais taiḥ sahasatyābhisamayād anāgāmiphalaṃ prāptaṃ |  
 *️⃣🤟🚹⨂③(sarva) *️⃣🤟🚹⨂③(tad) 🚹⨀⑤🆎(saha+satya+abhisamaya) 🚻⨀①🆎(na+āgāmin+phala) 🚻⨀①🔽(ta)(prāpta)  
@@ -2616,7 +2616,7 @@ having reached full concurrence and the kāla, they indeed bear fruit for embodi
 137.1 bhūtapūrvaṃ bhikṣavo 'sminn eva bhadrake kalpe viṃśativarṣasahasrāyuṣi prajāyāṃ kāśyapo nāma śāstā loka utpannaḥ tathāgato 'rhaṃ samyaksaṃbuddho vidyācaraṇasaṃpannaḥ sugato lokavid anuttaraḥ puruṣadamyasārathiḥ śāstā devamanuṣyāṇāṃ buddho bhagavān sa vārāṇasīnagarīm upaniśṛtya viharati ṛṣivadane mṛgadāve |  
 🚻⨀②🆎(bhūta+pūrva) 🚹⨂⓪(bhikṣu) *️⃣🤟🚹⨀⑦(idam) ⏏️(eva) 🚹⨀⑦(bhadraka) 🚹⨀⑦(kalpa) 🚺⨀⑦🆎(viṃśati+varṣa+sahasrāyus) 🚺⨀⑦(prajā) 🚺⨀⑤🆎(kāśi+ap) ⏏️(nāma) 🚹⨀①(śāstṛ) 🚹⨀①(loka) 🚹⨀①🔽(ta)(utpanna) 🚹⨀①(tathāgata) 🚻⨀①(arha) 🚹⨀①(samyaksaṃbuddha) 🚹⨀①🆎(vidyā+caraṇa+sampanna) 🚹⨀①(sugata) 🚹⨀①🆎(loka+vid) 🚹⨀①🆎(na+uttara) 🚹⨀①🆎(puruṣa+damya+sārathi) 🚹⨀①(śāstṛ) 🚹⨂⑥(devamanuṣya) 🚹⨀①(buddha) 🚹⨀①(bhagavat) *️⃣🤟🚹⨀①(tad) 🚺⨀②🆎(vārāṇasī+nagarī) 🚹⨀①🔽(ya)(upaniśṛtya) 🟢⨀🤟▶️(viharati) 🚻⨀⑦(ṛṣivadana) 🚹⨀⑦🆎(mṛga+dāva)  
 formerly | bhikṣavo | in this | very | in the auspicious | in the aeon | with a lifespan of twenty thousand years | among the population | Kāśyapa | by name | Śāstṛ | in the world | arose | Tathāgata | liberated one | Samyaksaṃbuddha | accomplished in knowledge and conduct | Sugata | lokavid | unsurpassed | puruṣadamyasārathi | Śāstṛ | of gods and humans | Buddha | Bhagavān | he | city of Vārāṇasī | staying near | dwells | at Ṛṣivadana | in Mṛgadāva  
-"In the past, bhikṣus, in this very auspicious aeon, when people had a lifespan of twenty thousand years, a Śāstṛ by name Kāśyapa arose in the loka—a Tathāgata, an Arhat, a Samyaksaṃbuddha, one endowed with vidyā and practice, a Sugata, a lokavid, an unsurpassable puruṣadamyasārathi, a Śāstṛ of devas and humans, a Buddha, a Bhagavān. He dwelt depending on the city of Vārāṇasī, in the Deer Park at Ṛṣivadana.
+"In the past, bhikṣus, in this very auspicious aeon, when people had a lifespan of twenty thousand years, a Śāstṛ by name Kāśyapa arose in the loka—a Tathāgata, an Arhat, a Samyaksaṃbuddha, one endowed with vidyā and conduct, a Sugata, a lokavid, an unsurpassable puruṣadamyasārathi, a Śāstṛ of devas and humans, a Buddha, a Bhagavān. He dwelt depending on the city of Vārāṇasī, in the Deer Park at Ṛṣivadana.
 
 137.2 tasyaite śrāvakā āsaṃ bhikṣavaḥ śrāmaṇerakāḥ vaiyyāpṛtyakarāś ca |  
 *️⃣🤟🚹⨀⑥(tad) *️⃣🤟🚹⨂①(etad) 🚹⨂①(śrāvaka) 🚹⨀②(āsa) 🚹⨂①(bhikṣu) 🚹⨂①(śrāmaṇeraka) 🚹⨀⑤🆎(vaiyya+ap+ṛti+na+kara) ⏏️(ca)  
@@ -2929,12 +2929,12 @@ in this | very | in the fortunate | in the aeon | when having a lifespan of twen
 159.1 sa evaṃ śrāvakāṇāṃ dharmaṃ deśayati etāni bhikṣavo 'raṇyāni vṛkṣamūlāni śūnyāgārāṇi parvatakandaragiriguhāpalālapuṃjābhyavakāśaśmaśānavanaprasthāni prāntāni śayanāsanāni dhyāyata bhikṣavo mā pramādyata mā paścād vipratisāriṇo bhaviṣyatha : asmākam iyam anuśāsanam iti |  
 *️⃣🤟🚹⨀①(tad) ⏏️(evam) 🚹⨂⑥(śrāvaka) 🚹⨀②(dharma) 🟢⨀🤟▶️(deśayati) *️⃣🤟🚻⨂①(etad) 🚹⨂⓪(bhikṣu) 🚻⨂①(araṇya) 🚻⨂①🆎(vṛkṣa+mūla) 🚻⨂①🆎(śūnya+āgāra) 🚻⨂①🆎(parvata+kandara+giri+guhā+apalāla+puñja+abhyavakāśa+śmaśāna+vana+prastha) 🚻⨂①(prānta) 🚻⨂①(śayanāsana) 🟢⨂🤘⏹(dhyāyati) 🚹⨂⓪(bhikṣu) *️⃣👆⚧⨀②(asmad) 🟢⨂🤘⏹(pramādyati) *️⃣👆⚧⨀②(asmad) ⏏️(paścāt) 🚹⨂①(vipratisārin) 🟢⨂🤘⏭(bhavati) *️⃣👆⚧⨂⑥(asmad) *️⃣🤟🚺⨀①(idam) 🚻⨀①(anuśāsana) ⏏️(iti)  
 he | thus | to śrāvaka | Dharma | teaches | these | bhikṣavo | forests | roots of trees | empty dwellings | mountain clefts, hill caves, heaps of straw, open spaces, charnel grounds, and forest glades | secluded | beds and seats | meditate | bhikṣavo | do not | be negligent | lest | afterwards | regretful | you will become | of us | this | instruction | thus  
-"He taught the Dharma to his śrāvakas in this way: 'Bhikṣus, here are forests, roots of trees, śūnya houses, mountain clefts, hill caves, heaps of straw, open spaces, charnel grounds, and forest glades, remote lodgings. Practise mental disposition, bhikṣus; do not be negligent, lest you become remorseful afterwards. This is our instruction.'
+"He taught the Dharma to his śrāvakas in this way: 'Bhikṣus, here are forests, roots of trees, śūnya houses, mountain clefts, hill caves, heaps of straw, open spaces, charnel grounds, and forest glades, remote lodgings. Cultivate mental disposition, bhikṣus; do not be negligent, lest you become remorseful afterwards. This is our instruction.'
 
 160.1 tatra kecid bhikṣavaḥ sumerupariṣaṇḍāyāṃ dhyāyanti |  
 ⏏️(tatra) *️⃣🤟🚹⨂①(kaścit) 🚹⨂①(bhikṣu) 🚺⨀⑦🆎(sumeru+pariṣaṇḍa) 🟢⨂🤟▶️(dhyāyati)  
 there | some | bhikṣus | on a terrace of Sumeru | meditate  
-"There some bhikṣus practised mental disposition on the terrace of Sumeru;
+"There some bhikṣus cultivated mental disposition on the terrace of Sumeru;
 
 160.2 kecin mandākinyāḥ puṣkariṇyās tīre kecid anavatapte mahāsarasi kecit saptasu kāṃcanamayeṣu parvateṣu |  
 ?(kecin) 🚺⨀⑥(mandākinī) 🚺⨀⑥(puṣkariṇī) 🚻⨀⑦(tīra) *️⃣🤟🚹⨂①(kaścit) 🚹⨀⑦🔽(ta)🆎(na+avatapta) 🚻⨀⑦🆎(mahā+saras) *️⃣🤟🚹⨂①(kaścit) 🚹⨂⑦(saptan) 🚹⨂⑦(kāñcanamaya) 🚹⨂⑦(parvata)  
@@ -2949,7 +2949,7 @@ and some in various villages, market towns, kingdoms, and royal capitals.
 161.1 yāvad anyatamo 'cirajātako nāgakumāras suparṇinā pakṣirājena sumerupariṣaṇḍāyāṃ upariṣṭād apahṛyaṃ tena bhikṣavo dhyānayogam anuyuktāś śānteneryāpathena dṛṣṭāḥ tato 'sya cittam abhiprasannaṃ  
 ⏏️(yāvat) 🚹⨀①(anyatama) 🚹⨀①🆎(na+cira+jātaka) 🚹⨀①🆎(nāga+kumāra) 🚹⨀③(suparṇin) 🚹⨀③🆎(pakṣi+rāja) 🚺⨀⑦🆎(sumeru+pariṣaṇḍa) ⏏️(upariṣṭāt) 🚻⨀①🆎(ap+ahriya) *️⃣🤟🚹⨀③(tad) 🚹⨂①(bhikṣu) 🚹⨀②🆎(dhyāna+yoga) 🚹⨂①🔽(ta)(anuyukta) 🚹⨀③🔽(ta)(śānta) 🚹⨀③🆎(īryā+patha) 🚹⨂①🔽(ta)(dṛṣṭa) ⏏️(tatas) *️⃣🤟🚹⨀⑥(idam) 🚻⨀①(citta) 🚻⨀①(abhiprasanna)  
 meanwhile | a certain | newly born | prince of nāgas | by Suparṇin | by the king of birds | on a terrace of Sumeru | above | being carried off | by him | bhikṣus | practice of mental disposition | practising | with peaceful | with deportment | seen | then | of him | mind | serenely inspired  
-"Now a certain newborn nāga youth, while being carried off above the terrace of Sumeru by a Suparṇi, the king of birds, saw bhikṣus devoted to the practice of `dhyāna` (mental disposition), with peaceful deportment. Thereupon his citta became deeply filled with serene confidence.
+"Now a certain newborn nāga youth, while being carried off above the terrace of Sumeru by a Suparṇi, the king of birds, saw bhikṣus devoted to the cultivation of `dhyāna` (mental disposition), with peaceful deportment. Thereupon his citta became deeply filled with serene confidence.
 
 162.1 sa prasādajātaś cittam utpādayati |  
 *️⃣🤟🚹⨀①(tad) 🚹⨀①🔽(ta)🆎(prasāda+jāta) 🚻⨀②(citta) 🟢⨀🤟▶️(utpādayati)  

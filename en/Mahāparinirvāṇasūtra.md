@@ -21,6 +21,8 @@ keywords:
 
 # Mahāparinirvāṇasūtra
 
+## Section 1: Varṣākāra and the Vṛjis
+
 1.1 Thus heard by me.
 
 1.2 At one time the Bhagavān was dwelling at Rājagṛha on Mount Gṛdhrakūṭa. At that time indeed, King Ajātaśatru of Magadha, Vaidehīputra, was in conflict with the Vṛjis.
@@ -53,6 +55,8 @@ May the Bhagavān Gautama speak in detail the analysed meaning of what has been 
 
 1.43 Then Varṣākāra, the brāhmaṇa chief minister of Magadha, having delighted in and appreciated the Bhagavān's words, departed from the presence of the Bhagavān.
 
+## Section 2: Seven Principles of Non-Decline for the Bhikṣus
+
 2.1 Then the Bhagavān addressed āyuṣmān Ānanda: "Assemble in the assembly hall all the bhikṣus who dwell relying on Mount Gṛdhrakūṭa." 2.2 "So be it, Bhadanta," āyuṣmān Ānanda replied to the Bhagavān. Having assembled in the assembly hall all the bhikṣus who dwelt relying on Mount Gṛdhrakūṭa, he went to where the Bhagavān was. Having approached and paid homage with his head at the feet of the Bhagavān, he stood to one side. Standing to one side, āyuṣmān Ānanda said this to the Bhagavān.
 
 2.3 "All the bhikṣus, Bhadanta, who dwell relying on Mount Gṛdhrakūṭa are assembled in the assembly hall. Whatever the Bhagavān now thinks it is kāla for." 2.4 Then the Bhagavān went to where the assembly hall was. Having approached, he sat down indeed on the prepared seat in front of the bhikṣu-saṃgha. Seated, the Bhagavān addressed the bhikṣus.
@@ -79,6 +83,8 @@ This principle of cordiality, as before.
 
 2.36 And as long as the bhikṣus proceed having undertaken these six principles of cordiality, and the six principles of cordiality are seen among the bhikṣus, growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline." 2.37 (Here in Tibetan: <Nur Chin.> Uddāna.)
 
+## Section 3: Journey to Pāṭaligrāmaka
+
 3.1 Then the Bhagavān addressed āyuṣmān Ānanda: "Come, Ānanda, let us go to Pāṭaligrāmaka." 3.2 "So be it, Bhadanta," āyuṣmān Ānanda replied to the Bhagavān. Then the Bhagavān, wandering on tour in the Magadha country together with the bhikṣu-saṃgha, between Pāṭaligrāmaka and Rājagṛha, spent the night in the royal rest-house near Veṇuyaṣṭikā. 3.3 Then the Bhagavān addressed the bhikṣus: "Through not knowing, not seeing, not understanding, and not penetrating the four `āryasatya` (realisations), bhikṣus, this long road has been wandered and cycled through by me and indeed by you. Which four? 3.4 Through not knowing, not seeing, not understanding, and not penetrating duḥkha, the `samudaya` (origin) of duḥkha, the nirodha of duḥkha, and the path leading to the nirodha of duḥkha, this long road has been wandered and cycled through by me and indeed by you.
 
 3.5 This āryasatya of duḥkha has been pierced and penetrated; the cord of `bhava` (existence) has been cut off; the `saṃsāra` (cycle of rebirth) through `jāti` (birth) is exhausted; there is now no `punarbhava` (appearing again).
@@ -96,6 +102,8 @@ by me and indeed by you.
 
 The cycle of rebirth through birth is exhausted,  
 there is now no punarbhava.
+
+## Section 4: At Pāṭaligrāmaka
 
 4.1 Then the Bhagavān addressed āyuṣmān Ānanda: "Come, Ānanda, let us go to Pāṭaligrāmaka."
 
@@ -131,6 +139,8 @@ there is now no punarbhava.
 
 4.20 Then Pāṭaligrāmīyaka brāhmaṇas and householders, knowing the Bhagavān's consent by his silence, paid homage with their heads at the feet of the Bhagavān and departed from the presence of the Bhagavān.
 
+## Section 5: Prophecy of Pāṭaliputra
+
 5.1 Then the Bhagavān, knowing that Pāṭaligrāmīyaka brāhmaṇas and householders had not long departed, washed his feet outside the rest-house, entered the rest-house, and sat down.
 
 5.2 At that time Varṣākāra, the brāhmaṇa chief minister of Magadha, was engaged in having the city of Pāṭaligrāmaka built for the purpose of warding off the Vṛjis. At that time very powerful deities were claiming dwelling-sites in Pāṭaligrāmaka. 5.3 Sitting cross-legged, keeping his body straight, and establishing smṛti in front of him, the Bhagavān, who had retired for his day's abiding in the rest-house, saw with the purified divine eye surpassing the human that very powerful deities were claiming dwelling-sites in Pāṭaligrāmaka. Having seen this, in the evening he rose from seclusion, descended from the rest-house, and sat down indeed on the prepared seat in the shade of the rest-house in front of the bhikṣu-saṃgha.
@@ -152,6 +162,8 @@ there is now no punarbhava.
 5.12 As far as there are āryā dwellings, āryā `vyavahāra` (conventions), and āryā trade, Ānanda, this indeed will become the foremost of trading centres, namely the city of Pāṭaliputra.
 
 5.13 Three dangers to it are to be known: from `agni` (fire), from water, and from internal dissension."
+
+## Section 6: Varṣākāra's Meal at Pāṭaligrāmaka
 
 6.1 Varṣākāra, the brāhmaṇa chief minister of Magadha, heard: "The Bhagavān Gautama, wandering on tour in the Magadha country, has arrived at Pāṭaligrāmaka and is dwelling at Pāṭaligrāmaka at the Pāṭalaka shrine. Pāṭaligrāmīyaka brāhmaṇas and householders are waiting upon him."
 
@@ -192,6 +204,8 @@ Then they show compassion to him like a mother to her own son.
 A person shown compassion by the devas,  
 bhadrāṇi, sees bhadrāṇi things.
 
+## Section 7: Crossing the Ganges
+
 7.1 Then the Bhagavān, having instructed, roused, inspired, and gladdened Varṣākāra, the brāhmaṇa chief minister of Magadha, with a talk on the Dhamma, rose from his seat and departed.
 
 7.2 Then Varṣākāra, the brāhmaṇa chief minister of Magadha, having arranged that whatever business remained to be cleared away there was all dismissed, followed close behind the Bhagavān.
@@ -226,6 +240,8 @@ the śrāvakas tie together a raft.
 Having cut the root of tṛṣṇā here,  
 in search of what would one wander?
 
+## Section 8: At Koṭigrāmaka
+
 8.1 Then the Bhagavān addressed āyuṣmān Ānanda.
 
 8.2 "Come, Ānanda, let us go to Kuṭigrāmaka."
@@ -239,6 +255,8 @@ in search of what would one wander?
 8.6 "Thus are these śīlas, bhikṣus, this is samādhi, and this is `prajñā` (wisdom). samādhi imbued with śīla becomes long-enduring. The citta imbued with prajñā is indeed properly liberated from rāga, `dveṣa` (hatred), and `moha` (delusion).
 
 8.7 An `āryaśrāvaka` (disciple of the liberated) whose citta is thus properly and thoroughly liberated indeed properly understands: 'jāti is exhausted for me, the `brahmacarya` (the optimal life) has been lived, what had to be done has been done, I know no further bhava beyond this.'"
+
+## Section 9: At Nādikā
 
 9.1 Then the Bhagavān addressed āyuṣmān Ānanda.
 
@@ -261,6 +279,8 @@ They put away their bowls and robes, washed their feet, and went to where the Bh
 9.18 What is astonishing in this? Whether there is an `utpāda` (arising) of Tathāgatas or no utpāda of Tathāgatas, this nature of things indeed endures for the `sthiti` (enduring) of the Dhamma; having directly known and `abhisaṃbuddha` (fully awakened) to those `dhātu` (components) by himself, the Tathāgata declares, designates, establishes, analyses, opens up, makes plain, teaches, and illuminates them: 9.19 namely, when this exists, that comes to be; with the utpāda of this, that arises; namely, `saṃskāra` (mental constructions) have `avidyā` (ignorance) as their `pratyaya` (cause), and so forth up to the samudaya and nirodha come to be.
 
 9.20 9.21 I shall also teach the `dharmaparyāya` (method of teaching) by name the Mirror of the Dhamma. Listen to it, attend to it well and carefully, and I shall speak. What is the dharmaparyāya called the Mirror of the Dhamma? One is endowed with verified confidence in the Buddha, the Dhamma, and the Saṃgha, and is endowed with śīlas dear to the āryas. This is called the dharmaparyāya, the Mirror of the Dhamma. What was spoken by me to you, bhikṣus, as the dharmaparyāya, the Mirror of the Dhamma, that has been spoken."
+
+## Section 10: Arrival at Vaiśālī and Āmrapālī
 
 10.1 Then the Bhagavān addressed āyuṣmān Ānanda: "Come, Ānanda, let us go to Vaiśālī."
 
@@ -291,6 +311,8 @@ For the sthiti, greater abundance, non-loss, fulfilment, and expansion of arisen
 10.16 Then Āmrapālī went to where the Bhagavān was. Having approached and paid homage with her head at the feet of the Bhagavān, she sat down to one side. 10.17 The Bhagavān instructed Āmrapālī, seated to one side, with a talk on the Dhamma, as before, and so forth up to having gladdened her, he fell silent.
 
 10.18 Then Āmrapālī rose from her seat, bowed with joined palms towards the Bhagavān, and said this to the Bhagavān: 10.19 "May the Bhagavān consent to a meal from me tomorrow together with the bhikṣu-saṃgha." 10.20 The Bhagavān consented by remaining silent. Then Āmrapālī, knowing the Bhagavān's consent by his silence, paid homage with her head at the feet of the Bhagavān and departed from the presence of the Bhagavān.
+
+## Section 11: The Licchavis of Vaiśālī
 
 11.1 The Licchavis of Vaiśālī heard: "The Bhagavān, wandering on tour in the Vṛji country, has arrived at Vaiśālī and is dwelling at Vaiśālī in the Āmrapālī grove."
 
@@ -330,6 +352,8 @@ Who..."
 
 11.26 "Well spoken is this, Vāsiṣṭhas." 11.27 Then the Licchavis of Vaiśālī, having delighted in and appreciated the Bhagavān's words, paid homage with their heads at the feet of the Bhagavān and departed from the presence of the Bhagavān.
 
+## Section 12: Āmrapālī's Meal and Gift of the Grove
+
 12.1 Then Āmrapālī during that very night prepared clean and choice hard and soft food, rose early indeed at dawn, arranged the seats, set up a water-jar, and had the kāla announced to the Bhagavān by a messenger: 12.2 "It is kāla, bho Gautama, the meal is ready; whatever the honourable Gautama now thinks it is kāla for." 12.3 Then the Bhagavān, having dressed in the forenoon and taken his bowl and robes, surrounded by the bhikṣu-saṃgha and placed in front by the bhikṣu-saṃgha, went to where the meal-hall of the courtesan Āmrapālī was. Having approached, he sat down indeed on the prepared seat in front of the bhikṣu-saṃgha.
 
 12.4 Then Āmrapālī, knowing that the bhikṣu-saṃgha headed by the Buddha was comfortably seated, satisfied and served them with her own hand with clean and choice hard and soft food. Having satisfied and served them with her own hand with clean and choice hard and soft food, 12.5 and knowing that the Bhagavān had eaten, washed his hands, and put away his bowl, she took a lower seat and sat down before the Bhagavān to hear the Dhamma.
@@ -355,6 +379,8 @@ the śrāvakas of the Sugata delight in heaven.
 
 12.10 Then the Bhagavān, having instructed, roused, inspired, and gladdened Āmrapālī with a talk on the Dhamma, rose from his seat and departed.
 
+## Section 13: Journey to Veṇugrāmaka
+
 13.1 Then the Bhagavān addressed āyuṣmān Ānanda.
 
 13.2 "Come, Ānanda, let us go to Veṇugrāmaka."
@@ -374,6 +400,8 @@ the śrāvakas of the Sugata delight in heaven.
 13.9 I too shall enter the rains retreat right here indeed in Veṇugrāmaka with the bhikṣu Ānanda as attendant. Do not all of you indeed suffer hardship for alms-food."
 
 13.10 "So be it, Bhadanta," those bhikṣus replied to the Bhagavān, 13.11 and according to acquaintance, according to familiarity, and according to friendship, they entered the rains retreat in the Vṛji villages around Vaiśālī.
+
+## Section 14: Illness at Veṇugrāmaka and the Island of Self
 
 14.1 The Bhagavān entered upon the rains retreat right there in Veṇugrāmaka, with the bhikṣu Ānanda as his attendant.
 
@@ -397,6 +425,8 @@ the śrāvakas of the Sugata delight in heaven.
 
 \<Hier im Tib. Uddāna>
 
+## Section 15: At the Cāpāla Shrine
+
 15.1 There the Bhagavān addressed āyuṣmān Ānanda.
 
 15.2 "Come, Ānanda, let us go to Vaiśālī."
@@ -415,11 +445,11 @@ the śrāvakas of the Sugata delight in heaven.
 
 15.9 "Delightful, Ānanda, is Vaiśālī, the Vṛji land, the Cāpāla shrine, Saptāmraka, Bahupattraka, the Gautama banyan, the śāla grove, Dhurānikṣepaṇa, and the Makuṭabandhana shrine of the Mallas. Variegated is Jambudvīpa, and sweet is the life of human beings.
 
-15.10 Whoever has cultivated, developed, and practised repeatedly the four bases of psychic power could, if wishing, remain for an aeon or for the remainder of an aeon. Ānanda, by the Tathāgata the four bases of psychic power have been cultivated, developed, and practised repeatedly. If wishing, the Tathāgata could remain for an aeon or for the remainder of an aeon."
+15.10 Whoever has cultivated, developed, and repeated frequently the four bases of psychic power could, if wishing, remain for an aeon or for the remainder of an aeon. Ānanda, by the Tathāgata the four bases of psychic power have been cultivated, developed, and repeated frequently. If wishing, the Tathāgata could remain for an aeon or for the remainder of an aeon."
 
 15.11 Thus spoken to, āyuṣmān Ānanda remained silent. A second time too and a third time too the Bhagavān addressed āyuṣmān Ānanda.
 
-15.12 "Delightful, Ānanda, is Vaiśālī, the Vṛji land, the Cāpāla shrine, Saptāmraka, Bahupattraka, the Gautama banyan, the śāla grove, Dhurānikṣepaṇa, and the Makuṭabandhana shrine of the Mallas. Variegated is Jambudvīpa, and sweet is the life of human beings. 15.13 Whoever has cultivated, developed, and practised repeatedly the four bases of psychic power could, if wishing, remain for an aeon or for the remainder of an aeon. Ānanda, by the Tathāgata the four bases of psychic power have been cultivated, developed, and practised repeatedly. If wishing, the Tathāgata could remain for an aeon or for the remainder of an aeon." 15.14 A second time too and a third time too āyuṣmān Ānanda remained silent. 15.15 Then this occurred to the Bhagavān: "Alas, this bhikṣu Ānanda is pervaded by Māra Māra, in that now, even when a broad hint and nimitta is made manifest up to a third time, he is unable to understand that nimitta, just as one pervaded by Māra Māra."
+15.12 "Delightful, Ānanda, is Vaiśālī, the Vṛji land, the Cāpāla shrine, Saptāmraka, Bahupattraka, the Gautama banyan, the śāla grove, Dhurānikṣepaṇa, and the Makuṭabandhana shrine of the Mallas. Variegated is Jambudvīpa, and sweet is the life of human beings. 15.13 Whoever has cultivated, developed, and repeated frequently the four bases of psychic power could, if wishing, remain for an aeon or for the remainder of an aeon. Ānanda, by the Tathāgata the four bases of psychic power have been cultivated, developed, and repeated frequently. If wishing, the Tathāgata could remain for an aeon or for the remainder of an aeon." 15.14 A second time too and a third time too āyuṣmān Ānanda remained silent. 15.15 Then this occurred to the Bhagavān: "Alas, this bhikṣu Ānanda is pervaded by Māra Māra, in that now, even when a broad hint and nimitta is made manifest up to a third time, he is unable to understand that nimitta, just as one pervaded by Māra Māra."
 
 15.16 Knowing this, he addressed āyuṣmān Ānanda.
 
@@ -427,11 +457,13 @@ the śrāvakas of the Sugata delight in heaven.
 
 15.18 "Yes, Bhadanta," āyuṣmān Ānanda assented to the Bhagavān, and sat down at the foot of another tree for the day's abiding.
 
+## Section 16: Māra's Request and Relinquishment of the Life-Force
+
 16.1 That Māra the Evil One approached where the Bhagavān was. Having approached, he bowed with his head at the feet of the Bhagavān and stood to one side. Standing to one side, Māra the Evil One said this to the Bhagavān: 16.2 "Attain final extinguishment, Bhagavan; it is time for the final extinguishment of the Sugata." 16.3 16.4 "Why do you, Evil One, speak thus: 'Attain final extinguishment, Bhagavan; it is time for the final extinguishment of the Sugata'?"
 
 16.5 "At one time, Bhadanta, the Bhagavān was dwelling at Uruvilvā on the bank of the Nairañjanā river at the foot of the tree of bodhi, newly abhisaṃbuddha. Then I approached where the Bhagavān was.
 
-16.6 Having approached, I spoke thus to the Bhagavān: 'Attain final extinguishment, Bhagavan; it is time for the final extinguishment of the Sugata.' 16.7 The Bhagavān spoke thus: 16.8 'I will not attain final extinguishment, Evil One, so long as my śrāvakas—bhikṣus, bhikṣuṇīs, upāsakas, and upāsikās—have not become wise, competent, intelligent, well able to refute in accordance with the Dharma rival disputants as they arise, well able to clarify their own doctrine, and so long as they have not practised my brahmacarya so that it is widespread, for many people, extensive, and properly proclaimed to devas and human beings.'
+16.6 Having approached, I spoke thus to the Bhagavān: 'Attain final extinguishment, Bhagavan; it is time for the final extinguishment of the Sugata.' 16.7 The Bhagavān spoke thus: 16.8 'I will not attain final extinguishment, Evil One, so long as my śrāvakas—bhikṣus, bhikṣuṇīs, upāsakas, and upāsikās—have not become wise, competent, intelligent, well able to refute in accordance with the Dharma rival disputants as they arise, well able to clarify their own doctrine, and so long as they have not lived my brahmacarya so that it is widespread, for many people, extensive, and properly proclaimed to devas and human beings.'
 
 16.9 Now, Bhadanta, the Bhagavān's śrāvakas—bhikṣus, bhikṣuṇīs, upāsakas, and upāsikās—are wise, competent, intelligent, well able to refute in accordance with the Dharma rival disputants as they arise, and well able to clarify their own doctrine; and your brahmacarya is widespread, for many people, extensive, and properly proclaimed to devas and human beings. 16.10 Therefore I speak thus: 'Attain final extinguishment, Bhagavan; it is time for the final extinguishment of the Sugata.'"
 
@@ -448,6 +480,8 @@ the śrāvakas of the Sugata delight in heaven.
 Relinquishing both comparable and incomparable `saṃbhava` (coming to be), the saṃskāra of bhava, the sage.
 
 Delighting internally and focused, he broke the shell indeed like a bird saṃbhava out of an egg.
+
+## Section 17: The Eight Causes of Earthquakes
 
 17.1 Then āyuṣmān Ānanda approached where the Bhagavān was. Having approached, he bowed with his head at the feet of the Bhagavān and stood to one side. Standing to one side, āyuṣmān Ānanda said this to the Bhagavān.
 
@@ -481,15 +515,17 @@ Delighting internally and focused, he broke the shell indeed like a bird saṃbh
 
 17.22 This is the eighth hetu, the eighth pratyaya of a great earthquake."
 
+## Section 18: Ānanda's Request
+
 18.1 Then āyuṣmān Ānanda said this to the Bhagavān.
 
 18.2 "As indeed I understand the meaning of what has been spoken by the Bhagavān, Bhadanta, just now by the Bhagavān, having stabilised the saṃskāras of life, the saṃskāras of lifespan have been relinquished."
 
 18.3 "So it is, Ānanda, so it is, Ānanda. Just now, Ānanda, by the Tathāgata, having stabilised the saṃskāras of life, the saṃskāras of lifespan have been relinquished."
 
-18.4 "Face to face, Bhadanta, it was heard by me from the Bhagavān, face to face it was received: 'Whoever has cultivated, developed, and practised repeatedly the four bases of psychic power could, if wishing, remain even for an aeon or even for the remainder of an aeon.'
+18.4 "Face to face, Bhadanta, it was heard by me from the Bhagavān, face to face it was received: 'Whoever has cultivated, developed, and repeated frequently the four bases of psychic power could, if wishing, remain even for an aeon or even for the remainder of an aeon.'
 
-18.5 By the Bhagavān, Bhadanta, the four bases of psychic power have been cultivated, developed, and practised repeatedly; if wishing, the Tathāgata could remain for an aeon or for the remainder of an aeon.
+18.5 By the Bhagavān, Bhadanta, the four bases of psychic power have been cultivated, developed, and repeated frequently; if wishing, the Tathāgata could remain for an aeon or for the remainder of an aeon.
 
 18.6 May the Bhagavān remain for an aeon; may the Sugata remain for the remainder of an aeon!"
 
@@ -498,6 +534,8 @@ Delighting internally and focused, he broke the shell indeed like a bird saṃbh
 18.8 What do you think, Ānanda: would the Tathāgata speak speech that could have a double outcome?" "No, Bhadanta."
 
 18.9 "Good, good, Ānanda. It is impossible and there is no occasion that the Tathāgata would speak speech that could have a double outcome.
+
+## Section 19: Final Assembly at Vaiśālī
 
 19.1 Go, Ānanda: however many bhikṣus dwell in dependence on the Cāpāla shrine, assemble them all in the attendance hall." 19.2 "Yes, Bhadanta." Having assented to the Bhagavān, āyuṣmān Ānanda assembled in the attendance hall all the bhikṣus who dwelt in dependence on the Cāpāla shrine, and approached where the Bhagavān was. Having approached, he bowed with his head at the feet of the Bhagavān and stood to one side. 19.3 Standing to one side, āyuṣmān Ānanda said this to the Bhagavān: 19.4 "However many bhikṣus dwell in dependence on the Cāpāla shrine, Bhadanta, all of them are seated and assembled in the attendance hall. For whatever the Bhagavān now considers it kāla." 19.5 Then the Bhagavān approached where the attendance hall was.
 
@@ -508,6 +546,8 @@ Having approached, he sat down right on the prepared seat in front of the commun
 19.9 Namely: the four establishments of awareness, the four right endeavours, the four bases of psychic power, the five faculties, the five powers, the seven factors of bodhi, and the eightfold mārga of the liberated.
 
 19.10 These are those teachings that conduce to welfare in this visible life, as before, and so forth up to of devas and human beings."
+
+## Section 20: Leaving Vaiśālī
 
 20.1 There the Bhagavān addressed āyuṣmān Ānanda.
 
@@ -523,6 +563,8 @@ No more will the Sugata, the Buddha, come to Vaiśālī.
 
 He has set out for nirvāṇa in the park of the Mallas.
 
+## Section 21: At Kuṣṭhagrāmaka and the Villages
+
 21.1 Then the Bhagavān, wandering on tour through the Vṛji territories, reached Kuṣṭhagrāmaka and dwelt in Kuṣṭhagrāmaka in the śiṃśapā grove to the north of the village.
 
 21.2 There the Bhagavān addressed the bhikṣus: 21.3 "Thus are these śīla, bhikṣavaḥ; this is samādhi; this is prajñā. samādhi developed through śīla becomes long-lasting. A citta thoroughly developed through prajñā is indeed completely liberated from rāga, dveṣa, and moha. 21.4 Thus, an āryaśrāvaka whose citta is completely well liberated indeed completely knows: 21.5 'Destroyed is my jāti, lived is the brahmacarya, done is what was to be done; I know no further bhava beyond this.'"
@@ -535,19 +577,27 @@ And the two villages Vṛji and Malla, and likewise Bhoganagaraka. 21.6 Just as 
 
 21.8 There the Bhagavān addressed the bhikṣus: 21.9 "Thus are these śīlas, bhikṣavaḥ," as before, and so forth up to, "I know no further `bhāva` (existent) beyond this."
 
+## Section 22: Three Causes of a Great Earthquake
+
 22.1 Indeed, at that time there was a great earthquake, meteors fell, the quarters blazed, and drums of the devas resounded in midair. 22.2 Then in the evening, āyuṣmān Ānanda arose from seclusion and approached where the Bhagavān was. Having approached, he bowed with his head at the feet of the Bhagavān and stood to one side. 22.3 Standing to one side, āyuṣmān Ānanda said this to the Bhagavān.
 
 22.4 "What, Bhadanta, is the hetu, what is the pratyaya by which just now there was a great earthquake, meteors fell, the quarters blazed, and drums of the devas resounded in midair?"
 
 22.5 "There are these three hetus, Ānanda, three pratyayas of a great earthquake. 22.6 What are the three? 22.7 This great earth rests upon water, as before, and so forth up to shake the earth. 22.8 This is the first hetu, the first pratyaya of a great earthquake. 22.9 Furthermore, a bhikṣu is of great psychic power, as before, and so forth up to shakes the earth. 22.10 <Nur Tibetisch.> 22.11 This is the second hetu, the second pratyaya of a great earthquake. 22.12 Furthermore, not long from now, the final nirvāṇa of the Tathāgata will take place in the dhātu of nirvāṇa without remainder. At that time there is an exceedingly great earthquake, meteors fall, the quarters blaze, and drums of the devas resound in midair.
 
-22.13 This is the third hetu, the third pratyaya of a great earthquake." 23.1 Then āyuṣmān Ānanda said this to the Bhagavān: 23.2 "Tathāgatas, arhats, Samyaksaṃbuddhas are endowed with astonishing and marvellous qualities, in that when not long from now the final nirvāṇa of the Tathāgata will take place in the dhātu of nirvāṇa without remainder, at that time there is an exceedingly great earthquake, meteors fall, the quarters blaze, and drums of the devas resound in midair." 23.3 "So it is, Ānanda, so it is, Ānanda. Tathāgatas, arhats, Samyaksaṃbuddhas are indeed endowed with astonishing and marvellous qualities.
+22.13 This is the third hetu, the third pratyaya of a great earthquake."
+
+## Section 23: The Eight Assemblies
+
+23.1 Then āyuṣmān Ānanda said this to the Bhagavān: 23.2 "Tathāgatas, arhats, Samyaksaṃbuddhas are endowed with astonishing and marvellous qualities, in that when not long from now the final nirvāṇa of the Tathāgata will take place in the dhātu of nirvāṇa without remainder, at that time there is an exceedingly great earthquake, meteors fall, the quarters blaze, and drums of the devas resound in midair." 23.3 "So it is, Ānanda, so it is, Ānanda. Tathāgatas, arhats, Samyaksaṃbuddhas are indeed endowed with astonishing and marvellous qualities.
 
 23.4 Furthermore, I indeed recall approaching an assembly of many hundreds of kṣatriyas to see them; and when I had approached, whatever their height and build were, mine too became of the same height and build; whatever their fullness of complexion was, mine too became of the same fullness of complexion; whatever their pitch of voice was, mine too became of the same pitch of voice. 23.5 Whatever matter they discussed, I too discussed that matter; whatever matter they did not discuss, I too did not discuss that matter. Moreover, I instructed, roused, inspired, and gladdened them with a talk on the Dharma, and then I vanished. When I had vanished, they did not know: 'Who is this who has vanished, a deva or a human being?'
 
 23.6 So too I recall approaching an assembly of brāhmaṇas, an assembly of householders, an assembly of śramaṇas, the Cāturmahārājika devas, the Trāyastriṃśa, Yāma, Tuṣita, Nirmāṇarati, Parinirmitavaśavartin, Brahmakāyika, Brahmapāriṣadya, Brahmapurohita, Mahābrahman, Parīttābha, Apramāṇābha, Ābhāsvara, Parīttaśubha, Apramāṇaśubha, Śubhakṛtsna, Anabhraka, Puṇyaprasava, Bṛhatphala, Abṛha, Atapa, Sudṛśa, Sudarśana, and Akaniṣṭha devas to see them; 23.7 and when I had approached, whatever their height and build were, as before, and so forth up to 'a deva or a human being?'
 
 23.8 Thus Tathāgatas, arhats, Samyaksaṃbuddhas are endowed with astonishing and marvellous qualities."
+
+## Section 24: The Four Great References
 
 24.1 There the Bhagavān addressed āyuṣmān Ānanda.
 
@@ -589,7 +639,9 @@ And the two villages Vṛji and Malla, and likewise Bhoganagaraka. 21.6 Just as 
 
 Sondertext I ST.I. <CT 417ff.>.
 
-25.1 ST.I There the Bhagavān addressed āyuṣmān Ānanda. 25.2 ST.I "Come, Ānanda, let us go to Rāmagrāmaka." "Yes, Bhadanta," āyuṣmān Ānanda assented to the Bhagavān. 25.3 ST.I Then the Bhagavān, wandering on tour through the Krauḍya territories, reached Rāmagrāmaka and dwelt in Rāmagrāmaka... 25.4 ST.I There the Bhagavān addressed āyuṣmān Ānanda: "In Rāmagrāmaka ... i... dwells a Krauḍya by name... He will establish a relic stūpa in Rāmagrāmaka for the Tathāgata when he has attained final extinguishment, for the honouring, revering, respecting, venerating, worshipping, and paying homage to the relics. 25.5 ST.I Through establishing a relic stūpa for the Tathāgata when he has attained final extinguishment, for... aeons he will not go to a bad destination; having run on and cycled through rebirths among devas and human beings, in his final bhava, his final abode, his final body, his final attainment of a `ātmabhāva` (bodily form), having attained human state... through practising the Dharma, having shaved off hair and beard, having put on ochre robes, having indeed properly gone forth in `śraddhā` (confidence) from the household life into homelessness, he will directly realise solitary bodhi. 25.6 ST.I In Viṣṇudvīpa, Ānanda, dwells a brāhmaṇa by name Śubhākṛtsna.
+## Section 25: Journey to Rāmagrāmaka (Sondertext I)
+
+25.1 ST.I There the Bhagavān addressed āyuṣmān Ānanda. 25.2 ST.I "Come, Ānanda, let us go to Rāmagrāmaka." "Yes, Bhadanta," āyuṣmān Ānanda assented to the Bhagavān. 25.3 ST.I Then the Bhagavān, wandering on tour through the Krauḍya territories, reached Rāmagrāmaka and dwelt in Rāmagrāmaka... 25.4 ST.I There the Bhagavān addressed āyuṣmān Ānanda: "In Rāmagrāmaka ... i... dwells a Krauḍya by name... He will establish a relic stūpa in Rāmagrāmaka for the Tathāgata when he has attained final extinguishment, for the honouring, revering, respecting, venerating, worshipping, and paying homage to the relics. 25.5 ST.I Through establishing a relic stūpa for the Tathāgata when he has attained final extinguishment, for... aeons he will not go to a bad destination; having run on and cycled through rebirths among devas and human beings, in his final bhava, his final abode, his final body, his final attainment of a `ātmabhāva` (bodily form), having attained human state... through living by the Dharma, having shaved off hair and beard, having put on ochre robes, having indeed properly gone forth in `śraddhā` (confidence) from the household life into homelessness, he will directly realise solitary bodhi. 25.6 ST.I In Viṣṇudvīpa, Ānanda, dwells a brāhmaṇa by name Śubhākṛtsna.
 
 He too, having established a relic stūpa in Viṣṇudvīpa for the Tathāgata when he has attained final extinguishment, 25.7 ST.I through this establishing of a relic stūpa, for... aeons will not go to a bad destination; among devas and human beings, as before, and so forth up to he will directly realise solitary bodhi. 25.8 ST.I In Kapilavastu, Ānanda, dwells a Śākya by name... Buddha. He too, having established a relic stūpa in Kapilavastu for the Tathāgata when he has attained final extinguishment, 25.9 ST.I through this establishing of a relic stūpa, for... aeons will not go to a bad destination; among devas and human beings, as before, and so forth up to he will directly realise solitary bodhi. 25.10 ST.I In Rājagṛha, Ānanda, dwells the Magadhan king Ajātaśatru Vaidehīputra. He too will establish a relic stūpa in Rājagṛha for the Tathāgata when he has attained final extinguishment, for the honouring, revering, respecting, venerating, worshipping, and paying homage to the relics.
 
@@ -640,6 +692,8 @@ The fruition will be inconceivable.
 To reach the far shore of their qualities.
 
 <25.24 uddānam | Cf. Bl. 185 R 6: .. calakalpā viṣṇudvīpaṃ kapilavastu + rājagṛhaṃ paścimaṃ jñeyam rāmaś ca ro>
+
+## Section 26: Cunda's Meal at Pāpā
 
 26.1 There the Bhagavān addressed āyuṣmān Ānanda: 26.2 "Come, Ānanda, let us go to Pāpāgrāmaka." "Yes, Bhadanta," āyuṣmān Ānanda assented to the Bhagavān. 26.3 Then the Bhagavān, wandering on tour in due course through the Malla territories, reached Pāpā and dwelt in Pāpā in the Jalūkā forest grove. Pāpīyaka Mallas heard: "The Bhagavān, wandering on tour in due course through the Malla territories, has reached Pāpā and dwells in Pāpā in the Jalūkā forest grove." Having heard this, coming together and assembling group after group, company after company, they went out from Pāpā and approached where the Bhagavān was. 26.6 Having approached, they bowed with their heads at the feet of the Bhagavān and sat down to one side. When they were seated to one side, the Bhagavān instructed, roused, inspired, and gladdened them with a talk on the Dharma. 26.7 Indeed, at that time Cunda the smith's son was seated and assembled in that gathering.
 
@@ -727,6 +781,8 @@ From the destruction of passion, hatred, and delusion comes complete coolness.
 
 \<Hier im Tib. Uddāna>
 
+## Section 27: Journey to Kuśinagarī and the River Kukusthā
+
 27.1 There the Bhagavān addressed āyuṣmān Ānanda: 27.2 "Come, Ānanda, let us go to Kuśinagarī."
 
 27.3 "Yes, Bhadanta," āyuṣmān Ānanda assented to the Bhagavān.
@@ -738,6 +794,8 @@ From the destruction of passion, hatred, and delusion comes complete coolness.
 27.8 "The fourfold upper robe is spread out for the Tathāgata, for whatever the Bhagavān now considers it kāla." 27.9 Then the Bhagavān, having placed his folded outer robe at his head, lay down on his right side, placing one foot upon the other, with saṃjñā of light, possessing awareness, clearly comprehending, attending to the saṃjñā of rising. There the Bhagavān addressed āyuṣmān Ānanda: 27.10 "Go, Ānanda, fetch water in a bowl from the Kukustā river, from which I shall drink water and bathe my limbs."
 
 27.11 "Yes, Bhadanta," āyuṣmān Ānanda assented to the Bhagavān, took a bowl, and went to where the Kukustā river was. 27.12 Indeed, at that time about five hundred carts had not long before crossed the Kukustā river; by them the water had been stirred up, churned, and made muddy. 27.13 Then āyuṣmān Ānanda took drinking water in the bowl from the Kukustā river and approached where the Bhagavān was. Having approached, he said this to the Bhagavān: 27.14 "Here, Bhadanta, about five hundred carts have not long before crossed the Kukustā river; by them the water has been stirred up, churned, and made muddy. 27.15 With that water, Bhadanta, may the Bhagavān sprinkle his face and wash his feet. Not far from here, Bhadanta, is the Hiraṇyavatī river; there the Bhagavān will drink water and bathe his limbs." 27.16 Then the Bhagavān washed his feet and sprinkled his face with that water from the bowl. Then, rested and at ease, he rose and sat down, folding his legs crosswise, setting his body straight, and establishing smṛti before him.
+
+## Section 28: Putkasa and the Golden Cloths
 
 At that time indeed, Putkasa, a Malla chief minister, was travelling along the road right there. Putkasa, the Malla chief minister, saw the Bhagavān seated at the foot of a certain tree, serene, inspiring confidence, with calm faculties, with a calm citta, a tamer of the cittas of others, utterly tranquil and calming, with a radiance like a golden staff. And having seen him, he approached where the Bhagavān was. Having approached and paid homage to the feet of the Bhagavān with his head, he sat down to one side. The Bhagavān addressed Putkasa, the Malla chief minister, who was seated to one side. "Putkasa, do you approve of the purifying teachings of any śramaṇa or brāhmaṇa?" "Bhadanta, I approve of the purifying teachings of Ārāḍa Kālāma." "Why, Putkasa, do you approve of the purifying teachings of Ārāḍa Kālāma?" "On one occasion, Bhadanta, Ārāḍa Kālāma, travelling along the road, stepped off the mārga and went to the foot of a certain tree for the day's abiding. At that time indeed, about five hundred carts had just passed by right there on the mārga. Then a certain man, left behind at the rear of those carts, approached where Ārāḍa Kālāma was.
 
@@ -785,6 +843,8 @@ There the Bhagavān addressed āyuṣmān Ānanda.
 
 "Come, Ānanda, let us go to where the river Hiraṇyavatī is." "So be it, Bhadanta," āyuṣmān Ānanda assented to the Bhagavān.
 
+## Section 29: Crossing the Hiraṇyavatī and Cunda's Offering
+
 Then the Bhagavān approached where the river Hiraṇyavatī was; having approached, having placed his lower robe to one side on the bank of the river Hiraṇyavatī, having plunged into the river Hiraṇyavatī and bathed his limbs, and having come back up out of the river Hiraṇyavatī, he sat down drying his limbs. Then the Bhagavān addressed āyuṣmān Ānanda: "Ānanda, remorse might arise in Cunda, the smith's son, brought on by others saying: 'That is no gain for you, Cunda, it is a loss; that is ill-gotten for you, not well-gotten, that having eaten your final piṇḍapāta, the Śāstṛ attained complete nirvāṇa in the dhātu of nirvāṇa without remainder.' In two ways, Ānanda, the regret of remorseful Cunda, the smith's son, is to be dispelled.
 
 'Face to face, āyuṣmān Cunda, I heard from the presence of the Bhagavān, face to face I received it: two offerings of piṇḍapāta are completely equal in their ripening: both the piṇḍapāta having eaten which a bodhisattva abhisaṃbuddha to unsurpassed samyaksaṃbodhi.
@@ -792,6 +852,8 @@ Then the Bhagavān approached where the river Hiraṇyavatī was; having approac
 And the alms-food having eaten which a Tathāgata will attain complete nirvāṇa in the dhātu of nirvāṇa without remainder. These two offerings of piṇḍapāta are completely equal in their ripening.'
 
 Therefore, Ānanda, by Cunda, the smith's son, a karman conducive to long life has been done; a karman conducive to beauty, conducive to strength, conducive to wealth, conducive to heaven, conducive to sovereignty will have been done." Then āyuṣmān Ānanda said this to the Bhagavān: "This āyuṣmān Chanda is fierce, violent, harsh, angry, and an abuser of bhikṣus. How, Bhadanta, should we act towards him after the passing of the Bhagavān?" "Ānanda, after my passing, the bhikṣu Chanda is to be disciplined with the highest penalty. If, disciplined with the highest penalty, he falls under the sway of remorse and is thus stirred, he is to be instructed with the instruction to Kātyāyana."
+
+## Section 30: Between the Hiraṇyavatī and Kuśinagarī
 
 There the Bhagavān addressed āyuṣmān Ānanda: "Come, Ānanda, let us go to where Kuśinagarī is." "So be it, Bhadanta," āyuṣmān Ānanda assented to the Bhagavān.
 
@@ -871,7 +933,11 @@ having become arhats, they will attain complete extinguishment.
 
 ...may it be.
 
+## Section 31: The Mallas and the Great Boulder (Sondertext II)
+
 31\. = Sondertext II ST.II \<CT 136ff.>
+
+## Section 32: Lying Between the Twin Śāla Trees
 
 There the Bhagavān addressed āyuṣmān Ānanda: "Come, Ānanda, let us go to where Kuśinagarī is." "So be it, Bhadanta," āyuṣmān Ānanda assented to the Bhagavān. The foremost Mallas of Kuśinagarī and five hundred Mallas, seated and assembled in a certain assembly hall, heard: "The Bhagavān, wandering on tour in due order in the Malla districts, has arrived at Pāpā and is staying in Pāpā in the Jalukā forest grove. Pāpīyaka Mallas have honoured him with supreme honour, revered him with supreme reverence, and esteemed him with supreme esteem. In return he has benefited them with the foremost, excellent, unsurpassed gift of the teaching... the Bhagavān, surrounded by the community of bhikṣus and preceded by the community of bhikṣus, will come to Kuśinagarī, in our village `kṣetra` (field). ...for the hetu of our own welfare, all Kuśi... we should raise parasols, banners, and flags, and arrange festivals... and afterwards it would indeed be best for all of us to go out to meet him."
 
@@ -1034,13 +1100,15 @@ If an assembly of bhikṣuṇīs, an assembly of upāsakas, or an assembly of up
 
 If he teaches the teaching to an assembly of bhikṣuṇīs, an assembly of upāsakas, or an assembly of upāsikās, he teaches it respectfully, he does not teach it disrespectfully; then the community of upāsakas and the others think thus: 'Oh truly, may āyuṣmān Ānanda indeed speak only the teaching and not fall silent!' The assembly of upāsikās is indeed unsatisfied with hearing the teaching from the bhikṣu Ānanda, and yet the bhikṣu Ānanda falls silent."
 
+## Section 33: Ānanda's Question About Kuśinagarī
+
 Then āyuṣmān Ānanda, gladdened by the Bhagavān, said this to the Bhagavān.
 
 "There exist, Bhadanta, such great cities as Śrāvastī, Sāketa, Campā, Bārāṇasī, Vaiśālī, and Rājagṛha. Why does the Bhagavān, abandoning such great cities, think that complete extinguishment should be attained in this wretched little town, this jungle hamlet, this fortified outpost, this branch town, this stub of a town?"
 
 "Do not, Ānanda, consider Kuśinagarī a wretched little town, or a jungle hamlet, a fortified outpost, or a branch town, or a stub of a town. For what hetu?"
 
-# Mahāparinirvāṇasūtra 1.1
+## Section 34: Kuśāvatī and King Mahāsudarśana
 
 Formerly Ānanda Kuśinagarī Kuśāvatī by name royal capital was prosperous, and flourishing, and peaceful, and well-supplied with food, and crowded with many people and human beings, twelve yojanas in length and seven yojanas in width. 2.1.
 
@@ -1222,17 +1290,23 @@ Cut off is the guide to bhava.
 
 Exhausted is the saṃsāra of jāti; now there is no punarbhava. 89.1.
 
+## Section 35: Upamāna and the Assembled Deities
+
 At that indeed at time āyuṣmān Upamāna of Bhagavān in front standing was Bhagavān fanning 35.2 Then Bhagavān addressed āyuṣmān Upamāna: "Bhikṣo, do not stand in front of me."
 
 35.3 Then āyuṣmān Ānanda spoke thus to Bhagavān.
 
 35.4 "For more than twenty years, Bhadanta, Bhagavān has been attended by me. I have not before heard such a harsh speech as in the rebuke of āyuṣmān Upamāna." 35.5 "for, deities whose lifespan is many hundreds of aeons are complaining, finding fault, and speaking critically: 35.6 'Rarely, occasionally, Tathāgatas, arhats, Samyaksaṃbuddhas arise in the loka, just like a flower on a cluster fig. 35.7 And today, in the middle watch of the night, Bhagavān's final nirvāṇa will take place in the dhātu of nirvāṇa without remainder of substrate. And this bhikṣu of great power and very great power, standing in front of Bhagavān, is seen by us from behind. Therefore we are not able to approach to see Bhagavān and to perform honours.'" 35.8 "How many deities, Bhadanta, does Bhagavān perceive?" 35.9 "From Kuśinagarī, Ānanda, and so forth up to the river Hiraṇyavatī, and so forth up to the twin śāla grove, and so forth up to the Makuṭabandhana shrine of the Mallas, in between for twelve yojanas all around, there is not anything left unpervaded that could be pervaded by deities of great power and very great power, not even as much as the tip of a staff could rest upon." 92.1.
 
+## Section 36: Funeral Honours and Stūpas
+
 Then āyuṣmān Ānanda Bhagavān this said how we Bhadanta having attained final extinguishment in Bhagavān of Bhagavān in the honouring of the body effort should we undertake unconcerned you Ānanda be of the honouring of the body Devoted brāhmaṇas and householders will attend to this." 92.5 how Bhadanta brahmins and householders this will perform just as then Ānanda of a king of a cakravartin as 36.6 "How, Bhadanta, is it done for a cakravartin?" 36.7 "The body of a cakravartin is wrapped in carded cotton. Having been wrapped in carded cotton, it is wrapped in five hundred pairs of cloths. Having been wrapped in five hundred pairs of cloths, having been placed in an iron trough filled with oil, and covered with another iron trough, having built a pyre with fragrant woods, it is cremated, and extinguished with cow's milk. Having placed those bones in a golden urn and raised it onto a golden palanquin, a bodily stūpa is erected at a crossroads of four great highways; parasols, banners, and flags are raised, and a festival is instituted; it is honoured, revered, esteemed, and venerated with perfumes, garlands, flowers, incense, and music. 36.8 Thus indeed, Ānanda, for a cakravartin; even more than that for a Tathāgata, an arhataḥ, a Samyaksaṃbuddha."
 
 36b ST.III, Hs.101.5-104.5 S 360, Bl. 225-226 Hs.101.5:... Bhagavān dwelling in Kuśinagarī... Hs.101.6:... of me who has attained final extinguishment... Hs.102.1:... sovereignty... Hs.102.2:... skilled in the kṣetra... Hs.102.3:... will abound in... Hs.102.4:... and in assemblies, gain and honour... Hs.102.5:... asuras, garuḍas, kinnaras, and mahoragas... Hs.102.6:... will..., having honoured, having revered... Hs.103.1:... will..., and the śrāvakas will abound in gain and honour. Six hundred years after my final extinguishment, Ānanda, the teaching will have... as its essence. Hs.103.2:... they will become quarrelsome, contentious, engaged in strife, fallen into dispute.
 
-Seven hundred years after my final extinguishment, Ānanda, the teaching will have practice as its essence. Hs.103.3:... they will be learned, and they will examine the Abhidharma for the refutation of outsiders. Eight hundred years after my final extinguishment, Hs.103.4: Ānanda, the teaching will have... as its essence, and the śrāvakas will have citta of mutual resentment, cittas with obstructions, unpleased cittas, lost smṛti, without maitrī... Hs.103.5:... will be. Nine hundred years after my final extinguishment, Ānanda, the teaching will have agriculture as its essence, and the śrāvakas will carry out agricultural works... Hs.103.6:... and by that they will make their living, and they will be swifter, namely connected with material gain. One thousand years after my final extinguishment, Hs.104.1:... will..., those discourses which are profound, of profound meaning, supramundane, spoken by the Buddha, connected with emptiness of emptiness, namely: discourse, mixed prose and verse,... Hs.104.2:... tales of the past, birth-stories, extensive teachings, marvellous things, and instructions—having abandoned these, they will dwell devoted to the pursuit of delight in other talk, namely: talk of kings,... Hs.104.3:... talk of war, talk of food, talk of drink, talk of clothing, talk of streets, talk of merchants, talk of world-tales, talk of tortoise-tales,... Hs.104.4:... talk of tales of districts and chief ministers—in such kinds of talk day and night they will delight their cittas, they will abandon seclusion... Hs.104.5:... devoted to the pursuit. Therefore, Ānanda, you should train thus. 95.1.
+Seven hundred years after my final extinguishment, Ānanda, the teaching will have conduct as its essence. Hs.103.3:... they will be learned, and they will examine the Abhidharma for the refutation of outsiders. Eight hundred years after my final extinguishment, Hs.103.4: Ānanda, the teaching will have... as its essence, and the śrāvakas will have citta of mutual resentment, cittas with obstructions, unpleased cittas, lost smṛti, without maitrī... Hs.103.5:... will be. Nine hundred years after my final extinguishment, Ānanda, the teaching will have agriculture as its essence, and the śrāvakas will carry out agricultural works... Hs.103.6:... and by that they will make their living, and they will be swifter, namely connected with material gain. One thousand years after my final extinguishment, Hs.104.1:... will..., those discourses which are profound, of profound meaning, supramundane, spoken by the Buddha, connected with emptiness of emptiness, namely: discourse, mixed prose and verse,... Hs.104.2:... tales of the past, birth-stories, extensive teachings, marvellous things, and instructions—having abandoned these, they will dwell devoted to the pursuit of delight in other talk, namely: talk of kings,... Hs.104.3:... talk of war, talk of food, talk of drink, talk of clothing, talk of streets, talk of merchants, talk of world-tales, talk of tortoise-tales,... Hs.104.4:... talk of tales of districts and chief ministers—in such kinds of talk day and night they will delight their cittas, they will abandon seclusion... Hs.104.5:... devoted to the pursuit. Therefore, Ānanda, you should train thus. 95.1.
+
+## Section 37: Summoning the Mallas of Kuśinagarī
 
 Gacchānanda of Kuśinagarī to the Mallas announce.
 
@@ -1244,13 +1318,19 @@ Today of you vāsiṣṭha (also written vāśiṣṭha) relating or belonging t
 
 37.5 At that time indeed, the Kauśināgara Mallas were seated together and assembled in the assembly hall, mostly on that very business. 37.6 Then āyuṣmān Ānanda spoke thus to the Kauśināgara Mallas: 37.7 "Listen, bhavats, Kauśināgara Mallas, whether communities, or groups, or guilds, or assemblies. Today, Vāsiṣṭhas, in the middle watch of the night, your Śāstṛ's final nirvāṇa will take place in the dhātu of nirvāṇa without remainder of substrate. 37.8 Whatever duty or task you have, do that, lest you have regret afterwards: 'How is it that now our Śāstṛ attained final extinguishment in our village kṣetra, whom we did not approach to see and to perform honours?'" 100.1.
 
+## Section 38: The Mallas Pay Homage
+
 Thus thus of Kuśinagarī Mallas āyuṣmān Ānanda having assented with sons and wives with female slaves and male slaves workers and servants with friends, ministers, kinsmen, and blood relatives from Kuśinagarī having gone out where Yamakaśālavana there approached Having approached and paid homage with their heads at the feet of Bhagavān, they sat down to one side. 38.2 Bhagavān instructed, roused, inspired, and gladdened the Kauśināgara Mallas, who were seated on one side, with a talk on the Dhamma. 38.3 Then the Kauśināgara Mallas, having risen from their seats, arranged their upper robe over one shoulder, and bowed with palms joined towards where Bhagavān was, spoke thus to Bhagavān: 38.4 "Here we Kauśināgara Mallas, Bhadanta, go to Buddha for refuge, and to the Dhamma, and to the community of bhikṣus. From today onwards, for as long as life lasts, we will accept the training-precepts." 38.5 Then this thought occurred to āyuṣmān Ānanda: 38.6 "If I have the Kauśināgara Mallas accept the upāsaka training-precepts from Bhagavān one by one, midnight will pass with the training-precepts untaken.
 
 What if I have the Kauśināgara Mallas accept the upāsaka training-precepts from Bhagavān all at once: 'The Kauśināgara Malla so-and-so by name, together with his sons and wives, together with his female and male slaves, workers, and servants, together with his friends, companions, kinsmen, and blood relatives, goes to Buddha for refuge, and to the Dhamma and the community'?" 38.7 Then āyuṣmān Ānanda spoke thus to Bhagavān: 38.8 "Bhadanta, the Kauśināgara Malla so-and-so by name, together with his sons and wives, together with his female and male slaves, workers, and servants, together with his friends, companions, kinsmen, and blood relatives, goes to Buddha for refuge, and to the Dhamma, and to the community. He wishes to accept the training-precepts." Thus indeed the first watch of the night passed.
 
 And moreover, before the middle watch had passed, āyuṣmān Ānanda had those respective Kauśināgara Mallas accept the training-precepts from Bhagavān. 38.9 Then the Kauśināgara Mallas, having rejoiced in and approved of what was spoken by Bhagavān, and having paid homage with their heads at the feet of Bhagavān, departed from Bhagavān's presence. 103.1.
 
+## Section 39: Tibetan–Chinese Special Text
+
 39\. Tibetisch-chinesischer Sondertext
+
+## Section 40: Subhadra, the Last Disciple
 
 At that indeed at the time in Kuśinagarī Subhadra parivrājaka dwells aged old elderly.
 
@@ -1326,6 +1406,8 @@ for outside of here there is indeed no śramaṇa.
 
 40.62 Namely: sūtras, mixed prose and gāthā, expositions, gāthās, inspired utterances, occasions, legends, tales of the past, birth-stories, extensive teachings, marvellous things, and instructions. These are those teachings that conduce to welfare in this visible Dhamma, as before, and so forth up to: of devas and human beings."
 
+## Section 41: Final Instructions and the Four Pilgrimage Sites
+
 41.1 Indeed, bhikṣus, it might occur to you after my passing: "Our Śāstṛ has attained final extinguishment; now we have no Śāstṛ or refuge."
 
 41.2 Indeed, it should not be seen thus. Whatever code of `mokṣa` (release) has been recited by me to you every half-month, from this day onward that is your Śāstṛ and that is your refuge. Bhikṣus, let the assembly, united in harmony, abolish in due kāla the minor and lesser rules of training; that conduces to living in sparśa with sukha.
@@ -1345,6 +1427,8 @@ for outside of here there is indeed no śramaṇa.
 41.12 Bhikṣus, after my passing, attendants of shrines and worshippers of shrines will come, and they will speak thus: 41.13 "Here the Bhagavān was born. Here the Bhagavān abhisaṃbuddha to unsurpassed samyaksaṃbodhi. Here the lawful wheel of the Dhamma, with three turnings and twelve aspects, was set in motion by the Bhagavān. Here the Bhagavān attained final nirvāṇa in the dhātu of nirvāṇa with no remainder of substrate."
 
 41.14 Meanwhile, whoever with a clear citta shall pass away in my presence, all of them who still have a remainder of substrate will go to heaven.
+
+## Section 42: Final Admonition and Attainment of Final Extinguishment
 
 42.1 There the Bhagavān addressed the bhikṣus.
 
@@ -1374,7 +1458,11 @@ The Buddha Bhagavān has entered the nirodha of saṃjñā and what is felt." 42
 
 42.18 Then the Bhagavān, emerging from the nirodha of saṃjñā and what is felt, entered the āyatana of neither saṃjñā nor non-apperception. Emerging from the āyatana of neither saṃjñā nor non-apperception, he entered the āyatana of nothingness. Emerging from the āyatana of nothingness, he entered the āyatana of the infinity of vijñāna. Emerging from the āyatana of the infinity of vijñāna, he entered the āyatana of the infinity of space. Emerging from the sense base of the infinity of space, he entered the fourth dhyāna. Emerging from the fourth dhyāna, he entered the third dhyāna. Emerging from the third dhyāna, he entered the second dhyāna. Emerging from the second dhyāna, he entered the first dhyāna. Emerging from the first dhyāna, he entered the second dhyāna. Emerging from the second dhyāna, he entered the third dhyāna. Emerging from the third dhyāna, he entered the fourth dhyāna. Having entered the fourth dhyāna, the Buddha Bhagavān, possessed of vision, having entered imperturbable peace, attained final extinguishment. 42.19 Immediately after the Buddha Bhagavān had attained final extinguishment, at that time there was an exceedingly great earthquake, meteors fell, the quarters blazed, and drums of the devas resounded in the sky.
 
+## Section 43: Tibetan–Chinese Special Text VI
+
 43 Section 43 is a Tibetan-Chinese special text No. VI not preserved in the Sanskrit version, in which it is reported how King Ajātaśatru of Magadha is informed of the death of the Buddha with the help of a painting. See below pp. 490-494.
+
+## Section 44: Verses on the Final Extinguishment
 
 44.1 Immediately after the Buddha Bhagavān had attained final extinguishment, the two foremost trees of the twin śāla grove strewed the lion-couch of the Tathāgata with śāla blossoms.
 
@@ -1414,6 +1502,8 @@ Like the nirvāṇa of a lamp indeed was the release of his mind." 44.12 There s
 
 44.21 Indeed, āyuṣmān Aniruddha and āyuṣmān Ānanda spent that night mostly in lawful discourse settling the Dhamma.
 
+## Section 45: Announcing the Passing to the Mallas
+
 45.1 Then āyuṣmān Aniruddha addressed āyuṣmān Ānanda.
 
 45.2 "Go, Ānanda, announce this in the presence of the Kuśinagarī Mallas. 'Vāsiṣṭhas, your Śāstṛ has entered final extinguishment; whatever duty or task there is for you, do that. Do not have regret afterwards. "How is it that now the Śāstṛ attained final extinguishment in the kṣetra of our village, and we did not make an effort in the obligation of worship for him?"'" "Impermanent alas are mental constructions, subject to arising and decay.
@@ -1428,6 +1518,8 @@ Like the nirvāṇa of a lamp indeed was the release of his mind." 44.12 There s
 
 45.8 Some stood overwhelmed by duḥkha of mind; some indeed had recourse to the nature of things: "Indeed, it was already declared to us by the Bhagavān that from all that is wished for, loved, dear, and pleasing there will be a separate bhāva, a parted bhāva, separation, and disunion. How could it be obtained that whatever is born, come into being, made, saṃskṛta, felt, contingently coarisen, subject to wasting away, subject to decay, subject to vibhava, subject to fading of passion, subject to nirodha, subject to dissolution, should not break up? This possibility does not exist."
 
+## Section 46: Six Days of Homage
+
 46.1 Then the Mallas of Kuśinagarī gathered all the perfume, garlands, flowers, incense, and musical instruments there were in Kuśinagarī, and together with their sons and wives, with their female slaves, male slaves, and attendants, with their friends, ministers, kinsmen, and blood relatives, went out from Kuśinagarī and approached where the twin śāla grove was. 46.2 Having approached, they honoured, revered, respected, and worshipped the lion-couch of the Bhagavān with perfumes, garlands, flowers, incense, and music.
 
 46.3 Then a certain eminent Malla of Kuśinagarī said this to āyuṣmān Ānanda: 46.4 "Bhadantānanda, how should we make an effort in the worship of the body of the Bhagavān?" 46.5 "Vāsiṣṭhas, just as for a cakravartin."
@@ -1435,6 +1527,8 @@ Like the nirvāṇa of a lamp indeed was the release of his mind." 44.12 There s
 46.6 "How, Bhadantānanda, is it for a cakravartin?" 46.7 "Vāsiṣṭhas, the body of a cakravartin is wrapped in carded cotton. Having wrapped it in carded cotton, it is wrapped in five hundred pairs of cloths. Having wrapped it in five hundred pairs of cloths, having placed it in an iron trough filled with oil, having covered it with another iron trough, and having built a pyre of fragrant woods, it is cremated, and extinguished with cow's milk. Having placed those bones in a golden urn and raised it onto a golden palanquin, a relic stūpa is established at the meeting of four great roads; parasols, banners, and flags are raised, a festival is instituted, and it is honoured, revered, respected, and worshipped with perfumes, garlands, flowers, incense, and music.
 
 46.8 Indeed, Vāsiṣṭhas, just so it is for a cakravartin; even beyond that for a Tathāgata, arhataḥ, Samyaksaṃbuddha."
+
+## Section 47: Preparing the Funeral Procession
 
 47.1 Then a certain Malla of Kuśinagarī said this to āyuṣmān Ānanda.
 
@@ -1464,6 +1558,8 @@ Like the nirvāṇa of a lamp indeed was the release of his mind." 44.12 There s
 
 47.23 The Mallas of Kuśinagarī put aside human musical instruments, and honouring, revering, respecting, and worshipping the body of the Bhagavān with divine perfumes, garlands, flowers, incense, and music, having brought it into Kuśinagarī by the western city gate, having carried it through the very middle, and having taken it out by the eastern city gate, they set it down at the Makuṭabandhana shrine of the Mallas.
 
+## Section 48: Mahākāśyapa Learns of the Passing
+
 48.1 Indeed, at that time Kuśinagarī became filled knee-deep with a flood of divine with mandāraka flowers.
 
 48.2 Then a certain Ājīvika, taking divine mandāraka flowers from there, set out for Pāpā on some business indeed.
@@ -1487,6 +1583,8 @@ Like the nirvāṇa of a lamp indeed was the release of his mind." 44.12 There s
 48.12 There some bhikṣus rolled to and fro on the earth; some, raising their arms, cried aloud, and spoke thus: "Too soon has the Bhagavān attained final extinguishment! Too soon has the Sugata attained final extinguishment! Too soon has the eye of the loka disappeared!" 48.13 Then āyuṣmān Mahākāśyapa, in order to dispel that speech so unrestrained, stepped off the road and sat down on the very seat prepared in the midst of the assembly of bhikṣus. Having sat down, āyuṣmān Mahākāśyapa addressed the bhikṣus: 48.14 "āyuṣmāns, all saṃskāras are anitya, unstable, unreliable, subject to change—all saṃskāras—and so forth up to: enough indeed to grow disenchanted with all saṃskāras, enough to become dispassionate, enough to be released.
 
 48.15 āyuṣmāns, bhikṣus, step quickly, quickly; we are going to see the intact body of the Bhagavān."
+
+## Section 49: Mahākāśyapa's Arrival and the Cremation
 
 49.1 Then the Mallas of Kuśinagarī, having wrapped the body of the Bhagavān in carded cotton, having wrapped it in five hundred pairs of cloths, having placed it in an iron trough filled with oil, having covered it with another iron trough, and having built a pyre of all kinds of fragrant wood, wished to kindle it, but were not able to kindle it. 49.2 Then āyuṣmān Aniruddha said this to āyuṣmān Ānanda: 49.3 "The Mallas of Kuśinagarī will not be able to kindle the pyre of the Bhagavān. From what hetu is that? It is the intention of the deities." 49.4 "And what, Bhadantāniruddha, is the intention of the deities?" 49.5 "The intention of the deities is: 'āyuṣmān Mahākāśyapa, with a retinue of five hundred, is travelling along the road between Pāpā and Kuśinagarī, wishing to pay homage to the intact body of the Bhagavān.'" 49.6 "So be it, Bhadantāniruddha, as is the intention of the deities." 49.7 Then āyuṣmān Ānanda said this to the Mallas of Kuśinagarī: 49.8 "Vāsiṣṭhas, you will not be able to kindle the pyre of the Bhagavān. From what hetu is that? It is the intention of the deities." 49.9 "And what, Bhadantānanda, is the intention of the deities?"
 
@@ -1514,6 +1612,8 @@ Yet two robes there were not burnt indeed: the innermost and then the second, th
 
 49.26 Then the Mallas of Kuśinagarī, having placed those bones in a golden urn and raised it onto a golden palanquin, honouring, revering, respecting, and worshipping it with perfumes, garlands, flowers, incense, and music, brought it into the city, set it down in that chief hall, the great pavilion, and honoured, revered, respected, and worshipped it with perfumes, garlands, flowers, incense, and music.
 
+## Section 50: Claims to the Relics
+
 50.1 Pāpīyaka Mallas heard: "The Buddha Bhagavān has attained final extinguishment in Kuśinagarī. Today, seven days having passed, the worship of the body is taking place over his body." 50.2 Having heard this, they equipped a fourfold army—an elephant force, a cavalry force, a chariot force, and an infantry force—and went to where the Mallas of Kuśinagarī were. 50.3 Having approached, they said this to the Mallas of Kuśinagarī: 50.4 "Listen, Bhadantas, Mallas of Kuśinagarī, whether associations, or troops, or guilds, or assemblies. For a long time that Bhagavān was both dear and pleasing to us. He attained final extinguishment in the kṣetra of your village. 50.5 We deserve a share of the relics among the relics of that Bhagavān, so that in Pāpā we will establish a relic stūpa of bhavat, raise parasols, banners, and flags, institute festivals, and honour, revere, respect, and worship it with perfumes, garlands, flowers, incense, and music." 50.6 "Indeed, Vāsiṣṭhas, you should know.
 
 To us too that Bhagavān was both dear and pleasing. He attained final extinguishment in the kṣetra of our village. We cannot give away a share of the relics of the Bhagavān." 50.7 "If it is given, well and good; or if you will not give it, we will carry it off by force of arms." 50.8 "So be it," the Mallas of Kuśinagarī assented. 50.9 And Calakalpaka Bulakas, the brāhmaṇas of Viṣṇudvīpa, the Krauḍyas of Rāmagrāma, the Licchavis of Vaiśālī, and the Śākyas of Kapilavastu heard. 50.10 And King Ajātaśatru of Magadha, Vaidehīputra, heard: "The Buddha Bhagavān has attained final extinguishment in Kuśinagarī. Pāpīyaka Mallas, Calakalpaka Bulakas, the brāhmaṇas of Viṣṇudvīpa, the Krauḍyas of Rāmagrāma, the Licchavis of Vaiśālī, and the Śākyas of Kapilavastu have gone to Kuśinagarī, where the worship of the body is taking place, to obtain a share of the relics." 50.11 And moreover, having heard this, he said this to Varṣākāra, the brāhmaṇa chief minister of Magadha: 50.12 "Do you know, Varṣākāra?
@@ -1525,6 +1625,8 @@ Go, Varṣākāra; having equipped the fourfold army, approach where the Mallas 
 50.18 Having approached, he said this to the Mallas of Kuśinagarī: 50.19 "Listen, Bhadantas, Mallas of Kuśinagarī, whether associations, or troops, or guilds, or assemblies. King Ajātaśatru of Magadha, Vaidehīputra, asks about your freedom from illness, freedom from affliction, lightness of movement, sustenance, strength, sukha, blamelessness, and living in sparśa. And he speaks thus: 50.20 'For a long time that Bhagavān was both dear and pleasing to us. He attained final extinguishment in the kṣetra of your village. We deserve a share of the relics among the relics of that Bhagavān, so that in Rājagṛha we will establish a relic stūpa of the Bhagavān, raise parasols, banners, and flags, institute festivals, and honour, revere, respect, and worship it with perfumes, garlands, flowers, incense, and music.'"
 
 50.21 "Indeed, bhavat Varṣākāra should know: to us too that Bhagavān was both dear and pleasing. He attained final extinguishment in the kṣetra of our village. We cannot give away a share of the relics of the Bhagavān." 50.22 Then Varṣākāra, the brāhmaṇa chief minister of Magadha, said this to the Mallas of Kuśinagarī: 50.23 "If it is given, well and good; or if you will not give it, we will carry it off by force of arms." 50.24 Having assented "So be it," the Mallas of Kuśinagarī, looking upon the association, troop, and assembly of kings, instructed the Malla women and Malla youths in archery. 50.25 While Pāpīyaka Mallas, Calakalpaka Bulakas, the brāhmaṇas of Viṣṇudvīpa, the Krauḍyas of Rāmagrāma, the Licchavis of Vaiśālī, the Śākyas of Kapilavastu, and Varṣākāra, the chief minister of Magadha, having equipped a fourfold army—an elephant force, a cavalry force, a chariot force, and an infantry force—were drawn up for battle in front of the Mallas of Kuśinagarī, 50.26 meanwhile the Mallas of Kuśinagarī, the Malla women, and the Malla youths, having equipped a fourfold army—an elephant force, a cavalry force, a chariot force, and an infantry force—were also drawn up for battle outside the city in front of the sevenfold army of the enemy.
+
+## Section 51: Division of the Relics and the Stūpas
 
 51.1 Indeed, at that time the brāhmaṇa of the Dhūmra clan was also seated and assembled in that assembly. Then the brāhmaṇa of the Dhūmra clan, knowing that with the battle-lines arrayed on both sides they would soon inflict mutual slaughter, raising a deerskin on a staff, went to where the Mallas of Kuśinagarī were. Having approached, he said this to the Mallas of Kuśinagarī: 51.2 "Listen, bhavantaḥ, Mallas of Kuśinagarī, whether associations, or troops, or guilds, or assemblies. For a long time that Bhagavān was free from rāga and peaceful, a praiser of forbearance, a speaker of forbearance. That you, going against the word of one free from rāga, peaceful, a praiser of forbearance, a speaker of forbearance, are prepared to inflict mutual slaughter on account of the relics of that bhavat Gautama, is unseemly.
 

@@ -2059,7 +2059,7 @@ I declare them to bhikṣuṇīs, to upāsakas, to upāsikās, and to adherents 
 95.1 5.39 tatra bhikṣur api samyakpratipadyamāna ārādhiko bhavati /  
 ⏏️(tatra) 🚹⨀①(bhikṣu) ⏏️(api) 🚹⨂①🆎(samyak+pratipad+yama) 🚹⨀①(āna) 🚹⨀①🔽(ika)(ārādhika) 🟢⨀🤟▶️(bhavati)  
 therein | bhikṣu | also | rightly practising | one | succeeding | becomes  
-5.39 Therein, a bhikṣu too, practising rightly, succeeds;
+5.39 Therein, a bhikṣu too, faring rightly, succeeds;
 
 95.2 ārādhayati nyāyaṃ dharmaṃ kuśalam |  
 🟢⨀🤟▶️(ārādhayati) 🚹⨀②(nyāya) 🚹⨀②(dharma) 🚹⨀②(kuśala)  
@@ -2069,7 +2069,7 @@ he attains the right method, the wholesome Dharma.
 95.3 bhikṣūṇy apy upāsako 'py upāsikāpi samyakpratipadyamānā ārādhikā bhavati |  
 🚻⨂①(bhikṣu) ⏏️(api) 🚹⨀①(upāsaka) ⏏️(api) 🚺⨀①(upāsikā) ⏏️(api) 🚹⨂①🆎(samyak+pratipad+yama) 🚹⨂①(āna) 🚺⨀①🔽(ika)(ārādhika) 🟢⨀🤟▶️(bhavati)  
 bhikṣus | also | upāsaka | also | upāsikā | also | rightly practising | one | succeeding | becomes  
-A bhikṣuṇī too, an upāsaka too, and an upāsikā too, practising rightly, succeeds;
+A bhikṣuṇī too, an upāsaka too, and an upāsikā too, faring rightly, succeeds;
 
 95.4 ārādhayati nyāyaṃ dharmaṃ kuśalam |  
 🟢⨀🤟▶️(ārādhayati) 🚹⨀②(nyāya) 🚹⨀②(dharma) 🚹⨀②(kuśala)  
@@ -2401,12 +2401,12 @@ A bhikṣu who teaches the Dharma for disenchantment with, dispassion towards, a
 120.1 6.18 jarāmaraṇasya bhikṣur nirvide virāgāya nirodhāya pratipanno bhavati dharmakathiko bhikṣur alam asya vacanāya |  
 🚻⨀⑥🆎(jarā+maraṇa) 🚹⨀①(bhikṣu) 🚺⨀⓪(nirvidā) 🚹⨀④(virāga) 🚹⨀④(nirodha) 🚹⨀①🔽(ta)(pratipanna) 🟢⨀🤟▶️(bhavati) 🚹⨀①🆎(dharma+kathika) 🚹⨀①(bhikṣu) ⏏️(alam) *️⃣🤟🚹⨀⑥(idam) 🚻⨀④(vacana)  
 of ageing and death | bhikṣu | for disenchantment | for fading away | for cessation | practising | becomes | speaker of the teaching | bhikṣu | fitting | of him | for calling  
-6.18 A bhikṣu who is practising for disenchantment with, dispassion towards, and nirodha of jarāmaraṇa is worthy of being called a Dharma-speaking bhikṣu.
+6.18 A bhikṣu who is striving for disenchantment with, dispassion towards, and nirodha of jarāmaraṇa is worthy of being called a Dharma-speaking bhikṣu.
 
 120.2 yāvad vijñānasya bhikṣur nirvide virāgāya nirodhāya pratipanno bhavati dharmakathiko bhikṣur alam asya vacanāya |  
 ⏏️(yāvat) 🚻⨀⑥(vijñāna) 🚹⨀①(bhikṣu) 🚺⨀⓪(nirvidā) 🚹⨀④(virāga) 🚹⨀④(nirodha) 🚹⨀①🔽(ta)(pratipanna) 🟢⨀🤟▶️(bhavati) 🚹⨀①🆎(dharma+kathika) 🚹⨀①(bhikṣu) ⏏️(alam) *️⃣🤟🚹⨀⑥(idam) 🚻⨀④(vacana)  
 up to | of consciousness | bhikṣu | for disenchantment | for fading away | for cessation | practising | becomes | speaker of the teaching | bhikṣu | fitting | of him | for calling  
-And so forth up to: a bhikṣu who is practising for disenchantment with, dispassion towards, and nirodha of vijñāna is worthy of being called a Dharma-speaking bhikṣu.
+And so forth up to: a bhikṣu who is striving for disenchantment with, dispassion towards, and nirodha of vijñāna is worthy of being called a Dharma-speaking bhikṣu.
 
 121.1 6.19 jarāmaraṇasya bhikṣur nirvide virāgāya nirodhāyānupādāyāsravebhyaḥ samyaksuvimuktacitto bhavati dharmakathiko bhikṣur alam asya vacanāya |  
 🚻⨀⑥🆎(jarā+maraṇa) 🚹⨀①(bhikṣu) 🚺⨀⓪(nirvidā) 🚹⨀④(virāga) 🚹⨀④(nirodha) 🔽(ya)🆎(na+upādadāti+tvā) 🚹⨂⑤🆎(na+srava) 🚹⨀①🆎(samyak+suvimukta+citta) 🟢⨀🤟▶️(bhavati) 🚹⨀①🆎(dharma+kathika) 🚹⨀①(bhikṣu) ⏏️(alam) *️⃣🤟🚹⨀⑥(idam) 🚻⨀④(vacana)  
@@ -2860,17 +2860,17 @@ If acquisition were to cease in every way and completely, in all respects and co
 20.1 10.3c sa yā ca duḥkhanirodhagāminī pratipat tāṃ yathābhūtaṃ prajānāti |  
 🚹⨀①(d) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①🆎(duḥkha+nirodha+gāmin) 🚺⨀①(pratipad) *️⃣🤟🚺⨀②(tad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 c | he | which | and | leading to cessation of dissatisfaction | path | that | as it really is | discerns  
-10.3c And whatever practice leads to the nirodha of duḥkha, that he knows clearly as it really is.
+10.3c And whatever way leads to the nirodha of duḥkha, that he knows clearly as it really is.
 
 20.2 tathā pratipannaś ca bhavaty anudharmacārī |  
 ⏏️(tathā) 🚹⨀①🔽(ta)(pratipanna) ⏏️(ca) 🟢⨀🤟▶️(bhavati) 🚹⨀①🆎(anudharma+cārin)  
 accordingly | practising | and | becomes | acting in accordance with the dharma  
-And he becomes one who practises accordingly, living in accordance with the Dharma.
+And he becomes one who conducts himself accordingly, living in accordance with the Dharma.
 
 20.3 ayam ucyate bhikṣuḥ samyagduḥkhakṣayāya duḥkhasyāntakriyāyai pratipanno yad utopadhinirodhāya |  
 *️⃣🤟🚹⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚹⨀①(bhikṣu) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā) 🚹⨀①🔽(ta)(pratipanna) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚹⨀④🆎(upadhi+nirodha)  
 this | is called | bhikṣu | for complete exhaustion of dissatisfaction | of dissatisfaction | for making an end | practising | that | namely | for cessation of substratum  
-This bhikṣu is called one who is practising for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of acquisition.
+This bhikṣu is called one who is striving for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of acquisition.
 
 21.1 10.4a punar aparaṃ bhikṣuḥ parimīmāṃsamānaḥ parimīmāṃsate samyagduḥkhakṣayāya duḥkhasyāntakriyāyai |  
 🚹⨀⓪(a) ⏏️(punar) ⏏️(aparam) 🚹⨀①(bhikṣu) 🚹⨀①🔽(māna)(parimīmāṃsamāna) 🔵⨀🤟▶️(parimīmāṃsate) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā)  
@@ -2900,17 +2900,17 @@ If tṛṣṇā were to cease in every way and completely, in all respects and c
 23.1 10.4c sa yā copadhinirodhagāminī pratipat tāṃ yathābhūtaṃ prajānāti |  
 🚹⨀①(d) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①🆎(upadhi+nirodha+gāmin) 🚺⨀①(pratipad) *️⃣🤟🚺⨀②(tad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 c | he | which | and | leading to cessation of substratum | path | that | as it really is | discerns  
-10.4c And whatever practice leads to the nirodha of acquisition, that he knows clearly as it really is.
+10.4c And whatever way leads to the nirodha of acquisition, that he knows clearly as it really is.
 
 23.2 tathā pratipannaś ca bhavaty anudharmacārī |  
 ⏏️(tathā) 🚹⨀①🔽(ta)(pratipanna) ⏏️(ca) 🟢⨀🤟▶️(bhavati) 🚹⨀①🆎(anudharma+cārin)  
 accordingly | practising | and | becomes | acting in accordance with the dharma  
-And he becomes one who practises accordingly, living in accordance with the Dharma.
+And he becomes one who conducts himself accordingly, living in accordance with the Dharma.
 
 23.3 ayam ucyate bhikṣuḥ samyagduḥkhakṣayāya duḥkhasyāntakriyāyai pratipanno yad uta tṛṣṇānirodhāya |  
 *️⃣🤟🚹⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚹⨀①(bhikṣu) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā) 🚹⨀①🔽(ta)(pratipanna) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚹⨀④🆎(tṛṣṇā+nirodha)  
 this | is called | bhikṣu | for complete exhaustion of dissatisfaction | of dissatisfaction | for making an end | practising | that | namely | for cessation of craving  
-This bhikṣu is called one who is practising for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of tṛṣṇā.
+This bhikṣu is called one who is striving for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of tṛṣṇā.
 
 24.1 10.5a punar aparaṃ bhikṣuḥ parimīmāṃsamānaḥ parimīmāṃsate samyagduḥkhakṣayāya duḥkhasyāntakriyāyai |  
 🚹⨀⓪(a) ⏏️(punar) ⏏️(aparam) 🚹⨀①(bhikṣu) 🚹⨀①🔽(māna)(parimīmāṃsamāna) 🔵⨀🤟▶️(parimīmāṃsate) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā)  
@@ -2940,17 +2940,17 @@ If vedanā were to cease in every way and completely, in all respects and comple
 26.1 10.5c sa yā ca tṛṣṇānirodhagāminī pratipat tāṃ yathābhūtaṃ prajānāti |  
 🚹⨀①(d) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①🆎(tṛṣṇā+nirodha+gāmin) 🚺⨀①(pratipad) *️⃣🤟🚺⨀②(tad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 c | he | which | and | leading to cessation of craving | path | that | as it really is | discerns  
-10.5c And whatever practice leads to the nirodha of tṛṣṇā, that he knows clearly as it really is.
+10.5c And whatever way leads to the nirodha of tṛṣṇā, that he knows clearly as it really is.
 
 26.2 tathā pratipannaś ca bhavaty anudharmacārī |  
 ⏏️(tathā) 🚹⨀①🔽(ta)(pratipanna) ⏏️(ca) 🟢⨀🤟▶️(bhavati) 🚹⨀①🆎(anudharma+cārin)  
 accordingly | practising | and | becomes | acting in accordance with the dharma  
-And he becomes one who practises accordingly, living in accordance with the Dharma.
+And he becomes one who conducts himself accordingly, living in accordance with the Dharma.
 
 26.3 ayam ucyate bhikṣuḥ samyagduḥkhakṣayāya duḥkhasyāntakriyāyai pratipanno yad uta vedanānirodhāya |  
 *️⃣🤟🚹⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚹⨀①(bhikṣu) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā) 🚹⨀①🔽(ta)(pratipanna) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚹⨀④🆎(vedanā+nirodha)  
 this | is called | bhikṣu | for complete exhaustion of dissatisfaction | of dissatisfaction | for making an end | practising | that | namely | for cessation of feeling  
-This bhikṣu is called one who is practising for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of vedanā.
+This bhikṣu is called one who is striving for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of vedanā.
 
 27.1 10.6a punar aparaṃ bhikṣuḥ parimīmāṃsamānaḥ parimīmāṃsate samyagduḥkhakṣayāya duḥkhasyāntakriyāyai |  
 🚹⨀⓪(a) ⏏️(punar) ⏏️(aparam) 🚹⨀①(bhikṣu) 🚹⨀①🔽(māna)(parimīmāṃsamāna) 🔵⨀🤟▶️(parimīmāṃsate) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā)  
@@ -2980,17 +2980,17 @@ If sparśa were to cease in every way and completely, in all respects and comple
 29.1 10.6c sa yā ca vedanānirodhagāminī pratipat tāṃ yathābhūtaṃ prajānāti |  
 🚹⨀①(d) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①🆎(vedanā+nirodha+gāmin) 🚺⨀①(pratipad) *️⃣🤟🚺⨀②(tad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 c | he | which | and | leading to the cessation of feeling | path of practice | that | as it really is | understands  
-10.6c And whatever practice leads to the nirodha of vedanā, that he knows clearly as it really is.
+10.6c And whatever way leads to the nirodha of vedanā, that he knows clearly as it really is.
 
 29.2 tathā pratipannaś ca bhavaty anudharmacārī |  
 ⏏️(tathā) 🚹⨀①🔽(ta)(pratipanna) ⏏️(ca) 🟢⨀🤟▶️(bhavati) 🚹⨀①🆎(anudharma+cārin)  
 so | practising | and | becomes | living in accordance with the dharma  
-And he becomes one who practises accordingly, living in accordance with the Dharma.
+And he becomes one who conducts himself accordingly, living in accordance with the Dharma.
 
 29.3 ayam ucyate bhikṣuḥ samyagduḥkhakṣayāya duḥkhasyāntakriyāyai pratipanno yad uta sparśanirodhāya |  
 *️⃣🤟🚹⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚹⨀①(bhikṣu) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā) 🚹⨀①🔽(ta)(pratipanna) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚹⨀④🆎(sparśa+nirodha)  
 this | is called | bhikṣu | for the complete destruction of dissatisfaction | of dissatisfaction | for making an end | practising | that | namely | for the cessation of contact  
-This bhikṣu is called one who is practising for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of sparśa.
+This bhikṣu is called one who is striving for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of sparśa.
 
 30.1 10.7a punar aparaṃ bhikṣuḥ parimīmāṃsamānaḥ parimīmāṃsate samyagduḥkhakṣayāya duḥkhasyāntakriyāyai |  
 🚹⨀⓪(a) ⏏️(punar) ⏏️(aparam) 🚹⨀①(bhikṣu) 🚹⨀①🔽(māna)(parimīmāṃsamāna) 🔵⨀🤟▶️(parimīmāṃsate) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā)  
@@ -3020,17 +3020,17 @@ If the ṣaḍāyatanas were to cease in every way and completely, in all respec
 32.1 10.7c sa yā ca sparśanirodhagāminī pratipat tāṃ yathābhūtaṃ prajānāti |  
 🚹⨀①(d) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①🆎(sparśa+nirodha+gāmin) 🚺⨀①(pratipad) *️⃣🤟🚺⨀②(tad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 c | he | which | and | leading to the cessation of contact | path of practice | that | as it really is | understands  
-10.7c And whatever practice leads to the nirodha of sparśa, that he knows clearly as it really is.
+10.7c And whatever way leads to the nirodha of sparśa, that he knows clearly as it really is.
 
 32.2 tathā pratipannaś ca bhavaty anudharmacārī |  
 ⏏️(tathā) 🚹⨀①🔽(ta)(pratipanna) ⏏️(ca) 🟢⨀🤟▶️(bhavati) 🚹⨀①🆎(anudharma+cārin)  
 so | practising | and | becomes | living in accordance with the dharma  
-And he becomes one who practises accordingly, living in accordance with the Dharma.
+And he becomes one who conducts himself accordingly, living in accordance with the Dharma.
 
 32.3 ayam ucyate bhikṣuḥ samyagduḥkhakṣayāya duḥkhasyāntakriyāyai pratipanno yad uta ṣaḍāyatananirodhāya |  
 *️⃣🤟🚹⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚹⨀①(bhikṣu) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā) 🚹⨀①🔽(ta)(pratipanna) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚹⨀④🆎(ṣaḍāyatana+nirodha)  
 this | is called | bhikṣu | for the complete destruction of dissatisfaction | of dissatisfaction | for making an end | practising | that | namely | for the cessation of the six sense bases  
-This bhikṣu is called one who is practising for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of the ṣaḍāyatanas.
+This bhikṣu is called one who is striving for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of the ṣaḍāyatanas.
 
 33.1 10.8a punar aparaṃ bhikṣuḥ parimīmāṃsamānaḥ parimīmāṃsate samyagduḥkhakṣayāya duḥkhasyāntakriyāyai |  
 🚹⨀⓪(a) ⏏️(punar) ⏏️(aparam) 🚹⨀①(bhikṣu) 🚹⨀①🔽(māna)(parimīmāṃsamāna) 🔵⨀🤟▶️(parimīmāṃsate) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā)  
@@ -3060,17 +3060,17 @@ If nāmarūpa were to cease in every way and completely, in all respects and com
 35.1 10.8c sa yā ca ṣaḍāyatananirodhagāminī pratipat tāṃ yathābhūtaṃ prajānāti |  
 🚹⨀①(d) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①🆎(ṣaḍāyatana+nirodha+gāmin) 🚺⨀①(pratipad) *️⃣🤟🚺⨀②(tad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 c | he | which | and | leading to the cessation of the six sense bases | path of practice | that | as it really is | understands  
-10.8c And whatever practice leads to the nirodha of the ṣaḍāyatanas, that he knows clearly as it really is.
+10.8c And whatever way leads to the nirodha of the ṣaḍāyatanas, that he knows clearly as it really is.
 
 35.2 tathā pratipannaś ca bhavaty anudharmacārī |  
 ⏏️(tathā) 🚹⨀①🔽(ta)(pratipanna) ⏏️(ca) 🟢⨀🤟▶️(bhavati) 🚹⨀①🆎(anudharma+cārin)  
 so | practising | and | becomes | living in accordance with the dharma  
-And he becomes one who practises accordingly, living in accordance with the Dharma.
+And he becomes one who conducts himself accordingly, living in accordance with the Dharma.
 
 35.3 ayam ucyate bhikṣuḥ samyagduḥkhakṣayāya duḥkhasyāntakriyāyai pratipanno yad uta nāmarūpanirodhāya |  
 *️⃣🤟🚹⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚹⨀①(bhikṣu) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā) 🚹⨀①🔽(ta)(pratipanna) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚹⨀④🆎(nāma+rūpa+nirodha)  
 this | is called | bhikṣu | for the complete destruction of dissatisfaction | of dissatisfaction | for making an end | practising | that | namely | for the cessation of phenomenal objects  
-This bhikṣu is called one who is practising for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of nāmarūpa.
+This bhikṣu is called one who is striving for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of nāmarūpa.
 
 36.1 10.9a punar aparaṃ bhikṣuḥ parimīmāṃsamānaḥ parimīmāṃsate samyagduḥkhakṣayāya duḥkhasyāntakriyāyai |  
 🚹⨀⓪(a) ⏏️(punar) ⏏️(aparam) 🚹⨀①(bhikṣu) 🚹⨀①🔽(māna)(parimīmāṃsamāna) 🔵⨀🤟▶️(parimīmāṃsate) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā)  
@@ -3100,17 +3100,17 @@ If vijñāna were to cease in every way and completely, in all respects and comp
 38.1 10.9c sa yā ca nāmarūpanirodhagāminī pratipat tāṃ yathābhūtaṃ prajānāti |  
 🚹⨀①(d) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①🆎(nāma+rūpa+nirodha+gāmin) 🚺⨀①(pratipad) *️⃣🤟🚺⨀②(tad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 c | he | which | and | leading to the cessation of phenomenal objects | path of practice | that | as it really is | understands  
-10.9c And whatever practice leads to the nirodha of nāmarūpa, that he knows clearly as it really is.
+10.9c And whatever way leads to the nirodha of nāmarūpa, that he knows clearly as it really is.
 
 38.2 tathā pratipannaś ca bhavaty anudharmacārī |  
 ⏏️(tathā) 🚹⨀①🔽(ta)(pratipanna) ⏏️(ca) 🟢⨀🤟▶️(bhavati) 🚹⨀①🆎(anudharma+cārin)  
 so | practising | and | becomes | living in accordance with the dharma  
-And he becomes one who practises accordingly, living in accordance with the Dharma.
+And he becomes one who conducts himself accordingly, living in accordance with the Dharma.
 
 38.3 ayam ucyate bhikṣuḥ samyagduḥkhakṣayāya duḥkhasyāntakriyāyai pratipanno yad uta vijñānanirodhāya |  
 *️⃣🤟🚹⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚹⨀①(bhikṣu) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā) 🚹⨀①🔽(ta)(pratipanna) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚹⨀④🆎(vijñāna+nirodha)  
 this | is called | bhikṣu | for the complete destruction of dissatisfaction | of dissatisfaction | for making an end | practising | that | namely | for the cessation of consciousness  
-This bhikṣu is called one who is practising for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of vijñāna.
+This bhikṣu is called one who is striving for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of vijñāna.
 
 39.1 10.10a punar aparaṃ bhikṣuḥ parimīmāṃsamānaḥ parimīmāṃsate samyagduḥkhakṣayāya duḥkhasyāntakriyāyai |  
 🚹⨀⓪(a) ⏏️(punar) ⏏️(aparam) 🚹⨀①(bhikṣu) 🚹⨀①🔽(māna)(parimīmāṃsamāna) 🔵⨀🤟▶️(parimīmāṃsate) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā)  
@@ -3175,17 +3175,17 @@ If saṃskāras were to cease in every way and completely, in all respects and c
 41.1 10.10c sa yā ca vijñānanirodhagāminī pratipat tāṃ yathābhūtaṃ prajānāti |  
 🚹⨀①(d) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①🆎(vijñāna+nirodha+gāmin) 🚺⨀①(pratipad) *️⃣🤟🚺⨀②(tad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 c | he | which | and | leading to the cessation of consciousness | path of practice | that | as it really is | understands  
-10.10c And whatever practice leads to the nirodha of vijñāna, that he knows clearly as it really is.
+10.10c And whatever way leads to the nirodha of vijñāna, that he knows clearly as it really is.
 
 41.2 tathā pratipannaś ca bhavaty anudharmacārī |  
 ⏏️(tathā) 🚹⨀①🔽(ta)(pratipanna) ⏏️(ca) 🟢⨀🤟▶️(bhavati) 🚹⨀①🆎(anudharma+cārin)  
 so | practising | and | becomes | living in accordance with the dharma  
-And he becomes one who practises accordingly, living in accordance with the Dharma.
+And he becomes one who conducts himself accordingly, living in accordance with the Dharma.
 
 41.3 ayam ucyate bhikṣuḥ samyagduḥkhakṣayāya duḥkhasyāntakriyāyai pratipanno yad uta saṃskāranirodhāya |  
 *️⃣🤟🚹⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚹⨀①(bhikṣu) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā) 🚹⨀①🔽(ta)(pratipanna) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚹⨀④🆎(saṃskāra+nirodha)  
 this | is called | bhikṣu | for the complete destruction of dissatisfaction | of dissatisfaction | for making an end | practising | that | namely | for the cessation of mental constructions  
-This bhikṣu is called one who is practising for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of saṃskāras.
+This bhikṣu is called one who is striving for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of saṃskāras.
 
 42.1 10.11a punar aparaṃ bhikṣuḥ parimīmāṃsamānaḥ parimīmāṃsate samyagduḥkhakṣayāya duḥkhasyāntakriyāyai |  
 🚹⨀⓪(a) ⏏️(punar) ⏏️(aparam) 🚹⨀①(bhikṣu) 🚹⨀①🔽(māna)(parimīmāṃsamāna) 🔵⨀🤟▶️(parimīmāṃsate) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā)  
@@ -3230,17 +3230,17 @@ If avidyā were to cease in every way and completely, in all respects and comple
 44.1 10.11c sa yā ca saṃskāranirodhagāminī pratipat tāṃ yathābhūtaṃ prajānāti |  
 🚹⨀①(d) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚺⨀①(yad) ⏏️(ca) 🚺⨀①🆎(saṃskāra+nirodha+gāmin) 🚺⨀①(pratipad) *️⃣🤟🚺⨀②(tad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 c | he | which | and | leading to the cessation of mental constructions | path of practice | that | as it really is | understands  
-10.11c And whatever practice leads to the nirodha of saṃskāras, that he knows clearly as it really is.
+10.11c And whatever way leads to the nirodha of saṃskāras, that he knows clearly as it really is.
 
 44.2 tathā pratipannaś ca bhavaty anudharmacārī |  
 ⏏️(tathā) 🚹⨀①🔽(ta)(pratipanna) ⏏️(ca) 🟢⨀🤟▶️(bhavati) 🚹⨀①🆎(anudharma+cārin)  
 so | practising | and | becomes | living in accordance with the dharma  
-And he becomes one who practises accordingly, living in accordance with the Dharma.
+And he becomes one who conducts himself accordingly, living in accordance with the Dharma.
 
 44.3 ayam ucyate bhikṣuḥ samyagduḥkhakṣayāya duḥkhasyāntakriyāyai pratipanno yad uta avidyānirodhāya |  
 *️⃣🤟🚹⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚹⨀①(bhikṣu) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā) 🚹⨀①🔽(ta)(pratipanna) *️⃣🤟🚻⨀①(yad) ⏏️(uta) 🚹⨀④🆎(avidyā+nirodha)  
 this | is called | bhikṣu | for the complete destruction of dissatisfaction | of dissatisfaction | for making an end | practising | that | namely | for the cessation of ignorance  
-This bhikṣu is called one who is practising for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of avidyā.
+This bhikṣu is called one who is striving for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of avidyā.
 
 45.1 10.12 kiṃ manyadhve bhikṣavo yasya bhikṣor avidyā viraktā bhavati vidyotpannā api tu sa punar api puṇyān abhisaṃskārān abhisaṃskuryād avidyāpratyayān |  
 *️⃣🤟🚻⨀②(kim) 🔵⨂🤘▶️(manyate) 🚹⨂⓪(bhikṣu) *️⃣🤟🚹⨀⑥(yad) 🚹⨀⑥(bhikṣu) 🚺⨀①(avidyā) 🚺⨀①🔽(ta)(virakta) 🟢⨀🤟▶️(bhavati) 🚺⨀①🔽(ta)🆎(vidyā+utpanna) ⏏️(api) ⏏️(tu) *️⃣🤟🚹⨀①(tad) ⏏️(punar) ⏏️(api) 🚹⨂②(puṇya) 🚹⨂②(abhisaṃskāra) 🟢⨀🤟⏯(abhisaṃskaroti) 🚹⨂②🆎(avidyā+pratyaya)  
@@ -3569,7 +3569,7 @@ that | from what | from a primary cause
 68.2 nācārṣīd bālaḥ pūrve brahmacaryeṣaṇāṃ samyagduḥkhakṣayāya duḥkhasyāntakriyāyai |  
 ?(nācārṣīd) 🚹⨀①(bāla) *️⃣🤟🚻⨀⑦(pūrva) 🚻⨂⑥🆎(brahma+carya+īṣā) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā)  
 did not practise | fool | previously | pursuit of the optimal life | for the right exhaustion of dissatisfaction | of dissatisfaction | for making an end  
-The fool did not previously practise the pursuit of brahmacarya for the complete destruction of duḥkha, for making an end of duḥkha.
+The fool did not previously follow the pursuit of brahmacarya for the complete destruction of duḥkha, for making an end of duḥkha.
 
 68.3 tasmāt sa kāyasya bhedāt paraṃmaraṇāt kāyopago bhavati |  
 ⏏️(tasmāt) *️⃣🤟🚹⨀①(tad) 🚹⨀⑥(kāya) 🚹⨀⑤(bheda) ⏏️(param) 🚹⨀⑤🆎(na+raṇa) 🚹⨀①🆎(kāya+upaga) 🟢⨀🤟▶️(bhavati)  
@@ -3609,7 +3609,7 @@ that | from what | from a primary cause
 70.2 acārṣīt paṇḍitaḥ pūrve brahmacaryeṣaṇāṃ samyagduḥkhakṣayāya duḥkhasyāntakriyāyai |  
 ?(acārṣīt) 🚹⨀①(paṇḍita) *️⃣🤟🚻⨀⑦(pūrva) 🚻⨂⑥🆎(brahma+carya+īṣā) 🚹⨀④🆎(samyak+duḥkha+kṣaya) 🚻⨀⑥(duḥkha) 🚺⨀④🆎(anta+kriyā)  
 practised | wise person | previously | pursuit of the optimal life | for the right exhaustion of dissatisfaction | of dissatisfaction | for making an end  
-The wise person previously practised the pursuit of brahmacarya for the complete destruction of duḥkha, for making an end of duḥkha.
+The wise person previously followed the pursuit of brahmacarya for the complete destruction of duḥkha, for making an end of duḥkha.
 
 70.3 tasmāt sa kāyasya bhedāt paraṃmaraṇān na kāyopago bhavati |  
 ⏏️(tasmāt) *️⃣🤟🚹⨀①(tad) 🚹⨀⑥(kāya) 🚹⨀⑤(bheda) ⏏️(param) 🚹⨂②🆎(na+raṇa) ⏏️(na) 🚹⨀①🆎(kāya+upaga) 🟢⨀🤟▶️(bhavati)  
@@ -3716,7 +3716,7 @@ Thus there is the nirodha of this entire great duḥkhaskandha.
 78.1 13.7 yataś ca śrutavatāryaśrāvakeṇa lokasamudayaś ca lokanirodhaś ca yathābhūtaṃ samyakprajñayā sudṛṣṭo bhavati suviditaḥ sujuṣṭaḥ supratividdhaḥ |  
 ⏏️(yatas) ⏏️(ca) 🚹⨀③🆎(śrutavat+ārya+śrāvaka) 🚹⨀①🆎(loka+samudaya) ⏏️(ca) 🚹⨀①🆎(loka+nirodha) ⏏️(ca) ⏏️(yathābhūtam) 🚺⨀③🆎(samyak+prajñā) 🚹⨀①(sudṛṣṭa) 🟢⨀🤟▶️(bhavati) 🚹⨀①(suvid) ⏏️(itas) 🚹⨀①(sujuṣṭa) 🚹⨀①(supratividdha)  
 when | and | by a learned liberated disciple | origin of the world | and | cessation of the world | and | in accordance with fact | with right wisdom | well seen | becomes | well | understood | well appreciated | well penetrated  
-13.7 And when both the samudaya of the loka and the nirodha of the loka have been well seen, well known, well practised, and well penetrated with right prajñā as they really are by a learned āryaśrāvaka,
+13.7 And when both the samudaya of the loka and the nirodha of the loka have been well seen, well known, well cultivated, and well penetrated with right prajñā as they really are by a learned āryaśrāvaka,
 
 78.2 ayam ucyate āryāśrāvakaḥ |  
 *️⃣🤟🚹⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚹⨀①🆎(āryā+śrāvaka)  
@@ -3908,7 +3908,7 @@ that | from what | from a primary cause
 91.2 tathā hi śrutavatāryaśrāvakeṇa pratītyasamutpādaś ca pratītyasamutpannāś ca dharmā yathābhūtaṃ samyakprajñayā sudṛṣṭāḥ sujuṣṭāḥ suviditāḥ supratividdhāḥ //  
 ⏏️(tathā) ⏏️(hi) 🚹⨀③🆎(śrutavat+ārya+śrāvaka) 🚹⨀①🆎(pratītya+samutpāda) ⏏️(ca) 🚹⨀②🆎(pratīti+as) 🚹⨂①🔽(ta)(utpanna) ⏏️(ca) 🚹⨂①(dharma) ⏏️(yathābhūtam) 🚺⨀③🆎(samyak+prajñā) 🚹⨂①(sudṛṣṭa) 🚹⨂①(sujuṣṭa) 🚹⨂①(suvidita) 🚹⨂①(supratividdha)  
 so | for | by a learned liberated disciple | contingent coarising | and | contingently | coarisen | and | phenomena | in accordance with fact | with right wisdom | well seen | well appreciated | well understood | well penetrated  
-For both pratītyasamutpāda and contingently coarisen phenomena have been well seen, well practised, well known, and well penetrated with right prajñā as they really are by a learned āryaśrāvaka.
+For both pratītyasamutpāda and contingently coarisen phenomena have been well seen, well cultivated, well known, and well penetrated with right prajñā as they really are by a learned āryaśrāvaka.
 
 ## Sūtra 15: Emptiness
 
@@ -5612,7 +5612,7 @@ a | when | and | disciple of the liberated | nutriments | as it really is | disc
 98.2 āhārasamudayam āhāranirodham āhāranirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti |  
 🚹⨀②🆎(āhāra+samudaya) 🚹⨀②🆎(āhāra+nirodha) 🚺⨀②🆎(āhāra+nirodha+gāmin) 🚺⨀②(pratipad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 origin of nutriment | cessation of nutriment | leading to the cessation of nutriment | path | as it really is | discerns  
-and understands the samudaya of nutriment, the nirodha of nutriment, and the practice leading to the nirodha of nutriment as they actually are.
+and understands the samudaya of nutriment, the nirodha of nutriment, and the way leading to the nirodha of nutriment as they actually are.
 
 99.1 23.9b kim āhārān yathābhūtaṃ prajānāti |  
 🚹⨀①(p) ⏏️(kim) 🚹⨂②(āhāra) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
@@ -5697,7 +5697,7 @@ Thus one understands the nirodha of nutriment as it actually is.
 102.1 23.9e kim āhāranirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti |  
 🚹⨀⓪(e) ⏏️(kim) 🚺⨀②🆎(āhāra+nirodha+gāmin) 🚺⨀②(pratipad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 2. e an interjection, MaitrS | what | leading to the cessation of nutriment | course of practice | according to reality | understands  
-23.9e What practice leading to the nirodha of nutriment does one understand as it actually is?
+23.9e What way leading to the nirodha of nutriment does one understand as it actually is?
 
 102.2 yadutāryāṣṭāṅgo mārgaḥ |  
 🚹⨀①🆎(yaduta+ārya+aṣṭāṅga) 🚹⨀①(mārga)  
@@ -5717,12 +5717,12 @@ This is the mārga;
 102.5 iyam āhāranirodhagāminī pratipat |  
 *️⃣🤟🚺⨀①(idam) 🚺⨀①🆎(āhāra+nirodha+gāmin) 🚺⨀①(pratipad)  
 this | leading to the cessation of nutriment | course of practice  
-this is the practice leading to the nirodha of nutriment.
+this is the way leading to the nirodha of nutriment.
 
 102.6 evam āhāranirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti |  
 ⏏️(evam) 🚺⨀②🆎(āhāra+nirodha+gāmin) 🚺⨀②(pratipad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 thus | leading to the cessation of nutriment | course of practice | according to reality | understands  
-Thus one understands the practice leading to the nirodha of nutriment as it actually is.
+Thus one understands the way leading to the nirodha of nutriment as it actually is.
 
 103.1 23.9f yataś cāryaśrāvaka evam āhārān yathābhūtaṃ prajānāti |  
 ?(f) ⏏️(yatas) ⏏️(ca) 🚹⨀①🆎(ārya+śrāvaka) ⏏️(evam) 🚹⨂②(āhāra) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
@@ -5732,7 +5732,7 @@ f | since | and | disciple of the liberated | thus | nutriments | according to r
 103.2 āhārasamudayam āhāranirodham āhāranirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti |  
 🚹⨀②🆎(āhāra+samudaya) 🚹⨀②🆎(āhāra+nirodha) 🚺⨀②🆎(āhāra+nirodha+gāmin) 🚺⨀②(pratipad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 origin of nutriment | cessation of nutriment | leading to the cessation of nutriment | course of practice | according to reality | understands  
-and understands the samudaya of nutriment, the nirodha of nutriment, and the practice leading to the nirodha of nutriment as they actually are.
+and understands the samudaya of nutriment, the nirodha of nutriment, and the way leading to the nirodha of nutriment as they actually are.
 
 104.1 23.9g iyatāryaśrāvako 'smin dharmavinaye dṛṣṭisampannaś ca bhavati pūrvavat |  
 🚹⨀①(c) 🚹⨀①🆎(iyat+ārya+śrāvaka) *️⃣🤟🚹⨀⑦(idam) 🚹⨀⑦🆎(dharma+vinaya) 🚹⨀①🔽(ta)🆎(dṛṣṭi+sampanna) ⏏️(ca) 🟢⨀🤟▶️(bhavati) ⏏️(pūrvavat)  
@@ -5762,7 +5762,7 @@ a | since | and | disciple of the liberated | defilements | according to reality
 106.2 āsravasamudayam āsravanirodham āsravanirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti |  
 🚹⨀②🆎(āsrava+samudaya) 🚹⨀②🆎(āsrava+nirodha) 🚺⨀②🆎(āsrava+nirodha+gāmin) 🚺⨀②(pratipad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 origin of defilement | cessation of defilement | leading to the cessation of defilement | course of practice | according to reality | understands  
-and understands the samudaya of āsravas, the nirodha of āsravas, and the practice leading to the nirodha of āsravas as they actually are.
+and understands the samudaya of āsravas, the nirodha of āsravas, and the way leading to the nirodha of āsravas as they actually are.
 
 107.1 23.11b kim āsravān yathābhūtaṃ prajānāti |  
 🚹⨀①(p) ⏏️(kim) 🚹⨂②(āsrava) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
@@ -5827,7 +5827,7 @@ Thus one understands the nirodha of āsravas as it actually is.
 110.1 23.11e kim āsravanirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti |  
 🚹⨀⓪(e) ⏏️(kim) 🚺⨀②🆎(āsrava+nirodha+gāmin) 🚺⨀②(pratipad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 2. e an interjection, MaitrS | what | leading to the cessation of defilement | course of practice | according to reality | understands  
-23.11e What practice leading to the nirodha of āsravas does one understand as it actually is?
+23.11e What way leading to the nirodha of āsravas does one understand as it actually is?
 
 110.2 āryāṣṭāṅgo mārgaḥ pūrvavat |  
 🚹⨀①🆎(ārya+aṣṭāṅga) 🚹⨀①(mārga) ⏏️(pūrvavat)  
@@ -5842,7 +5842,7 @@ f | since | and | disciple of the liberated | thus | defilements | according to 
 111.2 āsravasamudayam āsravanirodham āsravanirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti |  
 🚹⨀②🆎(āsrava+samudaya) 🚹⨀②🆎(āsrava+nirodha) 🚺⨀②🆎(āsrava+nirodha+gāmin) 🚺⨀②(pratipad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 origin of defilement | cessation of defilement | leading to the cessation of defilement | course of practice | according to reality | understands  
-and understands the samudaya of āsravas, the nirodha of āsravas, and the practice leading to the nirodha of āsravas as they actually are.
+and understands the samudaya of āsravas, the nirodha of āsravas, and the way leading to the nirodha of āsravas as they actually are.
 
 112.1 23.11g iyatāryaśrāvako 'smin dharmavinaye dṛṣṭisampannaś ca bhavati pūrvavat |  
 🚹⨀①(c) 🚹⨀①🆎(iyat+ārya+śrāvaka) *️⃣🤟🚹⨀⑦(idam) 🚹⨀⑦🆎(dharma+vinaya) 🚹⨀①🔽(ta)🆎(dṛṣṭi+sampanna) ⏏️(ca) 🟢⨀🤟▶️(bhavati) ⏏️(pūrvavat)  
@@ -5872,7 +5872,7 @@ a | since | and disciple of the liberated | dissatisfaction | according to reali
 114.2 duḥkhasamudayaṃ duḥkhanirodhaṃ duḥkhanirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti |  
 🚹⨀①🆎(duḥkha+sa+mud) 🚹⨀②(aya) 🚹⨀②🆎(duḥkha+nirodha) 🚺⨀②🆎(duḥkha+nirodha+gāmin) 🚺⨀②(pratipad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 of dissatisfaction | origin | cessation of dissatisfaction | leading to the cessation of dissatisfaction | course of practice | according to reality | understands  
-and understands the origin of duḥkha, the nirodha of duḥkha, and the practice leading to the nirodha of duḥkha as they actually are.
+and understands the origin of duḥkha, the nirodha of duḥkha, and the way leading to the nirodha of duḥkha as they actually are.
 
 115.1 23.13b kiṃ duḥkhaṃ yathābhūtaṃ prajānāti |  
 🚹⨀①(p) ⏏️(kim) 🚻⨀②(duḥkha) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
@@ -5972,7 +5972,7 @@ Thus one understands the nirodha of duḥkha as it actually is.
 118.1 23.13e kiṃ duḥkhanirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti |  
 🚹⨀⓪(e) ⏏️(kim) 🚺⨀②🆎(duḥkha+nirodha+gāmin) 🚺⨀②(pratipad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 2. e an interjection, MaitrS | what | leading to the cessation of dissatisfaction | course of practice | according to reality | understands  
-23.13e What practice leading to the nirodha of duḥkha does one understand as it actually is?
+23.13e What way leading to the nirodha of duḥkha does one understand as it actually is?
 
 118.2 āryāṣṭāṅgomārgaḥ pūrvavat |  
 🚹⨀①🆎(ārya+aṣṭāṅga) 🚹⨀①(mārga) ⏏️(pūrvavat)  
@@ -5982,12 +5982,12 @@ The eightfold mārga of the liberated, as before.
 118.3 iyaṃ duḥkhanirodhagāminī pratipat |  
 *️⃣🤟🚺⨀①(idam) 🚺⨀①🆎(duḥkha+nirodha+gāmin) 🚺⨀①(pratipad)  
 this | leading to the cessation of dissatisfaction | course of practice  
-This is the practice leading to the nirodha of duḥkha.
+This is the way leading to the nirodha of duḥkha.
 
 118.4 evaṃ duḥkhanirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti |  
 ⏏️(evam) 🚺⨀②🆎(duḥkha+nirodha+gāmin) 🚺⨀②(pratipad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 thus | leading to the cessation of dissatisfaction | course of practice | according to reality | understands  
-Thus one understands the practice leading to the nirodha of duḥkha as it actually is.
+Thus one understands the way leading to the nirodha of duḥkha as it actually is.
 
 23.13f
 
@@ -6019,7 +6019,7 @@ a | since | and disciple of the liberated | ageing and death | according to real
 121.2 jarāmaraṇasamudayaṃ jarāmaraṇanirodhaṃ jarāmaraṇanirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti |  
 🚹⨀②🆎(jarā+maraṇa+samudaya) 🚹⨀②🆎(jarā+maraṇa+nirodha) 🚺⨀②🆎(jarā+maraṇa+nirodha+gāmin) 🚺⨀②(pratipad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 origin of ageing and death | cessation of ageing and death | leading to the cessation of ageing and death | course of practice | according to reality | understands  
-and understands the samudaya of jarāmaraṇa, the nirodha of jarāmaraṇa, and the practice leading to the nirodha of jarāmaraṇa as they actually are.
+and understands the samudaya of jarāmaraṇa, the nirodha of jarāmaraṇa, and the way leading to the nirodha of jarāmaraṇa as they actually are.
 
 122.1 23.15b kiṃ jarāmaraṇaṃ yathābhūtaṃ prajānāti |  
 🚹⨀①(p) ⏏️(kim) 🚻⨀②🆎(jarā+maraṇa) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
@@ -6059,7 +6059,7 @@ f | since | and | disciple of the liberated | thus | ageing and death | accordin
 126.2 jarāmaraṇasamudayaṃ jarāmaraṇanirodhaṃ jarāmaraṇanirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti |  
 🚹⨀②🆎(jarā+maraṇa+samudaya) 🚹⨀②🆎(jarā+maraṇa+nirodha) 🚺⨀②🆎(jarā+maraṇa+nirodha+gāmin) 🚺⨀②(pratipad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 origin of ageing and death | cessation of ageing and death | leading to the cessation of ageing and death | course of practice | according to reality | understands  
-and understands the samudaya of jarāmaraṇa, the nirodha of jarāmaraṇa, and the practice leading to the nirodha of jarāmaraṇa as they actually are.
+and understands the samudaya of jarāmaraṇa, the nirodha of jarāmaraṇa, and the way leading to the nirodha of jarāmaraṇa as they actually are.
 
 127.1 23.15g iyatāryaśrāvako 'smin dharmavinaye dṛṣṭisampannaś ca bhavati pūrvavat |  
 🚹⨀①(c) 🚹⨀①🆎(iyat+ārya+śrāvaka) *️⃣🤟🚹⨀⑦(idam) 🚹⨀⑦🆎(dharma+vinaya) 🚹⨀①🔽(ta)🆎(dṛṣṭi+sampanna) ⏏️(ca) 🟢⨀🤟▶️(bhavati) ⏏️(pūrvavat)  
@@ -6079,7 +6079,7 @@ a | since | and disciple of the liberated | mental constructions | according to 
 129.2 saṃskārasamudayaṃ saṃskāranirodhaṃ saṃskāranirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti |  
 🚹⨀①🆎(saṃskāra+sa+mud) 🚹⨀②(aya) 🚹⨀②🆎(saṃskāra+nirodha) 🚺⨀②🆎(saṃskāra+nirodha+gāmin) 🚺⨀②(pratipad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 of mental constructions | origin | cessation of mental constructions | leading to the cessation of mental constructions | course of practice | according to reality | understands  
-and understands the origin of saṃskāras, the nirodha of saṃskāras, and the practice leading to the nirodha of saṃskāras as they actually are.
+and understands the origin of saṃskāras, the nirodha of saṃskāras, and the way leading to the nirodha of saṃskāras as they actually are.
 
 130.1 23.17b kiṃ saṃskārān yathābhūtaṃ prajānāti |  
 🚹⨀①(p) ⏏️(kim) 🚹⨂②(saṃskāra) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
@@ -6134,7 +6134,7 @@ This is the nirodha of saṃskāras.
 133.1 23.17e kiṃ saṃskāranirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti |  
 🚹⨀⓪(e) ⏏️(kim) 🚺⨀②🆎(saṃskāra+nirodha+gāmin) 🚺⨀②(pratipad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 2. e an interjection, MaitrS | what | leading to the cessation of mental constructions | course of practice | according to reality | understands  
-23.17e What practice leading to the nirodha of saṃskāras does one understand as it actually is?
+23.17e What way leading to the nirodha of saṃskāras does one understand as it actually is?
 
 133.2 āryāṣṭāṅgo mārgaḥ pūrvavat |  
 🚹⨀①🆎(ārya+aṣṭāṅga) 🚹⨀①(mārga) ⏏️(pūrvavat)  
@@ -6144,7 +6144,7 @@ The eightfold mārga of the liberated, as before.
 134.1 23.17f yataś cāyuṣman mahākoṣṭhila āryaśrāvaka evaṃ saṃskārān yathābhūtaṃ prajānāti saṃskārasamudayaṃ saṃskāranirodhaṃ saṃskāranirodhagāminīṃ pratipadaṃ yathābhūtaṃ prajānāti |  
 ?(f) ⏏️(yatas) ⏏️(ca) 🚹⨀⓪(āyuṣmat) 🚹⨀⓪(mahākoṣṭhila) 🚹⨀①🆎(ārya+śrāvaka) ⏏️(evam) 🚹⨂②(saṃskāra) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti) 🚹⨀①🆎(saṃskāra+sa+mud) 🚹⨀②(aya) 🚹⨀②🆎(saṃskāra+nirodha) 🚺⨀②🆎(saṃskāra+nirodha+gāmin) 🚺⨀②(pratipad) ⏏️(yathābhūtam) 🟢⨀🤟▶️(prajānāti)  
 f | since | and | āyuṣman | Mahākoṣṭhila | disciple of the liberated | thus | mental constructions | according to reality | understands | of mental constructions | origin | cessation of mental constructions | leading to the cessation of mental constructions | course of practice | according to reality | understands  
-23.17f And inasmuch as, āyuṣmān Mahākoṣṭhila, an āryaśrāvaka thus understands saṃskāras as they actually are, and understands the origin of saṃskāras, the nirodha of saṃskāras, and the practice leading to the nirodha of saṃskāras as they actually are.
+23.17f And inasmuch as, āyuṣmān Mahākoṣṭhila, an āryaśrāvaka thus understands saṃskāras as they actually are, and understands the origin of saṃskāras, the nirodha of saṃskāras, and the way leading to the nirodha of saṃskāras as they actually are.
 
 135.1 23.17g iyatāryaśrāvako 'smin dharmavinaye dṛṣṭisaṃpannaś ca bhavati |  
 🚹⨀①(c) 🚹⨀①🆎(iyat+ārya+śrāvaka) *️⃣🤟🚹⨀⑦(idam) 🚹⨀⑦🆎(dharma+vinaya) 🚹⨀①🆎(dṛṣṭi+sampanna) ⏏️(ca) 🟢⨀🤟▶️(bhavati)  
@@ -6261,7 +6261,7 @@ thus | this | come to be | bhadanta
 150.2 bhūtasya bhadanta bhikṣur nirvide virāgāya nirodhāya pratipanno bhavati |  
 🚻⨀⑥🔽(ta)(bhūta) 🚹⨀⓪(bhadanta) 🚹⨀①(bhikṣu) 🚺⨀⓪(nirvidā) 🚹⨀④(virāga) 🚹⨀④(nirodha) 🚹⨀①🔽(ta)(pratipanna) 🟢⨀🤟▶️(bhavati)  
 of what has come to be | bhadanta | bhikṣu | for disenchantment | for dispassion | for cessation | practising | becomes  
-A bhikṣu, Bhadanta, practises for disenchantment with, fading away of, and nirodha of what has come to be.
+A bhikṣu, Bhadanta, strives for disenchantment with, fading away of, and nirodha of what has come to be.
 
 151.1 24.10 tadāhārasaṃbhavaḥ |  
 ⏏️(tadā) 🚹⨀①🆎(āhāra+saṃbhava)  
@@ -6271,7 +6271,7 @@ that | coming to be from nutriment
 151.2 tadāhārasaṃbhavasya bhikṣur nirvide virāgāya nirodhāya pratipanno bhavati |  
 ⏏️(tadā) 🚹⨀⑥🆎(āhāra+saṃbhava) 🚹⨀①(bhikṣu) 🚺⨀⓪(nirvidā) 🚹⨀④(virāga) 🚹⨀④(nirodha) 🚹⨀①🔽(ta)(pratipanna) 🟢⨀🤟▶️(bhavati)  
 that | of coming to be from nutriment | bhikṣu | for disenchantment | for dispassion | for cessation | practising | becomes  
-A bhikṣu practises for disenchantment with, fading away of, and nirodha of what has its saṃbhava from that nutriment.
+A bhikṣu strives for disenchantment with, fading away of, and nirodha of what has its saṃbhava from that nutriment.
 
 152.1 24.11 tadāhāranirodha iti |  
 ⏏️(tadā) 🚹⨀①🆎(āhāra+nirodha) ⏏️(iti)  
@@ -6281,7 +6281,7 @@ that | cessation of nutriment | thus
 152.2 yad bhūtaṃ tan nirodhadharmam iti viditvā nirodhadharmasya bhikṣur nirvide virāgāya nirodhāya pratipanno bhavati |  
 *️⃣🤟🚻⨀①(yad) 🚻⨀①🔽(ta)(bhūta) 🚹⨀⓪(tan) 🚻⨀①🆎(nirodha+dharma) ⏏️(iti) 🔽(tvā)(vindati) 🚻⨀⑥🆎(nirodha+dharma) 🚹⨀①(bhikṣu) 🚺⨀⓪(nirvidā) 🚹⨀④(virāga) 🚹⨀④(nirodha) 🚹⨀①🔽(ta)(pratipanna) 🟢⨀🤟▶️(bhavati)  
 whatever | come to be | that | having the nature of cessation | thus | having known | of what has the nature of cessation | bhikṣu | for disenchantment | for dispassion | for cessation | practising | becomes  
-knowing that whatever has come to be is subject to nirodha, a bhikṣu practises for disenchantment with, fading away of, and nirodha of what is subject to nirodha.
+knowing that whatever has come to be is subject to nirodha, a bhikṣu strives for disenchantment with, fading away of, and nirodha of what is subject to nirodha.
 
 153.1 24.12 ima ucyante śaikṣāḥ |  
 🟢⨂👆▶️(eti) 🔵⨂🤟▶️(ucyate) 🚹⨂①(śaikṣa)  

@@ -135,7 +135,7 @@ keywords:
 
 970.8 Then the Bhagavān said this to the parivrājaka Śarabha: "Whoever should say thus to me, 'The śramaṇa Gautama is not a Tathāgata, a Samyaksaṃbuddha', him I would thoroughly and closely question and cross-examine. While being thoroughly and closely questioned and cross-examined, he would evade one thing with another, outwards..., and display anger, hostility, and resentment, or he would become silent, crestfallen, with drooping shoulders, face cast down, speechless, absorbed in brooding, just like you right now, Śarabha."
 
-970.9 "Whoever should say thus to me, 'The śramaṇa Gautama has no teaching and discipline', him I would thoroughly and closely question and cross-examine, as before, and so forth up to: just like you right now, Śarabha. Whoever should say thus to me, 'A śrāvaka of the śramaṇa Gautama is not practising well', him I would thoroughly and closely question and cross-examine, as before, and so forth up to: just like you right now, Śarabha."
+970.9 "Whoever should say thus to me, 'The śramaṇa Gautama has no teaching and discipline', him I would thoroughly and closely question and cross-examine, as before, and so forth up to: just like you right now, Śarabha. Whoever should say thus to me, 'A śrāvaka of the śramaṇa Gautama is not conducting himself well', him I would thoroughly and closely question and cross-examine, as before, and so forth up to: just like you right now, Śarabha."
 
 970.10 Then the Bhagavān, having rightly roared a lion's roar in the assembly on the bank of the Sumāgadhā lotus pond, rose from his seat and departed.
 

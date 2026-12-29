@@ -297,7 +297,7 @@ He said:
 7.23 kathaṃ bhagavan bodhisatvayānasaṃprasthitena sthātavyaṃ kathaṃ pratipattavyaṃ kathaṃ cittaṃ pragṛhītavyaṃ |  
 ⏏️(katham) 🚹⨀⓪(bhagavat) 🚹⨀③🔽(ta)🆎(bodhi+sattva+yāna+saṃprasthita) 🚻⨀①🔽(tavya)(sthātavya) ⏏️(katham) 🚻⨀①🔽(tavya)(pratipattavya) ⏏️(katham) 🚻⨀①(citta) 🚻⨀①🆎(pra+gṛhītavya)  
 how | Bhagavān | by one who has set out in the vehicle of the bodhisattvas | should stand | how | should practice | how | the mind | should be uplifted  
-How, Bhagavān, should one who has set out in the vehicle of the bodhisattvas stand, how should they practice, and how should they uplift their `citta` (mind)?
+How, Bhagavān, should one who has set out in the vehicle of the bodhisattvas stand, how should they progress, and how should they uplift their `citta` (mind)?
 
 7.24 bhagavān āha |  
 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha)  

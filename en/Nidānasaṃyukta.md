@@ -219,7 +219,7 @@ keywords:
 
 5.38 Having directly known and witnessed these phenomena for myself, I declare them to bhikṣus. I declare them to bhikṣuṇīs, to upāsakas, to upāsikās, and to adherents of various sects, `śramaṇabrāhmaṇa` (religious practitioners), wanderers, and bhikṣus.
 
-5.39 Therein, a bhikṣu too, practising rightly, succeeds; he attains the right method, the wholesome Dharma. A bhikṣuṇī too, an upāsaka too, and an upāsikā too, practising rightly, succeeds; each attains the right method, the wholesome Dharma.
+5.39 Therein, a bhikṣu too, faring rightly, succeeds; he attains the right method, the wholesome Dharma. A bhikṣuṇī too, an upāsaka too, and an upāsikā too, faring rightly, succeeds; each attains the right method, the wholesome Dharma.
 
 5.40 Thus this `brahmacarya` (optimal life) becomes widespread, shared by many people, and extensive, until it is properly and well proclaimed to devas and humans.
 
@@ -271,7 +271,7 @@ And now again we understand, 'vijñāna has nāmarūpa as its pratyaya.' What in
 
 A bhikṣu who teaches the Dharma for disenchantment with, dispassion towards, and nirodha of jāti, bhava, upādāna, tṛṣṇā, vedanā, sparśa, the ṣaḍāyatanas, nāmarūpa, and vijñāna is worthy of being called a Dharma-speaking bhikṣu.
 
-6.18 A bhikṣu who is practising for disenchantment with, dispassion towards, and nirodha of jarāmaraṇa is worthy of being called a Dharma-speaking bhikṣu. And so forth up to: a bhikṣu who is practising for disenchantment with, dispassion towards, and nirodha of vijñāna is worthy of being called a Dharma-speaking bhikṣu.
+6.18 A bhikṣu who is striving for disenchantment with, dispassion towards, and nirodha of jarāmaraṇa is worthy of being called a Dharma-speaking bhikṣu. And so forth up to: a bhikṣu who is striving for disenchantment with, dispassion towards, and nirodha of vijñāna is worthy of being called a Dharma-speaking bhikṣu.
 
 6.19 A bhikṣu who, for disenchantment with, dispassion towards, and nirodha of jarāmaraṇa, has his `citta` (mind) properly and well liberated from the āsravas without upādāna is worthy of being called a Dharma-speaking bhikṣu. And so forth up to: a bhikṣu who, for disenchantment with, dispassion towards, and cessation of vijñāna, has his citta properly and well liberated from the āsravas without upādāna is worthy of being called a Dharma-speaking bhikṣu."
 
@@ -360,55 +360,55 @@ what is the source of this duḥkha, what is its origin, what is its birth, and 
 
 10.3b Investigating thoroughly thus, he knows: "This duḥkha has acquisition as its source, acquisition as its origin, acquisition as its jāti, and acquisition as its provenance. If acquisition were to cease in every way and completely, in all respects and completely, without remainder, and were to go without remainder to subsidence, to complete exhaustion, and to complete consumption, then his duḥkha too would cease."
 
-10.3c And whatever practice leads to the nirodha of duḥkha, that he knows clearly as it really is. And he becomes one who practises accordingly, living in accordance with the Dharma. This bhikṣu is called one who is practising for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of acquisition.
+10.3c And whatever way leads to the nirodha of duḥkha, that he knows clearly as it really is. And he becomes one who conducts himself accordingly, living in accordance with the Dharma. This bhikṣu is called one who is striving for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of acquisition.
 
 10.4a Furthermore, a bhikṣu, investigating thoroughly, investigates for the complete destruction of duḥkha, for making an end of duḥkha: "And further, what is the source of acquisition, what is its samudaya, what is its birth, and what is its provenance?"
 
 10.4b Investigating thoroughly thus, he knows: "Acquisition has tṛṣṇā as its source, tṛṣṇā as its samudaya, tṛṣṇā as its birth, and tṛṣṇā as its provenance. If tṛṣṇā were to cease in every way and completely, in all respects and completely, without remainder, and were to go without remainder to subsidence, to complete exhaustion, and to complete consumption, then his acquisition too would cease."
 
-10.4c And whatever practice leads to the nirodha of acquisition, that he knows clearly as it really is. And he becomes one who practises accordingly, living in accordance with the Dharma. This bhikṣu is called one who is practising for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of tṛṣṇā.
+10.4c And whatever way leads to the nirodha of acquisition, that he knows clearly as it really is. And he becomes one who conducts himself accordingly, living in accordance with the Dharma. This bhikṣu is called one who is striving for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of tṛṣṇā.
 
 10.5a Furthermore, a bhikṣu, investigating thoroughly, investigates for the complete destruction of duḥkha, for making an end of duḥkha: "And further, what is the source of tṛṣṇā, what is its samudaya, what is its birth, and what is its provenance?"
 
 10.5b Investigating thoroughly thus, he knows: "tṛṣṇā has vedanā as its source, vedanā as its samudaya, vedanā as its birth, and vedanā as its provenance. If vedanā were to cease in every way and completely, in all respects and completely, without remainder, and were to go without remainder to subsidence, to complete exhaustion, and to complete consumption, then his tṛṣṇā too would cease."
 
-10.5c And whatever practice leads to the nirodha of tṛṣṇā, that he knows clearly as it really is. And he becomes one who practises accordingly, living in accordance with the Dharma. This bhikṣu is called one who is practising for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of vedanā.
+10.5c And whatever way leads to the nirodha of tṛṣṇā, that he knows clearly as it really is. And he becomes one who conducts himself accordingly, living in accordance with the Dharma. This bhikṣu is called one who is striving for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of vedanā.
 
 10.6a Furthermore, a bhikṣu, investigating thoroughly, investigates for the complete destruction of duḥkha, for making an end of duḥkha: "And further, what is the source of vedanā, what is its samudaya, what is its birth, and what is its provenance?"
 
 10.6b Investigating thoroughly thus, he knows: "vedanā has sparśa as its source, sparśa as its samudaya, sparśa as its birth, and sparśa as its provenance. If sparśa were to cease in every way and completely, in all respects and completely, without remainder, and were to go without remainder to subsidence, to complete exhaustion, and to complete consumption, then his vedanā too would cease."
 
-10.6c And whatever practice leads to the nirodha of vedanā, that he knows clearly as it really is. And he becomes one who practises accordingly, living in accordance with the Dharma. This bhikṣu is called one who is practising for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of sparśa.
+10.6c And whatever way leads to the nirodha of vedanā, that he knows clearly as it really is. And he becomes one who conducts himself accordingly, living in accordance with the Dharma. This bhikṣu is called one who is striving for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of sparśa.
 
 10.7a Furthermore, a bhikṣu, investigating thoroughly, investigates for the complete destruction of duḥkha, for making an end of duḥkha: "What is the source of sparśa, what is its samudaya, what is its birth, and what is its provenance?"
 
 10.7b Investigating thoroughly thus, he knows: "sparśa has ṣaḍāyatana as its source, the ṣaḍāyatanas as its samudaya, the ṣaḍāyatanas as its birth, and the ṣaḍāyatanas as its provenance. If the ṣaḍāyatanas were to cease in every way and completely, in all respects and completely, without remainder, and were to go without remainder to subsidence, to complete exhaustion, and to complete consumption, then his sparśa too would cease."
 
-10.7c And whatever practice leads to the nirodha of sparśa, that he knows clearly as it really is. And he becomes one who practises accordingly, living in accordance with the Dharma. This bhikṣu is called one who is practising for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of the ṣaḍāyatanas.
+10.7c And whatever way leads to the nirodha of sparśa, that he knows clearly as it really is. And he becomes one who conducts himself accordingly, living in accordance with the Dharma. This bhikṣu is called one who is striving for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of the ṣaḍāyatanas.
 
 10.8a Furthermore, a bhikṣu, investigating thoroughly, investigates for the complete destruction of duḥkha, for making an end of duḥkha: "And further, what is the source of the ṣaḍāyatanas, what is their samudaya, what is their birth, and what is their provenance?"
 
 10.8b Investigating thoroughly thus, he knows: "The ṣaḍāyatanas have nāmarūpa as their source, nāmarūpa as their origin, nāmarūpa as their jāti, and nāmarūpa as their provenance. If nāmarūpa were to cease in every way and completely, in all respects and completely, without remainder, and were to go without remainder to subsidence, to complete exhaustion, and to complete consumption, then his ṣaḍāyatanas too would cease."
 
-10.8c And whatever practice leads to the nirodha of the ṣaḍāyatanas, that he knows clearly as it really is. And he becomes one who practises accordingly, living in accordance with the Dharma. This bhikṣu is called one who is practising for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of nāmarūpa.
+10.8c And whatever way leads to the nirodha of the ṣaḍāyatanas, that he knows clearly as it really is. And he becomes one who conducts himself accordingly, living in accordance with the Dharma. This bhikṣu is called one who is striving for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of nāmarūpa.
 
 10.9a Furthermore, a bhikṣu, investigating thoroughly, investigates for the complete destruction of duḥkha, for making an end of duḥkha: "And further, what is the source of nāmarūpa, what is their samudaya, what is their birth, and what is their provenance?"
 
 10.9b Investigating thoroughly thus, he knows: "nāmarūpa have vijñāna as their source, vijñāna as their samudaya, vijñāna as their birth, and vijñāna as their provenance. If vijñāna were to cease in every way and completely, in all respects and completely, without remainder, and were to go without remainder to subsidence, to complete exhaustion, and to complete consumption, then his nāmarūpa too would cease."
 
-10.9c And whatever practice leads to the nirodha of nāmarūpa, that he knows clearly as it really is. And he becomes one who practises accordingly, living in accordance with the Dharma. This bhikṣu is called one who is practising for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of vijñāna.
+10.9c And whatever way leads to the nirodha of nāmarūpa, that he knows clearly as it really is. And he becomes one who conducts himself accordingly, living in accordance with the Dharma. This bhikṣu is called one who is striving for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of vijñāna.
 
 10.10a Furthermore, a bhikṣu, investigating thoroughly, investigates for the complete destruction of duḥkha, for making an end of duḥkha: "And further, what is the source of vijñāna, what is its birth, what is its provenance, and what is its samudaya?"
 
 10.10b Investigating thoroughly thus, he knows: "vijñāna has saṃskāras as its origin, saṃskāras as its birth, and saṃskāras as its provenance. He constructs `abhisaṃskāra` (mental constructions) of `puṇya` (merit), and his vijñāna too goes to puṇya. He constructs abhisaṃskāras of demerit, and his vijñāna too goes to demerit. He constructs imperturbable abhisaṃskāras, and his vijñāna too goes to the imperturbable. Therefore, by this very method indeed it is to be understood that vijñāna too has saṃskāras as its source, saṃskāras as its origin, saṃskāras as its birth, and saṃskāras as its provenance. If saṃskāras were to cease in every way and completely, in all respects and completely, without remainder, and were to go without remainder to subsidence, to complete exhaustion, and to complete consumption, then his vijñāna too would cease."
 
-10.10c And whatever practice leads to the nirodha of vijñāna, that he knows clearly as it really is. And he becomes one who practises accordingly, living in accordance with the Dharma. This bhikṣu is called one who is practising for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of saṃskāras.
+10.10c And whatever way leads to the nirodha of vijñāna, that he knows clearly as it really is. And he becomes one who conducts himself accordingly, living in accordance with the Dharma. This bhikṣu is called one who is striving for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of saṃskāras.
 
 10.11a Furthermore, a bhikṣu, investigating thoroughly, investigates for the complete destruction of duḥkha, for making an end of duḥkha: "And further, what is the source of saṃskāras, what is their samudaya, what is their birth, and what is their provenance?"
 
 10.11b Investigating thoroughly thus, he knows: "saṃskāras have avidyā as their source, avidyā as their samudaya, avidyā as their birth, and avidyā as their provenance. He constructs abhisaṃskāras of puṇya having avidyā as their pratyaya. He constructs abhisaṃskāras of demerit too, and imperturbable abhisaṃskāras too, having avidyā as their pratyaya. Therefore, by this very method indeed it is to be understood that saṃskāras too have avidyā as their source, avidyā as their samudaya, avidyā as their birth, and avidyā as their provenance. If avidyā were to cease in every way and completely, in all respects and completely, without remainder, and were to go without remainder to subsidence, to complete exhaustion, and to complete consumption, then his saṃskāras too would cease."
 
-10.11c And whatever practice leads to the nirodha of saṃskāras, that he knows clearly as it really is. And he becomes one who practises accordingly, living in accordance with the Dharma. This bhikṣu is called one who is practising for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of avidyā.
+10.11c And whatever way leads to the nirodha of saṃskāras, that he knows clearly as it really is. And he becomes one who conducts himself accordingly, living in accordance with the Dharma. This bhikṣu is called one who is striving for the complete destruction of duḥkha, for making an end of duḥkha, namely for the nirodha of avidyā.
 
 10.12 What do you think, bhikṣavaḥ? A bhikṣavo whose avidyā has faded away and in whom `vidyā` (knowledge) has arisen — would he indeed again construct abhisaṃskāras of puṇya having avidyā as their pratyaya? Would he construct abhisaṃskāras of demerit too, or imperturbable abhisaṃskāras, having avidyā as their pratyaya?
 
@@ -460,11 +460,11 @@ Namely, saṃskāras have avidyā as their pratyaya, as before, and so forth up 
 
 12.9 That avidyā by which hindered, and that tṛṣṇā by which bound, this body with consciousness has arisen for the fool, an unlearned ordinary person — for him, that avidyā has not been given up and that tṛṣṇā has not been completely exhausted. From the non-giving-up of that avidyā and the non-exhaustion of that tṛṣṇā, upon the breaking up of the body, after death, he goes on to a body. Going on to a body, he is not freed from jāti, ageing, illness, death, sorrow, lamentation, duḥkha, daurmanasya, and upāyāsa. He is not freed from duḥkha, so I say.
 
-12.10 From what hetu is that? The fool did not previously practise the pursuit of brahmacarya for the complete destruction of duḥkha, for making an end of duḥkha. Therefore, upon the breaking up of the body, after death, he goes on to a body. Going on to a body, he is not freed, as before, and so forth up to: from duḥkha, so I say.
+12.10 From what hetu is that? The fool did not previously follow the pursuit of brahmacarya for the complete destruction of duḥkha, for making an end of duḥkha. Therefore, upon the breaking up of the body, after death, he goes on to a body. Going on to a body, he is not freed, as before, and so forth up to: from duḥkha, so I say.
 
 12.11 Now, that avidyā by which hindered, and that tṛṣṇā by which bound, a body with consciousness has arisen for the wise person — for him, that avidyā has been given up and that tṛṣṇā has been completely exhausted. From the giving up of that avidyā and the complete exhaustion of that tṛṣṇā, upon the breaking up of the body, after death, he does not go on to a body. Not going on to a body, he is freed from jāti, ageing, illness, death, sorrow, lamentation, duḥkha, daurmanasya, and upāyāsa. He is freed from duḥkha, so I say.
 
-12.12 From what hetu is that? The wise person previously practised the pursuit of brahmacarya for the complete destruction of duḥkha, for making an end of duḥkha. Therefore, upon the breaking up of the body, after death, he does not go on to a body. Not going on to a body, he is freed, as before, and so forth up to: from duḥkha, so I say.
+12.12 From what hetu is that? The wise person previously followed the pursuit of brahmacarya for the complete destruction of duḥkha, for making an end of duḥkha. Therefore, upon the breaking up of the body, after death, he does not go on to a body. Not going on to a body, he is freed, as before, and so forth up to: from duḥkha, so I say.
 
 12.13 This, bhikṣavaḥ, is the distinction, this is the disparity, and this is the difference between the fool and the wise person with respect to living brahmacarya in my presence.
 
@@ -482,7 +482,7 @@ Namely, saṃskāras have avidyā as their pratyaya, as before, and so forth up 
 
 13.6 Namely, when this does not exist, there are not six groups of consciousness. There are not six groups of sparśa, six groups of feeling, six groups of apperception, or six groups of intention. Namely, when this does not exist, thus in the future jāti, ageing, illness, death, sorrow, lamentation, duḥkha, daurmanasya, and upāyāsa cease. Thus there is the nirodha of this entire great duḥkhaskandha.
 
-13.7 And when both the samudaya of the loka and the nirodha of the loka have been well seen, well known, well practised, and well penetrated with right prajñā as they really are by a learned āryaśrāvaka, this one is called a śrāvaka of the liberated. He is called one who has come to this `saddharma` (True Dharma), one who has arrived at this Saddharma, one who understands the Saddharma, one who has attained a firm foothold and attained a deep foothold. Endowed with the jñāna of a trainee, with the vision of a trainee, and with prajñā that perceives the rise and passing away of the loka — liberated, leading out, and penetrating — acting accordingly, he goes forth to the complete destruction of duḥkha, to making an end of duḥkha.
+13.7 And when both the samudaya of the loka and the nirodha of the loka have been well seen, well known, well cultivated, and well penetrated with right prajñā as they really are by a learned āryaśrāvaka, this one is called a śrāvaka of the liberated. He is called one who has come to this `saddharma` (True Dharma), one who has arrived at this Saddharma, one who understands the Saddharma, one who has attained a firm foothold and attained a deep foothold. Endowed with the jñāna of a trainee, with the vision of a trainee, and with prajñā that perceives the rise and passing away of the loka — liberated, leading out, and penetrating — acting accordingly, he goes forth to the complete destruction of duḥkha, to making an end of duḥkha.
 
 13.8 From what hetu is that? For indeed, both the samudaya of the loka and the nirodha of the loka have been well seen, well known, and well penetrated with right prajñā as they really are by a learned āryaśrāvaka.
 
@@ -510,7 +510,7 @@ Namely, saṃskāras have avidyā as their pratyaya, as before, and so forth up 
 
 14.12 Whatever various dṛṣṭis of certain śramaṇabrāhmaṇa there are widely in the world, such as those connected with doctrines of ātman, connected with doctrines of a sattva, connected with doctrines of a `jīva` (life-force), and connected with doctrines of auspicious omens and rites, at that time those are for him given up, completely understood, with their roots cut off, like the crown of a palm tree, incapable of coming to be again, and not subject to utpāda in the future.
 
-14.13 From what hetu is that? For both pratītyasamutpāda and contingently coarisen phenomena have been well seen, well practised, well known, and well penetrated with right prajñā as they really are by a learned āryaśrāvaka.
+14.13 From what hetu is that? For both pratītyasamutpāda and contingently coarisen phenomena have been well seen, well cultivated, well known, and well penetrated with right prajñā as they really are by a learned āryaśrāvaka.
 
 ## Sūtra 15: Emptiness
 
@@ -801,7 +801,7 @@ Namely, with avidyā as pratyaya there are saṃskāra, and so forth up to samud
 
 23.8 Is this indeed the only way, āyuṣmān Śāriputra, or rather is there another as well? There may be another as well, āyuṣmān Mahākoṣṭhila.
 
-23.9a And inasmuch as an āryaśrāvaka understands nutriments as they actually are, and understands the samudaya of nutriment, the nirodha of nutriment, and the practice leading to the nirodha of nutriment as they actually are.
+23.9a And inasmuch as an āryaśrāvaka understands nutriments as they actually are, and understands the samudaya of nutriment, the nirodha of nutriment, and the way leading to the nirodha of nutriment as they actually are.
 
 23.9b What nutriments does one understand as they actually are? There are four nutriments: edible nutriment, both coarse and subtle; sparśa is the second; mental volition is the third; vijñāna is the fourth. These are the nutriments. Thus one understands nutriments as they actually are.
 
@@ -809,15 +809,15 @@ Namely, with avidyā as pratyaya there are saṃskāra, and so forth up to samud
 
 23.9d What nirodha of nutriment does one understand as it actually is? The remainderless abandoning, relinquishment, abolition, exhaustion, fading away, nirodha, calming, and subsiding of this very tṛṣṇā that leads to renewed `bhāva` (existent), is accompanied by delight and rāga, and delights here and there. This is the nirodha of nutriment. Thus one understands the nirodha of nutriment as it actually is.
 
-23.9e What practice leading to the nirodha of nutriment does one understand as it actually is? Namely, the eightfold mārga of the liberated, that is: samyagdṛṣṭi, `samyaksaṃkalpa` (right resolve), samyagvāc, samyakkarmānta, samyagājīva, samyagvyāyāma, samyaksmṛti, and samyaksamādhi. This is the mārga; this is the practice leading to the nirodha of nutriment. Thus one understands the practice leading to the nirodha of nutriment as it actually is.
+23.9e What way leading to the nirodha of nutriment does one understand as it actually is? Namely, the eightfold mārga of the liberated, that is: samyagdṛṣṭi, `samyaksaṃkalpa` (right resolve), samyagvāc, samyakkarmānta, samyagājīva, samyagvyāyāma, samyaksmṛti, and samyaksamādhi. This is the mārga; this is the way leading to the nirodha of nutriment. Thus one understands the way leading to the nirodha of nutriment as it actually is.
 
-23.9f And inasmuch as an āryaśrāvaka thus understands nutriments as they actually are, and understands the samudaya of nutriment, the nirodha of nutriment, and the practice leading to the nirodha of nutriment as they actually are.
+23.9f And inasmuch as an āryaśrāvaka thus understands nutriments as they actually are, and understands the samudaya of nutriment, the nirodha of nutriment, and the way leading to the nirodha of nutriment as they actually are.
 
 23.9g To this extent an āryaśrāvaka in this Dharma and discipline is endowed with dṛṣṭi, as before.
 
 23.10 Is this indeed the only way, āyuṣmān Śāriputra, or rather is there another as well? There may be another as well, āyuṣmān Mahākoṣṭhila.
 
-23.11a And inasmuch as an āryaśrāvaka understands the āsravas as they actually are, and understands the samudaya of āsravas, the nirodha of āsravas, and the practice leading to the nirodha of āsravas as they actually are.
+23.11a And inasmuch as an āryaśrāvaka understands the āsravas as they actually are, and understands the samudaya of āsravas, the nirodha of āsravas, and the way leading to the nirodha of āsravas as they actually are.
 
 23.11b What āsravas does one understand as they actually are? There are three āsravas: the āsrava of sensuality, the āsrava of bhava, and the āsrava of avidyā. These are the āsravas. Thus one understands the āsravas as they actually are.
 
@@ -825,15 +825,15 @@ Namely, with avidyā as pratyaya there are saṃskāra, and so forth up to samud
 
 23.11d What nirodha of āsravas does one understand as it actually is? From the nirodha of avidyā comes the nirodha of āsravas. Thus one understands the nirodha of āsravas as it actually is.
 
-23.11e What practice leading to the nirodha of āsravas does one understand as it actually is? The eightfold mārga of the liberated, as before.
+23.11e What way leading to the nirodha of āsravas does one understand as it actually is? The eightfold mārga of the liberated, as before.
 
-23.11f And inasmuch as an āryaśrāvaka thus understands the āsravas as they actually are, and understands the samudaya of āsravas, the nirodha of āsravas, and the practice leading to the nirodha of āsravas as they actually are.
+23.11f And inasmuch as an āryaśrāvaka thus understands the āsravas as they actually are, and understands the samudaya of āsravas, the nirodha of āsravas, and the way leading to the nirodha of āsravas as they actually are.
 
 23.11g To this extent an āryaśrāvaka in this Dharma and discipline is endowed with dṛṣṭi, as before.
 
 23.12 Is this indeed the only way, āyuṣmān Śāriputra, or rather is there another as well? There may be another as well, āyuṣmān Mahākoṣṭhila.
 
-23.13a And inasmuch as a śrāvaka of the liberated understands duḥkha as it actually is, and understands the origin of duḥkha, the nirodha of duḥkha, and the practice leading to the nirodha of duḥkha as they actually are.
+23.13a And inasmuch as a śrāvaka of the liberated understands duḥkha as it actually is, and understands the origin of duḥkha, the nirodha of duḥkha, and the way leading to the nirodha of duḥkha as they actually are.
 
 23.13b What duḥkha does one understand as it actually is? jāti is duḥkha; ageing is duḥkha; illness is duḥkha; death is duḥkha; separation from what is dear is duḥkha; association with what is not dear is duḥkha; whatever one wishes for and searches for yet does not obtain, that too is duḥkha; in brief, the five skandhas of upādāna are duḥkha. This is duḥkha. Thus one understands duḥkha as it actually is.
 
@@ -841,7 +841,7 @@ Namely, with avidyā as pratyaya there are saṃskāra, and so forth up to samud
 
 23.13d What nirodha of duḥkha does one understand as it actually is? That which is of this very tṛṣṇā leading to renewed existence, as before. This is the nirodha of duḥkha. Thus one understands the nirodha of duḥkha as it actually is.
 
-23.13e What practice leading to the nirodha of duḥkha does one understand as it actually is? The eightfold mārga of the liberated, as before. This is the practice leading to the nirodha of duḥkha. Thus one understands the practice leading to the nirodha of duḥkha as it actually is.
+23.13e What way leading to the nirodha of duḥkha does one understand as it actually is? The eightfold mārga of the liberated, as before. This is the way leading to the nirodha of duḥkha. Thus one understands the way leading to the nirodha of duḥkha as it actually is.
 
 23.13f
 
@@ -849,7 +849,7 @@ Namely, with avidyā as pratyaya there are saṃskāra, and so forth up to samud
 
 23.14 Is this indeed the only way, āyuṣmān Śāriputra, or rather is there another as well? There may be another as well, āyuṣmān Mahākoṣṭhila.
 
-23.15a And inasmuch as a śrāvaka of the liberated understands jarāmaraṇa as they actually are, and understands the samudaya of jarāmaraṇa, the nirodha of jarāmaraṇa, and the practice leading to the nirodha of jarāmaraṇa as they actually are.
+23.15a And inasmuch as a śrāvaka of the liberated understands jarāmaraṇa as they actually are, and understands the samudaya of jarāmaraṇa, the nirodha of jarāmaraṇa, and the way leading to the nirodha of jarāmaraṇa as they actually are.
 
 23.15b What jarāmaraṇa does one understand as they actually are? As before, as in the opening sūtra.
 
@@ -859,13 +859,13 @@ Namely, with avidyā as pratyaya there are saṃskāra, and so forth up to samud
 
 23.15e The eightfold mārga of the liberated, as before.
 
-23.15f And inasmuch as an āryaśrāvaka thus understands jarāmaraṇa as they actually are, and understands the samudaya of jarāmaraṇa, the nirodha of jarāmaraṇa, and the practice leading to the nirodha of jarāmaraṇa as they actually are.
+23.15f And inasmuch as an āryaśrāvaka thus understands jarāmaraṇa as they actually are, and understands the samudaya of jarāmaraṇa, the nirodha of jarāmaraṇa, and the way leading to the nirodha of jarāmaraṇa as they actually are.
 
 23.15g To this extent an āryaśrāvaka in this Dharma and discipline is endowed with dṛṣṭi, as before.
 
 23.16 In the same way: jāti, bhava, upādāna, tṛṣṇā, vedanā, sparśa, the six sense spheres, nāmarūpa, vijñāna, and saṃskāras.
 
-23.17a And inasmuch as a śrāvaka of the liberated understands saṃskāras as they actually are, and understands the origin of saṃskāras, the nirodha of saṃskāras, and the practice leading to the nirodha of saṃskāras as they actually are.
+23.17a And inasmuch as a śrāvaka of the liberated understands saṃskāras as they actually are, and understands the origin of saṃskāras, the nirodha of saṃskāras, and the way leading to the nirodha of saṃskāras as they actually are.
 
 23.17b What saṃskāras does one understand as they actually are? There are three saṃskāras: bodily saṃskāra, verbal saṃskāra, and saṃskāra of the mind.
 
@@ -873,9 +873,9 @@ Namely, with avidyā as pratyaya there are saṃskāra, and so forth up to samud
 
 23.17d What nirodha of saṃskāras does one understand as it actually is? From the nirodha of avidyā comes the nirodha of saṃskāras. This is the nirodha of saṃskāras.
 
-23.17e What practice leading to the nirodha of saṃskāras does one understand as it actually is? The eightfold mārga of the liberated, as before.
+23.17e What way leading to the nirodha of saṃskāras does one understand as it actually is? The eightfold mārga of the liberated, as before.
 
-23.17f And inasmuch as, āyuṣmān Mahākoṣṭhila, an āryaśrāvaka thus understands saṃskāras as they actually are, and understands the origin of saṃskāras, the nirodha of saṃskāras, and the practice leading to the nirodha of saṃskāras as they actually are.
+23.17f And inasmuch as, āyuṣmān Mahākoṣṭhila, an āryaśrāvaka thus understands saṃskāras as they actually are, and understands the origin of saṃskāras, the nirodha of saṃskāras, and the way leading to the nirodha of saṃskāras as they actually are.
 
 23.17g To this extent an āryaśrāvaka in this Dharma and discipline is said to be endowed with dṛṣṭi, possessed of straight dṛṣṭi, possessed of verified confidence in the Buddha, having come to this saddharma, having arrived at this saddharma, and understanding the saddharma.
 
@@ -909,11 +909,11 @@ Both those who have reckoned the teachings, as before.
 
 24.8 Has this come to be, Śāriputra?
 
-24.9 Indeed, Bhadanta, this has come to be. A bhikṣu, Bhadanta, practises for disenchantment with, fading away of, and nirodha of what has come to be.
+24.9 Indeed, Bhadanta, this has come to be. A bhikṣu, Bhadanta, strives for disenchantment with, fading away of, and nirodha of what has come to be.
 
-24.10 Its `saṃbhava` (coming to be) is from that nutriment. A bhikṣu practises for disenchantment with, fading away of, and nirodha of what has its saṃbhava from that nutriment.
+24.10 Its `saṃbhava` (coming to be) is from that nutriment. A bhikṣu strives for disenchantment with, fading away of, and nirodha of what has its saṃbhava from that nutriment.
 
-24.11 With the nirodha of that nutriment, knowing that whatever has come to be is subject to nirodha, a bhikṣu practises for disenchantment with, fading away of, and nirodha of what is subject to nirodha.
+24.11 With the nirodha of that nutriment, knowing that whatever has come to be is subject to nirodha, a bhikṣu strives for disenchantment with, fading away of, and nirodha of what is subject to nirodha.
 
 24.12 These are called trainees.
 

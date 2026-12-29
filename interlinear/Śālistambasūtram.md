@@ -33,6 +33,8 @@ technical_details:
 discourse of the rice stalk  
 The Sūtra of the Rice Stalk
 
+## Setting and Śāriputra's Question
+
 2.1 evaṃ mayā śrutam |  
 ⏏️(evam) *️⃣👆⚧⨀③(asmad) 🚻⨀①🔽(ta)(śruta)  
 thus | by me | heard  
@@ -97,6 +99,8 @@ How does one who sees pratītyasamutpāda see the Dharma?
 ⏏️(katham) 🚹⨀②(dharma) 🚹⨀①🔽(at)(paśyat) 🚹⨀②(buddha) 🟢⨀🤟▶️(paśyati)  
 how | dharma | seeing | Buddha | sees  
 How does one who sees the Dharma see the Buddha?"
+
+## Contingent Coarising, the Dharma, and the Buddha
 
 4.1 evamukte maitreyo bodhisattvo mahāsattvaḥ āyuṣmantaṃ śāradvatīputrametadavocat-atra yaduktaṃ bhadanta śāriputra bhagavatā dharmasvāminā sarvajñena-yo bhikṣavaḥ pratītyasamutpādaṃ paśyati, sa dharmaṃ paśyati |  
 ⏏️(evam) 🚻⨀⑦🔽(ta)(ukta) 🚹⨀①(maitreya) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨀②(āyuṣmat) 🚹⨀②🆎(śāradvatī+putra) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) ⏏️(atra) *️⃣🤟🚻⨀①(yad) 🚻⨀①🔽(ta)(ukta) 🚹⨀⓪(bhadanta) 🚹⨀⓪(śāriputra) 🚹⨀③(bhagavat) 🚹⨀③🆎(dharma+svāmin) 🚹⨀③🆎(sarva+jña) *️⃣🤟🚹⨀①(yad) 🚹⨂⓪(bhikṣu) 🚹⨀②🆎(pratītya+samutpāda) 🟢⨀🤟▶️(paśyati) , *️⃣🤟🚹⨀①(tad) 🚹⨀②(dharma) 🟢⨀🤟▶️(paśyati)  
@@ -307,6 +311,8 @@ There, the `lakṣaṇa` (characteristic) of contingent coarising was stated bri
 🚹⨀⑤(utpāda) ⏏️(vā) 🚹⨂⑥(tathāgata) 🚹⨀⑤🆎(na+utpāda) ⏏️(vā) 🚺⨀①🔽(ta)(sthita) ⏏️(eva) *️⃣🤟🚺⨀①(etad) 🚹⨂⑥(dharma) 🚺⨀①🔽(tā)(dharmatā) ⏏️(yāvat) *️⃣🤟🚺⨀①(yad) *️⃣🤟🚺⨀①(etad) 🚺⨀①🔽(tā)(dharmatā) 🚺⨀①🆎(dharma+sthititā) 🚺⨀①🔽(tā)🆎(dharma+niyāma) 🚺⨀①🔽(tā)🆎(pratītya+samutpāda+sama) 🚺⨀①(tathatā) 🚺⨀①🆎(na+viparīta+tathatā) 🚺⨀①🆎(na+anya+tathatā) 🚺⨀①🔽(tā)(bhūtatā) 🚺⨀①🔽(tā)(satyatā) 🚺⨀①🔽(tā)🆎(na+viparīta) 🚺⨀①🔽(tā)🆎(na+viparyaya) ⏏️(iti)  
 from the arising | or | of the Tathāgatas | from the non-arising | or | established | indeed | this | of dharmas | nature of dharmas | up to | which | this | nature of dharmas | constancy of dharma | regularity of dharma | sameness of contingent coarising | suchness | uninverted suchness | not-other suchness | reality | truthfulness | uninvertedness | unpervertedness | thus  
 Whether Tathāgatas arise or do not arise, this true nature of phenomena indeed remains fixed, and so forth up to: this true nature of phenomena, stability of phenomena, regularity of phenomena, sameness of contingent coarising, suchness, undistorted suchness, unvarying suchness, actuality, truthfulness, undistortedness, and unerringness.
+
+## External Contingent Coarising
 
 10.1 atha ca punarayaṃ pratītyasamutpādo dvābhyāṃ kāraṇābhyāmutpadyate |  
 ⏏️(atha) ⏏️(ca) ⏏️(punar) *️⃣🤟🚹⨀①(idam) 🚹⨀①🆎(pratītya+samutpāda) 🚻⨁③(dva) 🚻⨁③(kāraṇa) 🔵⨀🤟▶️(utpadyate)  
@@ -668,6 +674,8 @@ hence it is also the continuity of what is similar to it.
 thus | external | contingent coarising | by five | by aspects | to be seen  
 Thus is external pratītyasamutpāda to be seen in five aspects.
 
+## Internal Contingent Coarising
+
 16.1 evamādhyātmiko'pi pratītyasamutpādo dvābhyāṃ kāraṇābhyāmutpadyate |  
 ⏏️(evam) 🚹⨀①(ādhyātmika) ⏏️(api) 🚹⨀①🆎(pratītya+samutpāda) 🚻⨁③(dva) 🚻⨁③(kāraṇa) 🔵⨀🤟▶️(utpadyate)  
 thus | internal | also | contingent coarising | by two | by reasons | arises  
@@ -864,6 +872,8 @@ There, the earth component is not an `ātman` (self), not a `sattva` (being), no
 ⏏️(evam) 🚹⨀①🆎(ap+dhātu) 🚹⨀①🆎(tejas+dhātu) 🚹⨀①🆎(vāyu+dhātu) 🚹⨀①🆎(ākāśa+dhātu) 🚹⨀①🆎(vijñāna+dhātu) ⏏️(na) 🚹⨀①(ātman) ⏏️(na) 🚹⨀①(sattva) ⏏️(na) 🚹⨀①(jīva) ⏏️(na) 🚹⨀①(jantu) ⏏️(na) 🚹⨀①(manuja) ⏏️(na) 🚹⨀①(mānava) ⏏️(na) 🚺⨀①(strī) ⏏️(na) 🚹⨀①(puṃs) ⏏️(na) 🚻⨀①(napuṃsaka) ⏏️(na) ⏏️(ca) *️⃣👆⚧⨀①(asmad) ⏏️(na) *️⃣👆⚧⨀⑥(asmad) ⏏️(na) ⏏️(ca) *️⃣🤟🚹⨀⑥(anya) *️⃣🤟🚹⨀⑥(kaścit)  
 thus | water component | fire component | wind component | space component | consciousness component | not | self | not | being | not | life-force | not | creature | not | human | not | mortal | not | woman | not | man | not | neither male nor female | not | and | I | not | of me | not | and | of another | of anyone  
 Likewise, the water component, fire component, wind component, space component, and consciousness component are not an ātman, not a sattva, not a jīva, not a creature, not a human, not a mortal, not a woman, not a man, not a neuter, nor 'I', nor 'mine', nor belonging to anyone else.
+
+## The Twelve Links Explained
 
 21.1 tatra avidyā katamā ?  
 ⏏️(tatra) 🚺⨀①(avidyā) *️⃣🤟🚺⨀①(katama)  
@@ -1175,6 +1185,8 @@ Thus this pratītyasamutpāda of `dvādaśāṅga` (twelve links) has mutual pri
 not | permanent | not | impermanent | not | constructed | not | unconstructed | not | without primary cause | not | without cause | not | experiencer | not | subject to exhaustion | not | subject to destruction | not | subject to cessation | proceeding from beginningless time | uninterrupted | flows on | like the current of a river  
 it is neither `nitya` (permanent) nor `anitya` (impermanent), neither `saṃskṛta` (constructed) nor asaṃskṛta, neither without a primary cause nor without a cause, not an experiencer, not subject to decay, not subject to perishing, not subject to cessation; operating from beginningless `kāla` (time), unbroken, it flows on like the current of a river.
 
+## The Four Primary Causes and Similes
+
 27.1 yadyayaṃ dvādaśāṅgaḥ pratītyasamutpādo'nyonyahetuko'nyonyapratyayaḥ, na nityo nānityo na saṃskṛto nāsaṃskṛto nāhetuko nāpratyayo na vedayitā na kṣayadharmo na vināśadharmo na nirodhadharmo'nādikālapravṛtto'nucchinno'nupravartate nadīsrotavat, atha ca imānyasya dvādaśāṅgasya pratītyasamutpādasya catvāri aṅgāni saṃghātakriyāyai hetutvena pravartante |  
 ⏏️(yadi) *️⃣🤟🚹⨀①(idam) 🚹⨀①🆎(dvādaśa+aṅga) 🚹⨀①🆎(pratītya+samutpāda) 🚹⨀①🆎(anyonya+hetuka) 🚹⨀①🆎(anyonya+pratyaya) , ⏏️(na) 🚹⨀①(nitya) ⏏️(na) 🚹⨀①(anitya) ⏏️(na) 🚹⨀①(saṃskṛta) ⏏️(na) 🚹⨀①🔽(ta)🆎(na+saṃskṛta) ⏏️(na) 🚹⨀①🆎(na+hetuka) ⏏️(na) 🚹⨀①🆎(na+pratyaya) ⏏️(na) 🚹⨀①(vedayitṛ) ⏏️(na) 🚹⨀①🆎(kṣaya+dharma) ⏏️(na) 🚹⨀①🆎(vināśa+dharma) ⏏️(na) 🚹⨀①🆎(nirodha+dharma) 🚹⨀①🔽(ta)🆎(na+ādi+kāla+pravṛtta) 🚹⨀①🔽(ta)🆎(na+ucchinna) 🔵⨀🤟▶️(anupravartate) ⏏️🆎(nadī+srotas+vat) , ⏏️(atha) ⏏️(ca) *️⃣🤟🚻⨂①(idam) *️⃣🤟🚹⨀⑥(idam) 🚹⨀⑥🆎(dvādaśa+aṅga) 🚹⨀⑥🆎(pratītya+samutpāda) 🚻⨂①(catur) 🚻⨂①(aṅga) 🚺⨀④🆎(saṃghāta+kriyā) 🚻⨀③🔽(tva)(hetutva) 🔵⨂🤟▶️(pravartate)  
 although | this | of twelve links | contingent coarising | having one another as primary cause | having one another as cause | , | not | permanent | not | impermanent | not | constructed | not | unconstructed | not | without primary cause | not | without cause | not | experiencer | not | subject to exhaustion | not | subject to destruction | not | subject to cessation | proceeding from beginningless time | uninterrupted | continues to flow | like the current of a river | , | yet | and | these | of this | of twelve links | of contingent coarising | four | links | for the activity of assembling | as primary cause | operate  
@@ -1435,6 +1447,8 @@ For example, `agni` (fire) burns when the cause of fuel exists, and does not bur
 thus | of internal | of contingent coarising | connection of causes | to be seen  
 Thus is the connection with a cause of internal pratītyasamutpāda to be seen.
 
+## The Five Aspects of Internal Contingent Coarising
+
 33.1 tatra ādhyātmikaḥ pratītyasamutpādaḥ pañcabhirākārairdraṣṭavyaḥ |  
 ⏏️(tatra) 🚹⨀①(ādhyātmika) 🚹⨀①🆎(pratītya+samutpāda) 🚹⨂③(pañcan) 🚹⨂③(ākāra) 🚹⨀①🔽(tavya)(draṣṭavya)  
 therein | internal | contingent coarising | by five | by aspects | to be seen  
@@ -1539,6 +1553,8 @@ hence it is also the continuity of what is similar to it.
 ⏏️(evam) 🚹⨀①(ādhyātmika) 🚹⨀①🆎(pratītya+samutpāda) 🚹⨂③(pañcan) 🚹⨂③(ākāra) 🚹⨀①🔽(tavya)(draṣṭavya)  
 thus | internal | contingent coarising | by five | by aspects | to be seen  
 Thus is internal pratītyasamutpāda to be seen in five aspects.
+
+## Seeing Contingent Coarising and the Prediction
 
 35.1 yaḥ kaścid bhadanta śāriputra imaṃ pratītyasamutpādaṃ bhagavatā samyakpraṇītamevaṃ yathābhūtaṃ samyakprajñayā satatasamitamajīvaṃ nirjīvaṃ yathāvadaviparītamajātamabhūtamakṛtamasaṃskṛtamapratighamanālambaṃ śivamabhayamanāhāryamavyayamavyupaśamasvabhāvaṃ paśyati, asataḥ tucchataḥ riktataḥ asārataḥ rogataḥ gaṇḍataḥ śalyataḥ aghataḥ anityataḥ duḥkhataḥ śūnyataḥ anātmataḥ samanupaśyati, na sa pūrvāntaṃ pratisarati-kiṃ nvahamabhūvamatīte'dhvani, kathaṃ nvahamabhūvamatīte'dhvani iti |  
 *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀①(kaścit) 🚹⨀⓪(bhadanta) 🚹⨀⓪(śāriputra) *️⃣🤟🚹⨀②(idam) 🚹⨀②🆎(pratītya+samutpāda) 🚹⨀③(bhagavat) 🚹⨀②🔽(ta)🆎(samyak+praṇīta) ⏏️(evam) ⏏️(yathābhūtam) 🚺⨀③🆎(samyak+prajñā) ⏏️🆎(satata+samitam) 🚹⨀②🆎(na+jīva) 🚹⨀②(nirjīva) ⏏️(yathāvat) 🚹⨀②🔽(ta)🆎(na+viparīta) 🚹⨀②🔽(ta)🆎(na+jāta) 🚹⨀②🔽(ta)🆎(na+bhūta) 🚹⨀②🔽(ta)🆎(na+kṛta) 🚹⨀②🔽(ta)🆎(na+saṃskṛta) 🚹⨀②🆎(na+pratigha) 🚹⨀②🆎(na+ālamba) 🚹⨀②(śiva) 🚹⨀②🆎(na+bhaya) 🚹⨀②🔽(ya)🆎(na+āhārya) 🚹⨀②🆎(na+vyaya) 🚹⨀②🆎(na+vyupaśama+sva+bhāva) 🟢⨀🤟▶️(paśyati) , ⏏️(asattas) ⏏️(tucchatas) ⏏️(riktatas) ⏏️(asāratas) ⏏️(rogatas) ⏏️(gaṇḍatas) ⏏️(śalyatas) ⏏️(aghatas) ⏏️(anityatas) ⏏️(duḥkhatas) ⏏️(śūnyatas) ⏏️🆎(na+ātman+tas) 🟢⨀🤟▶️(samanupaśyati) , ⏏️(na) *️⃣🤟🚹⨀①(tad) 🚹⨀②(pūrvānta) 🟢⨀🤟▶️(pratisarati) ⏏️(kim) ⏏️(nu) *️⃣👆⚧⨀①(asmad) 🟢⨀👆⏮(bhavati) 🚹⨀⑦(atīta) 🚹⨀⑦(adhvan) , ⏏️(katham) ⏏️(nu) *️⃣👆⚧⨀①(asmad) 🟢⨀👆⏮(bhavati) 🚹⨀⑦(atīta) 🚹⨀⑦(adhvan) ⏏️(iti)  

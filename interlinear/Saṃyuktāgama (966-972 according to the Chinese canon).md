@@ -1259,7 +1259,7 @@ as before, and so forth up to: just like you right now, Śarabha.
 53.3 yo me saced evaṃ vadet, na śramaṇasya gautamasya śrāvakaḥ supratipannaḥ, tam ahaṃ sādhu ca suṣṭḥu ca samanuyuñjyāṃ samanugāhyāṃ pūrvavat yāvat tadyathā tvam etarhi śarabha.  
 *️⃣🤟🚹⨀①(yad) *️⃣👆⚧⨀④(asmad) ⏏️(saced) ⏏️(evam) 🟢⨀🤟⏯(vadati) ⏏️(na) 🚹⨀⑥(śramaṇa) 🚹⨀⑥(gautama) 🚹⨀①(śrāvaka) 🚹⨀①(supratipanna) *️⃣🤟🚹⨀②(tad) *️⃣👆⚧⨀①(asmad) ⏏️(sādhu) ⏏️(ca) ?(suṣṭḥu) ⏏️(ca) 🟢⨀👆⏯(samanuyunakti) 🚺⨀②🔽(ya)(samanugāhya) ⏏️(pūrvavat) ⏏️(yāvat) ⏏️🆎(tad+yathā) *️⃣🤘⚧⨀①(yuṣmad) ⏏️(etarhi) 🚹⨀⓪(śarabha)  
 whoever | to me | if | thus | should speak | not | of the śramaṇa | of Gautama | śrāvaka | well-practised | him | I | well | and | thoroughly | and | I would question | I would cross-examine | as before | up to | just as | you | now | Śarabha  
-Whoever should say thus to me, 'A śrāvaka of the śramaṇa Gautama is not practising well', him I would thoroughly and closely question and cross-examine, as before, and so forth up to: just like you right now, Śarabha."
+Whoever should say thus to me, 'A śrāvaka of the śramaṇa Gautama is not conducting himself well', him I would thoroughly and closely question and cross-examine, as before, and so forth up to: just like you right now, Śarabha."
 
 54.1 970.10 atha bhagavān sumāgadhāyāḥ puṣkaraṇyās tīre pariṣadi samyaksiṃhanādaṃ naditvā utthāyāsanāt prakrāntaḥ.  
 ⏏️(atha) 🚹⨀①(bhagavat) 🚺⨀⑥🆎(sū+māgadha) 🚺⨀⑥🆎(puṣ+karaṇī) 🚻⨀⑦(tīra) 🚺⨀⑦(pariṣad) 🚹⨀②🆎(samyak+siṃha+nāda) 🔽(tvā)(nadati) 🔽(ya)(uttiṣṭhati) 🚻⨀⑤(āsana) 🚹⨀①🔽(ta)(prakrānta)  

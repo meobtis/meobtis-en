@@ -91,13 +91,13 @@ I.33 What is that ancient mārga, ancient track, ancient way, travelled and foll
 
 I.34 Namely, the liberated eightfold mārga, that is to say: `samyagdṛṣṭi` (right view), `samyaksaṃkalpa` (right resolve), `samyagvāc` (right speech), `samyakkarmānta` (right action), `samyagājīva` (right livelihood), `samyagvyāyāma` (right effort), `samyaksmṛti` (right awareness), and indeed `samyaksamādhi` (right focus) as the eighth.
 
-I.36 I followed it, and following it I saw jarāmaraṇa, I saw the samudaya of jarāmaraṇa, the nirodha of jarāmaraṇa, and the practice leading to the nirodha of jarāmaraṇa.
+I.36 I followed it, and following it I saw jarāmaraṇa, I saw the samudaya of jarāmaraṇa, the nirodha of jarāmaraṇa, and the way leading to the nirodha of jarāmaraṇa.
 
-I.37 In the same way, I saw jāti, bhava, upādāna, tṛṣṇā, vedanā, sparśa, the ṣaḍāyatanas, nāmarūpa, vijñāna, and saṃskāras; I saw the origin of saṃskāras, the nirodha of saṃskāras, and the practice leading to the nirodha of saṃskāras.
+I.37 In the same way, I saw jāti, bhava, upādāna, tṛṣṇā, vedanā, sparśa, the ṣaḍāyatanas, nāmarūpa, vijñāna, and saṃskāras; I saw the origin of saṃskāras, the nirodha of saṃskāras, and the way leading to the nirodha of saṃskāras.
 
 I.38 Having myself gained experiential understanding of and fully awakened to these phenomena, I declare them to bhikṣus, bhikṣuṇīs, upāsakas, upāsikās, and various sectarians, `śramaṇabrāhmaṇa` (religious practitioners), wanderers, and parivrājakas.
 
-I.39 Therein, a bhikṣu too, practising rightly, succeeds and attains the wholesome principle of the right method; a bhikṣuṇī too, an upāsaka too, and an upāsikā too, practising rightly, succeeds and attains the wholesome principle of the right method.
+I.39 Therein, a bhikṣu too, faring rightly, succeeds and attains the wholesome principle of the right method; a bhikṣuṇī too, an upāsaka too, and an upāsikā too, faring rightly, succeeds and attains the wholesome principle of the right method.
 
 I.40 Thus this `brahmacarya` (optimal life) becomes widespread, shared by many people, and extensive, so far as it is well and thoroughly proclaimed to devas and humans."
 
@@ -115,7 +115,7 @@ II.4 Māra the Evil One will come, māriṣa; before him these words of the mant
 
 II.5 Moreover, māriṣa, the Nagaropama exposition was the exposition called Dharmadvāra of Vipaśyin, the Tathāgata, the arhat, the Samyaksaṃbuddha; it was also the exposition called Dharmadvāra of Kanakamuni, the Tathāgata, the arhat, the Samyaksaṃbuddha; and it was also the exposition called Dharmadvāra of Kāśyapa, the Tathāgata, the arhat, the Samyaksaṃbuddha.
 
-II.6 And now, of the Bhagavān Śākyamuni, the Tathāgata, the arhat, the Samyaksaṃbuddha, because of full awakening as it really is in the `jñāna` (knowledge) of jarāmaraṇa, in the jñāna of the samudaya of jarāmaraṇa, in the jñāna of the nirodha of jarāmaraṇa, and because of full awakening as it really is in the jñāna of the practice leading to the nirodha of jarāmaraṇa—and likewise for jāti, bhava, upādāna, tṛṣṇā, vedanā, sparśa, the ṣaḍāyatanas, nāmarūpa, and vijñāna—and because of full awakening as it really is in the jñāna of saṃskāras, in the jñāna of the samudaya of saṃskāras, in the jñāna of the nirodha of saṃskāras, and because of full awakening as it really is in the jñāna of the practice leading to the nirodha of saṃskāras, p. rmā.i.. ... the Nagaropama exposition.
+II.6 And now, of the Bhagavān Śākyamuni, the Tathāgata, the arhat, the Samyaksaṃbuddha, because of full awakening as it really is in the `jñāna` (knowledge) of jarāmaraṇa, in the jñāna of the samudaya of jarāmaraṇa, in the jñāna of the nirodha of jarāmaraṇa, and because of full awakening as it really is in the jñāna of the way leading to the nirodha of jarāmaraṇa—and likewise for jāti, bhava, upādāna, tṛṣṇā, vedanā, sparśa, the ṣaḍāyatanas, nāmarūpa, and vijñāna—and because of full awakening as it really is in the jñāna of saṃskāras, in the jñāna of the samudaya of saṃskāras, in the jñāna of the nirodha of saṃskāras, and because of full awakening as it really is in the jñāna of the way leading to the nirodha of saṃskāras, p. rmā.i.. ... the Nagaropama exposition.
 
 II.7 Therefore, of this exposition... the designation is 'Dharmasaṃbodha, the Simile of the City'.
 

@@ -32,7 +32,7 @@ technical_details:
 
 Homage to the `sarvajña` (All Knowing).
 
-The bodhisattva ārya Avalokiteśvara, while carrying out the practice in the profound `prajñāpāramitā` (perfection of wisdom), looked closely. There are five `skandha` (collections), and he saw them as `śūnya` (empty) of `svabhāva` (intrinsic nature).
+The bodhisattva ārya Avalokiteśvara, while engaging in the contemplation of the profound `prajñāpāramitā` (perfection of wisdom), looked closely. There are five `skandha` (collections), and he saw them as `śūnya` (empty) of `svabhāva` (intrinsic nature).
 
 Here, Śāriputra, `rūpa` (form) is `śūnyatā` (emptiness); emptiness indeed is rūpa. śūnyatā is not separate from rūpa; rūpa is not separate from śūnyatā. Whatever is rūpa, that is śūnyatā; whatever is śūnyatā, that is rūpa.
 

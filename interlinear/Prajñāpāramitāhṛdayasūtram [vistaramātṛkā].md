@@ -52,7 +52,7 @@ At that time indeed, the Bhagavān entered the `samādhi` (focus), Profound Awak
 2.4 tena ca samayena āryāvalokiteśvaro bodhisattvo mahāsattvo gambhīrāyāṃ prajñāpāramitāyāṃ caryāṃ caramāṇaḥ evaṃ vyavalokayati sma|  
 *️⃣🤟🚹⨀③(tad) ⏏️(ca) 🚹⨀③(samaya) 🚹⨀①(āryāvalokiteśvara) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚺⨀⑦(gambhīra) 🚺⨀⑦🆎(prajñā+pāramitā) 🚺⨀②(caryā) 🚹⨀①🔽(māna)(caramāṇa) ⏏️(evam) 🟢⨀🤟▶️(vyavalokayati) ⏏️(sma)  
 at that | and | at the time | Āryāvalokiteśvara | bodhisattva | mahāsattva | profound | in the perfection of wisdom | practice | practising | thus | examines closely | (past)  
-And at that time, Āryāvalokiteśvara, the bodhisattva, the mahāsattva, carrying out the practice in the profound `prajñāpāramitā` (perfection of wisdom), observed thus.
+And at that time, Āryāvalokiteśvara, the bodhisattva, the mahāsattva, engaging in the contemplation of the profound `prajñāpāramitā` (perfection of wisdom), observed thus.
 
 2.5 pañca skandhāṃstāṃśca svabhāvaśūnyaṃ vyavalokayati||  
 🚹⨂②(pañcan) 🚹⨂②(skandha) *️⃣🤟🚹⨂②(tad) ⏏️(ca) 🚻⨀②🆎(sva+bhāva+śūnya) 🟢⨀🤟▶️(vyavalokayati)  
@@ -62,12 +62,12 @@ He observed the five `skandha` (collections), and observed them as `śūnya` (em
 3.1 athāyuṣmān śāriputro buddhānubhāvena āryāvalokiteśvaraṃ bodhisattvametadavocat- yaḥ kaścit kulaputro vā kuladuhitā vā asyāṃ gambhīrāyāṃ prajñāpāramitāyāṃ caryāṃ cartukāmaḥ, kathaṃ śikṣitavyaḥ ?  
 ⏏️(atha) 🚹⨀①(āyuṣmat) 🚹⨀①(śāriputra) 🚹⨀③🆎(buddha+ānubhāva) 🚹⨀②(āryāvalokiteśvara) 🚹⨀②(bodhisattva) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) *️⃣🤟🚺⨀⑦(idam) 🚺⨀⑦(gambhīra) 🚺⨀⑦🆎(prajñā+pāramitā) 🚺⨀②(caryā) ?(cartukāmaḥ) , ⏏️(katham) 🚹⨀①🔽(tavya)(śikṣitavya)  
 then | āyuṣmān | Śāriputra | by the power of the Buddha | Āryāvalokiteśvara | bodhisattva | this | spoke | who | any | kulaputra | or | daughter of a noble family | or | in this | profound | in the perfection of wisdom | practice | desiring to practise | , | how | should train  
-Then āyuṣmān Śāriputra, through the power of the Buddha, said this to Āryāvalokiteśvara, the bodhisattva: "Any son of good family, or any daughter of good family, who wishes to carry out the practice in this profound prajñāpāramitā—how should they train?"
+Then āyuṣmān Śāriputra, through the power of the Buddha, said this to Āryāvalokiteśvara, the bodhisattva: "Any son of good family, or any daughter of good family, who wishes to engage in the contemplation of this profound prajñāpāramitā—how should they train?"
 
 3.2 evamukte āryāvalokiteśvaro bodhisattvo mahāsattvaḥ āyuṣmantaṃ śāriputrametadavocat- yaḥ kaścicchāriputra kulaputro vā kuladuhitā vā asyāṃ gambhīrāyāṃ prajñāpāramitāyāṃ caryāṃ cartukāmaḥ, tenaivaṃ vyavalokitavyam-pañca skandhāṃstāṃśca svabhāvaśūnyān samanupaśyati sma|  
 ⏏️(evam) 🚻⨀⑦🔽(ta)(ukta) 🚹⨀①(āryāvalokiteśvara) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨀②(āyuṣmat) 🚹⨀②(śāriputra) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀①(kaścit) 🚹⨀⓪(śāriputra) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) *️⃣🤟🚺⨀⑦(idam) 🚺⨀⑦(gambhīra) 🚺⨀⑦🆎(prajñā+pāramitā) 🚺⨀②(caryā) ?(cartukāmaḥ) , *️⃣🤟🚹⨀③(tad) ⏏️(evam) 🚹⨂②🆎(vyavalokita+vya+pañcan) 🚹⨂②(skandha) *️⃣🤟🚹⨂②(tad) ⏏️(ca) 🚹⨂②🆎(sva+bhāva+śūnya) 🟢⨀🤟▶️(samanupaśyati) ⏏️(sma)  
 thus | when spoken | Āryāvalokiteśvara | bodhisattva | mahāsattva | āyuṣmān | Śāriputra | this | spoke | who | any | Śāriputra | kulaputra | or | daughter of a noble family | or | in this | profound | in the perfection of wisdom | practice | desiring to practise | , | by that one | thus | to be closely examined, five | collections | them | and | empty of intrinsic nature | observes clearly | (past)  
-When this was said, Āryāvalokiteśvara, the bodhisattva, the mahāsattva, said this to āyuṣmān Śāriputra: "Śāriputra, any son of good family, or any daughter of good family, who wishes to carry out the practice in this profound prajñāpāramitā—by that one it should be observed thus: one clearly beheld the five skandhas, and beheld them as śūnya of svabhāva.
+When this was said, Āryāvalokiteśvara, the bodhisattva, the mahāsattva, said this to āyuṣmān Śāriputra: "Śāriputra, any son of good family, or any daughter of good family, who wishes to engage in the contemplation of this profound prajñāpāramitā—by that one it should be observed thus: one clearly beheld the five skandhas, and beheld them as śūnya of svabhāva.
 
 3.3 rūpaṃ śūnyatā, śūnyataiva rūpam|  
 🚻⨀①(rūpa) 🚺⨀①(śūnyatā) , 🚺⨀①(śūnyatā) ⏏️(eva) 🚻⨀①(rūpa)  
@@ -137,7 +137,7 @@ It is as follows: '`gate` (gone one), `gate` (gone one), `pāragate` (one gone b
 5.4 evaṃ śāriputra gambhīrāyāṃ prajñāpāramitāyāṃ caryāyāṃ śikṣitavyaṃ bodhisattvena||  
 ⏏️(evam) 🚹⨀⓪(śāriputra) 🚺⨀⑦(gambhīra) 🚺⨀⑦🆎(prajñā+pāramitā) 🚺⨀⑦(caryā) 🚻⨀①🔽(tavya)(śikṣitavya) 🚹⨀③(bodhisattva)  
 thus | Śāriputra | profound | in the perfection of wisdom | in the practice | should be trained | by a bodhisattva  
-Thus, Śāriputra, training should be undertaken by a bodhisattva in the practice in the profound prajñāpāramitā."
+Thus, Śāriputra, training should be undertaken by a bodhisattva in the contemplation of the profound prajñāpāramitā."
 
 6.1 atha khalu bhagavān tasmātsamādhervyutthāya āryāvalokiteśvarasya bodhisattvasya sādhukāramadāt- sādhu sādhu kulaputra|  
 ⏏️(atha) ⏏️(khalu) 🚹⨀①(bhagavat) ?(tasmātsamādhervyutthāya) 🚹⨀⑥(āryāvalokiteśvara) 🚹⨀⑥(bodhisattva) 🚻⨀②🆎(sādhu+kāra) 🟢⨀🤟⏮(dadāti) ⏏️(sādhu) ⏏️(sādhu) 🚹⨀⓪🆎(kula+putra)  
@@ -147,7 +147,7 @@ Then indeed, the Bhagavān, having risen from that focus, gave approval to Āry�
 6.2 evametat kulaputra, evametad gambhīrāyāṃ prajñāpāramitāyāṃ caryaṃ cartavyaṃ yathā tvayā nirdiṣṭam|  
 ⏏️(evam) *️⃣🤟🚻⨀①(etad) 🚹⨀⓪🆎(kula+putra) , ⏏️(evam) *️⃣🤟🚻⨀①(etad) 🚺⨀⑦(gambhīra) 🚺⨀⑦🆎(prajñā+pāramitā) 🚻⨀①(carya) 🚻⨀①(cartavya) ⏏️(yathā) *️⃣🤘⚧⨀③(yuṣmad) 🚻⨀①🔽(ta)(nirdiṣṭa)  
 thus | this | kulaputra | , | thus | this | profound | in the perfection of wisdom | practice | to be practised | as | by you | indicated  
-It is so, kulaputra; it is so: the practice in the profound prajñāpāramitā should be carried out just as it has been taught by you.
+It is so, kulaputra; it is so: the contemplation of the profound prajñāpāramitā should be carried out just as it has been taught by you.
 
 6.3 anumodyate tathāgatairarhadbhiḥ||  
 🔵⨀🤟▶️(anumodyate) 🚹⨂③(tathāgata) 🚹⨂③(arhat)  

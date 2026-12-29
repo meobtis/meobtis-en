@@ -3465,7 +3465,7 @@ thus | indeed | Ānanda | by bhikṣus | by those relying on sūtrāntas | to be
 Sondertext | I | ST | I  
 Sondertext I ST.I. <CT 417ff.>.
 
-## Section 25: Journey to Rāmagrāmaka (Sondertext I)
+## Section 25: Journey to Rāmagrāmaka (Special Text I)
 
 105.1 25.1 ST.I tatra bhagavān āyuṣmantam ānadam āmantrayate ||  
 ?(ST) ⏏️(i) ⏏️(tatra) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(ānada) 🔵⨀🤟▶️(āmantrati)  
@@ -4912,7 +4912,7 @@ m | here | hearing of dharma | by the Jina | taught
 stu  
 ...may it be.
 
-## Section 31: The Mallas and the Great Boulder (Sondertext II)
+## Section 31: The Mallas and the Great Boulder (Special Text II)
 
 31\. = Sondertext II ST.II \<CT 136ff.>
 

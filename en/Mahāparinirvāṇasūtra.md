@@ -138,7 +138,7 @@ This principle of cordiality, as before.
 2.35 'With this liberated `dṛṣṭi` (view), leading out, penetrating, which leads out to the complete destruction of `duḥkha` (dissatisfaction) and the making of an `anta` (extreme) to duḥkha for one who acts accordingly—with a dṛṣṭi of such a rūpa we shall dwell in equality of dṛṣṭi together with wise fellow practitioners of the optimal life.' This principle of cordiality, as before, and so forth up to conduces to unity.
 
 2.36 And as long as the bhikṣus proceed having undertaken these six principles of cordiality, and the six principles of cordiality are seen among the bhikṣus, growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline."  
-2.37 (Here in Tibetan: <Nur Chin.> Uddāna.)
+2.37 *[Here in Tibetan: (Chinese only) Uddāna.]*
 
 ## Section 3: Journey to Pāṭaligrāmaka
 
@@ -538,7 +538,7 @@ the śrāvakas of the Sugata delight in heaven.
 
 14.26 Thus indeed a bhikṣu becomes one with himself as an island, with himself as a refuge, with the Dharma as an island, with the Dharma as a refuge, with no other island, with no other refuge."
 
-\<Hier im Tib. Uddāna>
+*[Here in Tibetan: Uddāna]*
 
 ## Section 15: At the Cāpāla Shrine
 
@@ -713,7 +713,7 @@ He has set out for nirvāṇa in the park of the Mallas.
 21.4 Thus, an āryaśrāvaka whose citta is completely well liberated indeed completely knows:  
 21.5 'Destroyed is my jāti, lived is the brahmacarya, done is what was to be done; I know no further bhava beyond this.'"
 
-\<hier im Tib. und Skt. Uddāna; cf. MPS p. 495>:  
+*[Here in Tibetan and Sanskrit: Uddāna; cf. MPS p. 495]:*  
 Kuṣṭha, Gaṇḍa, and Āmra,  
 Jambu, Śūrpa, Tūla, and Hasti.
 
@@ -737,7 +737,7 @@ And the two villages Vṛji and Malla, and likewise Bhoganagaraka.
 22.7 This great earth rests upon water, as before, and so forth up to shake the earth.  
 22.8 This is the first hetu, the first pratyaya of a great earthquake.  
 22.9 Furthermore, a bhikṣu is of great psychic power, as before, and so forth up to shakes the earth.  
-22.10 <Nur Tibetisch.>  
+22.10 *[Tibetan only.]*  
 22.11 This is the second hetu, the second pratyaya of a great earthquake.  
 22.12 Furthermore, not long from now, the final nirvāṇa of the Tathāgata will take place in the dhātu of nirvāṇa without remainder. At that time there is an exceedingly great earthquake, meteors fall, the quarters blaze, and drums of the devas resound in midair.
 
@@ -791,7 +791,7 @@ And the two villages Vṛji and Malla, and likewise Bhoganagaraka.
 24.20 and so forth up to knowing this, they should be discarded.  
 24.21 Furthermore, Ānanda, a bhikṣu might come and speak thus.
 
-24.22 'In such-and-such a residence dwells a bhikṣu, a sthavira... <= 24.45>  
+24.22 'In such-and-such a residence dwells a bhikṣu, a sthavira... *[= 24.45]*  
 24.23 Face to face it was heard by me from that bhikṣu, face to face it was received: this is the Dharma, this is the Vinaya, this is the instruction of the Śāstṛ.'  
 24.24 Bhikṣavaḥ, that statement of his should not be applauded, as before, and so forth up to he should be spoken to thus:  
 24.25 'Surely, āyuṣman, by that bhikṣu, apperceiving it as Dharma and apperceiving it as Vinaya, non-Dharma and non-Vinaya were spoken,' as before,  
@@ -820,7 +820,7 @@ And the two villages Vṛji and Malla, and likewise Bhoganagaraka.
 24.43 knowing, 'This is the Dharma, this is the Vinaya, this is the instruction of the Śāstṛ,' they should be retained.  
 24.44 Furthermore, Ānanda, a bhikṣu might come and speak thus.
 
-24.45 'In such-and-such a residence dwells a bhikṣu, a sthavira... <= 24.22>  
+24.45 'In such-and-such a residence dwells a bhikṣu, a sthavira... *[= 24.22]*  
 24.46 Face to face it was heard by me from that bhikṣu, face to face it was received: this is the Dharma, this is the Vinaya, this is the instruction of the Śāstṛ.'  
 24.47 Bhikṣavaḥ, that statement of his should not be applauded, as before, and so forth up to he should be spoken to thus:  
 24.48 'Surely, āyuṣman, by that bhikṣu, apperceiving it as Dharma and apperceiving it as Vinaya, Dharma and Vinaya were spoken,' as before,  
@@ -830,9 +830,9 @@ And the two villages Vṛji and Malla, and likewise Bhoganagaraka.
 24.51 Among these, Ānanda, those... knowing, 'This is the Dharma, this is the Vinaya, this is the instruction of the Śāstṛ,' they should be retained.  
 24.52 Even so indeed, Ānanda, bhikṣus should rely upon the sūtrāntas, not rely upon a pudgala."
 
-Sondertext I ST.I. <CT 417ff.>.
+*[Special Text I (ST.I; cf. CT 417ff.)]*
 
-## Section 25: Journey to Rāmagrāmaka (Sondertext I)
+## Section 25: Journey to Rāmagrāmaka (Special Text I)
 
 25.1 ST.I There the Bhagavān addressed āyuṣmān Ānanda.  
 25.2 ST.I "Come, Ānanda, let us go to Rāmagrāmaka." "Yes, Bhadanta," āyuṣmān Ānanda assented to the Bhagavān.  
@@ -899,7 +899,7 @@ The fruition will be inconceivable.
 
 To reach the far shore of their qualities.
 
-<25.24 uddānam | Cf. Bl. 185 R 6: .. calakalpā viṣṇudvīpaṃ kapilavastu + rājagṛhaṃ paścimaṃ jñeyam rāmaś ca ro>
+*[25.24 uddāna | Cf. fol. 185 R 6: .. calakalpā viṣṇudvīpaṃ kapilavastu + rājagṛhaṃ paścimaṃ jñeyam rāmaś ca ro]*
 
 ## Section 26: Cunda's Meal at Pāpā
 
@@ -986,7 +986,7 @@ Having known these... his śraddhā.
 \+ + + + + + + + + + + +  
 \+ + + + + + + + + + + + |
 
-26.27... <Tib.>  
+26.27... *[Tibetan]*  
 26.28... like a blackened ear-ornament,  
 like a copper half-māṣa plated with gold.
 
@@ -1000,7 +1000,7 @@ like a copper half-māṣa plated with gold.
 From the destruction of passion, hatred, and delusion comes complete coolness.  
 26.31 Then the Bhagavān, having instructed, roused, inspired, and gladdened Cunda the smith's son with a talk on the Dharma, rose from his seat and departed.
 
-\<Hier im Tib. Uddāna>
+*[Here in Tibetan: Uddāna]*
 
 ## Section 27: Journey to Kuśinagarī and the River Kukusthā
 
@@ -1100,7 +1100,7 @@ To hear the sweet teaching, ill...
 
 ...the factors of bodhi operate.
 
-... <Chin.>  
+... *[Chinese]*  
 "Well said," spoke the sthavira  
 Ānanda too...
 
@@ -1164,9 +1164,9 @@ having become arhats, they will attain complete extinguishment.
 
 ...may it be.
 
-## Section 31: The Mallas and the Great Boulder (Sondertext II)
+## Section 31: The Mallas and the Great Boulder (Special Text II)
 
-31\. = Sondertext II ST.II \<CT 136ff.>
+*[31 = Special Text II (ST.II; cf. CT 136ff.)]*
 
 ## Section 32: Lying Between the Twin Śāla Trees
 
@@ -1184,7 +1184,7 @@ Though they exerted themselves to the utmost in this way, could they... from thi
 
 "What is this that you have undertaken, young men, with supreme and great exertion?" "...we Kauśināgara Mallas heard, Bhadanta: 'The Bhagavān, wandering on tour in due order in the Malla districts, has arrived at Pāpā and is staying in Pāpā in the Jalukā forest grove. Pāpīyaka Mallas have honoured him with supreme honour, revered him with supreme reverence, and esteemed him with supreme esteem. In return he has benefited them with the foremost, excellent, unsurpassed gift of the teaching... the Bhagavān, surrounded by the community of bhikṣus and preceded by the community of bhikṣus, will come to Kuśinagarī, in our village kṣetra.'
 
-Having heard... (large lacuna) <mātāpitṛkabala, puṇyabala, prajñābala, ṛddhibala, bhāvanābala>... ... full, undeficient, unimpaired... having condensed and compressed it, he made that power of supernatural feat... with secluded... ... ... ... "This is the Tathāgata's power of mental development."
+Having heard... (large lacuna) [*mātāpitṛkabala, puṇyabala, prajñābala, ṛddhibala, bhāvanābala*]... ... full, undeficient, unimpaired... having condensed and compressed it, he made that power of supernatural feat... with secluded... ... ... ... "This is the Tathāgata's power of mental development."
 
 "With what sort of parental physical strength, Bhadanta, are Tathāgatas, arhats, Samyaksaṃbuddhas endowed?"
 
@@ -1287,7 +1287,7 @@ Then this thought occurred to Brahmā, lord of the assembly, and Śakra, lord of
 
 Then Brahmā, lord of the assembly, and Śakra, lord of devas, vanished from their own realms together with the devas of the sensory sphere... Brahmā, lord of the assembly...
 
-Textlücke
+*[Lacuna in text]*
 
 Having spoken thus, Brahmā, Bhagavān of the assembly, and Śakra, Bhagavān of devas, having paid homage to the feet of the Bhagavān with their heads... stepping forward, bowing down, bowing down, having paid homage with their heads, vanished right there indeed.
 
@@ -1458,7 +1458,7 @@ At that time indeed, the parivrājaka Subhadra was dwelling in Kuśinagarī, age
 34.71 Of those palm trees indeed, when stirred by the wind, a charming sound of this sort comes forth, just like that of a fivefold musical instrument thoroughly and well played by a skilled man.  
 34.72 The Dhamma palace was strewn with golden sand, sprinkled with sandalwood water, hung with nets of gold, and covered with little golden bells.
 
-\<Hier im Tib. Uddāna>
+*[Here in Tibetan: Uddāna]*
 
 34.73 Then the eighty-four thousand tributary kings, knowing that the Dhamma palace was completely made and finished, built the Dhamma lotus pond in front of the Dhamma palace, one in length and one a yojana in width.
 
@@ -1617,9 +1617,9 @@ Then āyuṣmān Ānanda Bhagavān this said how we Bhadanta having attained fin
 36.7 "The body of a cakravartin is wrapped in carded cotton. Having been wrapped in carded cotton, it is wrapped in five hundred pairs of cloths. Having been wrapped in five hundred pairs of cloths, having been placed in an iron trough filled with oil, and covered with another iron trough, having built a pyre with fragrant woods, it is cremated, and extinguished with cow's milk. Having placed those bones in a golden urn and raised it onto a golden palanquin, a bodily stūpa is erected at a crossroads of four great highways; parasols, banners, and flags are raised, and a festival is instituted; it is honoured, revered, esteemed, and venerated with perfumes, garlands, flowers, incense, and music.  
 36.8 Thus indeed, Ānanda, for a cakravartin; even more than that for a Tathāgata, an arhataḥ, a Samyaksaṃbuddha."
 
-36b ST.III, Hs.101.5-104.5 S 360, Bl. 225-226 Hs.101.5:... Bhagavān dwelling in Kuśinagarī... Hs.101.6:... of me who has attained final extinguishment... Hs.102.1:... sovereignty... Hs.102.2:... skilled in the kṣetra... Hs.102.3:... will abound in... Hs.102.4:... and in assemblies, gain and honour... Hs.102.5:... asuras, garuḍas, kinnaras, and mahoragas... Hs.102.6:... will..., having honoured, having revered... Hs.103.1:... will..., and the śrāvakas will abound in gain and honour. Six hundred years after my final extinguishment, Ānanda, the teaching will have... as its essence. Hs.103.2:... they will become quarrelsome, contentious, engaged in strife, fallen into dispute.
+36b *[Special Text III, MS 101.5–104.5, S 360, fols. 225–226]* MS 101.5:... Bhagavān dwelling in Kuśinagarī... MS 101.6:... of me who has attained final extinguishment... MS 102.1:... sovereignty... MS 102.2:... skilled in the kṣetra... MS 102.3:... will abound in... MS 102.4:... and in assemblies, gain and honour... MS 102.5:... asuras, garuḍas, kinnaras, and mahoragas... MS 102.6:... will..., having honoured, having revered... MS 103.1:... will..., and the śrāvakas will abound in gain and honour. Six hundred years after my final extinguishment, Ānanda, the teaching will have... as its essence. MS 103.2:... they will become quarrelsome, contentious, engaged in strife, fallen into dispute.
 
-Seven hundred years after my final extinguishment, Ānanda, the teaching will have conduct as its essence. Hs.103.3:... they will be learned, and they will examine the Abhidharma for the refutation of outsiders. Eight hundred years after my final extinguishment, Hs.103.4: Ānanda, the teaching will have... as its essence, and the śrāvakas will have citta of mutual resentment, cittas with obstructions, unpleased cittas, lost smṛti, without maitrī... Hs.103.5:... will be. Nine hundred years after my final extinguishment, Ānanda, the teaching will have agriculture as its essence, and the śrāvakas will carry out agricultural works... Hs.103.6:... and by that they will make their living, and they will be swifter, namely connected with material gain. One thousand years after my final extinguishment, Hs.104.1:... will..., those discourses which are profound, of profound meaning, supramundane, spoken by the Buddha, connected with emptiness of emptiness, namely: discourse, mixed prose and verse,... Hs.104.2:... tales of the past, birth-stories, extensive teachings, marvellous things, and instructions—having abandoned these, they will dwell devoted to the pursuit of delight in other talk, namely: talk of kings,... Hs.104.3:... talk of war, talk of food, talk of drink, talk of clothing, talk of streets, talk of merchants, talk of world-tales, talk of tortoise-tales,... Hs.104.4:... talk of tales of districts and chief ministers—in such kinds of talk day and night they will delight their cittas, they will abandon seclusion... Hs.104.5:... devoted to the pursuit. Therefore, Ānanda, you should train thus. 95.1.
+Seven hundred years after my final extinguishment, Ānanda, the teaching will have conduct as its essence. MS 103.3:... they will be learned, and they will examine the Abhidharma for the refutation of outsiders. Eight hundred years after my final extinguishment, MS 103.4: Ānanda, the teaching will have... as its essence, and the śrāvakas will have citta of mutual resentment, cittas with obstructions, unpleased cittas, lost smṛti, without maitrī... MS 103.5:... will be. Nine hundred years after my final extinguishment, Ānanda, the teaching will have agriculture as its essence, and the śrāvakas will carry out agricultural works... MS 103.6:... and by that they will make their living, and they will be swifter, namely connected with material gain. One thousand years after my final extinguishment, MS 104.1:... will..., those discourses which are profound, of profound meaning, supramundane, spoken by the Buddha, connected with emptiness of emptiness, namely: discourse, mixed prose and verse,... MS 104.2:... tales of the past, birth-stories, extensive teachings, marvellous things, and instructions—having abandoned these, they will dwell devoted to the pursuit of delight in other talk, namely: talk of kings,... MS 104.3:... talk of war, talk of food, talk of drink, talk of clothing, talk of streets, talk of merchants, talk of world-tales, talk of tortoise-tales,... MS 104.4:... talk of tales of districts and chief ministers—in such kinds of talk day and night they will delight their cittas, they will abandon seclusion... MS 104.5:... devoted to the pursuit. Therefore, Ānanda, you should train thus. 95.1.
 
 ## Section 37: Summoning the Mallas of Kuśinagarī
 
@@ -1654,7 +1654,7 @@ And moreover, before the middle watch had passed, āyuṣmān Ānanda had those 
 
 ## Section 39: Tibetan–Chinese Special Text
 
-39\. Tibetisch-chinesischer Sondertext
+*[39. Tibetan–Chinese Special Text]*
 
 ## Section 40: Subhadra, the Last Disciple
 

@@ -599,12 +599,12 @@ This principle of cordiality, as before, and so forth up to conduces to unity.
 as long as | and | bhikṣus | these | six | conciliatory | dharmas | having undertaken | will live | among bhikṣus | and | six | conciliatory | dharmas | will be seen | growth | indeed | of bhikṣus | to be expected | of wholesome | of dharmas | not | decline  
 2.36 And as long as the bhikṣus proceed having undertaken these six principles of cordiality, and the six principles of cordiality are seen among the bhikṣus, growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline."
 
-29.2 2.37 \<Nur Chin.> \<Hier im Tib.  
+29.2 2.37 ⟨Nur Chin.⟩ ⟨Hier im Tib.  
 ?(Hier) ⏏️(i) 🚹⨀①(tip)  
 here | in the | Tibetan  
-2.37 (Here in Tibetan: <Nur Chin.>
+2.37 (Here in Tibetan: ⟨Nur Chin.⟩
 
-29.3 Uddāna>  
+29.3 Uddāna⟩  
 🚹⨀①(uddāna)  
 summary  
 Uddāna.)
@@ -2252,7 +2252,7 @@ externally in the body, internally and externally in the body; internally in ved
 thus | indeed | bhikṣu | having self as island | becomes | having self as refuge | having Dharma as island | having Dharma as refuge | having no other as island | having no other as refuge  
 14.26 Thus indeed a bhikṣu becomes one with himself as an island, with himself as a refuge, with the Dharma as an island, with the Dharma as a refuge, with no other island, with no other refuge."
 
-\<Hier im Tib. Uddāna>
+⟨Hier im Tib. Uddāna⟩
 
 ## Section 15: At the Cāpāla Shrine
 
@@ -2958,7 +2958,7 @@ thus | with mind rightly well-freed | disciple of the liberated | rightly | inde
 exhausted | of me | birth | lived | the optimal life | done | what is to be done | not | other | after this | existence | I understand  
 21.5 'Destroyed is my `jāti` (birth), lived is the `brahmacarya` (the optimal life), done is what was to be done; I know no further `bhava` (existence) beyond this.'"
 
-75.1 \<hier im Tib. und Skt. Uddāna; cf. MPS p. 495>:  
+75.1 ⟨hier im Tib. und Skt. Uddāna; cf. MPS p. 495⟩:  
   
 
 
@@ -2970,11 +2970,11 @@ Kuṣṭha | Gaṇḍa | Āmra | and
 🚻⨀①(jambu) 🚻⨀⓪(śūrpa) 🚹⨀①(tūla) 🚻⨀①(hastin) ⏏️(ca)  
 Jambu | śūrpa (and g. ardharcādi | Tūla | Hasti | and
 
-\<hier im Tib. und Skt. Uddāna; cf. MPS p. 495>:  
+⟨hier im Tib. und Skt. Uddāna; cf. MPS p. 495⟩:  
 Kuṣṭha, Gaṇḍa, and Āmra,  
 Jambu, Śūrpa, Tūla, and Hasti.
 
-76.1 grāmau ca vṛjimallau bhoganagarakaṃ tathā |> 21.6 yathā kuṣṭhagrāmaka evaṃ gaṇḍagrāmako droṇagrāmakaḥ śūrpagrāmaka āmragrāmako jambugrāmako hastigrāmakaḥ ||  
+76.1 grāmau ca vṛjimallau bhoganagarakaṃ tathā |⟩ 21.6 yathā kuṣṭhagrāmaka evaṃ gaṇḍagrāmako droṇagrāmakaḥ śūrpagrāmaka āmragrāmako jambugrāmako hastigrāmakaḥ ||  
 🚹⨁①(grāma) ⏏️(ca) 🚹⨁①🆎(vṛji+malla) 🚻⨀①🆎(bhoga+naga+raka) ⏏️(tathā) ⏏️(yathā) 🚹⨀①🆎(kuṣṭha+grāmaka) ⏏️(evam) 🚹⨀①(gaṇḍagrāmaka) 🚹⨀①(droṇagrāmaka) 🚹⨀①🆎(śūrpa+grāmaka) 🚹⨀①🆎(āmra+grāmaka) 🚹⨀①🆎(jambu+grāmaka) 🚹⨀①🆎(hasti+grāmaka)  
 two villages | and | Vṛji and Malla | Bhoganagaraka | likewise | as | Kuṣṭhagrāmaka | so | Gaṇḍagrāmaka | Droṇagrāmaka | Śūrpagrāmaka | Āmragrāmaka | Jambugrāmaka | Hastigrāmaka  
 And the two villages Vṛji and Malla, and likewise Bhoganagaraka. 21.6 Just as Kuṣṭhagrāmaka, so Gaṇḍagrāmaka, Droṇagrāmaka, Śūrpagrāmaka, Āmragrāmaka, Jambugrāmaka, and Hastigrāmaka.
@@ -3051,10 +3051,10 @@ this | first | primary cause | first | cause | of great | of shaking of earth
 again | further | bhikṣu | of great power | becomes | as before | up to | shakes  
 22.9 Furthermore, a bhikṣu is of great psychic power, as before, and so forth up to shakes the earth.
 
-80.6 22.10 \<Nur Tibetisch.> 22.11 ayaṃ dvitīyo hetur dvitīyaḥ pratyayo mahataḥ pṛthivīcālasya ||  
+80.6 22.10 ⟨Nur Tibetisch.⟩ 22.11 ayaṃ dvitīyo hetur dvitīyaḥ pratyayo mahataḥ pṛthivīcālasya ||  
 *️⃣🤟🚹⨀①(idam) 🚹⨀①(dvitīya) 🚹⨀①(hetu) 🚹⨀①(dvitīya) 🚹⨀①(pratyaya) 🚹⨀⑥(mahat) 🚹⨀⑥🆎(pṛthivī+cāla)  
 this | second | primary cause | second | cause | of great | of shaking of earth  
-22.10 <Nur Tibetisch.> 22.11 This is the second hetu, the second pratyaya of a great earthquake.
+22.10 ⟨Nur Tibetisch.⟩ 22.11 This is the second hetu, the second pratyaya of a great earthquake.
 
 80.7 22.12 punar aparaṃ na cirasyedānīṃ tathāgatasyānupadhiśeṣe nirvāṇadhātau parinirvāṇaṃ bhaviṣyati ||  
 ⏏️(punar) ⏏️(aparam) ⏏️(na) 🚻⨀⑥(cira) ⏏️(idānīm) 🚹⨀⑥(tathāgata) 🚹⨀⑦🆎(na+upadhi+śeṣa) 🚹⨀⑦🆎(nirvāṇa+dhātu) 🚻⨀①(parinirvāṇa) 🟢⨀🤟⏭(bhavati)  
@@ -3280,10 +3280,10 @@ again | further | Ānanda | bhikṣu | might come | he | thus | might speak
 in that | in a residence | bhikṣu | dwells | sthavira  
 24.22 'In such-and-such a residence dwells a bhikṣu, a sthavira...
 
-96.2 <= 24.45> 24.23 saṃmukhaṃ me tasya bhikṣor antikāc chrutaṃ saṃmukham udgṛhītam ayaṃ dharmo 'yaṃ vinaya idaṃ śāstuḥ śāsanaṃ ||  
+96.2 ⟨= 24.45⟩ 24.23 saṃmukhaṃ me tasya bhikṣor antikāc chrutaṃ saṃmukham udgṛhītam ayaṃ dharmo 'yaṃ vinaya idaṃ śāstuḥ śāsanaṃ ||  
 🚻⨀②(saṃmukha) *️⃣👆⚧⨀⑥(asmad) *️⃣🤟🚹⨀⑥(tad) 🚹⨀⑥(bhikṣu) ⏏️(antikāt) 🚻⨀①🔽(ta)(śruta) 🚻⨀②(saṃmukha) 🚻⨀①🔽(ta)(udgṛhīta) *️⃣🤟🚹⨀①(idam) 🚹⨀①(dharma) *️⃣🤟🚹⨀①(idam) 🚹⨀①(vinaya) *️⃣🤟🚻⨀①(idam) 🚹⨀⑥(śāstṛ) 🚻⨀①(śāsana)  
 face to face | by me | of that | of the bhikṣu | from the presence | heard | face to face | learned | this | teaching | this | discipline | this | of the Śāstṛ | instruction  
-<= 24.45> 24.23 Face to face it was heard by me from that bhikṣu, face to face it was received: this is the Dharma, this is the Vinaya, this is the instruction of the Śāstṛ.'
+⟨= 24.45⟩ 24.23 Face to face it was heard by me from that bhikṣu, face to face it was received: this is the Dharma, this is the Vinaya, this is the instruction of the Śāstṛ.'
 
 96.3 24.24 tasya bhikṣavas tan notsāhayitavyaṃ pūrvavad yāvat sa evaṃ syād vacanīyaḥ ||  
 *️⃣🤟🚹⨀⑥(tad) 🚹⨂⓪(bhikṣu) 🚹⨀①(tac) ⏏️(na) 🚻⨀①🔽(tavya)(utsāhayitavya) ⏏️(pūrvavat) ⏏️(yāvat) *️⃣🤟🚹⨀①(tad) ⏏️(evam) 🟢⨀🤟⏯(asti) 🚹⨀①🔽(anīya)(vacanīya)  
@@ -3415,10 +3415,10 @@ again | further | Ānanda | bhikṣu | might come | he | thus | might say
 in a certain | residence | bhikṣu | dwells | sthavira  
 24.45 'In such-and-such a residence dwells a bhikṣu, a sthavira...
 
-102.2 <= 24.22> 24.46 saṃmukhaṃ me tasya bhikṣor antikāc chrutaṃ saṃmukham udgṛhītam ayaṃ dharmo 'yaṃ vinaya idaṃ śāstuḥ śāsanam ||  
+102.2 ⟨= 24.22⟩ 24.46 saṃmukhaṃ me tasya bhikṣor antikāc chrutaṃ saṃmukham udgṛhītam ayaṃ dharmo 'yaṃ vinaya idaṃ śāstuḥ śāsanam ||  
 🚻⨀②(saṃmukha) *️⃣👆⚧⨀⑥(asmad) *️⃣🤟🚹⨀⑥(tad) 🚹⨀⑥(bhikṣu) 🚻⨀⑤(antika) 🚻⨀①🔽(ta)(śruta) 🚻⨀②(saṃmukha) 🚻⨀①🔽(ta)(udgṛhīta) *️⃣🤟🚹⨀①(idam) 🚹⨀①(dharma) *️⃣🤟🚹⨀①(idam) 🚹⨀①(vinaya) *️⃣🤟🚻⨀①(idam) 🚹⨀⑥(śāstṛ) 🚻⨀①(śāsana)  
 face to face | by me | of that | of the bhikṣu | from the presence | heard | face to face | learned | this | Dharma | this | discipline | this | of the Śāstṛ | teaching  
-<= 24.22> 24.46 Face to face it was heard by me from that bhikṣu, face to face it was received: this is the Dharma, this is the Vinaya, this is the instruction of the Śāstṛ.'
+⟨= 24.22⟩ 24.46 Face to face it was heard by me from that bhikṣu, face to face it was received: this is the Dharma, this is the Vinaya, this is the instruction of the Śāstṛ.'
 
 102.3 24.47 tasya bhikṣavas tan notsāhayitavyaṃ pūrvavad yāvat sa evaṃ syād vacanīyaḥ ||  
 *️⃣🤟🚹⨀⑥(tad) 🚹⨂⓪(bhikṣu) 🚹⨀⓪(tan) ⏏️(na) 🚻⨀①🔽(tavya)(utsāhayitavya) ⏏️(pūrvavat) ⏏️(yāvat) *️⃣🤟🚹⨀①(tad) ⏏️(evam) 🟢⨀🤟⏯(asti) 🚹⨀①🔽(anīya)(vacanīya)  
@@ -3460,10 +3460,10 @@ knowing, 'This is the Dharma, this is the Vinaya, this is the instruction of the
 thus | indeed | Ānanda | by bhikṣus | by those relying on sūtrāntas | to be | not | by those relying on a person  
 24.52 Even so indeed, Ānanda, bhikṣus should rely upon the sūtrāntas, not rely upon a pudgala."
 
-104.1 = Sondertext I ST.I \<CT 417ff.>  
+104.1 = Sondertext I ST.I ⟨CT 417ff.⟩  
 ?(Sondertext) ⏏️(i) ?(ST) ⏏️(i)  
 Sondertext | I | ST | I  
-Sondertext I ST.I. <CT 417ff.>.
+Sondertext I ST.I. ⟨CT 417ff.⟩.
 
 ## Section 25: Journey to Rāmagrāmaka (Special Text I)
 
@@ -3732,7 +3732,7 @@ the Samyaksaṃbuddhas, one is not able.
 far shore of qualities | to reach  
 To reach the far shore of their qualities.
 
-<25.24 uddānam | Cf. Bl. 185 R 6: .. calakalpā viṣṇudvīpaṃ kapilavastu + rājagṛhaṃ paścimaṃ jñeyam rāmaś ca ro>
+⟨25.24 uddānam | Cf. Bl. 185 R 6: .. calakalpā viṣṇudvīpaṃ kapilavastu + rājagṛhaṃ paścimaṃ jñeyam rāmaś ca ro⟩
 
 ## Section 26: Cunda's Meal at Pāpā
 
@@ -3976,7 +3976,7 @@ how | now | among the corrupt | indeed | uncorrupted | pure | impure
 \+ + + + + + + + + + + +  
 \+ + + + + + + + + + + + |
 
-150.1 26.27 \<Tib.>  
+150.1 26.27 ⟨Tib.⟩  
   
 
 
@@ -3988,7 +3988,7 @@ fragment | perfumed | ear ornament | like
 🚹⨀①🆎(loha+ardha+māṣa) ⏏️(iva) 🚹⨀①🔽(ta)🆎(hiraṇya+naddha)  
 iron half-māṣa coin | like | bound with gold
 
-26.27... <Tib.>  
+26.27... ⟨Tib.⟩  
 26.28... like a blackened ear-ornament,  
 like a copper half-māṣa plated with gold.
 
@@ -4021,7 +4021,7 @@ then | Bhagavān | Cunda | son of a smith | concerning the Dharma | with a disco
 From the destruction of passion, hatred, and delusion comes complete coolness.  
 26.31 Then the Bhagavān, having instructed, roused, inspired, and gladdened Cunda the smith's son with a talk on the Dharma, rose from his seat and departed.
 
-\<Hier im Tib. Uddāna>
+⟨Hier im Tib. Uddāna⟩
 
 ## Section 27: Journey to Kuśinagarī and the River Kukusthā
 
@@ -4731,7 +4731,7 @@ To hear the sweet teaching, ill...
 factor of awakening | occur  
 ...the factors of bodhi operate.
 
-35.1 30.19 \<Chin.>  
+35.1 30.19 ⟨Chin.⟩  
   
 
 
@@ -4743,7 +4743,7 @@ well | thus | spoke | sthavira
 ⏏️(api) 🟢⨀🤘↩️(ānandati) 🚹⨀①(pa)  
 also | Ānanda | pa
 
-... <Chin.>  
+... ⟨Chin.⟩  
 "Well said," spoke the sthavira  
 Ānanda too...
 
@@ -4914,7 +4914,7 @@ stu
 
 ## Section 31: The Mallas and the Great Boulder (Special Text II)
 
-31\. = Sondertext II ST.II \<CT 136ff.>
+31\. = Sondertext II ST.II ⟨CT 136ff.⟩
 
 61.1 31.1 ST.II tatra bhagavān āyuṣmantam ānandam āmantrayati ||  
 ?(ST) ?(II) ⏏️(tatra) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) 🟢⨀🤟▶️(āmantrayati)  
@@ -5106,10 +5106,10 @@ the Bhagavān, surrounded by the community of bhikṣus and preceded by the comm
 having heard  
 Having heard...
 
-68.2 große Lücke \<mātāpitṛkabala, puṇyabala, prajñābala, ṛddhibala, bhāvanābala> ......  
+68.2 große Lücke ⟨mātāpitṛkabala, puṇyabala, prajñābala, ṛddhibala, bhāvanābala⟩ ......  
 🚹⨀①(gras) 🚹⨀⓪(e) 🚹⨀①(d) ?(cke)  
 large | editorial note | lacuna | editorial note  
-(large lacuna) <mātāpitṛkabala, puṇyabala, prajñābala, ṛddhibala, bhāvanābala>...
+(large lacuna) ⟨mātāpitṛkabala, puṇyabala, prajñābala, ṛddhibala, bhāvanābala⟩...
 
 68.3 31.16 ST.II + + + c.  
 ?(ST) ?(II) 🚹⨀①(d)  
@@ -5421,7 +5421,7 @@ breathing things in their final existence as numerous as the sands of the Gaṅg
 fragment  
 ...
 
-85.1 31.38 ST.II Deutsche Übersetzung nach Parallen in 50-52, 23-28, 38-43 \<Ende puṇyabala 31.39 ST.II Deutsche Übersetzung nach Parallen in 50-52, 23-28, 38-43 \<Ende puṇyabala  
+85.1 31.38 ST.II Deutsche Übersetzung nach Parallen in 50-52, 23-28, 38-43 ⟨Ende puṇyabala 31.39 ST.II Deutsche Übersetzung nach Parallen in 50-52, 23-28, 38-43 ⟨Ende puṇyabala  
 ?(ST) ?(II) ?(Deutsche) ?(bersetzung) ?(nach) ?(Parallen) 🚹⨀①(idh) , 🚹⨀⑦🆎(na+inda) 🚹⨀①🆎(puṇya+bala) ?(ST) ?(II) ?(Deutsche) ?(bersetzung) ?(nach) ?(Parallen) 🚹⨀①(idh) , 🚹⨀⑦🆎(na+inda) 🚹⨀①🆎(puṇya+bala)  
 ST | II | German | translation | according to | parallels | in | , | end | power of merit | ST | II | German | translation | according to | parallels | in | , | end | power of merit  
 German translation according to parallels in 50–52, 23–28, 38–43; end of the power of puṇya. German translation according to parallels in 50–52, 23–28, 38–43; end of the power of puṇya.
@@ -6824,7 +6824,7 @@ of those | indeed | of palm trees | by the wind | of those stirred | this | of s
 of Dharma | palace | strewn with golden sand | was | sprinkled with sandalwood water | draped with golden nets | hung with golden bells  
 34.72 The Dharma palace was strewn with golden sand, sprinkled with sandalwood water, hung with nets of gold, and covered with little golden bells.
 
-\<Hier im Tib. Uddāna>
+⟨Hier im Tib. Uddāna⟩
 
 46.1 34.73 atha caturaśītikoṭṭarājasahasrāṇi sarvajātakṛtaniṣṭhitaṃ dhārmaṃ prāsādaṃ viditvā dhārmasya prāsādasya purastād dhārmīṃ puṣkariṇīṃ māpayanti yojanam āyāmena yojanaṃ vistāreṇa ||  
 ⏏️(atha) 🚻⨂①🆎(catur+aśīti+koṭṭa+rājan+sa+hasra) 🚹⨀②🔽(ta)🆎(sarva+jāta+kṛta+niṣṭhita) 🚹⨀②(dhārma) 🚹⨀②(prāsāda) 🔽(tvā)(vindati) 🚹⨀⑥(dhārma) 🚹⨀⑥(prāsāda) ⏏️(purastāt) 🚺⨀②(dhārmī) 🚺⨀②(puṣkariṇī) 🟢⨂🤟▶️(māpayati) 🚻⨀②(yojana) 🚹⨀③(āyāma) 🚻⨀②(yojana) 🚹⨀③(vistāra)  
@@ -7396,32 +7396,32 @@ so | second | so | third | so | fourth | thus | above | below | across | everywh
 from the golden | from the upper chamber | having exited | silver | upper chamber | having entered | on a golden couch | having sat down | accompanied by compassion | with a mind | without enmity | as before  
 34.158 Having come out of the golden gabled chamber, entered the silver gabled chamber, and sat down on the golden couch, with a citta accompanied by compassion, without enmity, as before.
 
-82.2 34.159 \<Im Tib.  
+82.2 34.159 ⟨Im Tib.  
 ⏏️(i) 🚹⨀①(tip)  
 in the | Tibetan  
 34.159 (In the Tibetan,
 
-82.3 Wiederholung von 157> 34.160 atha rājatāt kūṭāgārān niṣkramya vaiḍūryamayaṃ kūṭāgāraṃ praviśya sphaṭikamayaparyaṅke niṣadya muditāsahagatena cittenāvaireṇa pūrvavat ||  
+82.3 Wiederholung von 157⟩ 34.160 atha rājatāt kūṭāgārān niṣkramya vaiḍūryamayaṃ kūṭāgāraṃ praviśya sphaṭikamayaparyaṅke niṣadya muditāsahagatena cittenāvaireṇa pūrvavat ||  
 ?(Wiederholung) ?(von) ⏏️(atha) 🚻⨀⑤(rājata) 🚻⨀⑤(kūṭāgāra) 🔽(ya)(niṣkrāmati) 🚻⨀②(vaiḍūrya) *️⃣🤟🚹⨀①(idam) 🚻⨀②(kūṭāgāra) 🔽(ya)(praviśati) 🚹⨀⑦🆎(sphaṭikamaya+paryaṅka) 🔽(ya)(niṣīdati) 🚻⨀③🆎(muditā+saha+gata) 🚻⨀③(citta) 🚻⨀③🆎(na+vaira) ⏏️(pūrvavat)  
 repetition | of | then | from the silver | from the upper chamber | having exited | beryl | made of | upper chamber | having entered | on a crystal couch | having sat down | accompanied by happiness for others | with a mind | without enmity | as before  
 repetition of 157.) 34.160 Then having come out of the silver gabled chamber, entered the beryl gabled chamber, and sat down on the crystal couch, with a citta accompanied by happiness for others, without enmity, as before.
 
-82.4 34.161 \<Im Tib.  
+82.4 34.161 ⟨Im Tib.  
 ⏏️(i) 🚹⨀①(tip)  
 in the | Tibetan  
 34.161 (In the Tibetan,
 
-82.5 Wiederholung von 157> 34.162 atha vaiḍūryamayāt kūṭāgārān niṣkramya sphaṭikamayaṃ kūṭāgāraṃ praviśya vaiḍūryamaye paryaṅke niṣadyopekṣāsahagatena cittenāvaireṇa pūrvavat ||  
+82.5 Wiederholung von 157⟩ 34.162 atha vaiḍūryamayāt kūṭāgārān niṣkramya sphaṭikamayaṃ kūṭāgāraṃ praviśya vaiḍūryamaye paryaṅke niṣadyopekṣāsahagatena cittenāvaireṇa pūrvavat ||  
 ?(Wiederholung) ?(von) ⏏️(atha) 🚻⨀⑤(vaiḍūryamaya) 🚻⨀⑤(kūṭāgāra) 🔽(ya)(niṣkrāmati) 🚹⨀②(sphaṭika) *️⃣🤟🚹⨀①(idam) 🚻⨀②(kūṭāgāra) 🔽(ya)(praviśati) 🚹⨀⑦(vaiḍūryamaya) 🚹⨀⑦(paryaṅka) 🔽(ya)(niṣīdati) 🚻⨀③🆎(upekṣā+saha+gata) 🚻⨀③(citta) 🚻⨀③🆎(na+vaira) ⏏️(pūrvavat)  
 repetition | of | then | from the beryl | from the upper chamber | having exited | crystal | made of | upper chamber | having entered | on a beryl | on a couch | having sat down | accompanied by equanimity | with a mind | without enmity | as before  
 repetition of 157.) 34.162 Then having come out of the beryl gabled chamber, entered the crystal gabled chamber, and sat down on the beryl couch, with a citta accompanied by `upekṣā` (equanimity), without enmity, as before.
 
-83.1 34.163 \<Im Tib.  
+83.1 34.163 ⟨Im Tib.  
 ⏏️(i) 🚹⨀①(tip)  
 in the | Tibetan  
 34.163 (In the Tibetan,
 
-83.2 Wiederholung von 157> 34.164 atha rājā mahāsudarśanaś caturo brahmavihārān bhāvayitvā kāmeṣu kāmacchandaṃ prahāya tadbahulavihārī brahmalokasya svabhāvatāyām upagataḥ ||  
+83.2 Wiederholung von 157⟩ 34.164 atha rājā mahāsudarśanaś caturo brahmavihārān bhāvayitvā kāmeṣu kāmacchandaṃ prahāya tadbahulavihārī brahmalokasya svabhāvatāyām upagataḥ ||  
 ?(Wiederholung) ?(von) ⏏️(atha) 🚹⨀①(rājan) 🚹⨀①(mahāsudarśana) 🚹⨂②(catur) 🚹⨂②🆎(brahma+vihāra) 🔽(tvā)(bhāvayati) 🚹⨂⑦(kāma) 🚹⨀②🆎(kāma+chanda) 🔽(ya)(prajahāti) 🚹⨀①🆎(tad+bahula+vihārin) 🚹⨀⑥🆎(brahma+loka) 🚺⨀⑦🔽(tā)(svabhāvatā) 🚹⨀①🔽(ta)(upagata)  
 repetition | of | then | king | Mahāsudarśana | four | sublime abidings | having cultivated | in sensual pleasures | desire for sensual pleasures | having abandoned | frequently dwelling in that | of the world of Brahmā | in the state of intrinsic nature | reached  
 repetition of 157.) 34.164 Then King Mahāsudarśana, having cultivated the four divine abidings, having abandoned sensual desire for sensual pleasures, and dwelling frequently in them, attained the state of `svabhāva` (intrinsic nature) of the Brahmā loka.
@@ -7967,12 +7967,12 @@ I might ask | I | bho | gautama pl. Gautama's family, Hariv. 1788 | a certain | 
 if | opportunity | he should grant | of a question | for the explanation  
 if you would grant an opportunity for answering a question."
 
-110.4 40.26 \<Nur Tib.  
+110.4 40.26 ⟨Nur Tib.  
 🚹⨀①(nu) 🚹⨀①(tip)  
 only (editorial note) | Tibetan (editorial note)  
 40.26 (Only in Tibetan and Chinese.)
 
-110.5 und Chin.> 40.27 yānīmāni bho gautama pṛthag loke tīrthyāyatanāni tadyathā pūraṇaḥ kāśyapo maskarī gośālīputraḥ saṃjayī vairuṭīputro 'jitaḥ keśakambalaḥ kakudaḥ kātyāyano nirgrantho jñātiputraḥ pratyajñāsiṣur ime svāṃ svāṃ pratijñām ||  
+110.5 und Chin.⟩ 40.27 yānīmāni bho gautama pṛthag loke tīrthyāyatanāni tadyathā pūraṇaḥ kāśyapo maskarī gośālīputraḥ saṃjayī vairuṭīputro 'jitaḥ keśakambalaḥ kakudaḥ kātyāyano nirgrantho jñātiputraḥ pratyajñāsiṣur ime svāṃ svāṃ pratijñām ||  
 ?(und) 🚹⨀①(śiṅgh) *️⃣🤟🚻⨂①(yad) 🚻⨂①(ima) ⏏️(bho) 🚹⨀⓪(gautama) ⏏️(pṛthak) 🚹⨀⑦(loka) 🚻⨂①🆎(tīrthya+āyatana) ⏏️🆎(tad+yathā) 🚹⨀①(pūraṇa) 🚺⨀⑤🆎(kāśi+ap) 🚹⨀①(maskarin) 🚹⨀①(ga) 🚹⨀①🆎(na+śāli+putra) 🚹⨀①🆎(sañj+ayin) ?(vairuṭīputro) 🚹⨀①🔽(ta)🆎(na+jita) 🚹⨀①(keśakambala) 🚹⨀①(kakuda) 🚹⨀①(kātyāyana) 🚹⨀①(nirgrantha) 🚹⨀①🆎(jñāti+putra) 🟢⨂🤟⏮(pratijānāti) *️⃣🤟🚹⨂①(idam) *️⃣🤟🚺⨀②(sva) *️⃣🤟🚺⨀②(sva) 🚺⨀②(pratijñā)  
 and (editorial note) | Chinese (editorial note) | which | these | bho | gautama pl. Gautama's family, Hariv. 1788 | various | in the world | bases of other sects | namely | Pūraṇa | Kāśyapa | Maskarin | Gośālīputra (part) | Gośālīputra (part) | Saṃjayin | Vairuṭīputra | Ajita | Keśakambala | Kakuda | Kātyāyana | Nirgrantha | Jñātiputra | claimed | these | their own | their own | claim  
 40.27 "Those various sectarian `āyatana` (sense bases) in the loka, bho Gautama, namely: Pūraṇa Kāśyapa, Maskarī Gośālīputra, Saṃjayī Vairuṭīputra, Ajita Keśakambala, Kakuda Kātyāyana, and Nirgrantha Jñātiputra—did these make good each their own claim?"

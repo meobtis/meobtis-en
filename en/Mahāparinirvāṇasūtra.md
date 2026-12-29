@@ -105,18 +105,18 @@ May the Bhagavān Gautama speak in detail the analysed meaning of what has been 
 2.14 I shall also teach another seven principles of non-decline; listen to them, attend to them well and carefully, and I shall speak. What are the seven principles of non-decline?
 
 2.15 As long as the bhikṣus honour, respect, esteem, and revere the Śāstṛ, and having honoured, respected, esteemed, and revered the Śāstṛ, dwell relying on him—and honour, respect, esteem, and revere the Dhamma, the training, the instruction, diligence, hospitality, and `samādhi` (focus), and having honoured, respected, esteemed, and revered samādhi, dwell relying on it—growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline.  
-2.16 Only in Tibetan.  
+2.16 *[Only in Tibetan.]*  
 2.17 I shall also teach another seven principles of non-decline; listen to them, attend to them well and carefully, and I shall speak. What are the seven principles of non-decline?  
 2.18 As long as the bhikṣus do not delight in action, do not delight in talk, do not delight in sleep, do not delight in company... stopping halfway with a specific attainment... growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline.  
-2.19 Only in Tibetan.  
+2.19 *[Only in Tibetan.]*  
 2.20 I shall also teach another seven principles of non-decline; listen to them, attend to them well and carefully, and I shall speak.
 
 What are the seven principles of non-decline?  
 2.21 And as long as the bhikṣus have confidence, have a sense of shame, have fear of wrongdoing, have aroused energy, have established smṛti, are focused, and have wisdom, growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline.  
-2.22 Only in Tibetan.  
+2.22 *[Only in Tibetan.]*  
 2.23 I shall also teach another seven principles of non-decline; listen to them, attend to them well and carefully, and I shall speak. What are the seven principles of non-decline?  
 2.24 And as long as the bhikṣus know the Dhamma, know the meaning, know the kāla, know moderation, know themselves, know the assembly, and know superior and inferior `pudgala` (persons), growth indeed in wholesome qualities is to be expected for the bhikṣus, not decline.  
-2.25 Only in Tibetan.  
+2.25 *[Only in Tibetan.]*  
 2.26 I shall also teach another seven principles of non-decline; listen to them, attend to them well and carefully, and I shall speak.
 
 What are the seven principles of non-decline?  
@@ -151,7 +151,7 @@ This principle of cordiality, as before.
 
 3.6 The samudaya of duḥkha, the nirodha of duḥkha, and the āryasatya of the path leading to the nirodha of duḥkha have been pierced and penetrated; the cord of bhava has been cut off; the saṃsāra through jāti is exhausted; there is now no punarbhava."
 
-3.7 Only in Tibetan.  
+3.7 *[Only in Tibetan.]*  
 3.8 Because the four āryasatyas  
 were not seen as they really are.
 
@@ -1184,7 +1184,7 @@ Though they exerted themselves to the utmost in this way, could they... from thi
 
 "What is this that you have undertaken, young men, with supreme and great exertion?" "...we Kauśināgara Mallas heard, Bhadanta: 'The Bhagavān, wandering on tour in due order in the Malla districts, has arrived at Pāpā and is staying in Pāpā in the Jalukā forest grove. Pāpīyaka Mallas have honoured him with supreme honour, revered him with supreme reverence, and esteemed him with supreme esteem. In return he has benefited them with the foremost, excellent, unsurpassed gift of the teaching... the Bhagavān, surrounded by the community of bhikṣus and preceded by the community of bhikṣus, will come to Kuśinagarī, in our village kṣetra.'
 
-Having heard... (large lacuna) [*mātāpitṛkabala, puṇyabala, prajñābala, ṛddhibala, bhāvanābala*]... ... full, undeficient, unimpaired... having condensed and compressed it, he made that power of supernatural feat... with secluded... ... ... ... "This is the Tathāgata's power of mental development."
+Having heard... *[large lacuna]* *[mātāpitṛkabala, puṇyabala, prajñābala, ṛddhibala, bhāvanābala]*... ... full, undeficient, unimpaired... having condensed and compressed it, he made that power of supernatural feat... with secluded... ... ... ... "This is the Tathāgata's power of mental development."
 
 "With what sort of parental physical strength, Bhadanta, are Tathāgatas, arhats, Samyaksaṃbuddhas endowed?"
 
@@ -1226,7 +1226,7 @@ German translation according to parallels in 50–52, 23–28, 38–43.
 German translation according to parallels in 50–52, 23–28, 38–43.  
 German translation according to parallels in 50–52, 23–28, 38–43.
 
-Larger lacuna.
+*[Larger lacuna.]*
 
 ... ...to the measure of a hundred branches and leaves... ... ... ... ... ... indeed, Vāsiṣṭhas... ... following after, understanding... of the prajñā of the bhikṣu Śāriputra... ... ... ... With such power of prajñā, Vāsiṣṭhas, is the bhikṣu Śāriputra endowed.
 
@@ -1573,12 +1573,12 @@ The other remaining women, having sat each in her own chariot, approached where 
 34.157 Likewise the second, likewise the third, likewise the fourth; thus above, below, across, everywhere, and this entire loka, with a citta accompanied by maitrī, without enmity, without rivalry, without affliction, vast, grown great, immeasurable, non-dual, and well-cultivated, having resolved upon, pervaded, and attained one direction, he dwelt therein.
 
 34.158 Having come out of the golden gabled chamber, entered the silver gabled chamber, and sat down on the golden couch, with a citta accompanied by compassion, without enmity, as before.  
-34.159 (In the Tibetan, repetition of 157.)  
+34.159 *[In the Tibetan, repetition of 157.]*  
 34.160 Then having come out of the silver gabled chamber, entered the beryl gabled chamber, and sat down on the crystal couch, with a citta accompanied by happiness for others, without enmity, as before.  
-34.161 (In the Tibetan, repetition of 157.)  
+34.161 *[In the Tibetan, repetition of 157.]*  
 34.162 Then having come out of the beryl gabled chamber, entered the crystal gabled chamber, and sat down on the beryl couch, with a citta accompanied by upekṣā, without enmity, as before.
 
-34.163 (In the Tibetan, repetition of 157.)  
+34.163 *[In the Tibetan, repetition of 157.]*  
 34.164 Then King Mahāsudarśana, having cultivated the four divine abidings, having abandoned sensual desire for sensual pleasures, and dwelling frequently in them, attained the state of `svabhāva` (intrinsic nature) of the Brahmā loka.
 
 34.165 King Mahāsudarśana's final vedanā ending in death, Ānanda, was just as a strong man who has eaten a good meal might have a momentary fatigue from food.
@@ -1690,7 +1690,7 @@ At that indeed at the time in Kuśinagarī Subhadra parivrājaka dwells aged old
 
 40.24 Seated aside, the parivrājaka Subhadra spoke thus to Bhagavān:  
 40.25 "I would ask, bho Gautama, about a certain point indeed, if you would grant an opportunity for answering a question."  
-40.26 (Only in Tibetan and Chinese.)  
+40.26 *[Only in Tibetan and Chinese.]*  
 40.27 "Those various sectarian `āyatana` (sense bases) in the loka, bho Gautama, namely: Pūraṇa Kāśyapa, Maskarī Gośālīputra, Saṃjayī Vairuṭīputra, Ajita Keśakambala, Kakuda Kātyāyana, and Nirgrantha Jñātiputra—did these make good each their own claim?"
 
 40.28 Then Bhagavān on that occasion spoke two gāthā.
@@ -1824,7 +1824,7 @@ The Buddha Bhagavān has entered the nirodha of saṃjñā and what is felt."
 
 ## Section 43: Tibetan–Chinese Special Text VI
 
-43 Section 43 is a Tibetan-Chinese special text No. VI not preserved in the Sanskrit version, in which it is reported how King Ajātaśatru of Magadha is informed of the death of the Buddha with the help of a painting. See below pp. 490-494.
+*[Section 43 is a Tibetan–Chinese special text No. VI not preserved in the Sanskrit version, in which it is reported how King Ajātaśatru of Magadha is informed of the death of the Buddha with the help of a painting. See below pp. 490–494.]*
 
 ## Section 44: Verses on the Final Extinguishment
 
@@ -2102,6 +2102,6 @@ one eye-tooth is worshipped in the world of the thirty-three.
 The second in the delightful city of Gandhāra, the third in the realm of the king of Kaliṅga.
 
 The fourth eye-tooth of the foremost of men is worshipped in Rāmagrāma by the nāga king."  
-51.25 Only Tibetan and Chinese; Pāli; cf. Divyāvadāna 379.19f.  
-51.26 Only Tibetan and Chinese; Pāli.  
-51.27 Only Tibetan.
+51.25 *[Only Tibetan and Chinese; Pāli; cf. Divyāvadāna 379.19f.]*  
+51.26 *[Only Tibetan and Chinese; Pāli.]*  
+51.27 *[Only Tibetan.]*

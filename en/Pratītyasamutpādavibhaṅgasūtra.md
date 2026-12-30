@@ -1,7 +1,7 @@
 ---
 english_title: Teaching the Introduction and Detailed Analysis of Contingent Coarising
 title: Pratītyasamutpādavibhaṅgasūtra
-category: Buddhist Religious Literature
+category: sutra/early-discourses
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast
@@ -40,6 +40,7 @@ parallels:
     title: rten cing 'brel bar 'byung ba dang po dang rnam par dbye ba bstan pa zhes bya ba'i mdo
     url: https://84000.co/translation/toh211
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Pratītyasamutpādavibhaṅgasūtra (The Discourse on the Analysis of Contingent Coarising)

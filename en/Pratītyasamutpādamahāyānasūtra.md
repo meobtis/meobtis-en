@@ -1,7 +1,7 @@
 ---
 english_title: The Mahāyāna Sūtra on Contingent Coarising
 title: Pratītyasamutpādamahāyānasūtra
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 language: sa
@@ -27,6 +27,7 @@ parallels:
     ref: Toh 212
     title: ’Phags pa rten cing ’brel bar ’byung ba zhes bya ba theg pa chen po’i mdo
     url: https://84000.co/translation/toh212
+source_category: Buddhist Religious Literature
 ---
 
 # Pratītyasamutpādamahāyānasūtra

@@ -3,7 +3,7 @@ english_title: The Four Assemblies Sūtra
 title: catuṣpariṣat sūtram
 edition: titus:cps
 script: romanized
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/buddha-life
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 source_url: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/bskt/cps/cps.htm
 chapters_count: 1
@@ -54,6 +54,7 @@ parallels:
     title: Rab tu ’byung ba’i gzhi (Pravrajyāvastu)
     url: https://84000.co/translation/toh1-1
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # catuṣpariṣat sūtram (The Sūtra of the Four Assemblies)

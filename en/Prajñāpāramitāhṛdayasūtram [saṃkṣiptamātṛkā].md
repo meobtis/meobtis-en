@@ -2,7 +2,7 @@
 english_title: The Heart of the Perfection of Wisdom
 title: Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā]
 script: romanized
-category: sūtrapiṭaka/prajñāpāramitā
+category: sutra/prajnaparamita
 category_path: Romanized»sūtrapiṭaka»prajñāpāramitā
 book_id: 70
 source_url: https://www.dsbcproject.org/canon-text/book/70
@@ -42,6 +42,7 @@ parallels:
     title: བཅོམ་ལྡན་འདས་མ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ།
     url: https://84000.co/translation/toh21
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/prajñāpāramitā
 ---
 
 # Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā] (The Discourse of the Heart of the Perfection of Wisdom the concise version)

@@ -1,7 +1,7 @@
 ---
 english_title: Ajitasena’s Prediction
 title: Ajitasenavyākaraṇa
-category: Buddhist Religious Literature
+category: sutra/mahayana-sutra
 section: Religious Literature / Buddhist
 buddhist: true
 language: sa
@@ -18,6 +18,7 @@ keywords:
   - Sanskrit -- Religious Literature -- Buddhist
 summary: A sūtra in prose and verse set in Śrāvastī and Magadha in which the Buddha teaches on giving alms-food, hearing the Buddha’s name and the sound of the gong, predictions of buddhahood for a beggar woman, King Ajitasena, and Nandimitra, and the results of upholding or rejecting the text.
 intro_updated: 2026-12-30
+source_category: Buddhist Religious Literature
 ---
 
 # Ajitasenavyākaraṇa (The Prediction of Ajitasena)

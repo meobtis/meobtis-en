@@ -21,6 +21,7 @@ parallels:
     title: 阿毘達磨法蘊足論 (Apidamo fayun zu lun)
     url: https://cbetaonline.dila.edu.tw/en/T1537_001
 intro_updated: 2026-12-30
+category: sastra/abhidharma
 ---
 
 # Dharmaskandha

@@ -1,7 +1,7 @@
 ---
 english_title: Ajitasena’s Prediction
 title: Ajitasenavyākaraṇa
-category: sutra/mahayana-sutra
+category: sutra/bodhisattva
 section: Religious Literature / Buddhist
 buddhist: true
 language: sa

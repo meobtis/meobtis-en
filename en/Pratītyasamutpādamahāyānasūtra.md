@@ -1,7 +1,7 @@
 ---
 english_title: The Mahāyāna Sūtra on Contingent Coarising
 title: Pratītyasamutpādamahāyānasūtra
-category: sutra/mahayana-sutra
+category: sutra/bodhisattva
 section: Religious Literature / Buddhist
 buddhist: true
 language: sa

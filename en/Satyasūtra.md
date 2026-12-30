@@ -1,7 +1,7 @@
 ---
 english_title: The Discourse on the Truths
 title: Satyasūtra
-category: sutra/early-discourses
+category: sutra/core-discourses
 section: Religious Literature / Buddhist
 buddhist: true
 language: sa

@@ -1,7 +1,7 @@
 ---
 english_title: The Discourse on the Simile of the City
 title: Nagaropamasūtra
-category: sutra/early-discourses
+category: sutra/core-discourses
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast

@@ -1,7 +1,7 @@
 ---
 english_title: Connected Discourses on Causation
 title: Nidānasaṃyukta
-category: sutra/early-discourses
+category: sutra/core-discourses
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast

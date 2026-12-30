@@ -1,7 +1,7 @@
 ---
 english_title: The Connected Discourses (Saṃyuktāgama 966–972)
 title: Saṃyuktāgama
-category: sutra/early-discourses
+category: sutra/core-discourses
 section: Religious Literature / Buddhist
 buddhist: true
 script: iast

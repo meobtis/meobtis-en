@@ -1238,8 +1238,6 @@ having become arhats, they will attain complete extinguishment.
 
 *[31 = Special Text II (ST.II; cf. CT 136ff.)]*
 
-## Section 32: Lying Between the Twin Śāla Trees
-
 There the Bhagavān addressed āyuṣmān Ānanda: "Come, Ānanda, let us go to where Kuśinagarī is." "So be it, Bhadanta," āyuṣmān Ānanda assented to the Bhagavān. The foremost Mallas of Kuśinagarī and five hundred Mallas, seated and assembled in a certain assembly hall, heard: "The Bhagavān, wandering on tour in due order in the Malla districts, has arrived at Pāpā and is staying in Pāpā in the Jalukā forest grove. Pāpīyaka Mallas have honoured him with supreme honour, revered him with supreme reverence, and esteemed him with supreme esteem. In return he has benefited them with the foremost, excellent, unsurpassed gift of the teaching... the Bhagavān, surrounded by the community of bhikṣus and preceded by the community of bhikṣus, will come to Kuśinagarī, in our village `kṣetra` (field). ...for the sake of our own welfare, all Kuśi... we should raise parasols, banners, and flags, and arrange festivals... and afterwards it would indeed be best for all of us to go out to meet him."
 
 Then all of them... rejoicing... cleared it, and having made it well settled and well swept, decorated it with all ornaments and adornments, and with exquisite perfumes, garlands, flowers, and incense... and raised parasols, banners, and flags; and they set out along the `mārga` (path) by which the Bhagavān was coming forth in order to go out to meet him.
@@ -1288,13 +1286,11 @@ Just as the Trayastriṃśa devas... Śakra, lord of devas... so too the Yāma d
 
 Whatever puṇya there is of a hundred thousand koṭis of Akaniṣṭha devas, when compared with the puṇya of..., does not reach even a hundredth fraction, as before, and so forth up to does not even reach a comparison. Whatever puṇya there is of a hundred thousand koṭis of..., when compared with the puṇya of one bodhisattva Maitreya, does not reach even a hundredth fraction, as before, and so forth up to does not even reach a comparison. Whatever puṇya there is of a hundred thousand koṭis of Maitreya bodhisattvas, when compared with the puṇya of one..., does not reach even a hundredth fraction, as before, and so forth up to does not even reach a comparison. Whatever merit there is of... breathing things in their final existence as numerous as the sands of the Gaṅgā, when compared with the puṇya of..., does not reach even a hundredth fraction, as before, and so forth up to does not even reach a comparison. ...
 
-German translation according to parallels in 50–52, 23–28, 38–43; end of the power of puṇya. German translation according to parallels in 50–52, 23–28, 38–43; end of the power of puṇya.
+*[31.38–31.39: Sanskrit not preserved; end of `puṇyabala` (power of merit), supplied in Waldschmidt from Chinese and Tibetan parallels.]*
 
-Power of `prajñā` (wisdom).  
-German translation according to parallels in 50–52, 23–28, 38–43.  
-German translation according to parallels in 50–52, 23–28, 38–43.  
-German translation according to parallels in 50–52, 23–28, 38–43.  
-German translation according to parallels in 50–52, 23–28, 38–43.
+Power of `prajñā` (wisdom).
+
+*[31.40–31.43: Sanskrit not preserved; supplied in Waldschmidt from Chinese and Tibetan parallels.]*
 
 *[Larger lacuna.]*
 
@@ -1366,6 +1362,8 @@ Then the Bhagavān, having known the disposition, the latent tendency, the `gati
 By some, acceptances, summits, and worldly foremost qualities conforming to `satya` (truth) were produced. Some were established in the phala of stream-entry, some in the phala of once-return, some in the phala of non-return; by some, having gone forth from that and entered homelessness, arhatship was directly realised through the abandoning of all `kleśa` (defilements). By some, the `citta` (mind) was aroused for śrāvaka-awakening, by some for solitary `bodhi` (awakening), and by some for unsurpassed `samyaksaṃbodhi` (perfect awakening).
 
 Having received the fruitful teaching with respect, that assembly for the most part became established as slanting towards the Buddha, sloping towards the teaching, and inclining towards the community. Then the Bhagavān, having established that assembly as slanting towards the Buddha, sloping towards the teaching, and inclining towards the community, rose from his seat and departed.
+
+## Section 32: Lying Between the Twin Śāla Trees
 
 There the Bhagavān addressed āyuṣmān Ānanda: "Come, Ānanda, let us go to where Kuśinagarī is." "So be it, Bhadanta," āyuṣmān Ānanda assented to the Bhagavān. Then the Bhagavān, wandering on tour in the Malla districts, arrived at Kuśinagarī. In Kuśinagarī he stayed at the Upavartana of the Mallas, in the grove of twin śāla trees.
 
@@ -1894,7 +1892,7 @@ The Buddha Bhagavān has entered the nirodha of saṃjñā and what is felt."
 
 ## Section 43: Tibetan–Chinese Special Text VI
 
-*[Section 43 is a Tibetan–Chinese special text No. VI not preserved in the Sanskrit version, in which it is reported how King Ajātaśatru of Magadha is informed of the death of the Buddha with the help of a painting. See below pp. 490–494.]*
+*[Section 43 is a Tibetan–Chinese special text No. VI not preserved in the Sanskrit version, in which it is reported how King Ajātaśatru of Magadha is informed of the death of the Buddha with the help of a painting.]*
 
 ## Section 44: Verses on the Final Extinguishment
 

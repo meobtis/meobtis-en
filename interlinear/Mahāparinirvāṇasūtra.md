@@ -3531,10 +3531,7 @@ knowing, 'This is the Dharma, this is the Vinaya, this is the instruction of the
 thus | indeed | Ānanda | by bhikṣus | by those relying on sūtrāntas | to be | not | by those relying on a person  
 24.52 Even so indeed, Ānanda, bhikṣus should rely upon the sūtrāntas, not rely upon a pudgala."
 
-104.1 = Sondertext I ST.I ⟨CT 417ff.⟩  
-?(Sondertext) ⏏️(i) ?(ST) ⏏️(i)  
-Sondertext | I | ST | I  
-Sondertext I ST.I. ⟨CT 417ff.⟩.
+*[Special Text I (ST.I; cf. CT 417ff.)]*
 
 ## Section 25: Journey to Rāmagrāmaka (Special Text I)
 
@@ -4985,7 +4982,7 @@ stu
 
 ## Section 31: The Mallas and the Great Boulder (Special Text II)
 
-31\. = Sondertext II ST.II ⟨CT 136ff.⟩
+*[31 = Special Text II (ST.II; cf. CT 136ff.)]*
 
 61.1 31.1 ST.II tatra bhagavān āyuṣmantam ānandam āmantrayati ||  
 ?(ST) ?(II) ⏏️(tatra) 🚹⨀①(bhagavat) 🚹⨀②(āyuṣmat) 🚹⨀②(ānand) 🟢⨀🤟▶️(āmantrayati)  
@@ -5492,41 +5489,16 @@ breathing things in their final existence as numerous as the sands of the Gaṅg
 fragment  
 ...
 
-85.1 31.38 ST.II Deutsche Übersetzung nach Parallen in 50-52, 23-28, 38-43 ⟨Ende puṇyabala 31.39 ST.II Deutsche Übersetzung nach Parallen in 50-52, 23-28, 38-43 ⟨Ende puṇyabala  
-?(ST) ?(II) ?(Deutsche) ?(bersetzung) ?(nach) ?(Parallen) 🚹⨀①(idh) , 🚹⨀⑦🆎(na+inda) 🚹⨀①🆎(puṇya+bala) ?(ST) ?(II) ?(Deutsche) ?(bersetzung) ?(nach) ?(Parallen) 🚹⨀①(idh) , 🚹⨀⑦🆎(na+inda) 🚹⨀①🆎(puṇya+bala)  
-ST | II | German | translation | according to | parallels | in | , | end | power of merit | ST | II | German | translation | according to | parallels | in | , | end | power of merit  
-German translation according to parallels in 50–52, 23–28, 38–43; end of the power of puṇya. German translation according to parallels in 50–52, 23–28, 38–43; end of the power of puṇya.
+*[31.38–31.39: Sanskrit not preserved; end of `puṇyabala` (power of merit), supplied in Waldschmidt from Chinese and Tibetan parallels.]*
 
 86.1 Prajñābala  
 🚹⨀①🆎(prajñā+bala)  
-power of wisdom
+power of wisdom  
+Power of `prajñā` (wisdom).
 
-86.2 31.40 ST.II Deutsche Übersetzung nach Parallen in 50-52, 23-28, 38-43  
-?(ST) ?(II) ?(Deutsche) ?(bersetzung) ?(nach) ?(Parallen) 🚹⨀①(idh)  
-ST | II | German | translation | according to | parallels | in
+*[31.40–31.43: Sanskrit not preserved; supplied in Waldschmidt from Chinese and Tibetan parallels.]*
 
-86.3 31.41 ST.II Deutsche Übersetzung nach Parallen in 50-52, 23-28, 38-43  
-?(ST) ?(II) ?(Deutsche) ?(bersetzung) ?(nach) ?(Parallen) 🚹⨀①(idh)  
-ST | II | German | translation | according to | parallels | in
-
-86.4 31.42 ST.II Deutsche Übersetzung nach Parallen in 50-52, 23-28, 38-43  
-?(ST) ?(II) ?(Deutsche) ?(bersetzung) ?(nach) ?(Parallen) 🚹⨀①(idh)  
-ST | II | German | translation | according to | parallels | in
-
-86.5 31.43 ST.II Deutsche Übersetzung nach Parallen in 50-52, 23-28, 38-43  
-?(ST) ?(II) ?(Deutsche) ?(bersetzung) ?(nach) ?(Parallen) 🚹⨀①(idh)  
-ST | II | German | translation | according to | parallels | in
-
-Power of `prajñā` (wisdom).  
-German translation according to parallels in 50–52, 23–28, 38–43.  
-German translation according to parallels in 50–52, 23–28, 38–43.  
-German translation according to parallels in 50–52, 23–28, 38–43.  
-German translation according to parallels in 50–52, 23–28, 38–43.
-
-87.1 Größere Lücke  
-?(Gr) 🟢⨀👆▶️(erte) 🚹⨀①(d) ?(cke)  
-larger | larger | lacuna | lacuna  
-Larger lacuna.
+*[Larger lacuna.]*
 
 88.1 31.44 ST.II + + + ṣṭh.  
 ?(ST) ?(II) ?(ṣṭh)  
@@ -5894,7 +5866,7 @@ of disciples and solitary Buddhas | borne by the body | borne by the mind | and 
 who | and | past | who | and | future | as before | up to | by lifespan | by bodily frame | and  
 Both those who are past and those who are future, as before, and so forth up to in lifespan and in physical body."
 
-Es folgt eine größere Lücke!
+*[A larger lacuna follows.]*
 
 107.1 31.70 ST.II + + + vā + .e + + + + kauśināgarā mallā bhagavato 'ntikān mohagatāḥ kathaṃcil labdha + + + + + + + + + + + + + + + + + + + + ekatyā bāhūn pragṛhya prakrośanti ||  
 ?(ST) ?(II) ⏏️(vā) 🚹⨀⓪(e) ?(kauśināgarā) 🚹⨂①(malla) 🚹⨀⑥(bhagavat) 🚻⨀⑤(antika) 🚹⨂①🔽(ta)🆎(moha+gata) 🚹⨀①🆎(katham+cit) 🚹⨀①🔽(ta)(labdha) 🚹⨂①(ekatya) 🚹⨂②(bāhu) 🔽(ya)(pragṛhṇāti) 🟢⨂🤟▶️(prakrośati)  
@@ -5976,7 +5948,7 @@ Then Brahmā, lord of the assembly, and Śakra, lord of devas, vanished from the
 fragment | fragment | fragment | Brahmā | lord of assembly  
 Brahmā, lord of the assembly...
 
-Textlücke
+*[Lacuna in text.]*
 
 115.1 31.78 ST.II ity uktvā brahmā sabhāpatiḥ śakraś ca devendro bhagavataḥ pādau śirasā vanditvā + + + + + + + + + + + + + + + + + + + + + + + + + + prasarataḥ praṇamataḥ praṇamataḥ śirasā vanditvā tatraivāntarhitau ||  
 ?(ST) ?(II) ⏏️(iti) 🔽(tvā)(vacati) 🚹⨀①(brahman) 🚹⨀①🆎(sabhā+pati) 🚹⨀①(śakra) ⏏️(ca) 🚹⨀①(devendra) 🚹⨀⑥(bhagavat) 🚹⨁②(pāda) 🚻⨀③(śiras) 🔽(tvā)(vandate) 🟢⨁🤟▶️(prasarati) 🟢⨁🤟▶️(praṇamati) 🟢⨁🤟▶️(praṇamati) 🚻⨀③(śiras) 🔽(tvā)(vandate) ⏏️(tatra) ⏏️(eva) 🚹⨁①🆎(antar+hita)  
@@ -7854,7 +7826,7 @@ then | of Kuśinagarī | Mallas | of Bhagavān | what was spoken | having deligh
 
 ## Section 39: Tibetan–Chinese Special Text
 
-39\. Tibetisch-chinesischer Sondertext
+*[39. Tibetan–Chinese Special Text]*
 
 ## Section 40: Subhadra, the Last Disciple
 
@@ -8689,22 +8661,9 @@ Having entered the fourth dhyāna, the Buddha Bhagavān, possessed of vision, ha
 upon complete extinguishment as immediate antecedent | of the Buddhe | of Bhagavān | exceedingly | at that | at time | great trembling of the earth | occurred | fallings of meteors | burnings of the quarters | in the sky | drums of the gods | resound  
 42.19 Immediately after the Buddha Bhagavān had attained final extinguishment, at that time there was an exceedingly great earthquake, meteors fell, the quarters blazed, and drums of the devas resounded in the sky.
 
-25.1 43 Vorg.  
-⏏️(vā) 🚺⨀①(ūrj)  
-or | vigour  
-43
-
 ## Section 43: Tibetan–Chinese Special Text VI
 
-25.2 43 ist ein in der Sanskritversion nicht üeberlieferter tibetisch-chinesischer Sondertext Nr. VI, in dem berichtet wird, wie König Ajātaśatru von Magadha mit Hilfe eines Gemäldes vom Tode des Buddha in Kenntnis gesetzt wird.  
-?(ist) ?(ein) 🚹⨀①(idh) 🚹⨀①(de) ?(Sanskritversion) ?(nicht) ?(eberlieferter) ?(tibetisch-chinesischer) ?(Sondertext) ?(Nr) ⏏️(vi) , 🚹⨀①(idh) ?(dem) ?(berichtet) ?(wird) , ?(wie) 🚹⨀①(c) 🚹⨀①(nij) 🚻⨀①🆎(na+jāta+śatru) ?(von) 🚹⨀①🆎(maga+dha) 🚺⨀①(mit) ?(Hilfe) ?(eines) ?(Gem) ?(ldes) ?(vom) 🚹⨀⑦(toda) 🚹⨀①(de) 🚹⨀①(buddha) 🚹⨀①(idh) ?(Kenntnis) ?(gesetzt) ?(wird)  
-is | a | in | the | Sanskrit version | not | transmitted | Tibetan-Chinese | special text | no. | VI | , | in | which | reported | is | , | how | king | king | Ajātaśatru | of | Magadha | with | the help | of a | painting | painting | of the | death | of the | Buddha | into | knowledge | placed | is  
-Section 43 is a Tibetan-Chinese special text No. VI not preserved in the Sanskrit version, in which it is reported how King Ajātaśatru of Magadha is informed of the death of the Buddha with the help of a painting.
-
-25.3 Siehe unten S. 490-494.  
-?(Siehe) ?(unten) ?(S)  
-see | below | p.  
-See below pp. 490-494.
+*[Section 43 is a Tibetan–Chinese special text No. VI not preserved in the Sanskrit version, in which it is reported how King Ajātaśatru of Magadha is informed of the death of the Buddha with the help of a painting.]*
 
 ## Section 44: Verses on the Final Extinguishment
 

@@ -56,7 +56,7 @@ The text is based on Siglinde Dietz's edition of the Gilgit fragments (Göttinge
 
 ### About this translation
 
-Complete English translation of the surviving Gilgit Sanskrit fragments in the [GRETIL edition](https://meobtis.github.io/read/gretil/sa_dharmaskandha/) (Dietz 1984 with Matsuda 1986), covering the twelve links of contingent coarising, the five dangers and enmities, the lay follower’s five precepts, and the immeasurables up to the point where the manuscript breaks off in equanimity. Produced with kavi; core Sanskrit technical terms are retained and glossed on first occurrence in each section, and a four-line interlinear grammatical analysis is available.
+Complete English translation of the surviving Gilgit Sanskrit fragments in the [GRETIL edition](https://meobtis.github.io/read/gretil/sa_dharmaskandha/) (Dietz 1984 with Matsuda 1986), covering the twelve links of contingent coarising, the five dangers and enmities, the lay follower’s five precepts, and the immeasurables up to the point where the manuscript breaks off in equanimity. Core Sanskrit technical terms are retained and glossed on first occurrence in each section, and a four-line interlinear grammatical analysis is available.
 
 [^willemen1998]: Willemen, C., Dessein, B., & Cox, C. (1998). *Sarvāstivāda Buddhist scholasticism* (pp. 181–189). Brill.
 [^frauwallner1995]: Frauwallner, E. (1995). *Studies in Abhidharma literature and the origins of Buddhist philosophical systems* (S. F. Kidd, Trans.; E. Steinkellner, Ed.). State University of New York Press.

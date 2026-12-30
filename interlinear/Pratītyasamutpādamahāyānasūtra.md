@@ -56,7 +56,7 @@ The GRETIL text is based on P. L. Vaidya's edition in the Mahāyāna-sūtra-sa�
 
 ### About this translation
 
-Complete English translation of the [GRETIL edition](https://meobtis.github.io/read/gretil/sa_pratItyasamutpAdamahAyAnasUtra/) (Vaidya 1961, item 119). Produced with kavi; core Sanskrit technical terms are retained and glossed on first occurrence, and a four-line interlinear grammatical analysis is available.
+Complete English translation of the [GRETIL edition](https://meobtis.github.io/read/gretil/sa_pratItyasamutpAdamahAyAnasUtra/) (Vaidya 1961, item 119). Core Sanskrit technical terms are retained and glossed on first occurrence, and a four-line interlinear grammatical analysis is available.
 
 [^t699]: Divākara (Trans.). (n.d.). *Fóshuō zàotǎ gōngdé jīng* [佛說造塔功德經, Taishō Tripiṭaka No. 699, Vol. 16; translated 680 CE]. CBETA Chinese Electronic Tripiṭaka. https://cbetaonline.dila.edu.tw/en/T0699_001
 [^boucher1991]: Boucher, D. (1991). The Pratītyasamutpādagāthā and its role in the medieval cult of the relics. *Journal of the International Association of Buddhist Studies*, *14*(1), 1–27.

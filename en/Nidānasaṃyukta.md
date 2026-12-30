@@ -70,7 +70,7 @@ Based on Tripāṭhī's 1962 Berlin edition, *Fünfundzwanzig Sūtras des Nidān
 
 ### About this translation
 
-Complete English translation of all twenty-five sūtras of Chandrabhāl Tripāṭhī’s 1962 Turfan edition in [GRETIL](https://meobtis.github.io/read/gretil/sa_nidAnasaMyukta/). Produced with kavi; core Sanskrit technical terms are retained and glossed on first occurrence in each sūtra, and a four-line interlinear grammatical analysis is available.
+Complete English translation of all twenty-five sūtras of Chandrabhāl Tripāṭhī’s 1962 Turfan edition in [GRETIL](https://meobtis.github.io/read/gretil/sa_nidAnasaMyukta/). Core Sanskrit technical terms are retained and glossed on first occurrence in each sūtra, and a four-line interlinear grammatical analysis is available.
 
 [^chung2008]: Chung, J.-i. (2008). *A survey of the Sanskrit fragments corresponding to the Chinese Saṃyuktāgama*. Sankibō Busshorin.
 [^analayo2015]: Anālayo. (2015). *Saṃyukta-āgama studies*. Dharma Drum Publishing Corporation.

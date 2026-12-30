@@ -58,7 +58,7 @@ The text is based on Raniero Gnoli's edition of the Gilgit manuscript, published
 
 ### About this translation
 
-Complete English translation of Raniero Gnoli’s two-volume Gilgit Sanskrit edition in [GRETIL](https://meobtis.github.io/read/gretil/sa_saGghabhedavastu/). Produced with kavi; core Sanskrit technical terms are retained and glossed on first occurrence, and a four-line interlinear grammatical analysis is available.
+Complete English translation of Raniero Gnoli’s two-volume Gilgit Sanskrit edition in [GRETIL](https://meobtis.github.io/read/gretil/sa_saGghabhedavastu/). Core Sanskrit technical terms are retained and glossed on first occurrence, and a four-line interlinear grammatical analysis is available.
 
 [^clarke2015]: Clarke, S. (2015). Vinayas. In J. A. Silk, O. von Hinüber, & V. Eltschinger (Eds.), *Brill’s encyclopedia of Buddhism: Vol. 1. Literature and languages* (pp. 60–87). Brill.
 [^yonezawa2017]: Yonezawa, Y. (2017). The *Vinayasūtra* and the *Mūlasarvāstivāda-vinaya*. *Journal of Indian and Buddhist Studies (Indogaku Bukkyōgaku Kenkyū)*, *65*(3), 1171–1178. https://doi.org/10.4259/ibk.65.3_1171

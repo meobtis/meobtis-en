@@ -73,7 +73,7 @@ The long version (*vistaramātṛkā*), based on P. L. Vaidya's *Mahāyāna-sūt
 
 ### About this translation
 
-English translation of the extended recension (*vistaramātṛkā*) from the [romanised DSBC edition](https://meobtis.github.io/read/dsbc/71/) (Vaidya 1961). Produced with kavi; core Sanskrit technical terms are retained and glossed on first occurrence, and a four-line interlinear grammatical analysis is available.
+English translation of the extended recension (*vistaramātṛkā*) from the [romanised DSBC edition](https://meobtis.github.io/read/dsbc/71/) (Vaidya 1961). Core Sanskrit technical terms are retained and glossed on first occurrence, and a four-line interlinear grammatical analysis is available.
 
 [^nattier1992]: Nattier, J. (1992). The Heart Sūtra: A Chinese apocryphal text? *Journal of the International Association of Buddhist Studies, 15*(2), 153–223. https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/view/8800
 [^lopez1996]: Lopez, D. S., Jr. (1996). *Elaborations on emptiness: Uses of the Heart Sūtra*. Princeton University Press.

@@ -82,7 +82,7 @@ Translated from the romanised, word-separated BDRC e-text (`bdrc:P7EA81115`), wh
 
 ### About this translation
 
-Complete English translation of all 32 chapters from the [word-separated BDRC Sanskrit edition](https://meobtis.github.io/read/bdrc/P7EA81115/), with chapter headings translated into English. Produced with kavi; core Buddhist Sanskrit technical terms are retained in Sanskrit and glossed on first use in each chapter, and a four-line interlinear grammatical analysis is available alongside the English text.
+Complete English translation of all 32 chapters from the [word-separated BDRC Sanskrit edition](https://meobtis.github.io/read/bdrc/P7EA81115/), with chapter headings translated into English. Core Buddhist Sanskrit technical terms are retained in Sanskrit and glossed on first use in each chapter, and a four-line interlinear grammatical analysis is available alongside the English text.
 
 [^zacchetti2015]: Zacchetti, S. (2015). Prajñāpāramitā sūtras. In J. A. Silk, O. von Hinüber, & V. Eltschinger (Eds.), *Brill's encyclopedia of Buddhism: Vol. 1. Literature and languages* (pp. 170–209). Brill.
 [^falk2012]: Falk, H., & Karashima, S. (2012). A first-century Prajñāpāramitā manuscript from Gandhāra: Parivarta 1 (Texts from the Split Collection 1). *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 15*, 19–61. https://iriab.soka.ac.jp/content/pdf/aririab/Vol.%20XV%20(2012).pdf

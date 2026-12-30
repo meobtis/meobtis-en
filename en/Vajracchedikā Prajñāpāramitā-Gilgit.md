@@ -72,7 +72,7 @@ A transcription of the Gilgit manuscript as edited by Gregory Schopen in "The Ma
 
 ### About this translation
 
-Complete English translation of the surviving Gilgit manuscript (folio 5 / section 13 through the final colophon, edited by Schopen 1989) from [GRETIL](https://meobtis.github.io/read/gretil/sa_vajracchedikA-prajJApAramitA-gilgit/). Together with the companion translation of the Schøyen manuscript, it covers the entire sūtra across its two earliest Sanskrit witnesses. Produced with kavi; core Sanskrit technical terms are retained and glossed on first occurrence, and a four-line interlinear grammatical analysis is available.
+Complete English translation of the surviving Gilgit manuscript (folio 5 / section 13 through the final colophon, edited by Schopen 1989) from [GRETIL](https://meobtis.github.io/read/gretil/sa_vajracchedikA-prajJApAramitA-gilgit/). Together with the companion translation of the Schøyen manuscript, it covers the entire sūtra across its two earliest Sanskrit witnesses. Core Sanskrit technical terms are retained and glossed on first occurrence, and a four-line interlinear grammatical analysis is available.
 
 [^tucci1956]: Tucci, G. (1956). *Minor Buddhist texts, part I* (Serie Orientale Roma, Vol. 9, Part 1). Istituto Italiano per il Medio ed Estremo Oriente.
 [^harrison2006]: Harrison, P. (2006). Vajracchedikā Prajñāpāramitā: A new English translation of the Sanskrit text based on two manuscripts from Greater Gandhāra. In J. Braarvig (Ed.), *Buddhist manuscripts in the Schøyen Collection* (Vol. 3, pp. 133–159). Hermes Publishing. https://hermesorder.no/docs/BMSC_3_2006.pdf

@@ -84,7 +84,7 @@ The text follows Ernst Waldschmidt's three-part edition, *Das Mahaparinirvanasut
 
 ### About this translation
 
-Complete English translation of all 51 sections (*Vorgänge*) of Ernst Waldschmidt’s Sanskrit edition in [GRETIL](https://meobtis.github.io/read/gretil/sa_mahAparinirvANasUtra/), preserving the section and paragraph numbering. Produced with kavi; core Sanskrit technical terms are retained and glossed on first occurrence in each section, and a four-line interlinear grammatical analysis is available.
+Complete English translation of all 51 sections (*Vorgänge*) of Ernst Waldschmidt’s Sanskrit edition in [GRETIL](https://meobtis.github.io/read/gretil/sa_mahAparinirvANasUtra/), preserving the section and paragraph numbering. Core Sanskrit technical terms are retained and glossed on first occurrence in each section, and a four-line interlinear grammatical analysis is available.
 
 [^hartmann2004]: Hartmann, J.-U. (2004). Contents and structure of the *Dīrghāgama* of the (Mūla-)Sarvāstivādins. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University*, *7*, 119–137. https://iriab.soka.ac.jp/content/pdf/aririab/Vol.%20VII%20%282004%29%20%5Brev.4Aug2010%5D.pdf
 [^analayo2017]: Anālayo. (2017). *Dīrgha-āgama studies*. Dharma Drum Publishing Corporation. https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/dastudies.pdf

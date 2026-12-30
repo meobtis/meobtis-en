@@ -81,7 +81,7 @@ The text is a reconstruction from the edition by G. Bongard-Levin, D. Boucher, T
 
 ### About this translation
 
-Complete English translation of both Part I (the canonical discourse, §§1–40) and Part II (the Central Asian protective appendix, §§1–32) from the [GRETIL edition](https://meobtis.github.io/read/gretil/sa_nagaropamasUtra/). Produced with kavi; core Sanskrit technical terms are retained and glossed on first occurrence in each section, and a four-line interlinear grammatical analysis is available.
+Complete English translation of both Part I (the canonical discourse, §§1–40) and Part II (the Central Asian protective appendix, §§1–32) from the [GRETIL edition](https://meobtis.github.io/read/gretil/sa_nagaropamasUtra/). Core Sanskrit technical terms are retained and glossed on first occurrence in each section, and a four-line interlinear grammatical analysis is available.
 
 [^bongard1996]: Bongard-Levin, G. M., Boucher, D., Fukita, T., & Wille, K. (1996). The *Nagaropamasūtra*: An apotropaic text from the *Saṃyuktāgama*: A transliteration, reconstruction, and translation of the Central Asian Sanskrit manuscripts. In *Sanskrit-Texte aus dem buddhistischen Kanon: Neuentdeckungen und Neueditionen III* (Sanskrit-Wörterbuch der buddhistischen Texte aus den Turfan-Funden, Beiheft 6, pp. 7–131). Vandenhoeck & Ruprecht.
 [^tripathi1962]: Tripāṭhī, C. (Ed.). (1962). *Fünfundzwanzig Sūtras des Nidānasaṃyukta* (Sanskrittexte aus den Turfanfunden VIII). Akademie-Verlag.

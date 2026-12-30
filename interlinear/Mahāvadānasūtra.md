@@ -77,7 +77,7 @@ The GRETIL text follows Takamichi Fukita's edition, published at Göttingen in 2
 
 ### About this translation
 
-Complete English translation of Takamichi Fukita’s critical Sanskrit edition in [GRETIL](https://meobtis.github.io/read/gretil/sa_mahAvadAnasUtra/), covering the prologue, the comparison of the seven Buddhas, the biography of Vipaśyin, and the Buddha’s visit to the Śuddhāvāsa heavens. Produced with kavi; core Sanskrit technical terms are retained and glossed on first occurrence in each section, and a four-line interlinear grammatical analysis is available.
+Complete English translation of Takamichi Fukita’s critical Sanskrit edition in [GRETIL](https://meobtis.github.io/read/gretil/sa_mahAvadAnasUtra/), covering the prologue, the comparison of the seven Buddhas, the biography of Vipaśyin, and the Buddha’s visit to the Śuddhāvāsa heavens. Core Sanskrit technical terms are retained and glossed on first occurrence in each section, and a four-line interlinear grammatical analysis is available.
 
 [^hartmann2004]: Hartmann, J.-U. (2004). Contents and structure of the Dīrghāgama of the (Mūla-)Sarvāstivādins. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University*, 7, 119–137. https://epub.ub.uni-muenchen.de/21373/
 [^hartmann1994]: Hartmann, J.-U. (1994). Der Ṣaṭsūtraka-Abschnitt des in Ostturkistan überlieferten Dīrghāgama. In *XXV. Deutscher Orientalistentag: Vorträge* (Zeitschrift der Deutschen Morgenländischen Gesellschaft, Supplement 10, pp. 324–334). Franz Steiner Verlag. https://epub.ub.uni-muenchen.de/21125/

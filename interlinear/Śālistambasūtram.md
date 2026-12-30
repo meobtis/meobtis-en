@@ -85,7 +85,7 @@ The romanised DSBC text follows Vaidya's 1961 edition in the Mahāyāna-sūtra-s
 
 ### About this translation
 
-Complete English translation of Vaidya’s 1961 Sanskrit reconstruction in the [romanised DSBC edition](https://meobtis.github.io/read/dsbc/55/). Produced with kavi; core Sanskrit technical terms are retained and glossed on first occurrence, and a four-line interlinear grammatical analysis is available.
+Complete English translation of Vaidya’s 1961 Sanskrit reconstruction in the [romanised DSBC edition](https://meobtis.github.io/read/dsbc/55/). Core Sanskrit technical terms are retained and glossed on first occurrence, and a four-line interlinear grammatical analysis is available.
 
 [^reat1993]: Reat, N. R. (1993). *The Śālistamba sūtra: Tibetan original, Sanskrit reconstruction, English translation, critical notes (including Pali parallels, Chinese version, and ancient Tibetan fragments)*. Motilal Banarsidass.
 [^schoening1995]: Schoening, J. D. (1995). *The Śālistamba sūtra and its Indian commentaries* (2 vols., Wiener Studien zur Tibetologie und Buddhismuskunde, Vol. 35). Arbeitskreis für Tibetische und Buddhistische Studien, Universität Wien.

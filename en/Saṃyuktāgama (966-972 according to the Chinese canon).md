@@ -91,7 +91,7 @@ The text is edited from Sanskrit fragments of the Parivrājakasaṃyukta publish
 
 ### About this translation
 
-Complete English translation of all seven *Parivrājakasaṃyukta* discourses (corresponding to Chinese SĀ 966–972) from the [GRETIL edition](https://meobtis.github.io/read/gretil/sa_saMyuktAgama-966-972-according-to-the-chinese-canon/). Produced with kavi; core Sanskrit technical terms are retained and glossed on first occurrence in each sūtra, and a four-line interlinear grammatical analysis is available.
+Complete English translation of all seven *Parivrājakasaṃyukta* discourses (corresponding to Chinese SĀ 966–972) from the [GRETIL edition](https://meobtis.github.io/read/gretil/sa_saMyuktAgama-966-972-according-to-the-chinese-canon/). Core Sanskrit technical terms are retained and glossed on first occurrence in each sūtra, and a four-line interlinear grammatical analysis is available.
 
 [^analayo2016]: Anālayo. (2016). Āgama and *aṅga* in the early Buddhist oral tradition. *Singaporean Journal of Buddhist Studies*, *3*, 9–37. https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/agama-anga.pdf
 [^analayo2015]: Anālayo. (2015). *Saṃyukta-āgama studies*. Dharma Drum Publishing Corporation. https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/sastudies.pdf

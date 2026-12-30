@@ -76,7 +76,7 @@ The GRETIL text follows Jin-il Chung's 2017 edition of "Brick Inscription B" fro
 
 ### About this translation
 
-Complete English translation of Jin-il Chung’s 2017 edition of Nālandā Brick Inscription B in [GRETIL](https://meobtis.github.io/read/gretil/sa_pratItyasamutpAdavibhaGgasUtra/). Produced with kavi; core Sanskrit technical terms are retained and glossed on first occurrence, and a four-line interlinear grammatical analysis is available.
+Complete English translation of Jin-il Chung’s 2017 edition of Nālandā Brick Inscription B in [GRETIL](https://meobtis.github.io/read/gretil/sa_pratItyasamutpAdavibhaGgasUtra/). Core Sanskrit technical terms are retained and glossed on first occurrence, and a four-line interlinear grammatical analysis is available.
 
 [^tripathi1962]: Tripāṭhī, C. (1962). *Fünfundzwanzig Sūtras des Nidānasaṃyukta* (Sanskrittexte aus den Turfanfunden, Vol. 8). Akademie-Verlag.
 [^suttacentral]: SuttaCentral. (n.d.). *SN 12.2 Vibhaṅgasutta: Parallels*. Retrieved December 30, 2026, from https://suttacentral.net/sn12.2

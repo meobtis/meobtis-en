@@ -60,7 +60,7 @@ The digital text is based on Ernst Waldschmidt's edition "Kleine Brāhmī-Schrif
 
 ### About this translation
 
-Complete English translation of Ernst Waldschmidt’s small Brāhmī scroll edition in [GRETIL](https://meobtis.github.io/read/gretil/sa_satyasUtra/). Produced with kavi; core Sanskrit technical terms are retained and glossed on first occurrence, and a four-line interlinear grammatical analysis is available.
+Complete English translation of Ernst Waldschmidt’s small Brāhmī scroll edition in [GRETIL](https://meobtis.github.io/read/gretil/sa_satyasUtra/). Core Sanskrit technical terms are retained and glossed on first occurrence, and a four-line interlinear grammatical analysis is available.
 
 [^waldschmidt1959]: Waldschmidt, E. (1959). Kleine Brāhmī-Schriftrolle. *Nachrichten der Akademie der Wissenschaften in Göttingen, Philologisch-Historische Klasse*, 1959(1), 1–25.
 [^holz2024]: Holz, K. (2024). On the magical power of writing: Form and function of early Buddhist textual amulets. *Journal of the International Association of Buddhist Studies*, 47, 71–103. https://doi.org/10.2143/JIABS.47.0.3294221

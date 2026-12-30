@@ -81,7 +81,7 @@ Based on the [TITUS digital text](https://meobtis.github.io/read/titus/cps/) of 
 
 ### About this translation
 
-Complete English translation of the [TITUS Sanskrit edition](https://meobtis.github.io/read/titus/cps/), covering both Varga E (the night of awakening through its three watches) and Vargas 1–21 (from the Brahmā deities’ verses through the sending out of the first sixty arhats). Produced with kavi; core Sanskrit technical terms are retained and glossed on first occurrence in each section, textual emendations are recorded in footnotes, and a four-line interlinear grammatical analysis is available.
+Complete English translation of the [TITUS Sanskrit edition](https://meobtis.github.io/read/titus/cps/), covering both Varga E (the night of awakening through its three watches) and Vargas 1–21 (from the Brahmā deities’ verses through the sending out of the first sixty arhats). Core Sanskrit technical terms are retained and glossed on first occurrence in each section, textual emendations are recorded in footnotes, and a four-line interlinear grammatical analysis is available.
 
 [^analayo2017]: Anālayo. (2017). *Dīrgha-āgama studies* (DILA Research Series 6). Dharma Drum Publishing Corporation. https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/dastudies.pdf
 [^hartmann2004]: Hartmann, J.-U. (2004). Contents and structure of the Dīrghāgama of the (Mūla-)Sarvāstivādins. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University*, 7, 119–137. https://epub.ub.uni-muenchen.de/21373/

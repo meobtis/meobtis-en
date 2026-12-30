@@ -50,7 +50,7 @@ Keyed by Klaus Wille from Nalinaksha Dutt's edition in *Gilgit Manuscripts*, vol
 
 ### About this translation
 
-Translated from the [GRETIL edition of Nalinaksha Dutt’s Gilgit Sanskrit text](https://meobtis.github.io/read/gretil/sa_ajitasenavyAkaraNa/). Produced with kavi; core Buddhist Sanskrit technical terms are retained in Sanskrit and glossed on first occurrence in each section, and a four-line interlinear grammatical analysis is available alongside the running English translation.
+Translated from the [GRETIL edition of Nalinaksha Dutt’s Gilgit Sanskrit text](https://meobtis.github.io/read/gretil/sa_ajitasenavyAkaraNa/). Core Buddhist Sanskrit technical terms are retained in Sanskrit and glossed on first occurrence in each section, and a four-line interlinear grammatical analysis is available alongside the running English translation.
 
 [^williams2009]: Williams, P. (2009). *Mahāyāna Buddhism: The doctrinal foundations* (2nd ed.). Routledge.
 [^hirabayashi2015]: Hirabayashi, J., Rasmussen, W. B., & Shomakhmadov, S. (2015). The *Ajitasenavyākaraṇa* from Central Asia and Gilgit. In S. Karashima & M. I. Vorobyova-Desyatovskaya (Eds.), *Buddhist manuscripts from Central Asia: The St. Petersburg Sanskrit fragments* (Vol. 1, pp. 85–143). Institute of Oriental Manuscripts of the Russian Academy of Sciences; International Research Institute for Advanced Buddhology, Soka University.

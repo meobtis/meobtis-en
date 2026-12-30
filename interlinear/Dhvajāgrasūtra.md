@@ -74,7 +74,7 @@ The text follows Ernst Waldschmidt's edition of a small Brāhmī scroll (Göttin
 
 ### About this translation
 
-Complete English translation of the [GRETIL edition of Ernst Waldschmidt’s small Brāhmī scroll](https://meobtis.github.io/read/gretil/sa_dhvajAgrasUtra/). Produced with kavi; core Sanskrit technical terms are retained and glossed on first occurrence, and a four-line interlinear grammatical analysis is available.
+Complete English translation of the [GRETIL edition of Ernst Waldschmidt’s small Brāhmī scroll](https://meobtis.github.io/read/gretil/sa_dhvajAgrasUtra/). Core Sanskrit technical terms are retained and glossed on first occurrence, and a four-line interlinear grammatical analysis is available.
 
 [^analayo2016]: Anālayo. (2016). *Ekottarika-āgama studies*. Dharma Drum Publishing Corporation. https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/ekottarikastudies.pdf
 [^skilling1992]: Skilling, P. (1992). The *rakṣā* literature of the Śrāvakayāna. *Journal of the Pali Text Society*, 16, 109–182. https://palitextsociety.org/wp-content/uploads/2022/01/JPTS_1992_XVI.pdf

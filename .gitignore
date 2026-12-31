@@ -9,3 +9,4 @@ AGENTS.md
 .gemini/
 *.sentinel
 .DS_Store
+work/

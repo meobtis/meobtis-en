@@ -163,7 +163,7 @@ Kāśyapa, these four qualities lead to great wisdom for a bodhisattva.
 3.2 katame catvāraḥ yaduta sagauravo bhavati dharme ca dharmabhāṇake ca |  
 *️⃣🤟🚹⨂①(katama) 🚹⨂①(catur) 🚹⨀⓪(yaduta) 🚹⨀①🆎(sa+gaurava) 🟢⨀🤟▶️(bhavati) 🚹⨀⑦(dharma) ⏏️(ca) 🚹⨀⑦🆎(dharma+bhāṇaka) ⏏️(ca)  
 which | four | namely | respectful | is | towards the Dharma | and | towards the Dharma reciter | and  
-Which four? Namely: he is respectful toward both the Dharma and the dharmabhāṇaka;
+Which four? Namely: he is respectful toward both the Dharma and the `dharmabhāṇaka` (Dharma reciter);
 
 3.3 yathāśrutāṃś ca dharmān yathāparyāptān parebhyo vistareṇa saṃprakāśayati |  
 🚹⨂②🆎(yathā+śruta) ⏏️(ca) 🚹⨂②(dharma) ⏏️(yathā) 🚹⨂②🔽(ta)🆎(na+paryāpta) *️⃣🤟🚹⨂④(para) 🚹⨀③(vistara) 🟢⨀🤟▶️(saṃprakāśayati)  
@@ -173,7 +173,7 @@ he extensively expounds to others the teachings as heard and as mastered,
 3.4 nirāmiṣeṇa cittena na pratikāṃkṣayati śravaṇaṃ lābhasatkāraślokaṃ bāhuśrutyena ca prajñāgamaṃ viditvā |  
 🚻⨀③(nirāmiṣa) 🚻⨀③(citta) ⏏️(na) 🟢⨀🤟▶️(pratikāṅkṣayati) 🚻⨀②(śravaṇa) 🚹⨀②🆎(lābha+sat+kāra+śloka) 🚻⨀③🆎(bāhu+śrutya) ⏏️(ca) 🚹⨀②🆎(prajñā+āgama) 🔽(tvā)(vindati)  
 with an unworldly | with a mind | not | expects | hearing | gain, honour and renown | through great learning | and | the advent of wisdom | having known  
-with a mind free from material desire, not expecting fame, gain, honour, or praise; knowing that the attainment of prajñā comes through extensive learning,
+with a mind free from material desire, not expecting fame, gain, honour, or praise; knowing that the attainment of `prajñā` (wisdom) comes through extensive learning,
 
 3.5 ādiptaśiraścailopamaḥ śrutaṃ paryeṣate śrutāś ca dharmān dhārayati |  
 ?(ādiptaśiraścailopamaḥ) 🚻⨀②(śruta) 🔵⨀🤟▶️(paryeṣate) 🚹⨀⑤🔽(ta)(śruta) ⏏️(ca) 🚹⨂②(dharma) 🟢⨀🤟▶️(dhārayati)  
@@ -282,7 +282,7 @@ Kāśyapa, for a bodhisattva endowed with four qualities,
 5.2 sarvāsu jātiṣu jātamātrasya bodhicittam āmukhībhavati na cāntarā muhyati yāvad bodhimaṇḍaniṣadanāt katamaiś caturbhiḥ yaduta jīvitahetor api saṃprajāna mṛṣāvādaṃ na bhāṣate |  
 *️⃣🤟🚺⨂⑦(sarva) 🚺⨂⑦(jāti) 🚹⨀⑥🆎(jāta+mātra) 🚻⨀①🆎(bodhi+citta) 🚻⨀①🆎(āmukha+bhavati) ⏏️(na) ⏏️(ca) ⏏️(antarā) 🟢⨀🤟▶️(muhyati) ⏏️(yāvat) 🚻⨀⑤🆎(bodhi+maṇḍa+niṣadana) *️⃣🤟🚹⨂③(katama) 🚹⨂③(catur) 🚹⨀⓪(yaduta) 🚹⨀⑤🆎(jīvita+hetu) ⏏️(api) 🚹⨀⓪(saṃprajāna) 🚹⨀②🆎(mṛṣā+vāda) ⏏️(na) 🔵⨀🤟▶️(bhāṣate)  
 in all | in births | of one just born | mind of awakening | becomes manifest | not | and | in the meantime | becomes deluded | until | from sitting on the seat of awakening | with which | with four | namely | for the primary cause of life | even | knowingly | false speech | not | speaks  
-the citta of bodhi manifests before him as soon as he is born in all jātis, and it does not become deluded in the meantime until he takes his seat at the terrace of bodhi. With which four? Namely: even for the sake of life, he does not knowingly speak falsehood,
+the `citta` (mind) of `bodhi` (awakening) manifests before him as soon as he is born in all `jātis` (births), and it does not become deluded in the meantime until he takes his seat at the terrace of bodhi. With which four? Namely: even for the sake of life, he does not knowingly speak falsehood,
 
 5.3 antamaśa hāsyaprekṣyam api |  
 🚹⨀①🆎(anta+maśa) 🚻⨀②🔽(ya)🆎(hāsya+prekṣya) ⏏️(api)  
@@ -292,7 +292,7 @@ not even to the slightest degree in jest;
 5.4 adhyāśayena ca sarvasatvānām antike tiṣṭhaty apagatamāyāśāṭhyatayā |  
 🚹⨀③(adhyāśaya) ⏏️(ca) 🚹⨂⑥🆎(sarva+sattva) ⏏️(antike) 🟢⨀🤟▶️(tiṣṭhati) 🚺⨀③🔽(tā)🆎(apagata+māyā+śāṭhya)  
 with sincere intent | and | of all beings | towards | stands | by being free of deceit and guile  
-he stands in the presence of all sattvas with sincere intention, free from deceit and craftiness;
+he stands in the presence of all `sattvas` (beings) with sincere intention, free from deceit and craftiness;
 
 5.5 sarvabodhisatveṣu ca śāstṛsaṃjñām utpādayati |  
 🚹⨂⑦🆎(sarva+bodhisattva) ⏏️(ca) 🚺⨀②🆎(śāstṛ+saṃjñā) 🟢⨀🤟▶️(utpādayati)  
@@ -307,7 +307,7 @@ and spreads their praise in the four directions;
 5.7 yāś ca satvān paripācayati tān sarvān uttarasyāṃ samyaksambodhau samādāpayati ....  
 *️⃣🤟🚺⨂①(yad) ⏏️(ca) 🚹⨂②(sattva) 🟢⨀🤟▶️(paripācayati) *️⃣🤟🚹⨂②(tad) *️⃣🤟🚹⨂②(sarva) *️⃣🤟🚺⨀⑦(uttara) 🚺⨀⑦🆎(samyak+sambodhi) 🟢⨀🤟▶️(samādāpayati)  
 whom | and | beings | matures | them | all | in superior | in perfect awakening | establishes  
-and whichever sattvas he matures, he encourages them all in higher samyaksaṃbodhi...
+and whichever sattvas he matures, he encourages them all in higher `samyaksaṃbodhi` (perfect awakening)...
 
 5.8 prādeśikayānaspṛhaṇatayā |  
 🚺⨀③🔽(tā)🆎(prādeśika+yāna+spṛhaṇa)  
@@ -369,7 +369,7 @@ Arrogant, he seeks things of the `loka` (world), and engages with households for
 6.7 tasmād dhi paṇḍita bodhisatvo dūrān vijahyāc caturo pi dharmān imā niṣevanta sudūri bodhaye nabhaṃ va bhūmīya sudūradūre ||  
 ⏏️(tasmāt) 🚺⨀⓪(dhī) 🚹⨀①(paṇḍita) 🚹⨀①(bodhisattva) ⏏️(dūrāt) 🟢⨀🤟⏯(vijahāti) 🚹⨂②(catur) 🚹⨀⑦(p) 🚹⨂②(dharma) *️⃣🤟🚺⨂①(idam) 🔵⨂🤟▶️(niṣevate) ?(sudūri) 🚺⨀④(bodhi) 🚹⨀②(nabha) *️⃣🤘⚧⨂②(yuṣmad) 🚺⨀⑤(bhūmi) 🚻⨀⑦🆎(sudūra+dūra)  
 therefore | indeed | wise | bodhisattva | from afar | should abandon | four | even | qualities | these | practising | very far | from awakening | the sky | like | from the earth | very far away  
-Therefore, indeed, a wise bodhisattva should abandon all four qualities from afar. One who cultivates these is very far from bodhi, as the sky is very far indeed from the earth.
+Therefore, indeed, a wise bodhisattva should abandon all four qualities from afar. One who cultivates these is very far from `bodhi` (awakening), as the sky is very far indeed from the earth.
 
 ## §6
 
@@ -391,7 +391,7 @@ namely the pursuit of the six perfections and the bodhisattva canon; he is like 
 7.4 sarvamithyājīvaparivarjitaḥ āryavaṃśasaṃtuṣṭaḥ nāpatāyā cāpatyā na parāṃś codayati |  
 🚹⨀①🆎(sarva+mithyā+jīva+parivarjita) 🚹⨀①🔽(ta)🆎(ārya+vaṃśa+saṃtuṣṭa) ⏏️(na) 🚺⨀⑥🔽(tā)(apatā) ⏏️(ca) 🚺⨀⑥🆎(na+pati) ⏏️(na) *️⃣🤟🚹⨂②(para) 🟢⨀🤟▶️(codayati)  
 free from all wrong livelihood | contented with the lineage of the liberated | not | of an offence | and | of an offence | not | others | accuses  
-free from all wrong livelihood, and content with the lineage of the āryas; he does not reproach others for a non-offence or an offence,
+free from all wrong livelihood, and content with the lineage of the `āryas` (liberated ones); he does not reproach others for a non-offence or an offence,
 
 7.5 na ca doṣāntaraskhalitagaveṣī bhavati |  
 ⏏️(na) ⏏️(ca) 🚺⨂①🆎(doṣa+antara+skhalita+gu) 🚹⨁①(īṣi) 🟢⨀🤟▶️(bhavati)  
@@ -406,7 +406,7 @@ and regarding those matters which his understanding does not fathom, making the 
 7.7 tathāgata eva jānāti nāhaṃ jāne anantā buddhabodhir nānādhimuktikānāṃ satvānāṃ yathādhimuktikatayā dharmadeśanā pravartate |  
 🚹⨀①(tathāgata) ⏏️(eva) 🟢⨀🤟▶️(jānāti) 🚹⨀②(nāha) 🟢⨀👆▶️(jānāti) 🚺⨀①🆎(na+anta) 🚺⨀①🆎(buddha+bodhi) 🚻⨂⑥🆎(nāna+adhimuktika) 🚹⨂⑥(sattva) ⏏️(yathā) 🚺⨀③🆎(adhimukti+kata) 🚺⨀①🆎(dharma+deśanā) 🔵⨀🤟▶️(pravartate)  
 Tathāgata | alone | knows | not I | know | boundless | awakening of a Buddha | of diverse inclinations | of beings | according to | by inclination | teaching of the Dharma | proceeds  
-"The Tathāgata indeed knows; I do not know. Boundless is the bodhi of a Buddha, and the teaching of the Dharma proceeds in accordance with the dispositions of sattvas of varied dispositions."
+"The Tathāgata indeed knows; I do not know. Boundless is the `bodhi` (awakening) of a Buddha, and the teaching of the Dharma proceeds in accordance with the dispositions of `sattvas` (beings) of varied dispositions."
 
 7.8 ebhiḥ kāśyapa caturbhir dharmaiḥ samanvāgato bodhisatvaḥ aparihāṇadharmo bhavati viśeṣagāmitāyai |  
 *️⃣🤟🚹⨂③(idam) 🚻⨀⓪(kāśyapa) 🚹⨂③(catur) 🚹⨂③(dharma) 🚹⨀①🔽(ta)(samanvāgata) 🚹⨀①(bodhisattva) 🚹⨀①🆎(na+parihāṇa+dharma) 🟢⨀🤟▶️(bhavati) 🚺⨀④🆎(viśeṣa+ga+amitā)  
@@ -426,7 +426,7 @@ He is always engaged in the `pāramitā` (perfections), in skill in means, and i
 7.11 nirmānatāyāś ca śvacittasādṛśo sarve ca satveṣu nirmānataḥ sevati tuṣṭaś ca lābhena sa dhārmikena ājivaśuddho sthita āryavaṃśe |  
 🚺⨀⑤🔽(tā)(nirmānatā) ⏏️(ca) 🚹⨀①🆎(śvan+citta+sādṛśa) *️⃣🤟🚹⨀⑦(sarva) ⏏️(ca) 🚹⨂⑦(sattva) ⏏️(nirmānatas) 🔵⨀🤟▶️(sevate) 🚹⨀①🔽(ta)(tuṣṭa) ⏏️(ca) 🚹⨀③(lābha) *️⃣🤟🚹⨀①(tad) 🚹⨀③(dhārmika) 🚹⨀⓪🆎(āji+vas+uddhṛ) 🚹⨀①🔽(ta)(sthita) 🚹⨀⑦🆎(ārya+vaṃśa)  
 through freedom from pride | and | like the mind of a dog | all | and | towards beings | without pride | serves | content | and | with gain | he | righteous | pure in livelihood | established | in the lineage of the liberated  
-Through freedom from conceit he is like the citta of a dog, and without conceit he serves all sattvas. Content with righteous gain, pure in livelihood, he stands firm in the lineage of the āryas.
+Through freedom from conceit he is like the `citta` (mind) of a dog, and without conceit he serves all sattvas. Content with righteous gain, pure in livelihood, he stands firm in the lineage of the āryas.
 
 7.12 paraṃ ca nāpattiṣu codayanto skhalitaṃ pareṣāṃ na gaveṣamāṇo 2 na gāhate yatra ca buddhir asya tathāgataṃ sākṣikaroti tatra |  
 *️⃣🤟🚹⨀②(para) ⏏️(ca) ⏏️(na) 🚺⨂⑦🆎(na+patti) 🚹⨂①🔽(at)(codayat) 🚻⨀②🔽(ta)(skhalita) *️⃣🤟🚹⨂⑥(para) ⏏️(na) 🚹⨀①🆎(gaveṣa+māna) ⏏️(na) 🔵⨀🤟▶️(gāhate) ⏏️(yatra) ⏏️(ca) 🚺⨀①(buddhi) *️⃣🤟🚹⨀⑥(idam) 🚹⨀②(tathāgata) *️⃣🤟🚹⨀①(tad) 🚻⨀①🆎(akṣi+kara+ūti) ⏏️(tatra)  
@@ -443,7 +443,7 @@ not I | know | the Jina | knows | boundless | awakening | by the Sugata | spoken
 8.1 catvāra ime kāśyapa kuṭilāś cittotpādās tena bodhisatvena parivarjitavyāḥ katame catvāra yaduta kāṃkṣā vimatir vicikitsā sarvabuddhadharmeṣu |  
 🚹⨂①(catur) *️⃣🤟🚹⨂①(idam) 🚻⨀⓪(kāśyapa) 🚹⨂①(kuṭila) 🚹⨂①🆎(citta+utpāda) *️⃣🤟🚹⨀③(tad) 🚹⨀③(bodhisattva) 🚹⨂①🔽(tavya)(parivarjitavya) *️⃣🤟🚹⨂①(katama) 🚹⨂①(catur) 🚹⨀⓪(yaduta) 🚺⨀①(kāṅkṣā) 🚺⨀①(vimati) 🚺⨀①(vicikitsā) 🚹⨂⑦🆎(sarva+buddha+dharma)  
 four | these | Kāśyapa | crooked | arisings of mind | that | by the bodhisattva | to be avoided | which | four | namely | doubt | perplexity | uncertainty | in all qualities of the Buddha  
-Kāśyapa, these four are crooked `utpāda` (arisings) of citta; therefore they are to be avoided by a bodhisattva. Which four? Namely: doubt, perplexity, and hesitation regarding all qualities of a Buddha;
+Kāśyapa, these four are crooked `utpāda` (arisings) of `citta` (mind); therefore they are to be avoided by a bodhisattva. Which four? Namely: doubt, perplexity, and hesitation regarding all qualities of a Buddha;
 
 8.2 mānamadamrakṣakrodhavyāpādāḥ sarvasatveṣu irṣyāmātsaryaṃ paralābheṣu avarṇāyaśokīrtiśabdaślokaniścāraṇatayā bodhisatveṣu ime kāśyapa catvāraḥ kuṭilāś cittotpādās tena bodhisatvena parivarjitavyāḥ tatredam ucyate 7 ||  
 🚹⨂①🆎(māna+mada+mrakṣa+krodha+vyāpāda) 🚻⨀①🆎(sarva+satvan) *️⃣🤟🚹⨂⑦(idam) 🚺⨀①(irṣyā) 🚻⨀①🆎(na+mātsarya) 🚹⨂⑦🆎(para+lābha) 🚺⨀③🔽(tā)🆎(na+varṇa+na+yaśas+kīrti+śabda+śloka+niś+cāraṇa) 🚹⨂⑦(bodhisattva) *️⃣🤟🚹⨂①(idam) 🚻⨀⓪(kāśyapa) 🚹⨂①(catur) 🚹⨂①(kuṭila) 🚹⨂①🆎(citta+utpāda) *️⃣🤟🚹⨀③(tad) 🚹⨀③(bodhisattva) 🚹⨂①🔽(tavya)(parivarjitavya) ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -453,7 +453,7 @@ conceit, intoxication, hypocrisy, anger, and ill will toward all beings; envy an
 8.3 dharmeṣu kāṃkṣāṃ vimatiṃ ca kurvati satveṣu mānaṃ mada krodhaṃ sevati |  
 🚹⨂⑦(dharma) 🚺⨀②(kāṅkṣā) 🚺⨀②(vimati) ⏏️(ca) 🔵⨂🤟▶️(karoti) 🚹⨂⑦(sattva) 🚹⨀②(māna) 🚹⨀①(mada) 🚹⨀②(krodha) 🔵⨀🤟▶️(sevate)  
 regarding the teachings | doubt | perplexity | and | makes | towards beings | pride | intoxication | anger | indulges in  
-He harbours doubt and perplexity regarding the teachings, and indulges in conceit, intoxication, and anger toward sattvas.
+He harbours doubt and perplexity regarding the teachings, and indulges in conceit, intoxication, and anger toward `sattvas` (beings).
 
 8.4 mātsaryam irṣyā paralābha kurvate jine prasādaṃ ca na karoti kudācana akīrty avarṇam ayaśaṃ ca cārayī so bodhisatveṣu sadā avidvān catvāri cittā kuṭilā vivarjayet syāt satvapakṣaṃ sada bodhisatvaḥ 2 ||  
 🚻⨀②(mātsarya) 🚺⨀①(irṣyā) 🚹⨀①🆎(para+lābha) 🔵⨂🤟▶️(karoti) 🚹⨀⑦(jina) 🚹⨀②(prasāda) ⏏️(ca) ⏏️(na) 🟢⨀🤟▶️(karoti) ?(kudācana) 🔴⨀🤟⏮(kīrtyate) 🚹⨀②🆎(na+varṇa) 🚻⨀②🆎(na+yaśa) ⏏️(ca) 🚹⨀①(cārayin) *️⃣🤟🚹⨀①(tad) 🚹⨂⑦(bodhisattva) ⏏️(sadā) 🚹⨀①🔽(at)🆎(na+vidvas) 🚻⨂②(catur) 🚺⨂②🔽(ta)(citta) 🚺⨂②(kuṭila) 🟢⨀🤟⏯(vivarjayati) 🟢⨀🤟⏯(asti) 🚻⨀①🆎(sattva+pakṣa) 🚻⨀⓪(sada) 🚹⨀①(bodhisattva)  
@@ -515,7 +515,7 @@ Concerning this, it is said:
 9.11 āpattim āpanna na cchādayanti kathenti vivaranti ca eti doṣān dhanarājyaheto na ca jīvitārthaṃ mṛṣā vadante vidadhīya saṃjñām ākrośanākutsanapaṃsanāsu vadheṣu bandheṣv avarodhaneṣu |  
 🚺⨀②(āpatti) 🚹⨀①🔽(ta)(āpanna) ⏏️(na) 🟢⨂🤟▶️(śātayati) 🚻⨀①🆎(kathā+inti) 🟢⨂🤟▶️(vivarati) ⏏️(ca) 🟢⨀🤟▶️(eti) 🚹⨂②(doṣa) 🚹⨀⓪🆎(dhana+rāji+na+hetu) ⏏️(na) ⏏️(ca) 🚻⨀②🆎(jīvita+artha) ⏏️(mṛṣā) 🔵⨂🤟▶️(vadati) 🟢⨀👆⏯(vidadhāti) 🚺⨀②(saṃjñā) ?(ākrośanākutsanapaṃsanāsu) 🚹⨂⑦(vadha) 🚹⨂⑦(bandha) 🚻⨂⑦(avarodhana)  
 offence | having fallen into | not | conceal | declare | uncover | and | these | faults | for the primary cause of wealth and kingdom | not | and | for the sake of life | falsely | speak | having formed | apperception | in abuse, censuring, and disparaging | in killings | in bindings | in imprisonments  
-Having committed an offence, they do not conceal it; they declare and disclose those faults. Neither for the sake of wealth or kingdom, nor for the sake of life, do they speak falsehood with deliberate saṃjñā. Amid abuse, censuring, and disparaging, amid killings, bindings, and confinements,
+Having committed an offence, they do not conceal it; they declare and disclose those faults. Neither for the sake of wealth or kingdom, nor for the sake of life, do they speak falsehood with deliberate `saṃjñā` (apperception). Amid abuse, censuring, and disparaging, amid killings, bindings, and confinements,
 
 9.12 ātmāparādhī na pareṣu kupyate karmasvako nānuśayaṃ vahanto |  
 🚹⨀①🆎(ātma+aparādhin) ⏏️(na) *️⃣🤟🚹⨂⑦(para) 🔵⨀🤟▶️(kupyate) 🚹⨀①(karmasvaka) ⏏️(na) 🚹⨀②(anuśaya) 🚹⨂①🔽(at)(vahat)  
@@ -525,7 +525,7 @@ holding himself at fault he does not grow angry with others, owning his own acti
 9.13 2 sa śraddadhāti sugatāna bodhiṃ śraddhāsthito āśayi śuddhi yukto ṛjukalakṣaṇā hy eti jinena proktā varāgrasatvena niṣevitavyāḥ 3 ||  
 *️⃣🤟🚹⨀①(tad) 🟢⨀🤟▶️(śraddadhāti) 🚹⨂⑥(sugata) 🚺⨀②(bodhi) 🚹⨀①🔽(ta)🆎(śraddhā+sthita) 🟢⨀👆↩️(āśete) 🚺⨀⓪(śuddhi) 🚹⨀①🔽(ta)(yukta) 🚹⨂①🆎(ṛjuka+lakṣaṇa) ⏏️(hi) 🟢⨀🤟▶️(eti) 🚹⨀③(jina) 🚹⨂①🔽(ta)(prokta) 🚹⨀③🆎(vara+agra+sattva) 🚹⨂①🔽(tavya)(niṣevitavya)  
 he | has confidence in | of the Sugata | awakening | standing in confidence | in intention | with purity | endowed | characteristics of straightforwardness | indeed | these | by the Jina | proclaimed | by the best and foremost being | to be practised  
-Established in śraddhā and endowed with purity of intention, he has śraddhā in the bodhi of the Sugatas. Indeed, these straightforward lakṣaṇas have been declared by the Jina, and are to be cultivated by the foremost and best being.
+Established in śraddhā and endowed with purity of intention, he has śraddhā in the `bodhi` (awakening) of the Sugatas. Indeed, these straightforward lakṣaṇas have been declared by the Jina, and are to be cultivated by the foremost and best being.
 
 ## §9
 
@@ -547,7 +547,7 @@ and does not attend upon ācāryas and upādhyāyas;
 10.4 śraddhādeyaṃ vinipātayati cyutapratijñaś ca śraddhādeyaṃ paribhuṃkte |  
 🚻⨀②🆎(śraddhā+deya) 🟢⨀🤟▶️(vinipātayati) 🚹⨀⑤🆎(cyuta+pratijan) ⏏️(ca) 🚻⨀②🆎(śraddhā+deya) 🔵⨀🤟▶️(paribhunakti)  
 gift of confidence | ruins | fallen from his vow | and | gift of confidence | partakes of  
-one squanders what is given in śraddhā and, having fallen from his vow, consumes what is given in śraddhā;
+one squanders what is given in `śraddhā` (confidence) and, having fallen from his vow, consumes what is given in śraddhā;
 
 10.5 dāntājāneyaprāptāś ca bodhisatvāṃ dṛṣṭvā agauravo bhavati mānagrāhī |  
 🚹⨂①🔽(ta)🆎(dānta+ājāneya+prāpta) ⏏️(ca) 🚺⨀②(bodhisattva) 🔽(tvā)(paśyati) 🚹⨀①🆎(na+gaurava) 🟢⨀🤟▶️(bhavati) 🚹⨀①🆎(māna+grāhin)  
@@ -567,7 +567,7 @@ Because of learning he dwells in arrogance, and being arrogant he does not follo
 10.8 so uddhato sevati sarvadharmān śuśrūṣate na ca āryāṃ kathaṃcit cyutapratijño paribhuṃjate sadā śraddhāya dinnāni subhojanāni |  
 *️⃣🤟🚹⨀①(tad) 🚹⨀①🔽(ta)(uddhata) 🔵⨀🤟▶️(sevate) 🚹⨂②🆎(sarva+dharma) 🔵⨀🤟▶️(śuśrūṣate) ⏏️(na) ⏏️(ca) 🚺⨀②(ārya) ⏏️(kathaṃcit) 🚹⨀⑤🆎(cyuta+pratijan) 🔵⨂🤟▶️(paribhunakti) ⏏️(sadā) 🚹⨀④(śraddha) 🚻⨂②(dinna) 🚻⨂②(subhojana)  
 he | haughty | pursues | all teachings | attends upon | not | and | the ārya | at all | fallen from his vow | partakes of | always | out of confidence | given | fine foods  
-Arrogant, he cultivates all observances, and does not attend upon the āryas in any way. Fallen from his vow, he always consumes fine food given in confidence.
+Arrogant, he cultivates all observances, and does not attend upon the `āryas` (liberated ones) in any way. Fallen from his vow, he always consumes fine food given in confidence.
 
 10.9 ājanyaprāptān api bodhisatvān paśyitva no gauravatā karoti |  
 🟢⨀🤟⏮(ājāyate) 🚹⨂②🔽(ta)🆎(na+prāpta) ⏏️(api) 🚹⨂②(bodhisattva) 🚺⨀⑦(paś) 🔽(tvā)(ite) ⏏️(no) 🚺⨀①🆎(gaura+vata) 🟢⨀🤟▶️(karoti)  
@@ -636,7 +636,7 @@ Kāśyapa, these four are failings of a bodhisattva.
 12.2 katamāni catvāri aparipāciteṣu satveṣu viśvāso bodhisatvasya skhalitaṃ |  
 *️⃣🤟🚻⨂①(katama) 🚻⨂①(catur) 🚹⨀①🆎(na+paripācita) *️⃣🤟🚹⨂⑦(idam) 🚹⨂⑦(sattva) *️⃣🤟🚺⨀①(viśva) 🚹⨀①(āsa) 🚹⨀⑥(bodhisattva) 🚻⨀①🔽(ta)(skhalita)  
 which | four | unripened | these | in beings | trust | abiding | of a bodhisattva | stumble  
-Which four? Confiding in unmatured sattvas is a failing of a bodhisattva.
+Which four? Confiding in unmatured `sattvas` (beings) is a failing of a bodhisattva.
 
 12.3 abhājanībhūteṣu satveṣūdārabuddhadharmasaṃprakāśanatā bodhisatvasya skhalitaṃ |  
 🚺⨀⓪🆎(na+bhājana) 🚹⨀①(ibha) ⏏️(uta) *️⃣🤟🚹⨂⑦(idam) 🚺⨀①🔽(tā)🆎(sa+tva+iṣu+udāra+buddha+dharma+samprakāśana) 🚹⨀⑥(bodhisattva) 🚻⨀①🔽(ta)(skhalita)  
@@ -676,7 +676,7 @@ To those of lofty qualities, that bodhisattva should never expound the inferior 
 12.10 samyaksthitāṃ śīlaguṇopapetān kalyāṇadharmā na vimānayeta |  
 🚺⨀②🔽(ta)🆎(samyak+sthita) 🚹⨂②🆎(śīla+guṇa+upapeta) 🚺⨂②🆎(kalyāṇa+dharman) ⏏️(na) 🟢⨀🤟⏯(vimānayati)  
 properly established | endowed with qualities of virtue | of wholesome qualities | not | should disrespect  
-He should not disrespect those who stand properly, endowed with the qualities of śīla and of wholesome qualities.
+He should not disrespect those who stand properly, endowed with the qualities of `śīla` (virtue) and of wholesome qualities.
 
 12.11 duḥśīlasatvā na parigraheyā pāpaṃ ca dharmaṃ parivarjayeta |  
 🚺⨂②🆎(duḥśīla+sattva) ⏏️(na) 🚹⨀①🔽(ta)🆎(parigrah+eta) 🚹⨀②(pāpa) ⏏️(ca) 🚹⨀②(dharma) 🟢⨀🤟⏯(parivarjayati)  
@@ -686,7 +686,7 @@ He should not embrace sattvas of bad virtue, and should avoid evil qualities.
 12.12 skhalitāni catvāri imāni jñātvā vivarjayed dūrata bodhisatvaḥ imā niṣevantu na bodhi buddhyate tasmād vivarjed imi dharma paṇḍitaḥ 3 ||  
 🚻⨂②🔽(ta)(skhalita) 🚻⨂②(catur) 🚻⨂②(ima) 🔽(tvā)(jānāti) 🟢⨀🤟⏯(vivarjayati) ⏏️(dūratas) 🚹⨀①(bodhisattva) *️⃣🤟🚺⨂②(idam) 🚹⨂①🆎(nisa+īvat) ⏏️(na) 🚺⨀⓪(bodhi) 🚻⨀①🆎(buddhi+anti) ⏏️(tasmāt) 🟢⨀🤟⏯(vivarjati) ?(imi) 🚹⨀①(dharma) 🚹⨀①(paṇḍita)  
 stumbles | four | these | having known | should avoid | from afar | the bodhisattva | these | practising | not | awakening | awakens to | therefore | should avoid | these | qualities | the wise one  
-Knowing these four failings, a bodhisattva should avoid them from afar. Cultivating these, one does not awaken to bodhi; therefore a wise one should avoid these qualities.
+Knowing these four failings, a bodhisattva should avoid them from afar. Cultivating these, one does not awaken to `bodhi` (awakening); therefore a wise one should avoid these qualities.
 
 ## §12
 
@@ -713,7 +713,7 @@ Kāśyapa, these four are the mārgas of a bodhisattva. Concerning this, it is s
 13.5 samacitta satveṣu bhaveta nityaṃ samādapeyā-d-iha buddhayāne |  
 🚹⨀①🆎(sama+citta) 🚹⨂⑦(sattva) 🟢⨂🤘⏯(bhavati) ⏏️(nityam) ?(samādapeyā) ⏏️(iha) 🚻⨀⑦🆎(buddha+yāna)  
 even of mind | towards beings | should be | always | should encourage | here | in the vehicle of the Buddha  
-One should always be of even citta toward sattvas, and encourage them here in the Buddha-vehicle.
+One should always be of even `citta` (mind) toward `sattvas` (beings), and encourage them here in the Buddha-vehicle.
 
 13.6 dharmaṃ ca deśeta jinapraśastaṃ sarveṣu satveṣu prasannacitto |  
 🚹⨀②(dharma) ⏏️(ca) 🚹⨀③(deś) ⏏️(itas) 🚹⨀②🔽(ta)🆎(jina+praśasta) *️⃣🤟🚹⨂⑦(sarva) 🚹⨂⑦(sattva) 🚹⨀①🆎(prasanna+citta)  
@@ -745,7 +745,7 @@ Which four?
 14.3 śrāvakayānīyo bhikṣu ātmahitāya pratipannaḥ pratyekabuddhayānīyo 'lpārtho 'lpakṛtyaḥ lokāyatiko vicitramantrapratibhānaḥ yaṃ ca pudgalaṃ sevamāna tato lokāmiṣasaṃgraho bhavati na dharmasaṃgrahaḥ ime kāśyapa catvāro bodhisatvasya kumitrāṇi kusahāyās te bodhisatvena parivarjayitavyāḥ tatredam ucyate ||  
 🚹⨀①🔽(anīya)🆎(śrāvaka+yānīya) 🚻⨀①(bhikṣu) 🚻⨀④(ātmahita) 🚹⨀①🔽(ta)(pratipanna) 🚹⨀①🔽(anīya)🆎(pratyeka+buddha+yānīya) 🚹⨀①(alpārtha) 🚹⨀①🔽(ya)🆎(alpa+kṛtya) 🚹⨀①(lokāyatika) 🚹⨀①🆎(vicitra+mantra+pratibhāna) *️⃣🤟🚹⨀②(yad) ⏏️(ca) 🚹⨀②(pudgala) 🚹⨀①🔽(māna)(sevamāna) ⏏️(tatas) 🚹⨀①🆎(loka+āmiṣa+saṃgraha) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①🆎(dharma+saṃgraha) *️⃣🤟🚹⨂①(idam) 🚻⨀⓪(kāśyapa) 🚹⨂①(catur) 🚹⨀⑥(bodhisattva) 🚻⨂①(kumitra) 🚹⨂①(kusahāya) *️⃣🤟🚹⨂①(tad) 🚹⨀③(bodhisattva) 🚹⨂①🔽(tavya)(parivarjayitavya) ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
 follower of the disciple vehicle | bhikṣu | for the benefit of self | engaged | follower of the solitary Buddha vehicle | having few aims | having few duties | materialist | eloquent in varied incantations | whom | and | person | attending | from that | acquisition of material goods of the world | comes to be | not | acquisition of Dharma | these | Kāśyapa | four | of a bodhisattva | bad friends | bad companions | they | by a bodhisattva | to be avoided | therein | this | is said  
-A bhikṣu of the śrāvaka vehicle who strives for his own welfare; one of the pratyekabuddha vehicle who has few aims and few duties; a materialist eloquent in varied mantras; and whatever pudgala by serving whom there comes acquisition of the material goods of the loka and not acquisition of the Dharma. Kāśyapa, these four are bad friends and bad companions of a bodhisattva; they are to be avoided by a bodhisattva. Concerning this, it is said:
+A bhikṣu of the śrāvaka vehicle who strives for his own welfare; one of the pratyekabuddha vehicle who has few aims and few duties; a materialist eloquent in varied `mantras` (incantations); and whatever `pudgala` (person) by serving whom there comes acquisition of the material goods of the `loka` (world) and not acquisition of the Dharma. Kāśyapa, these four are bad friends and bad companions of a bodhisattva; they are to be avoided by a bodhisattva. Concerning this, it is said:
 
 14.4 ye śrāvakā ātmahitāya yuktā yogaṃ ca ye pravrajitāś caranti |  
 *️⃣🤟🚹⨂①(yad) 🚹⨂①(śrāvaka) 🚻⨀④(ātmahita) 🚹⨂①🔽(ta)(yukta) 🚹⨀②(yoga) ⏏️(ca) *️⃣🤟🚹⨂①(yad) 🚹⨂①🔽(ta)(pravrajita) 🟢⨂🤟▶️(carati)  
@@ -777,7 +777,7 @@ These are declared by the Jina to be bad friends and bad companions, to be avoid
 15.1 catvāra ime kāśyapa bodhisatvasya bhūtakalyāṇamitrāṇi |  
 🚹⨂①(catur) *️⃣🤟🚹⨂①(idam) 🚻⨀⓪(kāśyapa) 🚹⨀⑥(bodhisattva) 🚻⨂①🆎(bhūta+kalyāṇa+mitra)  
 four | these | Kāśyapa | of a bodhisattva | true spiritual friends  
-Kāśyapa, these four are the true kalyāṇamitras of a bodhisattva.
+Kāśyapa, these four are the true `kalyāṇamitras` (spiritual friends) of a bodhisattva.
 
 15.2 katamāni catvāri |  
 *️⃣🤟🚻⨂①(katama) 🚻⨂①(catur)  
@@ -787,7 +787,7 @@ Which four?
 15.3 yācanako bodhisatvasya bhūtakalyāṇamitraṃ bodhimārgopastaṃbhāya saṃvartate dharmabhāṇako bodhisatvasya bhūtakalyāṇamitraṃ śrutaprajñopastaṃbhāya saṃvartate |  
 🚹⨀①(yācanaka) 🚹⨀⑥(bodhisattva) 🚻⨀①🆎(bhūta+kalyāṇa+mitra) 🚹⨀④🆎(bodhi+mārga+upastambha) 🔵⨀🤟▶️(saṃvartate) 🚹⨀①🆎(dharma+bhāṇaka) 🚹⨀⑥(bodhisattva) 🚻⨀①🆎(bhūta+kalyāṇa+mitra) 🚹⨀④🆎(śruta+prajñā+upastambha) 🔵⨀🤟▶️(saṃvartate)  
 beggar | of a bodhisattva | true spiritual friend | for the support of the path of awakening | conduces | Dharma reciter | of a bodhisattva | true spiritual friend | for the support of learning and wisdom | conduces  
-A supplicant is a true kalyāṇamitra of a bodhisattva, conducing to the support of the mārga of bodhi. A dharmabhāṇaka is a true kalyāṇamitra of a bodhisattva, conducing to the support of learning and prajñā.
+A supplicant is a true kalyāṇamitra of a bodhisattva, conducing to the support of the `mārga` (path) of `bodhi` (awakening). A `dharmabhāṇaka` (Dharma reciter) is a true kalyāṇamitra of a bodhisattva, conducing to the support of learning and `prajñā` (wisdom).
 
 15.4 pravrajyāsamādapako bodhisatvasya bhūtakalyāṇamitra sarvakuśalamūlopastaṃbhāya saṃvartate |  
 🚹⨀①🆎(pravrajyā+sa+māda+paka) 🚹⨀⑥(bodhisattva) 🚹⨀①🆎(bhūta+kalyāṇa+mitra) 🚹⨀④🆎(sarva+kuśala+mūla+upastambha) 🔵⨀🤟▶️(saṃvartate)  
@@ -839,7 +839,7 @@ Kāśyapa, these four are counterfeit bodhisattvas. Which four?
 16.2 lābhasatkārārthiko bhavati na dharmārthikaḥ kīrtiśabdaślokārthiko bhavati na guṇārthikaḥ ātmasukhārthiko bhavati na satvaduḥkhāpanayanārthikaḥ parṣadgaṇārthiko bhavati na vivekārthikaḥ ime kāśyapa catvāro bodhisatvapratirūpakāḥ tatredam ucyate 14 ||  
 🚹⨀①🆎(lābha+sat+kāra+arthika) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①(dharmārthika) 🚹⨀①🆎(kīrti+śabda+śloka+arthika) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①🆎(guṇa+arthika) 🚹⨀①🆎(ātmasukha+arthika) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①🆎(sattva+duḥkha+apanayana+arthika) 🚹⨀①🆎(parṣad+gaṇa+arthika) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①🆎(viveka+arthika) *️⃣🤟🚹⨂①(idam) 🚻⨀⓪(kāśyapa) 🚹⨂①(catur) 🚹⨂①🆎(bodhi+sattva+pratirūpaka) ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
 seeker of gain and honour | is | not | seeker of Dharma | seeker of fame, renown, and praise | is | not | seeker of virtues | seeker of happiness of self | is | not | seeker of the removal of the dissatisfaction of beings | seeker of assemblies and crowds | is | not | seeker of seclusion | these | Kāśyapa | four | counterfeit bodhisattvas | therein | this | is said  
-One seeks gain and honour, not the Dharma; one seeks fame, renown, and praise, not good qualities; one seeks his own happiness, not the removal of the `duḥkha` (dissatisfaction) of sattvas; and one seeks assemblies and crowds, not solitude. Kāśyapa, these four are counterfeit bodhisattvas. Concerning this, it is said:
+One seeks gain and honour, not the Dharma; one seeks fame, renown, and praise, not good qualities; one seeks his own happiness, not the removal of the `duḥkha` (dissatisfaction) of `sattvas` (beings); and one seeks assemblies and crowds, not solitude. Kāśyapa, these four are counterfeit bodhisattvas. Concerning this, it is said:
 
 16.3 lābhārthiko bhavati na dharmakāmo kīrtyarthiko nn' eva guṇebhir arthikaḥ na satvaduḥkhāpanayena cārthiko yo cātmano nitya sukhena cārthikaḥ parṣadgaṇārthī na vivekakāmo sukhe prasakto na guṇeṣu sakto |  
 🚹⨀①🆎(lābha+arthika) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚹⨀①🆎(dharma+kāma) 🚹⨀①🆎(kīrti+arthika) 🚹⨀①(m) ⏏️(eva) 🚻⨂③🆎(guṇa+e) 🚹⨀①(arthika) ⏏️(na) 🚺⨀①🆎(sattva+duḥkha) 🚹⨀③🔽(ya)(āpanaya) ⏏️(ca) 🚹⨀①(arthika) *️⃣🤟🚹⨀①(yad) ⏏️(ca) 🚹⨀⑥(ātman) 🚹⨀①(nitya) 🚻⨀③(sukha) ⏏️(ca) 🚹⨀①(arthika) 🚹⨀①🆎(parṣad+gaṇa+arthin) ⏏️(na) 🚹⨀①🆎(viveka+kāma) 🚻⨀⑦(sukha) 🚹⨀①🔽(ta)(prasakta) ⏏️(na) 🚹⨂⑦(guṇa) 🚹⨀①🔽(ta)(sakta)  
@@ -871,7 +871,7 @@ yet has confidence in the ripening of action;
 17.4 nairātmyaṃ cāsya kṣamate sarvasatveṣu mahākaruṇā nirvāṇagataś cāsyāśayaḥ saṃsāragataś ca prayogaḥ satvaparipākāya ca dānaṃ vipākāpratikāṃkṣanatā ca |  
 🚻⨀①(nairātmya) ⏏️(ca) *️⃣🤟🚹⨀⑥(idam) 🔵⨀🤟▶️(kṣamate) 🚻⨀①🆎(sarva+satvan) *️⃣🤟🚹⨂⑦(idam) 🚺⨀①🆎(mahā+karuṇā) 🚹⨀①🔽(ta)🆎(nirvāṇa+gata) ⏏️(ca) *️⃣🤟🚺⨀⑥(idam) 🚹⨀①🆎(na+śaya) 🚹⨀①🔽(ta)🆎(saṃsāra+gata) ⏏️(ca) 🚹⨀①(prayoga) 🚹⨀④🆎(sattva+paripāka) ⏏️(ca) 🚻⨀①(dāna) ?(vipākāpratikāṃkṣanatā) ⏏️(ca)  
 selflessness | and | to him | is acceptable | all beings | among these | great compassion | directed to extinguishment | and | of him | intention | directed to the cycle of rebirth | and | practice | for the maturing of beings | and | giving | non-expectation of ripening | and  
-selflessness is acceptable to him, yet he has great `karuṇā` (compassion) toward all sattvas; his intention is directed toward `nirvāṇa` (extinguishment), yet his application is directed toward the `saṃsāra` (cycle of rebirth); and he gives for the maturation of sattvas, yet without expecting any ripening in return.
+selflessness is acceptable to him, yet he has great `karuṇā` (compassion) toward all `sattvas` (beings); his intention is directed toward `nirvāṇa` (extinguishment), yet his application is directed toward the `saṃsāra` (cycle of rebirth); and he gives for the maturation of sattvas, yet without expecting any ripening in return.
 
 17.5 ime kāśyapa catvāro dharmā bodhisatvasya bhūtā bodhisatvaguṇā tatredam ucyate 15 ||  
 *️⃣🤟🚹⨂①(idam) 🚻⨀⓪(kāśyapa) 🚹⨂①(catur) 🚹⨂①(dharma) 🚹⨀⑥(bodhisattva) 🚹⨂①(bhūta) 🚹⨂①🆎(bodhi+sat+tva+guṇa) ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -903,12 +903,12 @@ He gives gifts for the sake of maturing beings, and does not expect the ripening
 18.1 catvāra ime kāśyapa bodhisatvasya mahānidhānapratilaṃbhāḥ katame catvāraḥ buddhotpādārāgaṇatā |  
 🚹⨂①(catur) *️⃣🤟🚹⨂①(idam) 🚻⨀⓪(kāśyapa) 🚹⨀⑥(bodhisattva) 🚹⨂①🆎(mahā+nidhāna+pratilambha) *️⃣🤟🚹⨂①(katama) 🚹⨂①(catur) 🚹⨂①🔽(ta)🆎(buddha+utpāda+na+rāga+nata)  
 four | these | Kāśyapa | of a bodhisattva | attainments of great treasure | which | four | attainment of the arising of a Buddha  
-Kāśyapa, these four are acquisitions of great treasures for a bodhisattva. Which four? Attaining the utpāda of a Buddha;
+Kāśyapa, these four are acquisitions of great treasures for a bodhisattva. Which four? Attaining the `utpāda` (arising) of a Buddha;
 
 18.2 ṣaṭpāramitāśravaṇaḥ apratihatacittasya dharmabhāṇakadarśanaṃ |  
 ?(ṣaṭpāramitāśravaṇaḥ) 🚹⨀⑥🆎(na+pratihata+citta) 🚻⨀①🆎(dharma+bhāṇaka+darśana)  
 hearing of the six perfections | of one of unobstructed mind | seeing of a Dharma reciter  
-hearing the six perfections; with an unobstructed citta, seeing a Dharmabhāṇaka;
+hearing the six perfections; with an unobstructed `citta` (mind), seeing a `Dharmabhāṇaka` (Dharma reciter);
 
 18.3 apramattasyāraṇyavāsābhirataḥ ime kāśyapa catvāro bodhisatvasya mahānidhānapratilaṃbhā |  
 🚹⨀⑥🔽(ta)🆎(na+pramatta) 🚺⨂③🆎(araṇya+vāsa) ⏏️(atas) *️⃣🤟🚹⨂①(idam) 🚻⨀⓪(kāśyapa) 🚹⨂①(catur) 🚹⨀⑥(bodhisattva) 🚹⨂①🆎(mahā+nidhāna+pratilambha)  
@@ -923,7 +923,7 @@ Concerning this, it is said:
 18.5 buddhānam ārāgaṇa sarvajātiṣu śravaś ca ṣaṇṇām api pāramīṇām |  
 🚹⨀②🆎(buddha+āna) 🚻⨀⓪(ārāgaṇa) 🚺⨂⑦🆎(sarva+jāti) 🚹⨀①(śrava) ⏏️(ca) 🚺⨂⑥(ṣaṣ) ⏏️(api) 🚺⨂⑥(pārami)  
 of Buddhas | attainment | in all births | hearing | and | of six | also | of perfections  
-Gratifying the Buddhas in all jātis, and also the hearing of the six perfections;
+Gratifying the Buddhas in all `jātis` (births), and also the hearing of the six perfections;
 
 18.6 prasannacitto 'pi ca dharmabhāṇakaṃ sampaśyate gaurava jātu nityam sadāpramattasya cāraṇyavāso tatr' eva so bhoti ratiḥ sadāsya |  
 🚹⨀①🆎(prasanna+citta) ⏏️(api) ⏏️(ca) 🚹⨀②🆎(dharma+bhāṇaka) 🟢⨁🤟▶️(saṃpaśyati) 🚹⨀①(gaurava) ⏏️(jātu) ⏏️(nityam) ⏏️(sadā) 🚹⨀⑥🔽(ta)🆎(na+pramatta) ⏏️(ca) 🚹⨀①🆎(araṇya+vāsa) ?(tatr) ⏏️(eva) *️⃣🤟🚹⨀①(tad) 🚻⨀①(bhoti) 🚺⨀①(rati) 🔽(ya)(sadāsati)  
@@ -940,7 +940,7 @@ These four qualities have been declared by the Sugata to be great treasures of t
 19.1 catvāra ime kāśyapa bodhisatvamārapathasamatikramaṇā dharmāḥ katame catvāraḥ bodhicittasyānutsargaḥ sarvasatveṣv apratihatacittatā |  
 🚹⨂①(catur) *️⃣🤟🚹⨂①(idam) 🚻⨀⓪(kāśyapa) 🚹⨂①🆎(bodhi+sattva+māra+patha+samati+kramaṇa) 🚹⨂①(dharma) *️⃣🤟🚹⨂①(katama) 🚹⨂①(catur) 🚻⨀⑥🆎(bodhi+citta) 🚹⨀①🆎(na+utsarga) 🚻⨀①🆎(sarva+satvan) *️⃣🤟🚹⨂⑦(idam) 🚺⨀①🔽(tā)🆎(na+pratihata+citta)  
 four | these | Kāśyapa | transcending the path of Māra of a bodhisattva | dharmas | which | four | of the mind of awakening | non-abandonment | all beings | among these | unobstructedness of mind  
-Kāśyapa, these four are qualities of a bodhisattva for completely overcoming the path of Māra. Which four? Not abandoning the citta of bodhi; having an unobstructed citta toward all beings;
+Kāśyapa, these four are qualities of a bodhisattva for completely overcoming the path of Māra. Which four? Not abandoning the `citta` (mind) of `bodhi` (awakening); having an unobstructed citta toward all beings;
 
 19.2 sarvadṛṣṭīkṛtānām avabodhanā |  
 🚻⨂⑥🔽(ta)🆎(sarva+dṛṣṭi+kṛta) 🚺⨀①(avabodhanā)  
@@ -960,7 +960,7 @@ Concerning this, it is said:
 19.5 bodhāya cittaṃ na parityajanti satveṣu ca pratigha jahanti nityam sarvāś ca dṛṣṭīgatan utsṛjanti na cādhimanyanti 'ha satvakāyam catvāra ete sugatena proktā dharmā hi mārasya atikramāya |  
 🚹⨀④(bodha) 🚻⨀②(citta) ⏏️(na) 🟢⨂🤟▶️(parityajati) 🚹⨂⑦(sattva) ⏏️(ca) 🚹⨀①(pratigha) 🚺⨀⓪🔽(at)(jahat) ⏏️(nityam) *️⃣🤟🚹⨀⑤(sarva) ⏏️(ca) ?(dṛṣṭīgatan) 🟢⨂🤟▶️(utsṛjati) ⏏️(na) ⏏️(ca) 🔵⨂🤟▶️(adhimanyate) *️⃣👆⚧⨀⓪(asmad) 🚹⨀②🆎(sattva+kāya) 🚹⨂①(catur) *️⃣🤟🚹⨂①(etad) 🚹⨀③(sugata) 🚹⨂①🔽(ta)(prokta) 🚹⨂①(dharma) ⏏️(hi) 🚹⨀⑥(māra) 🚹⨀④(atikrama)  
 for awakening | mind | not | abandon | towards beings | and | aversion | relinquish | always | all | and | resorts to views | cast off | not | and | despise | here | multitude of beings | four | these | by the Sugata | proclaimed | dharmas | indeed | of Māra | for passing beyond  
-They do not abandon the citta for awakening, and always abandon hostility toward sattvas. They relinquish all resorts to views, and do not look down upon the host of sattvas here. Indeed, these four qualities have been declared by the Sugata for overcoming Māra.
+They do not abandon the citta for awakening, and always abandon hostility toward `sattvas` (beings). They relinquish all resorts to views, and do not look down upon the host of sattvas here. Indeed, these four qualities have been declared by the Sugata for overcoming Māra.
 
 19.6 etān niṣevitva jinā bhavanti aṃgīrasā apratimā vināyakā 2 ||  
 *️⃣🤟🚹⨂②(etad) 🚻⨀⓪🔽(tva)(niṣevitva) 🚹⨂①(jina) 🟢⨂🤟▶️(bhavati) 🚹⨂①(aṃgīrasa) 🚹⨂①🆎(na+pratima) 🚹⨂①(vināyaka)  
@@ -1004,7 +1004,7 @@ these four dharmas have been proclaimed by the Sugata for the sake of gathering 
 21.1 catvāra ime kāśyapa bodhisatvasyāprameyā puṇyasaṃbhārāḥ katame catvāraḥ nirāmiṣacittasyā dharmadānaṃ duḥśīleṣu ca satveṣu mahākaruṇā sarvasatveṣu bodhicittārocanatā durbaleṣu satveṣu kṣāntyā sevanatā |  
 🚹⨂①(catur) *️⃣🤟🚹⨂①(idam) 🚻⨀⓪(kāśyapa) 🚹⨀⑥(bodhisattva) 🚹⨂①🔽(ya)🆎(na+prameya) 🚹⨂①🆎(puṇya+sambhāra) *️⃣🤟🚹⨂①(katama) 🚹⨂①(catur) 🚹⨀⑥🆎(nirāmiṣa+citta) 🚻⨀①🆎(dharma+dāna) 🚹⨂⑦(duḥśīla) ⏏️(ca) 🚹⨂⑦(sattva) 🚺⨀①🆎(mahā+karuṇā) 🚻⨀①🆎(sarva+satvan) *️⃣🤟🚹⨂⑦(idam) 🚺⨀①🔽(tā)🆎(bodhi+citta+ārocana) 🚹⨂⑦(durbala) 🚹⨂⑦(sattva) 🚺⨀③(kṣānti) 🚺⨀①🔽(tā)(sevanatā)  
 four | these | Kāśyapa | of a bodhisattva | immeasurable | accumulations of merit | which | four | of one with a disinterested mind | gift of the Dharma | toward those of bad virtue | and | toward beings | great compassion | all beings | in these | encouraging the mind of awakening | toward weak | toward beings | with patience | attending upon  
-These four, Kāśyapa, are the immeasurable accumulations of `puṇya` (merit) of a bodhisattva. Which four? The gift of the Dharma of one with a `citta` (mind) free from material desire, great `karuṇā` (compassion) towards unvirtuous sattvas, inspiring the mind of `bodhi` (awakening) in all sattvas, and attending upon weak sattvas with patience.
+These four, Kāśyapa, are the immeasurable accumulations of `puṇya` (merit) of a bodhisattva. Which four? The gift of the Dharma of one with a `citta` (mind) free from material desire, great `karuṇā` (compassion) towards unvirtuous `sattvas` (beings), inspiring the mind of `bodhi` (awakening) in all sattvas, and attending upon weak sattvas with patience.
 
 21.2 ime kāśyapa catvāro bodhisatvasyāprameyā puṇyasaṃbhārāḥ tatredam ucyate 19 ||  
 *️⃣🤟🚹⨂①(idam) 🚻⨀⓪(kāśyapa) 🚹⨂①(catur) 🚹⨀⑥(bodhisattva) 🚹⨂①🔽(ya)🆎(na+prameya) 🚹⨂①🆎(puṇya+sambhāra) ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -1014,7 +1014,7 @@ These four, Kāśyapa, are the immeasurable accumulations of puṇya of a bodhis
 21.3 dānaṃ ca dharmasya jinapraśastaṃ cittena śuddhena nirāmiṣeṇa apetaśīle karuṇā ca tīvrā pareṣu bodhāya janeti cittam |  
 🚻⨀①(dāna) ⏏️(ca) 🚹⨀⑥(dharma) 🚻⨀①🔽(ta)🆎(jina+praśasta) 🚻⨀③(citta) 🚻⨀③🔽(ta)(śuddha) 🚻⨀③(nirāmiṣa) 🚹⨀⑦🆎(apeta+śīla) 🚺⨀①(karuṇā) ⏏️(ca) 🚺⨀①(tīvra) *️⃣🤟🚹⨂⑦(para) 🚹⨀④(bodha) 🚺⨀①(janā) ⏏️(iti) 🚻⨀②(citta)  
 gift | and | of the Dharma | praised by the conqueror | with a mind | with pure | with disinterested | toward one devoid of virtue | compassion | and | intense | in others | for awakening | generation | thus | mind  
-The gift of the Dharma praised by the Jina, with a pure `citta` (mind) free from material desire; intense karuṇā towards one devoid of `śīla` (virtue); one generates the mind for awakening in others;
+The gift of the Dharma praised by the Jina, with a pure citta free from material desire; intense karuṇā towards one devoid of `śīla` (virtue); one generates the mind for awakening in others;
 
 21.4 kṣāntyādhiseveti ca durbaleṣu dharmeṣv amī ....  
 🚺⨀③(kṣānti) 🚺⨀①(adhisevā) ⏏️(iti) ⏏️(ca) 🚹⨂⑦(durbala) 🚹⨂⑦(dharma) *️⃣🤟🚹⨂①(adas)  
@@ -1061,7 +1061,7 @@ These four dharmas of a bodhisattva, Kāśyapa, conduce to the overcoming of `kl
 22.2 katame catvāraḥ śīlasaṃvaraḥ saddharmaparigrahaḥ pradīpadānam antamaśaḥ dānaṃ saṃstutebhyaḥ ime kāśyapa catvāro dharmā bodhisatvasya avidyābhāgīyakleśasamatikramāya saṃvartante ||  
 *️⃣🤟🚹⨂①(katama) 🚹⨂①(catur) 🚹⨀①🆎(śīla+saṃvara) 🚹⨀①🆎(sad+dharma+parigraha) 🚻⨀①(pradīpadāna) 🚻⨀①🆎(antama+śas) 🚻⨀①(dāna) 🚹⨂④🔽(ta)(saṃstuta) *️⃣🤟🚹⨂①(idam) 🚻⨀⓪(kāśyapa) 🚹⨂①(catur) 🚹⨂①(dharma) 🚹⨀⑥(bodhisattva) 🚹⨀④🆎(avidyā+bhāgīya+kleśa+samatikrama) 🔵⨂🤟▶️(saṃvartate)  
 which | four | restraint in virtue | upholding of the True Dharma | Pradīpadāna | even so much as | gift | to acquaintances | these | Kāśyapa | four | dharmas | of a bodhisattva | for transcending defilements pertaining to ignorance | conduce  
-Which four? Restraint of śīla, embracing the Saddharma, Pradīpadāna, and giving at least to acquaintances. These four dharmas of a bodhisattva, Kāśyapa, conduce to the overcoming of kleśas belonging to avidyā.
+Which four? Restraint of `śīla` (virtue), embracing the `Saddharma` (True Dharma), Pradīpadāna, and giving at least to acquaintances. These four dharmas of a bodhisattva, Kāśyapa, conduce to the overcoming of kleśas belonging to avidyā.
 
 ## §22
 
@@ -1105,7 +1105,7 @@ With which thirty-two? Namely, with the resolute intention for the welfare and `
 24.4 sarvajñajñānāvatāraṇatayā kim aham arghāmīti pareṣāṃ jñānākutsanatā niradhimānatayā |  
 🚺⨀③🔽(tā)🆎(sarva+jña+jñāna+avatāraṇa) *️⃣🤟🚻⨀②(kim) *️⃣👆⚧⨀①(asmad) 🚹⨂①(argha) *️⃣🤟🚹⨂①(adas) ⏏️(iti) *️⃣🤟🚹⨂⑥(para) 🚺⨀①🆎(jñāna+na+kutsa+nata) 🚺⨀③(niradhimānatā)  
 by leading into the knowledge of the All Knowing | what | I | worth | those | thus | of others | not disparaging knowledge | by absence of arrogance  
-with introducing them to the jñāna of the `sarvajña` (All Knowing); with not disparaging the jñāna of others, thinking, "What am I worth?"; with freedom from arrogance;
+with introducing them to the `jñāna` (knowledge) of the `sarvajña` (All Knowing); with not disparaging the jñāna of others, thinking, "What am I worth?"; with freedom from arrogance;
 
 24.5 dṛḍhādhyāśayatayā ḥ akṛtrimaprematayā |  
 🚻⨀①(dṛḍha) 🚺⨀③🔽(tā)(adhyāśayatā) 🚹⨀①(r) *️⃣🤟🚺⨀③🆎(na+kṛtrima+preman+tad)  
@@ -1132,7 +1132,7 @@ continuing all the way up to the culmination of `nirvāṇa` (extinguishment).
 25.1 sūnṛtavākyatā smitamukhapūrvābhibhāṣaṇatā-n-upādatteṣu bhāreṣv aviṣadānatayā sarvasatveṣv aparichinnamahākaruṇatā aparikhinnamānasatayā saddharmaparyeṣṭim ārabhyātṛptā śrutārthatayā |  
 🚺⨀①🔽(tā)🆎(sūnṛta+vākya) ?(smitamukhapūrvābhibhāṣaṇatā) 🚹⨂⑦🔽(ta)(upādatta) 🚹⨂⑦(bhāra) 🚺⨀③🔽(ta)🆎(na+viṣada+ānata) 🚻⨀①🆎(sarva+satvan) *️⃣🤟🚹⨂⑦(idam) 🚻⨀①🔽(ta)🆎(na+parichinna) 🚹⨀③(ah) 🚺⨀①🔽(tā)🆎(na+karuṇa) 🚺⨀③🔽(tā)🆎(na+parikhinna+mānasa) 🚺⨀②🆎(sad+dharma+paryeṣṭi) 🚺⨀①🔽(ya)(ārabhya) 🚺⨀①🔽(ta)🆎(na+tṛpta) 🚺⨀③🔽(tā)(śrutārthatā)  
 state of truthful and pleasant speech | state of greeting first with a smiling face | in those taken up | in burdens | by not becoming despondent | all beings | toward these | unbounded | great | state of compassion | by the state of an unwearied mind | search for the True Dharma | concerning | insatiable | by the state of seeking learning  
-Truthful and pleasing speech; greeting others first with a smiling face; not losing heart over burdens taken up; unlimited great compassion towards all beings; an unwearied mind; insatiability in undertaking the search for the Saddharma, and eagerness for learning;
+Truthful and pleasing speech; greeting others first with a smiling face; not losing heart over burdens taken up; unlimited great compassion towards all beings; an unwearied mind; insatiability in undertaking the search for the `Saddharma` (True Dharma), and eagerness for learning;
 
 25.2 ātmaskhaliteṣu doṣadarśanatayā |  
 🚻⨂⑦🔽(ta)🆎(ātman+skhalita) 🚺⨀③🔽(tā)🆎(doṣa+darśana)  
@@ -1147,12 +1147,12 @@ reproving offences without anger in the failings of others;
 25.4 sarva-īryapatheṣu bodhicittaparikarmatayā |  
 *️⃣🤟🚹⨀①(sarva) 🚹⨂①🆎(īrya+patha) ⏏️(i) 🚺⨀③🔽(tā)🆎(bodhi+citta+parikarma)  
 all | postures | this | by preparing the mind of awakening  
-cultivating the citta of bodhi in all postures;
+cultivating the `citta` (mind) of `bodhi` (awakening) in all postures;
 
 25.5 vipākāpratikāṃkṣiṇa tyāgaḥ sarvabhavagatyupapattyaniḥśritaṃ śīlam sarvasatveṣv apratihatā kṣāntiḥ  
 🚹⨀⑥🆎(vipāka+na+pratikāṅkṣin) 🚹⨀①(tyāga) 🚻⨀①🆎(sarva+bhava+gati+upapatti) 🚻⨀①🔽(ta)🆎(na+niḥśrita) 🚻⨀①(śīla) 🚻⨀①🆎(sarva+satvan) *️⃣🤟🚹⨂⑦(idam) 🚺⨀①🔽(ta)🆎(na+pratihata) 🚺⨀①(kṣānti)  
 of one not expecting karmic fruition | generosity | rebirth in all existences and goings | unattached | virtue | all beings | toward these | unobstructed | patience  
-generosity without expecting a result; śīla not relying upon arising in any `bhava` (existence) or `gati` (going); and unobstructed patience towards all beings.
+generosity without expecting a result; `śīla` (virtue) not relying upon arising in any `bhava` (existence) or `gati` (going); and unobstructed patience towards all beings.
 
 ## §25
 
@@ -1174,7 +1174,7 @@ embraced by skilful means | wisdom
 26.4 catuḥsaṃgrahavastusaṃprayuktā upāya |  
 🚹⨂①🔽(ta)🆎(catur+saṃgraha+vastu+samprayukta) 🚹⨀①(upāya)  
 conjoined with the four objects of attraction | skilful means  
-Skilful means united with the four vastus of gathering.
+Skilful means united with the four `vastus` (objects) of gathering.
 
 26.5 śīlavadduḥśīlādvayatayā maitratā |  
 🚺⨀③🔽(tā)🆎(śīlavat+duḥśīlā+dvaya) 🚺⨀①🔽(tā)(maitratā)  
@@ -1224,12 +1224,12 @@ Sporting in the five higher knowledges.
 26.14 jñānapratisaraṇatā |  
 🚺⨀①🔽(tā)🆎(jñāna+pratisaraṇa)  
 state of relying on knowledge  
-Relying on jñāna.
+Relying on `jñāna` (knowledge).
 
 26.15 pratipattivipratipattisthitānā satvānām anutsargaḥ ekāṃśavacanatā |  
 🚹⨂①🆎(pratipatti+vipratipatti+sthita+āna) 🚹⨂⑥(sattva) 🚹⨀①🆎(na+utsarga) *️⃣🤟🚹⨀①(eka) 🚺⨀①🔽(tā)🆎(aṃśa+vacana)  
 established in right and wrong practice | of beings | not abandoning | one | state of speaking on a point  
-Not abandoning sattvas whether they abide in right conduct or wrong conduct. Speaking unequivocally.
+Not abandoning `sattvas` (beings) whether they abide in right conduct or wrong conduct. Speaking unequivocally.
 
 26.16 satyagurukatā |  
 🚺⨀①🔽(tā)🆎(satya+guruka)  
@@ -1244,7 +1244,7 @@ Insatiability in accumulating all roots of wholesome merit.
 26.18 bodhicittapūrvaṃgamatā |  
 🚺⨀①🔽(tā)🆎(bodhi+citta+pūrvaṃgama)  
 state of having the mind of awakening foremost  
-Having the citta of bodhi as the forerunner.
+Having the `citta` (mind) of `bodhi` (awakening) as the forerunner.
 
 ## §26
 
@@ -1261,7 +1261,7 @@ On this, the following is said.
 27.3 sarveṣu satveṣu hitaṃ sukhaṃ ca adhyāśayenāpy adhimucyamānāḥ sarvajñajñānotaraṇāya kiṃ nu arghāmi nārghāmy ahaṃ jñānamānā |  
 *️⃣🤟🚹⨂⑦(sarva) 🚹⨂⑦(sattva) 🚻⨀②(hita) 🚻⨀②(sukha) ⏏️(ca) 🚻⨀①🆎(adhyāśaya+ina+āpi) 🚹⨂①🔽(māna)(adhimuñcamāna) 🚻⨀④🆎(sarva+jña+jñāna+uta+raṇa) *️⃣🤟🚻⨀②(kim) ⏏️(nu) 🚻⨀①🆎(argha+amin) ⏏️(na) 🚹⨂①(argha) *️⃣🤟🚹⨂①(adas) *️⃣👆⚧⨀①(asmad) 🚹⨂①🆎(jñāna+māna)  
 toward all | toward beings | benefit | happiness | and | even with resolve | resolving upon | for entering the knowledge of the All Knowing | what | indeed | I am worth | not | worth | those | I | conceits of knowledge  
-Resolved with resolute intention upon the welfare and sukha of all sattvas, for introducing them to the jñāna of the Sarvajña, thinking, "What indeed am I worth? I am not worthy of pride in jñāna."
+Resolved with resolute intention upon the welfare and `sukha` (happiness) of all `sattvas` (beings), for introducing them to the `jñāna` (knowledge) of the `Sarvajña` (All Knowing), thinking, "What indeed am I worth? I am not worthy of pride in jñāna."
 
 27.4 akutsanatayānadhimānatāyā dṛḍhāśayākṛtrimaprematāyā |  
 🚺⨀③🔽(tā)🆎(na+kutsana) 🚺⨀⑤🔽(tā)(anadhimānatā) 🚺⨀⑤🆎(dṛḍha+āśaya+na+kṛtrima+preman+ta)  
@@ -1271,7 +1271,7 @@ With non-disparagement and freedom from arrogance, with firm intention and unfei
 27.5 satveṣu cātyantasumitratāyā yāvan na nirvāṇaparāyaṇatvaṃ 2 mitre amitre samacittatāyā smitomukhatvaṃ sunṛtā ca vāṇī |  
 🚹⨂⑦(sattva) ⏏️(ca) 🚻⨀①🔽(tā)🆎(atyanta+sumitra) ⏏️(ā) ⏏️(yāvat) ⏏️(na) 🚻⨀①🔽(tva)🆎(nirvāṇa+parāyaṇa) 🚹⨀⑦(mitra) 🚹⨀⑦(amitra) 🚺⨀⑤🔽(tā)(samacittatā) 🚹⨀①🔽(ta)(smita) 🚻⨀①🔽(tva)(mukhatva) 🚺⨀①🆎(sū+nṛtā) ⏏️(ca) 🚺⨀①(vāṇī)  
 toward beings | and | state of utmost good friendship | towards | until | not | state of having extinguishment as final goal | toward a friend | toward an enemy | through equanimity of mind | smiling | state of having a face | truthful and pleasant | and | speech  
-and with utter good friendship towards sattvas, right up to having nirvāṇa as the final aim. With an even mind towards friend and enemy, a smiling face and truthful, pleasing speech;
+and with utter good friendship towards sattvas, right up to having `nirvāṇa` (extinguishment) as the final aim. With an even mind towards friend and enemy, a smiling face and truthful, pleasing speech;
 
 27.6 upāttabhāre ....  
 🚹⨀⑦🆎(upātta+bhāra)  
@@ -1281,7 +1281,7 @@ regarding a burden taken up,...
 27.7 dāryaṇatvaṃ karuṇāparicchinna tath' eva satve 3  
 ?(dāryaṇatvaṃ) 🚹⨀①🆎(karuṇā+na+paricchinna) ?(tath) ⏏️(eva) 🚹⨀⑦(sattva)  
 state of splitting | unbounded in compassion | likewise | indeed | toward a being  
-bearing it, and likewise indeed unlimited karuṇā towards sattvas.
+bearing it, and likewise indeed unlimited `karuṇā` (compassion) towards sattvas.
 
 ## §27
 
@@ -1293,7 +1293,7 @@ In the search for the True Dharma there is no weariness; insatiable in what is h
 28.2 paraś ca ruṣṭena na codanīyaḥ īryāpathe cittasukarmatāyā 4 tyāgo vipākāpratikāṃkṣaṇaṃ ca aniśritaṃ śīla bhavaṃgatīṣu satveṣu kṣānti pratighātavarjitā samudānanāyā kuśalasya vīrya 5 ārūpyadhātvavakṛṣṭaṃ ca dhyānaṃ upāyato saṃgṛhītā ca prajñā |  
 *️⃣🤟🚹⨀①(para) ⏏️(ca) 🚹⨀③🔽(ta)(ruṣṭa) ⏏️(na) 🚹⨀①🔽(anīya)(codanīya) 🚹⨀⑦🆎(īryā+patha) 🚺⨀⑤🔽(tā)🆎(citta+sukarma) 🚹⨀①(tyāga) 🚹⨂①(vipāka) 🚻⨀①🆎(na+pratikāṃkṣ+ana) ⏏️(ca) 🚻⨀①🔽(ta)🆎(na+niśrita) 🚹⨀①(śīla) 🚻⨂⑦🆎(bha+vaṅga) 🚹⨂⑦(sattva) 🚺⨀⓪(kṣānti) 🚺⨀①🔽(ta)🆎(pratighāta+varjita) 🚺⨀⑤🆎(samudāna+na) 🚻⨀⑥(kuśala) 🚹⨀①🔽(ya)(vīrya) 🚻⨀①🔽(ta)🆎(ārūpya+dhātu+avakṛṣṭa) ⏏️(ca) 🚻⨀①(dhyāna) ⏏️(upāyatas) 🚺⨀①🔽(ta)(saṃgṛhīta) ⏏️(ca) 🚺⨀①(prajñā)  
 another | and | by an angry one | not | to be reproved | in posture | through readiness of mind | generosity | karmic fruitions | lack of expectation | and | unattached | virtue | in existences and goings | toward beings | patience | devoid of hostility | for acquisition | of the wholesome | energy | drawn away from the formless component | and | mental disposition | by skilful means | embraced | and | wisdom  
-and another is not to be reproved by one who is angry; with well-cultivated action of the citta in every posture. Generosity and not expecting a result; śīla not relying upon existences and goings; patience towards sattvas, devoid of resentment; and energy for accumulating the wholesome. `Dhyāna` (mental disposition) withdrawn from the formless dhātu, and prajñā embraced by skilful means;
+and another is not to be reproved by one who is angry; with well-cultivated action of the `citta` (mind) in every posture. Generosity and not expecting a result; `śīla` (virtue) not relying upon existences and goings; patience towards `sattvas` (beings), devoid of resentment; and energy for accumulating the wholesome. `Dhyāna` (mental disposition) withdrawn from the formless `dhātu` (component), and `prajñā` (wisdom) embraced by skilful means;
 
 28.3 catuḥsaṃgraheḥ saṃgrahīto 'pāyo duḥśīlaśīle 'dvayatā ca maitryā 6 satkṛtya dharmaśravaṇaṃ ca kālaṃ satkṛtya vāso ca araṇya śānte |  
 🚹⨀⑤🆎(catur+samgrahi) 🚹⨀①(saṃgrahin) ⏏️(itas) 🚹⨀①(apāya) 🚹⨀⑦🆎(duḥśīla+śīla) 🚺⨀①🔽(tā)(advayatā) ⏏️(ca) 🚺⨀③(maitrī) ⏏️🆎(sat+kṛtya) 🚻⨀①🆎(dharma+śravaṇa) ⏏️(ca) ⏏️(kālam) ⏏️🆎(sat+kṛtya) 🚻⨀①(vāsas) ⏏️(ca) 🚹⨀①(araṇya) 🚻⨀⑦🔽(ta)(śānta)  
@@ -1303,24 +1303,24 @@ skilful means embraced by the four ways of gathering; and non-duality of `maitr�
 28.4 lokeṣu citreṣu ratir na kāryaṃ hīneṣu yāneṣu ratir na kāryam 7 udārayāneṣu spṛhā janeyā pāpāṇi mitrāṇi vivarjayeyā |  
 🚹⨂⑦(loka) 🚹⨂⑦(citra) 🚺⨀①(rati) ⏏️(na) 🚻⨀①(kārya) 🚻⨂⑦(hīna) 🚻⨂⑦(yāna) 🚺⨀①(rati) ⏏️(na) 🚻⨀①(kārya) 🚹⨂②🔽(ya)(udāraya) *️⃣🤟🚻⨂⑦(idam) 🚺⨀①(spṛhā) 🚺⨀①(janā) 🟢⨀🤘⏯(eti) 🚻⨀②🆎(pāpa+āṇi) 🚻⨂②(mitra) 🟢⨀🤟⏯(vivarjayati)  
 in worlds | in variegated | delight | not | to be made | in inferior | in vehicles | delight | not | to be made | noble vehicles | in these | longing | generation | would go | bad | friends | should avoid  
-delight should not be taken in the variegated wonders of the lokas, and delight should not be taken in lesser vehicles. One should generate longing for the exalted vehicles, and avoid bad friends;
+delight should not be taken in the variegated wonders of the `lokas` (worlds), and delight should not be taken in lesser vehicles. One should generate longing for the exalted vehicles, and avoid bad friends;
 
 28.5 kalyāṇamitrāṇi sadā ca seve catvāra brahmāś ca vihāra bhāvayet 8  
 🚻⨂②🆎(kalyāṇa+mitra) ⏏️(sadā) ⏏️(ca) 🟢⨀👆▶️(sevate) 🚹⨂①(catur) 🚹⨂①(brahma) ⏏️(ca) 🚹⨀①(vihāra) 🟢⨀🤟⏯(bhāvayati)  
 spiritual friends | always | and | should associate with | four | divine | and | abidings | should cultivate  
-one should always associate with kalyāṇamitras, and cultivate the four sublime abidings.
+one should always associate with `kalyāṇamitras` (spiritual friends), and cultivate the four sublime abidings.
 
 ## §28
 
 29.1 krīḍet abhijñehi ca paṃcabhiḥ sadā jñānānusārī ca bhāveta nityaṃ na utsṛjeyā pratipattiyuktā na ca dvitīyā pi kadācid anyāḥ 9 ekāntavādī ca bhaveta nityaṃ satye ca se gaurava nitya bhoti |  
 🟢⨀🤟⏯(krīḍati) 🚹⨂③(abhijña) ⏏️(ca) 🚹⨂③(paṃcan) ⏏️(sadā) 🚺⨀①(jñānā) 🚹⨀①(anusārin) ⏏️(ca) 🚹⨂①(bhāva) ⏏️(itas) ⏏️(nityam) ⏏️(na) 🟢⨀🤟⏯(utsṛjati) 🚹⨂①🔽(ta)🆎(pratipatti+yukta) ⏏️(na) ⏏️(ca) 🚹⨂①(dvitīya) 🚹⨀⑦(p) ⏏️(kadācit) *️⃣🤟🚺⨂②(anya) *️⃣🤟🚹⨀①(eka) 🚹⨀①🆎(anta+vādin) ⏏️(ca) 🟢⨂🤘⏯(bhavati) ⏏️(nityam) 🚻⨀⑦(satya) ⏏️(ca) 🚺⨀⑦(sā) 🚹⨀①(gaurava) 🚹⨀①(nitya) 🚻⨀①(bhoti)  
 should sport | with higher knowledges | and | with five | always | knowledge | follower | and | existent | from here | always | not | should abandon | those engaged in right practice | not | and | second ones | even | ever | others | one | speaker of extremes | and | should be | always | for truth | and | his | reverence | permanent | is  
-One should always sport with the five higher knowledges, and constantly be a follower of knowledge; one should never abandon those engaged in right conduct, nor ever the other second kind either. One should always speak unequivocally, and one always has respect for satya;
+One should always sport with the five higher knowledges, and constantly be a follower of knowledge; one should never abandon those engaged in right conduct, nor ever the other second kind either. One should always speak unequivocally, and one always has respect for `satya` (truth);
 
 29.2 bhāveti dharmāṃś ca jinapraśastā pūrvaṃgamaṃ bodhayi citta kṛtvā 10 dvātriṃśad ete sugatena proktā dharmā niṣevyā sugatorasebhi |  
 🚹⨂①(bhāva) ⏏️(iti) 🚹⨂②(dharma) ⏏️(ca) 🚹⨂①🔽(ta)🆎(jina+praśasta) 🚻⨀②(pūrvaṃgama) 🚹⨀①(ba) 🚹⨀⓪(hayi) 🚹⨀①🔽(ta)(citta) 🔽(tvā)(karoti) 🚺⨀①(dvātriṃśat) *️⃣🤟🚹⨂①(etad) 🚹⨀③(sugata) 🚹⨂①🔽(ta)(prokta) 🚹⨂①(dharma) 🚹⨂①🔽(ya)(niṣevya) 🚹⨂③🆎(sugata+urasa)  
 existent | thus | dharmas | and | praised by the conqueror | foremost | awakening | desire | mind | having made | thirty-two | these | by the Sugata | taught | dharmas | to be practised | by the legitimate sons of the well-gone one  
-and one cultivates the dharmas praised by the Jina, having made the citta of awakening the forerunner. These thirty-two dharmas have been proclaimed by the Sugata to be cultivated by the true-born sons of the Sugata.
+and one cultivates the dharmas praised by the Jina, having made the `citta` (mind) of awakening the forerunner. These thirty-two dharmas have been proclaimed by the Sugata to be cultivated by the true-born sons of the Sugata.
 
 29.3 imehi dharmehi samanvitā ye te bodhisatvā sugatena proktā 11 ||  
 *️⃣🤟🚺⨂①(idam) 🟢⨀🤘⏹(eti) 🚹⨂③(dharma) 🚹⨂①🔽(ta)(samanvita) *️⃣🤟🚹⨂①(yad) *️⃣🤟🚹⨂①(tad) 🚹⨂①(bodhisattva) 🚹⨀③(sugata) 🚹⨂①🔽(ta)(prokta)  
@@ -1347,7 +1347,7 @@ Just as, Kāśyapa, this great earth supports all beings, is unchanging, and exp
 30.4 evam eva kāśyapa prathamacittotpādiko bodhisatvo yāvad bodhimaṇḍaniṣadanā tāvat sarvasatvopajīvyo nirvikāro niṣpratikāro bhavati |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀①🆎(prathama+cittotpādika) 🚹⨀①(bodhisattva) ⏏️(yāvat) 🚺⨀①🆎(bodhi+maṇḍa+niṣadana) ⏏️(tāvat) 🚹⨀①🔽(ya)🆎(sarva+sa+tva+upajīvya) 🚹⨀①(nirvikāra) ⏏️(nis) 🚹⨀①(pratikāra) 🟢⨀🤟▶️(bhavati)  
 thus | indeed | Kāśyapa | who has first generated the mind | bodhisattva | until | sitting down at the seat of awakening | so long | relied upon by all beings | unchanging | without | requital | is  
-just so indeed, Kāśyapa, a bodhisattva who has first generated the mind of bodhi, all the way until sitting at the seat of bodhi, supports all beings, is unchanging, and expects no return.
+just so indeed, Kāśyapa, a bodhisattva who has first generated the mind of `bodhi` (awakening), all the way until sitting at the seat of bodhi, supports all beings, is unchanging, and expects no return.
 
 30.5 tatredam ucyate ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -1362,7 +1362,7 @@ Just as the earth supports all people, expects no return, and is unchanging,
 30.7 citte tathādye sthitā bodhisatvo yāvan na buddho bhavitā jinottama |  
 🚻⨀⑦(citta) ⏏️(tathā) 🚻⨀⑦🆎(na+dya) 🚺⨀①🔽(ta)(sthita) 🚹⨀①(bodhisattva) ⏏️(yāvat) ⏏️(na) 🚹⨀①(buddha) 🟢⨀🤟⏩(bhavati) 🚹⨀①(jinottama)  
 in the mind | so | initial | abiding | bodhisattva | as long as | not | Buddha | will become | supreme conqueror  
-so the bodhisattva, abiding in the first citta until becoming a Buddha, foremost of Jinas,
+so the bodhisattva, abiding in the first `citta` (mind) until becoming a Buddha, foremost of Jinas,
 
 30.8 anuttarā sarvajanopajīvyo pratikāra nākāṃkṣati nirvikāro |  
 🚺⨀①🆎(na+uttara) 🚹⨀①🔽(ya)🆎(sarva+jana+upajīvya) 🚹⨀①(pratikāra) ⏏️(na) 🚹⨀⑦🔽(at)🆎(na+kāṅkṣat) 🚹⨀①(nirvikāra)  
@@ -1379,12 +1379,12 @@ equal in mind towards son and enemy, he constantly seeks Varāgrabodhi.
 31.1 tadyathā kāśyapa abdhātu sarvatṛṇagulmoṣadhivanaspatayo rohāpayati |  
 ⏏️🆎(tad+yathā) 🚻⨀⓪(kāśyapa) 🚻⨀①🆎(ap+dhātu) 🚹⨂①🆎(sarva+tṛṇa+gulma+uṣa+dhi+vanas+pati) 🚹⨀⑦🔽(at)🆎(roha+āpa+yat)  
 just as | Kāśyapa | component of water | all grasses, shrubs, herbs, and forest trees | causes to grow  
-Just as, Kāśyapa, the water dhātu causes all grasses, shrubs, herbs, and forest trees to grow,
+Just as, Kāśyapa, the water `dhātu` (component) causes all grasses, shrubs, herbs, and forest trees to grow,
 
 31.2 evam eva kāśyapa āśayaśuddho bodhisatvaḥ sarvasatvāni maitratayā spharitvā viharan sarvasatvānāṃ sarvaśukladharmān virohayati |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀①🔽(ta)🆎(āśaya+śuddha) 🚹⨀①(bodhisattva) 🚻⨂②🆎(sarva+satvan) 🚺⨀③🔽(tā)(maitratā) 🔽(tvā)(spharati) 🚹⨀①🔽(at)(viharat) 🚹⨂⑥🆎(sarva+sattva) 🚹⨂②🆎(sarva+śukla+dharma) 🟢⨀🤟▶️(viropayati)  
 thus | indeed | Kāśyapa | pure in intention | bodhisattva | all beings | with benevolence | having pervaded | dwelling | of all beings | all bright qualities | causes to grow forth  
-just so indeed, Kāśyapa, a bodhisattva of pure intention, abiding after pervading all sattvas with goodwill, causes all bright dharmas of all sattvas to grow.
+just so indeed, Kāśyapa, a bodhisattva of pure intention, abiding after pervading all `sattvas` (beings) with goodwill, causes all bright dharmas of all sattvas to grow.
 
 31.3 tatredam ucyate ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -1394,19 +1394,19 @@ On this, the following is said.
 31.4 yathāpi ābdhātu tṛṇagulma-m-auṣadhī vanaspatīn auṣadhidhānyajātān em eva śuddhāśayabodhisatvo maitryāya satvān spharate anantān spharitva dharmān vividhā krameṇa śuklehi dharmehi vivardhamānaḥ anupūrva prāpnoti jināna bodhiṃ nihatya māraṃ sabalaṃ sasainyam 2 ||  
 ⏏️(yathāpi) ?(ābdhātu) 🚹⨀①🆎(tṛṇa+gulma) 🚺⨀①(auṣadhī) 🚹⨂②🆎(vanas+pati) 🚹⨂②🆎(auṣadhi+dhā+anya+jāta) ?(em) ⏏️(eva) 🚹⨀①🆎(śuddhāśaya+bodhisattva) 🚺⨀⑤(maitryā) 🚹⨂②(sattva) 🚹⨀④🔽(at)(spharat) 🚹⨂②🆎(na+anta) 🔽(tvā)(spharati) 🚹⨂②(dharma) 🚹⨂①(vividha) ⏏️(krameṇa) 🚹⨂③(śukla) 🚹⨂③(dharma) 🚹⨀①🔽(māna)(vivardhamāna) 🚹⨀①(anupūrva) 🟢⨀🤟▶️(prāpnoti) 🚹⨂⑥(jina) 🚺⨀②(bodhi) 🔽(ya)(nihanti) 🚹⨀②(māra) 🚹⨀②🆎(sa+bala) 🚹⨀②🆎(sa+sainya)  
 just as | component of water | grasses and shrubs | herbs | forest trees | kinds of herbs and grain | thus | indeed | bodhisattva of pure intention | with benevolence | beings | pervades | boundless | having pervaded | qualities | various | gradually | bright | with qualities | growing | in due order | attains | of Jina | awakening | having struck down | Māra | with his force | with his army  
-Just as the water component pervades grasses, shrubs, herbs, forest trees, and kinds of medicinal plants and grains, just so indeed a bodhisattva of pure intention pervades endless sattvas with goodwill; having pervaded various dharmas in due order, growing with bright dharmas, he gradually attains the bodhi of the Jinas, having defeated Māra together with his forces and army.
+Just as the water component pervades grasses, shrubs, herbs, forest trees, and kinds of medicinal plants and grains, just so indeed a bodhisattva of pure intention pervades endless sattvas with goodwill; having pervaded various dharmas in due order, growing with bright dharmas, he gradually attains the `bodhi` (awakening) of the Jinas, having defeated Māra together with his forces and army.
 
 ## §31
 
 32.1 tadyathā kāśyapa tejodhātuḥ sarvasasyāni paripācayati |  
 ⏏️🆎(tad+yathā) 🚻⨀⓪(kāśyapa) 🚹⨀①🆎(tejas+dhātu) 🚻⨂②🆎(sarva+sasya) 🟢⨀🤟▶️(paripācayati)  
 just as | Kāśyapa | component of fire | all crops | ripens  
-Just as, Kāśyapa, the fire dhātu ripens all crops,
+Just as, Kāśyapa, the fire `dhātu` (component) ripens all crops,
 
 32.2 evam eva kāśyapa bodhisatvasya prajñā sarvasatvānāṃ sarvaśukladharmān paripācayati |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀⑥(bodhisattva) 🚺⨀①(prajñā) 🚹⨂⑥🆎(sarva+sattva) 🚹⨂②🆎(sarva+śukla+dharma) 🟢⨀🤟▶️(paripācayati)  
 thus | indeed | Kāśyapa | of a bodhisattva | wisdom | of all beings | all bright qualities | ripens  
-just so indeed, Kāśyapa, the prajñā of a bodhisattva ripens all bright dharmas of all sattvas.
+just so indeed, Kāśyapa, the `prajñā` (wisdom) of a bodhisattva ripens all bright dharmas of all `sattvas` (beings).
 
 32.3 tatredam ucyate 3 ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -1428,7 +1428,7 @@ just so indeed the prajñā of the sons of the Sugata increases the auspicious d
 33.1 tadyathā kāśyapa vāyudhātuḥ sarvabuddhakṣetrāṇi viṭhapayati |  
 ⏏️🆎(tad+yathā) 🚻⨀⓪(kāśyapa) 🚹⨀①🆎(vāyu+dhātu) 🚻⨂②🆎(sarva+buddha+kṣetra) 🚻⨀①(viṭhapayati)  
 just as | Kāśyapa | component of wind | all fields of Buddhas | establishes  
-Just as, Kāśyapa, the wind dhātu establishes all Buddha kṣetras,
+Just as, Kāśyapa, the wind `dhātu` (component) establishes all Buddha `kṣetras` (fields),
 
 33.2 evam eva kāśyapa bodhisatvasyopāyakauśalyaṃ sarvabuddhadharmān viṭhapayati |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀⑥(bodhisattva) 🚻⨀①🆎(upāya+kauśalya) 🚹⨂②🆎(sarva+buddha+dharma) 🚻⨀①(viṭhapayati)  
@@ -1499,12 +1499,12 @@ always grows with pure dharmas.
 36.1 tadyathāpi nāma kāśyapa sūryamaṇḍalam ekapramuktābhi sūryaraśmibhiḥ satvānām avabhāsaṃ karoti |  
 ⏏️🆎(tad+yathā) ⏏️(api) ⏏️(nāma) 🚻⨀⓪(kāśyapa) 🚻⨀①🆎(sūrya+maṇḍala) 🚺⨂①🔽(ta)🆎(eka+pramukta) *️⃣🤟🚺⨂③(idam) 🚺⨂③🆎(sūrya+raśmi) 🚹⨂⑥(sattva) 🚹⨀②(avabhāsa) 🟢⨀🤟▶️(karoti)  
 just as | even | indeed | Kāśyapa | disc of the sun | released at once | with these | with rays of the sun | of beings | illumination | makes  
-Even as, for instance, Kāśyapa, the disc of the sun illuminates sattvas with rays of the sun sent forth all at once,
+Even as, for instance, Kāśyapa, the disc of the sun illuminates `sattvas` (beings) with rays of the sun sent forth all at once,
 
 36.2 evam eva kāśyapa bodhisatva-m-ekapramuktābhiḥ prajñāraśmibhiḥ satvānām jñānāvabhāsaṃ karoti |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀①(bodhisattva) 🚺⨂③🔽(ta)🆎(eka+pramukta) 🚺⨂③🆎(prajñā+raśmi) 🚹⨂⑥(sattva) 🚹⨀②🆎(jñāna+avabhāsa) 🟢⨀🤟▶️(karoti)  
 thus | indeed | Kāśyapa | bodhisatva | released at once | with rays of wisdom | of beings | illumination of knowledge | makes  
-just so indeed, Kāśyapa, a bodhisatva produces the illumination of jñāna for sattvas with rays of prajñā sent forth all at once.
+just so indeed, Kāśyapa, a bodhisatva produces the illumination of `jñāna` (knowledge) for sattvas with rays of `prajñā` (wisdom) sent forth all at once.
 
 36.3 tatredam ucyate 7 ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -1526,7 +1526,7 @@ Even as, for instance, Kāśyapa, wherever indeed the lion, king of beasts, stri
 37.2 evam eva kāśyapa śīlaśrutaguṇadharmapratiṣṭhito bodhisatvo yato yata eva prakramate sarvatrābhīto 'nutrasta eva prakramate |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀①🔽(ta)🆎(śīla+śruta+guṇa+dharma+pratiṣṭhita) 🚹⨀①(bodhisattva) ⏏️(yatas) ⏏️(yatas) ⏏️(eva) 🔵⨀🤟▶️(prakrāmati) ⏏️(sarvatra) 🚹⨀①🔽(ta)🆎(na+bhīta) 🚹⨀①🔽(ta)(anutrasta) ⏏️(eva) 🔵⨀🤟▶️(prakrāmati)  
 thus | indeed | Kāśyapa | established in virtue, learning, qualities, and dharmas | bodhisattva | wherever | wherever | indeed | strides forth | everywhere | fearless | unterrified | indeed | strides forth  
-just so indeed, Kāśyapa, wherever indeed a bodhisattva established in śīla, in learning, and in qualities and dharmas strides forth, everywhere he strides forth indeed fearless and unterrified.
+just so indeed, Kāśyapa, wherever indeed a bodhisattva established in `śīla` (virtue), in learning, and in qualities and dharmas strides forth, everywhere he strides forth indeed fearless and unterrified.
 
 37.3 tatredam ucyate 8 ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -1541,7 +1541,7 @@ For just as the maned lion, king of beasts, goes wherever he wishes without trem
 37.5 evam eva śīlaśrutajñānasusthito yenecchakaṃ gacchati bodhisatvo ||  
 ⏏️(evam) ⏏️(eva) 🚹⨀①🆎(śīla+śruta+jñāna+susthita) ⏏️(yena) 🚹⨀②(icchaka) 🟢⨀🤟▶️(gacchati) 🚹⨀①(bodhisattva)  
 thus | indeed | well-established in virtue, learning, and knowledge | wherever | at will | goes | bodhisattva  
-just so indeed a bodhisattva well established in śīla, learning, and jñāna goes wherever he wishes.
+just so indeed a bodhisattva well established in śīla, learning, and `jñāna` (knowledge) goes wherever he wishes.
 
 ## §37
 
@@ -1553,7 +1553,7 @@ Even as, for instance, Kāśyapa, a well-tamed tusker elephant does not grow wea
 38.2 evam eva eva kāśyapa sudāntacitto bodhisatva sarvasatvānāṃ sarvabhāravahanatā na parikhidyate |  
 ⏏️(evam) ⏏️(eva) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀①🆎(sudānta+citta) 🚹⨀①(bodhisattva) 🚹⨂⑥🆎(sarva+sattva) 🚺⨀①🔽(ta)🆎(sarva+bhāra+vaha+nata) ⏏️(na) 🔵⨀🤟▶️(parikhidyate)  
 thus | indeed | indeed | Kāśyapa | of well-tamed mind | bodhisatva | of all beings | through bearing all burdens | not | grows weary  
-just so indeed, Kāśyapa, a bodhisatva with a well-tamed citta does not grow weary by carrying every burden of all sattvas.
+just so indeed, Kāśyapa, a bodhisatva with a well-tamed `citta` (mind) does not grow weary by carrying every burden of all `sattvas` (beings).
 
 38.3 tatredam ucyate 9 ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -1580,7 +1580,7 @@ Even as, for instance, Kāśyapa, a lotus born in water is not stained by water,
 39.2 evam eva kāśyapa bodhisatvo loke jāto lokadharmehi na lipyate |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀①(bodhisattva) 🚹⨀⑦(loka) 🚹⨀①🔽(ta)(jāta) 🚹⨂③🆎(loka+dharma) ⏏️(na) 🔵⨀🤟▶️(lipyate)  
 thus | indeed | Kāśyapa | bodhisattva | in the world | born | by conditions of the world | not | is stained  
-just so indeed, Kāśyapa, a bodhisattva born in the loka is not stained by the dharmas of the loka.
+just so indeed, Kāśyapa, a bodhisattva born in the `loka` (world) is not stained by the dharmas of the loka.
 
 39.3 tatredam ucyate 10 ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -1607,7 +1607,7 @@ Even as, for instance, Kāśyapa, a tree whose branches have been cut off grows 
 40.2 evam eva kāśyapa upāyakauśalyakleśacchinno bodhisatvaḥ sarvakuśalamūlasaṃyojane 'nupahate punar eva traidhātuke virohati |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀①🆎(upāya+kauśalya+kleśa+chid) ⏏️(no) 🚹⨀①(bodhisattva) 🚻⨀⑦🆎(sarva+kuśala+mūla+saṃyojana) 🚻⨀⑦🔽(ta)🆎(na+upahata) ⏏️(punar) ⏏️(eva) 🚻⨀⑦(traidhātuka) 🟢⨀🤟▶️(virohati)  
 thus | indeed | Kāśyapa | whose defilements are cut by skill in means | indeed | bodhisattva | with the bond of all roots of wholesome merit | unharmed | again | indeed | in the triple realm | grows forth  
-just so indeed, Kāśyapa, a bodhisattva whose kleśas have been cut off through skill in means grows again indeed in the threefold component when the `saṃyojana` (bond) of all roots of wholesome merit is undamaged.
+just so indeed, Kāśyapa, a bodhisattva whose `kleśas` (defilements) have been cut off through skill in means grows again indeed in the threefold component when the `saṃyojana` (bond) of all roots of wholesome merit is undamaged.
 
 40.3 tatredam ucyate 11 ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -1639,14 +1639,14 @@ On this, the following is said.
 41.3 nānānadīnām udakaṃ praviṣṭaṃ mahāsamudr' ekarasaṃ yathā syāt kuśalāni nānāmukhasaṃcitāni parināmitāny ekarasāni bodhaye ||  
 ⏏️(na) 🚺⨀②🔽(ta)🆎(na+ānadīna) 🚻⨀①(udaka) 🚻⨀①🔽(ta)(praviṣṭa) ?(mahāsamudr) 🚻⨀①🆎(eka+rasa) ⏏️(yathā) 🟢⨀🤟⏯(asti) 🚻⨂①(kuśala) 🚻⨂①🆎(nānā+mukha+saṃcita) 🚻⨂①🔽(ta)(parināmita) 🚻⨂①🆎(eka+rasa) 🚺⨀④(bodhi)  
 various | of rivers | water | entered | into the great ocean | of one taste | as | would be | wholesome merits | collected through various ways | dedicated | of one taste | for awakening  
-Just as the water of various rivers, having entered the great ocean, becomes of one taste, so wholesome deeds accumulated through various gateways, dedicated to bodhi, become of one taste.
+Just as the water of various rivers, having entered the great ocean, becomes of one taste, so wholesome deeds accumulated through various gateways, dedicated to `bodhi` (awakening), become of one taste.
 
 ## §41
 
 42.1 tadyathāpi nāma kāśyapa sumerupratiṣṭhitā caturmahārājakāyikās trayastriṃśāś ca devāḥ evam eva kāśyapa bodhicittākuśalamūlapratiṣṭhitā bodhisatvasya sarvajñatā tatredam ucyate 13 ||  
 ⏏️🆎(tad+yathā) ⏏️(api) ⏏️(nāma) 🚻⨀⓪(kāśyapa) 🚹⨂①🔽(ta)🆎(sumeru+pratiṣṭhita) 🚹⨂①🆎(catur+mahā+rāja+kāyika) 🚹⨂①🆎(trayas+triṃśa) ⏏️(ca) 🚹⨂①(deva) ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚺⨀①🔽(ta)🆎(bodhi+citta+na+kuśala+mūla+pratiṣṭhita) 🚹⨀⑥(bodhisattva) 🚺⨀①🔽(tā)(sarvajñatā) ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
 just as | even | indeed | Kāśyapa | established on Sumeru | of the group of the Four Great Kings | of the Thirty-Three | and | devas | thus | indeed | Kāśyapa | established on the mind of awakening and roots of wholesome merit | of a bodhisattva | state of being All Knowing | therein | this | is said  
-Even as, for instance, Kāśyapa, the devas of the company of the Four Great Kings and the Thirty-Three devas are established on Sumeru, just so indeed, Kāśyapa, the state of being Sarvajña of a bodhisattva is established on the citta of bodhi and the roots of wholesome merit. On this, the following is said.
+Even as, for instance, Kāśyapa, the devas of the company of the Four Great Kings and the Thirty-Three devas are established on Sumeru, just so indeed, Kāśyapa, the state of being `Sarvajña` (All Knowing) of a bodhisattva is established on the `citta` (mind) of `bodhi` (awakening) and the roots of wholesome merit. On this, the following is said.
 
 42.2 caturmahārājikas trāyastriṃśā yathā sumerusthita devasaṃghā |  
 🚹⨀①🆎(catur+mahārājika) 🚹⨂①(trāyastriṃśa) ⏏️(yathā) 🚹⨀①🔽(ta)🆎(sumeru+sthita) 🚹⨂①🆎(deva+saṃgha)  
@@ -1668,7 +1668,7 @@ Even as, for instance, Kāśyapa, kings supported by ministers perform all royal
 43.2 evam eva kāśyapa upāyasaṃgṛhītā bodhisatvasya prajñā sarvabuddhakāryāṇi karoti |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚺⨀①🔽(ta)🆎(upāya+saṃgṛhīta) 🚹⨀⑥(bodhisattva) 🚺⨀①(prajñā) 🚻⨂②🆎(sarva+buddha+kārya) 🟢⨀🤟▶️(karoti)  
 thus | indeed | Kāśyapa | supported by means | of a bodhisattva | wisdom | all tasks of a Buddha | performs  
-just so indeed, Kāśyapa, the prajñā of a bodhisattva embraced by skilful means performs all Buddha duties.
+just so indeed, Kāśyapa, the `prajñā` (wisdom) of a bodhisattva embraced by skilful means performs all Buddha duties.
 
 43.3 tatredam ucyate 14 ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -1690,7 +1690,7 @@ so a bodhisattva's embracing of skilful means constantly accomplishes the purpos
 44.1 tadyathāpi nāma kāśyapa vyabhre deve vigatavalāhake nāsti varṣasyāyadvāram evam eva kāśyapa alpaśrutasya bodhisatvasyāntikā nāsti saddharmavṛṣṭer āyadvāraṃ |  
 ⏏️🆎(tad+yathā) ⏏️(api) ⏏️(nāma) 🚻⨀⓪(kāśyapa) 🚹⨀⑦(vyabhra) 🚹⨀⑦(deva) 🚻⨀⑦🆎(vigata+valāhaka) ⏏️(nāsti) 🚹⨀⑥(varṣa) 🚻⨀①🆎(āya+dvāra) ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀⑥🔽(ta)🆎(alpa+śruta) 🚺⨀①🆎(bodhisattva+sya+antika) ⏏️(nāsti) 🚹⨀⑥🆎(sad+dharma+vṛṣṭi) 🚻⨀①🆎(āya+dvāra)  
 just as | even | indeed | Kāśyapa | cloudless | in the deve | devoid of rain-clouds | there is not | of rain | door of arrival | thus | indeed | Kāśyapa | of little learning | from the presence of a bodhisattva | there is not | of the rain of the True Dharma | door of arrival  
-Even as, for instance, Kāśyapa, in a cloudless sky devoid of rain-clouds there is no source for the coming of rain, just so indeed, Kāśyapa, from a bodhisattva of little learning there is no source for the coming of the rain of the Saddharma.
+Even as, for instance, Kāśyapa, in a cloudless sky devoid of rain-clouds there is no source for the coming of rain, just so indeed, Kāśyapa, from a bodhisattva of little learning there is no source for the coming of the rain of the `Saddharma` (True Dharma).
 
 44.2 tatredam ucyate 15 ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -1717,7 +1717,7 @@ Even as, for instance, Kāśyapa, a shower of rain arisen from a dense mass of r
 45.2 evam eva kāśyapa mahākaruṇādharmameghasamutthitā bodhisatvasya saddharmavṛṣṭis satvānām abhivarṣati |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚺⨀①🔽(ta)🆎(mahā+karuṇā+dharma+megha+samutthita) 🚹⨀⑥(bodhisattva) 🚹⨀①🆎(sad+dharma+vṛṣṭi) 🚹⨂⑥(sattva) 🟢⨀🤟▶️(abhivarṣati)  
 thus | indeed | Kāśyapa | arisen from the cloud of the Dharma of great compassion | of a bodhisattva | rain of the True Dharma | of beings | rains upon  
-just so indeed, Kāśyapa, the rain of the Saddharma of a bodhisattva, arisen from the Dharma cloud of great karuṇā, rains down upon sattvas.
+just so indeed, Kāśyapa, the rain of the `Saddharma` (True Dharma) of a bodhisattva, arisen from the Dharma cloud of great `karuṇā` (compassion), rains down upon `sattvas` (beings).
 
 45.3 tatredam ucyate 16 ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -1781,7 +1781,7 @@ Just as wherever there is a jewel gem,
 47.6 karṣāpaṇāyo bahu tatra bhoti saṃbodhicittasya ca yatra āyo āyo bahū tatra ca śrāvakānām ||  
 🚹⨀①🆎(karṣa+āpaṇa) ⏏️(bahu) ⏏️(tatra) 🚻⨀①(bhoti) 🚻⨀⑥🆎(saṃbodhi+citta) ⏏️(ca) ⏏️(yatra) 🚹⨀①(āya) 🚹⨀①(āya) 🚹⨁①(bahu) ⏏️(tatra) ⏏️(ca) 🚹⨂⑥(śrāvaka)  
 arrival of coins | much | there | comes to be | of the mind of full awakening | and | where | arrival | arrival | much | there | and | of śrāvaka  
-there is an abundant income of coins, so wherever there is the arising of the citta of `saṃbodhi` (full awakening), there too is an abundant arising of śrāvakas.
+there is an abundant income of coins, so wherever there is the arising of the `citta` (mind) of `saṃbodhi` (full awakening), there too is an abundant arising of śrāvakas.
 
 ## §47
 
@@ -1793,7 +1793,7 @@ Even as, for instance, Kāśyapa, the enjoyments and possessions of the Trāyast
 48.2 evam eva kāśyapa āśayaśuddhasya bodhisatvasya sarvasatvānām antike samyakprayogo bhavati |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀⑥🔽(ta)🆎(āśaya+śuddha) 🚹⨀⑥(bodhisattva) 🚹⨂⑥🆎(sarva+sattva) ⏏️(antike) 🚹⨀①🆎(samyak+prayoga) 🟢⨀🤟▶️(bhavati)  
 thus | indeed | Kāśyapa | of one pure in intention | of a bodhisattva | of all beings | towards | right practice | comes to be  
-just so indeed, Kāśyapa, for a bodhisattva of pure intention there is right application towards all sattvas.
+just so indeed, Kāśyapa, for a bodhisattva of pure intention there is right application towards all `sattvas` (beings).
 
 48.3 tatredam ucyate 19 ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -1815,7 +1815,7 @@ Even as, for instance, Kāśyapa, poison controlled by `mantra` (incantations) a
 49.2 evam eva kāśyapa jñānopāyakauśalyaparigṛhīto bodhisatvasya kleśaviṣaṃ na śaknoti vinipātayitum |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀①🔽(ta)🆎(jñāna+upāya+kauśalya+parigṛhīta) 🚹⨀⑥(bodhisattva) 🚻⨀①🆎(kleśa+viṣa) ⏏️(na) 🟢⨀🤟▶️(śaknoti) 🔽(tum)(vinipātayati)  
 thus | indeed | Kāśyapa | controlled by knowledge and skill in means | of a bodhisattva | poison of defilement | not | is able | to destroy  
-just so indeed, Kāśyapa, controlled by jñāna and skill in means, the poison of kleśa of a bodhisattva cannot cast him down.
+just so indeed, Kāśyapa, controlled by `jñāna` (knowledge) and skill in means, the poison of `kleśa` (defilement) of a bodhisattva cannot cast him down.
 
 49.3 tatredam ucyate 20 ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -1832,12 +1832,12 @@ Just as poison, through the control of an incantation, is incapable of doing har
 50.1 tadyathāpi nāma kāśyapa yaṃ mahānagareṣu saṃkarakūṭaṃ bhavati sa ikṣukṣetreṣu śālikṣetreṣu mṛdvīkākṣetreṣu copakārībhūto bhavati |  
 ⏏️🆎(tad+yathā) ⏏️(api) ⏏️(nāma) 🚻⨀⓪(kāśyapa) *️⃣🤟🚹⨀②(yad) 🚻⨂⑦🆎(mahā+nagara) 🚻⨀①🆎(saṃkara+kūṭa) 🟢⨀🤟▶️(bhavati) *️⃣🤟🚹⨀①(tad) 🚻⨂⑦🆎(ikṣu+kṣetra) 🚻⨂⑦🆎(śāli+kṣetra) 🚺⨀①(mṛdvīkā) 🚻⨂⑦🆎(na+kṣetra) ⏏️(ca) 🚹⨀①🔽(ta)🆎(upakāra+bhūta) 🟢⨀🤟▶️(bhavati)  
 just as | even | namely | Kāśyapa | which | in great cities | heap of refuse | comes to be | that | in fields of sugarcane | in fields of rice | grapevine | in fields | and | become of benefit | comes to be  
-Even as, for instance, Kāśyapa, whatever refuse heap there is in great cities becomes helpful to sugarcane kṣetras, rice kṣetras, and grape kṣetras,
+Even as, for instance, Kāśyapa, whatever refuse heap there is in great cities becomes helpful to sugarcane `kṣetras` (fields), rice kṣetras, and grape kṣetras,
 
 50.2 evam eva kāśyapa yo bodhisatvasya kleśaḥ sa sarvajñatāyām upakārībhūto bhavati |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) *️⃣🤟🚹⨀①(yad) 🚹⨀⑥(bodhisattva) 🚹⨀①(kleśa) *️⃣🤟🚹⨀①(tad) 🚺⨀⑦🔽(tā)(sarvajñatā) 🚹⨀①🔽(ta)🆎(upakāra+bhūta) 🟢⨀🤟▶️(bhavati)  
 thus | indeed | Kāśyapa | which | of a bodhisattva | defilement | that | in the state of All Knowing | become of benefit | comes to be  
-just so indeed, Kāśyapa, whatever kleśa of a bodhisattva there is becomes helpful to the state of being Sarvajña.
+just so indeed, Kāśyapa, whatever `kleśa` (defilement) of a bodhisattva there is becomes helpful to the state of being `Sarvajña` (All Knowing).
 
 50.3 tatredam ucyate |  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -1859,14 +1859,14 @@ just so indeed whatever kleśa of a bodhisattva there is helps towards the Dharm
 51.1 tadyathāpi nāma kāśyapa iṣvastre aśikṣitasya śastragrahaṇaṃ evam eva kāśyapa alpaśrutasya bodhisatvasya dharmapravicayakauśalyamīmāṃsa-d-arthagrahaṇajñānaṃ draṣṭavyaḥ 22 ||  
 ⏏️🆎(tad+yathā) ⏏️(api) ⏏️(nāma) 🚻⨀⓪(kāśyapa) 🚻⨀⑦(iṣvastra) 🚹⨀⑥🔽(ta)🆎(na+śikṣita) 🚻⨀①🆎(śastra+grahaṇa) ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀⑥🔽(ta)🆎(alpa+śruta) 🚹⨀⑥(bodhisattva) 🚻⨀①🆎(dharma+pravicaya+kauśalī+na+mīmāṃsā) 🚻⨀①🆎(artha+grahaṇa+jñāna) 🚹⨀①🔽(tavya)(draṣṭavya)  
 just as | even | namely | Kāśyapa | in archery | of one untrained | grasping of a weapon | thus | indeed | Kāśyapa | of little learning | of a bodhisattva | inquiry into skill in discernment of dharmas | knowledge of grasping of meaning | to be seen  
-Even as, for instance, Kāśyapa, is the taking up of a weapon by one untrained in archery, just so indeed, Kāśyapa, is to be seen the jñāna of apprehending the meaning in the examination of skill in the analysis of dharmas of a bodhisattva of little learning.
+Even as, for instance, Kāśyapa, is the taking up of a weapon by one untrained in archery, just so indeed, Kāśyapa, is to be seen the `jñāna` (knowledge) of apprehending the meaning in the examination of skill in the analysis of dharmas of a bodhisattva of little learning.
 
 ## §51
 
 52.1 tadyathāpi nāma kāśyapa kuṃbhakārasya bālabhājaneṣūdārāgnidānam evam eva kāśyapa bālaprajñeṣu bodhisatvasyodāradharmadeśanā veditavyaḥ 23 ||  
 ⏏️🆎(tad+yathā) ⏏️(api) ⏏️(nāma) 🚻⨀⓪(kāśyapa) 🚹⨀⑥🆎(kumbha+kāra) 🚻⨂⑦🆎(bāla+bhājana) 🚻⨀①🆎(udāra+agni+dāna) ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚻⨀①🆎(bāla+prajñā) *️⃣🤟🚹⨂⑦(idam) 🚺⨀①🆎(bodhisattva+sya+udāra+dharma+deśanā) 🚹⨀①🔽(tavya)(veditavya)  
 just as | even | namely | Kāśyapa | of a potter | on immature pots | giving of great fire | thus | indeed | Kāśyapa | immature in wisdom | among these | exposition of the great dharma of a bodhisattva | to be understood  
-Even as, for instance, Kāśyapa, is a potter's applying a huge `agni` (fire) to unfired vessels, just so indeed, Kāśyapa, is to be understood a bodhisattva's exalted Dharma teaching to those of immature prajñā.
+Even as, for instance, Kāśyapa, is a potter's applying a huge `agni` (fire) to unfired vessels, just so indeed, Kāśyapa, is to be understood a bodhisattva's exalted Dharma teaching to those of immature `prajñā` (wisdom).
 
 ## §52
 
@@ -1917,12 +1917,12 @@ and not as 'anitya'. This, Kāśyapa, is called the middle way, the true examina
 55.1 yā pṛthivīdhātor na nityam iti pratyavekṣā nānityam iti pratyavekṣā yābdhātos tejodhātor vāyudhāto na nityam iti pratyavekṣā nānityam iti pratyavekṣā |  
 *️⃣🤟🚺⨀①(yad) 🚹⨀⑥🆎(pṛthivī+dhātu) ⏏️(na) 🚻⨀①(nitya) ⏏️(iti) 🚺⨀①(pratyavekṣā) ⏏️(na) 🚻⨀①(anitya) ⏏️(iti) 🚺⨀①(pratyavekṣā) *️⃣🤟🚺⨀①(yad) 🚹⨀⑥🆎(ap+dhātu) 🚹⨀⑥🆎(tejas+dhātu) 🚹⨀⓪🆎(vāyu+dhātu) ⏏️(na) 🚻⨀①(nitya) ⏏️(iti) 🚺⨀①(pratyavekṣā) ⏏️(na) 🚻⨀①(anitya) ⏏️(iti) 🚺⨀①(pratyavekṣā)  
 which | of the component of earth | not | permanent | thus | examination | not | impermanent | thus | examination | which | of the component of water | of the component of fire | of the component of wind | not | permanent | thus | examination | not | impermanent | thus | examination  
-Examining the earth `dhātu` (component) not as 'nitya' and not as 'anitya', examining the water component, the fire component, and the wind component not as 'nitya' and not as 'anitya',
+Examining the earth `dhātu` (component) not as '`nitya` (permanent)' and not as '`anitya` (impermanent)', examining the water component, the fire component, and the wind component not as 'nitya' and not as 'anitya',
 
 55.2 yā ākāśadhātor vijñānadhāto na nityam iti pratyavekṣā nānityam iti pratyavekṣā iyam ucyate kāśyapa madhyamā pratipad dharmāṇāṃ bhūtapratyavekṣā |  
 *️⃣🤟🚺⨀①(yad) 🚹⨀⑥🆎(ākāśa+dhātu) 🚹⨀⓪🆎(vijñāna+dhātu) ⏏️(na) 🚻⨀①(nitya) ⏏️(iti) 🚺⨀①(pratyavekṣā) ⏏️(na) 🚻⨀①(anitya) ⏏️(iti) 🚺⨀①(pratyavekṣā) *️⃣🤟🚺⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚻⨀⓪(kāśyapa) 🚺⨀①(madhyama) 🚺⨀①(pratipad) 🚹⨂⑥(dharma) 🚻⨀①🆎(bhūt+na+prati) 🚺⨀①(avekṣā)  
 which | of the component of space | of the component of consciousness | not | permanent | thus | examination | not | impermanent | thus | examination | this | is called | Kāśyapa | middle | way | of phenomena | true | observation  
-and examining the `ākāśa` (space) dhātu and the vijñāna dhātu not as 'nitya' and not as 'anitya'—this, Kāśyapa, is called the middle way, the true examination of phenomena.
+and examining the `ākāśa` (space) dhātu and the `vijñāna` (consciousness) dhātu not as 'nitya' and not as 'anitya'—this, Kāśyapa, is called the middle way, the true examination of phenomena.
 
 ## §55
 
@@ -1934,7 +1934,7 @@ Furthermore, Kāśyapa, the middle way, the true examination of phenomena,
 56.2 yā cakṣurāyatanasya na nityam iti pratyavekṣā nānityam iti pratyavekṣā iyam ucyate kāśyapa madhyamā pratipad dharmāṇāṃ bhūtapratyavekṣā |  
 *️⃣🤟🚺⨀①(yad) 🚻⨀⑥🆎(cakṣus+āyatana) ⏏️(na) 🚻⨀①(nitya) ⏏️(iti) 🚺⨀①(pratyavekṣā) ⏏️(na) 🚻⨀①(anitya) ⏏️(iti) 🚺⨀①(pratyavekṣā) *️⃣🤟🚺⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚻⨀⓪(kāśyapa) 🚺⨀①(madhyama) 🚺⨀①(pratipad) 🚹⨂⑥(dharma) 🚻⨀①🆎(bhūt+na+prati) 🚺⨀①(avekṣā)  
 which | of the sense base of eye | not | permanent | thus | examination | not | impermanent | thus | examination | this | is called | Kāśyapa | middle | way | of phenomena | true | observation  
-is the examination of the eye `āyatana` (sense base) not as 'nitya' and not as 'anitya'—this, Kāśyapa, is called the middle way, the true examination of phenomena.
+is the examination of the eye `āyatana` (sense base) not as '`nitya` (permanent)' and not as '`anitya` (impermanent)'—this, Kāśyapa, is called the middle way, the true examination of phenomena.
 
 56.3 evaṃ yāvac chrotraghrāṇajihvākāyamanāyatanasya na nityam iti pratyavekṣā nānityam iti |  
 ⏏️(evam) ⏏️(yāvat) ?(chrotraghrāṇajihvākāyamanāyatanasya) ⏏️(na) 🚻⨀①(nitya) ⏏️(iti) 🚺⨀①(pratyavekṣā) ⏏️(na) 🚻⨀①(anitya) ⏏️(iti)  
@@ -1951,7 +1951,7 @@ this, Kāśyapa, is called the middle way, the true examination of phenomena.
 57.1 nityam iti kāśyapa ayam eko 'ntaḥ anityam iti kāśyapa ayaṃ dvitīyo 'ntaḥ yad etayor dvayo nityānityayor madhyaṃ tad arūpy anidarśanam anābhāsam avijñaptikam apratiṣṭham aniketam iyam ucyate kāśyapa madhyamā pratipad dharmāṇāṃ bhūtapratyavekṣā |  
 🚻⨀①(nitya) ⏏️(iti) 🚻⨀⓪(kāśyapa) *️⃣🤟🚹⨀①(idam) *️⃣🤟🚹⨀①(eka) ⏏️(antar) 🚻⨀①(anitya) ⏏️(iti) 🚻⨀⓪(kāśyapa) *️⃣🤟🚹⨀①(idam) 🚹⨀①(dvitīya) ⏏️(antar) *️⃣🤟🚻⨀①(yad) *️⃣🤟🚻⨁⑥(etad) 🚹⨀①(dvaya) 🚻⨁⑥(nityānitya) 🚻⨀①(madhya) *️⃣🤟🚻⨀①(tad) 🚻⨀①🆎(na+rūpin) 🚻⨀①🆎(na+nidarśana) 🚹⨀②🆎(na+ābhāsa) 🚻⨀①🔽(ka)🆎(na+vijñapti) 🚻⨀①🆎(na+pratiṣṭha) 🚹⨀②🆎(na+niketa) *️⃣🤟🚺⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚻⨀⓪(kāśyapa) 🚺⨀①(madhyama) 🚺⨀①(pratipad) 🚹⨂⑥(dharma) 🚻⨀①🆎(bhūt+na+prati) 🚺⨀①(avekṣā)  
 permanent | thus | Kāśyapa | this | one | extreme | impermanent | thus | Kāśyapa | this | second | extreme | that which | of these | of two | of permanent and impermanent | middle | that | without form | undemonstrable | without appearance | without intimation | without foundation | without abode | this | is called | Kāśyapa | middle | way | of phenomena | true | observation  
-'nitya,' Kāśyapa, is one extreme; 'anitya,' Kāśyapa, is the second extreme. Whatever is the middle between these two, the nitya and the anitya, is formless, undemonstrable, without appearance, without intimation, without support, and without abode. This, Kāśyapa, is called the middle way, the true examination of phenomena.
+'`nitya` (permanent),' Kāśyapa, is one extreme; '`anitya` (impermanent),' Kāśyapa, is the second extreme. Whatever is the middle between these two, the nitya and the anitya, is formless, undemonstrable, without appearance, without intimation, without support, and without abode. This, Kāśyapa, is called the middle way, the true examination of phenomena.
 
 ## §57
 
@@ -1965,7 +1965,7 @@ self | thus | Kāśyapa | this | one | extreme | selflessness | thus | this | se
 59.1 bhūtacittam iti kāśyapa ayam eko 'ntaḥ abhūtacittam iti kāśyapa ayaṃ dvitīyo 'ntaḥ yatra kāśyapa na cetanā na mano na vijñānam iyam ucyate kāśyapa madhyamā pratipad dharmāṇāṃ bhūtapratyavekṣā  
 🚻⨀①🆎(bhūta+citta) ⏏️(iti) 🚻⨀⓪(kāśyapa) *️⃣🤟🚹⨀①(idam) *️⃣🤟🚹⨀①(eka) ⏏️(antar) 🚻⨀①🆎(na+bhūta+citta) ⏏️(iti) 🚻⨀⓪(kāśyapa) *️⃣🤟🚹⨀①(idam) 🚹⨀①(dvitīya) ⏏️(antar) ⏏️(yatra) 🚻⨀⓪(kāśyapa) ⏏️(na) 🚺⨀①(cetanā) ⏏️(na) 🚻⨀①(manas) ⏏️(na) 🚻⨀①(vijñāna) *️⃣🤟🚺⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚻⨀⓪(kāśyapa) 🚺⨀①(madhyama) 🚺⨀①(pratipad) 🚹⨂⑥(dharma) 🚻⨀①🆎(bhūt+na+prati) 🚺⨀①(avekṣā)  
 real mind | thus | Kāśyapa | this | one | extreme | unreal mind | thus | Kāśyapa | this | second | extreme | where | Kāśyapa | not | intention | not | mind | not | consciousness | this | is called | Kāśyapa | middle | way | of phenomena | true | observation  
-'Real `citta` (mind),' Kāśyapa, is one extreme; 'unreal mind,' Kāśyapa, is the second extreme. That, Kāśyapa, in which there is no intention, no mentation, and no vijñāna—this, Kāśyapa, is called the middle way, the true examination of phenomena.
+'Real `citta` (mind),' Kāśyapa, is one extreme; 'unreal mind,' Kāśyapa, is the second extreme. That, Kāśyapa, in which there is no intention, no mentation, and no `vijñāna` (consciousness)—this, Kāśyapa, is called the middle way, the true examination of phenomena.
 
 ## §59
 
@@ -1979,7 +1979,7 @@ In the same way, with respect to all phenomena—wholesome and unwholesome, worl
 61.1 astīti kāśyapa ayam eko 'ntaḥ nāstīty ayaṃ dvitīyo 'ntaḥ yad etayor dvayor antayor madhyam iyam ucyate kāśyapa madhyamā pratipad dharmāṇāṃ bhūtapratyavekṣā  
 🟢⨀🤟▶️(asti) ⏏️(iti) 🚻⨀⓪(kāśyapa) *️⃣🤟🚹⨀①(idam) *️⃣🤟🚹⨀①(eka) ⏏️(antar) ⏏️(nāsti) ⏏️(iti) *️⃣🤟🚹⨀①(idam) 🚹⨀①(dvitīya) ⏏️(antar) *️⃣🤟🚻⨀①(yad) *️⃣🤟🚹⨁⑥(etad) 🚹⨁⑥(dvi) 🚹⨁⑥(anta) 🚻⨀①(madhya) *️⃣🤟🚺⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚻⨀⓪(kāśyapa) 🚺⨀①(madhyama) 🚺⨀①(pratipad) 🚹⨂⑥(dharma) 🚻⨀①🆎(bhūt+na+prati) 🚺⨀①(avekṣā)  
 exists | thus | Kāśyapa | this | one | extreme | does not exist | thus | this | second | extreme | that which | of these | of two | of extremes | middle | this | is called | Kāśyapa | middle | way | of phenomena | true | observation  
-'It exists,' Kāśyapa, is one anta; 'it does not exist' is the second anta. Whatever is the middle between these two antas—this, Kāśyapa, is called the middle way, the true examination of phenomena.
+'It exists,' Kāśyapa, is one `anta` (extreme); 'it does not exist' is the second anta. Whatever is the middle between these two antas—this, Kāśyapa, is called the middle way, the true examination of phenomena.
 
 ## §61
 
@@ -1991,14 +1991,14 @@ Also, Kāśyapa, there is that which has been declared to you by me,
 62.2 yaduta avidyāpratyayā saṃskārāḥ saṃskārapratyayaṃ vijñānaṃ vijñānapratyayaṃ nāmarūpaṃ nāmarūpapratyayaṃ ṣaḍāyatanaṃ ṣaḍāyatanapratyaya sparśaḥ sparśapratyayā vedanā vedanāpratyayā tṛṣṇā tṛṣṇāpratyayam upādānam upādānapratyayo bhavaḥ bhavapratyayā jātiḥ jātipratyayā jarāmaraṇaśokaparidevaduḥkhadaurmanasyopāyāsāḥ saṃbhavanty evam asya kevalasya mahato duḥkhaskandhasya samudayo bhavati |  
 🚹⨀⓪(yaduta) 🚹⨂①🆎(avidyā+pratyaya) 🚹⨂①(saṃskāra) 🚻⨀①🆎(saṃskāra+pratyaya) 🚻⨀①(vijñāna) 🚻⨀①🆎(vijñāna+pratyaya) 🚻⨀①🆎(nāma+rūpa) 🚻⨀①🆎(nāma+rūpa+pratyaya) 🚻⨀①(ṣaḍāyatana) 🚹⨀①🆎(ṣaḍāyatana+pratyaya) 🚹⨀①(sparśa) 🚺⨀①🆎(sparśa+pratyaya) 🚺⨀①(vedanā) 🚺⨀①🆎(vedanā+pratyaya) 🚺⨀①(tṛṣṇā) 🚻⨀①🆎(tṛṣṇā+pratyaya) 🚻⨀①(upādāna) 🚹⨀①🆎(upādāna+pratyaya) 🚹⨀①(bhava) 🚺⨀①🆎(bhava+pratyaya) 🚺⨀①(jāti) 🚹⨂①🆎(jāti+pratyaya) 🚹⨂①🆎(jarā+maraṇa+śoka+parideva+duḥkha+daurmanasya+upāyāsa) 🟢⨂🤟▶️(saṃbhavati) ⏏️(evam) *️⃣🤟🚹⨀⑥(idam) 🚹⨀⑥(kevala) 🚹⨀⑥(mahat) 🚹⨀⑥🆎(duḥkha+skandha) 🚹⨀①(samudaya) 🟢⨀🤟▶️(bhavati)  
 namely | having ignorance as cause | mental constructions | having mental construction as cause | consciousness | having consciousness as cause | phenomenal objects | having phenomenal objects as cause | the six sense bases | having the six sense bases as cause | contact | having contact as cause | feeling | having feeling as cause | craving | having craving as cause | fuel | having fuel as cause | existence | having existence as cause | birth | having birth as cause | ageing and death, sorrow, lamentation, dissatisfaction, displeasure, and despair | arise | thus | of this | of entire | of great | of the collection of dissatisfaction | origin | occurs  
-namely: with `avidyā` (ignorance) as `pratyaya` (cause), saṃskāras; with saṃskāras as cause, vijñāna; with vijñāna as cause, `nāmarūpa` (phenomenal objects); with nāmarūpa as cause, `ṣaḍāyatana` (the six sense bases); with the six sense bases as cause, `sparśa` (contact); with sparśa as cause, vedanā; with vedanā as cause, `tṛṣṇā` (craving); with tṛṣṇā as cause, `upādāna` (fuel); with upādāna as cause, `bhava` (existence); with bhava as cause, `jāti` (birth); with jāti as cause, `jarāmaraṇa` (ageing and death), sorrow, lamentation, `duḥkha` (dissatisfaction), `daurmanasya` (displeasure), and `upāyāsa` (despair) come into being. Thus there is the `samudaya` (origin) of this entire great `duḥkhaskandha` (collection of dissatisfaction).
+namely: with `avidyā` (ignorance) as `pratyaya` (cause), `saṃskāras` (mental constructions); with saṃskāras as cause, `vijñāna` (consciousness); with vijñāna as cause, `nāmarūpa` (phenomenal objects); with nāmarūpa as cause, `ṣaḍāyatana` (the six sense bases); with the six sense bases as cause, `sparśa` (contact); with sparśa as cause, `vedanā` (feeling); with vedanā as cause, `tṛṣṇā` (craving); with tṛṣṇā as cause, `upādāna` (fuel); with upādāna as cause, `bhava` (existence); with bhava as cause, `jāti` (birth); with jāti as cause, `jarāmaraṇa` (ageing and death), sorrow, lamentation, `duḥkha` (dissatisfaction), `daurmanasya` (displeasure), and `upāyāsa` (despair) come into being. Thus there is the `samudaya` (origin) of this entire great `duḥkhaskandha` (collection of dissatisfaction).
 
 ## §62
 
 63.1 avidyānirodhā saṃskāranirodhaḥ saṃskāranirodhād vijñānanirodhaḥ vijñānanirodhān nāmarūpanirodhaḥ nāmarūpanirodhāt ṣaḍāyatanani ....  
 🚹⨂①🆎(avidyā+nirodha) 🚹⨀①🆎(saṃskāra+nirodha) 🚹⨀⑤🆎(saṃskāra+nirodha) 🚹⨀①🆎(vijñāna+nirodha) 🚹⨀⑤🆎(vijñāna+nirodha) 🚹⨀①🆎(nāma+rūpa+nirodha) 🚹⨀⑤🆎(nāma+rūpa+nirodha) 🚺⨀⓪🆎(ṣa+āyat+anana)  
 from the cessation of ignorance | cessation of mental constructions | from the cessation of mental constructions | cessation of consciousness | from the cessation of consciousness | cessation of phenomenal objects | from the cessation of phenomenal objects | cessation of the six sense bases  
-From the `nirodha` (cessation) of avidyā comes the cessation of saṃskāras; from the cessation of saṃskāras, the cessation of vijñāna; from the cessation of vijñāna, the cessation of nāmarūpa; from the cessation of nāmarūpa, the cessation of the six sense bases...
+From the `nirodha` (cessation) of `avidyā` (ignorance) comes the cessation of `saṃskāras` (mental constructions); from the cessation of saṃskāras, the cessation of `vijñāna` (consciousness); from the cessation of vijñāna, the cessation of `nāmarūpa` (phenomenal objects); from the cessation of nāmarūpa, the cessation of the six sense bases...
 
 63.2 cyate kāśyapa madhyamā pratipad dharmāṇāṃ bhūtapratyavekṣā ||  
 ?(cyate) 🚻⨀⓪(kāśyapa) 🚺⨀①(madhyama) 🚺⨀①(pratipad) 🚹⨂⑥(dharma) 🚻⨀①🆎(bhūt+na+prati) 🚺⨀①(avekṣā)  
@@ -2020,7 +2020,7 @@ One does not make phenomena signless by signlessness, and phenomena themselves a
 64.3 evam nānāsravā dharmān anāsravā karoti dharmā caivānāsravā |  
 ⏏️(evam) ⏏️(na) 🚺⨀①🆎(na+āsrava) 🚹⨂②(dharma) 🚹⨂①🆎(na+āsrava) 🟢⨀🤟▶️(karoti) 🚹⨂①(dharma) ⏏️(ca) ⏏️(eva) 🚹⨂①🆎(na+āsrava)  
 thus | not | free from defilement | phenomena | free from defilement | makes | phenomena | and | indeed | free from defilement  
-Likewise, one does not make phenomena free from āsravas by freedom from āsravas, and phenomena themselves are indeed free from āsravas.
+Likewise, one does not make phenomena free from `āsravas` (defilements) by freedom from āsravas, and phenomena themselves are indeed free from āsravas.
 
 64.4 evaṃ yo n' asvabhāvena dharmān asvabhāvīkaroti dharmā caivāsvabhāvā |  
 ⏏️(evam) *️⃣🤟🚹⨀①(yad) 🚹⨀①(n) 🚹⨀③🆎(na+sva+bhāva) 🚹⨂②(dharma) 🚻⨀①🆎(na+sva+bhāva+kara+ūti) 🚹⨂①(dharma) ⏏️(ca) ⏏️(eva) 🚹⨂①🆎(na+sva+bhāva)  
@@ -2047,7 +2047,7 @@ It is ultimate emptiness,
 65.3 pūrvāntaśunyatā |  
 *️⃣🤟🚺⨀①(pūrva) 🚺⨀①🔽(tā)🆎(anta+śunya)  
 prior | emptiness of the extreme  
-emptiness of the prior anta,
+emptiness of the prior `anta` (extreme),
 
 65.4 aparāntaśunyatā pratyutpannaśunyatā |  
 *️⃣🤟🚺⨀①🆎(na+para) 🚺⨀①🔽(tā)🆎(anta+śunya) 🚺⨀①🔽(tā)🆎(pratyutpanna+śunya)  
@@ -2079,7 +2079,7 @@ For example, Kāśyapa, suppose a certain man indeed were ill, and a physician w
 66.2 evam eva kāśyapa sarvadṛṣṭigatānāṃ unyatā niḥsaraṇaṃ yasya khalu punaḥ kāśyapa śunyatādṛṣṭis tam aham acikitsyam iti vadāmi |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚻⨂⑥🆎(sarva+dṛṣṭi+gata) ?(unyatā) 🚻⨀①(niḥsaraṇa) *️⃣🤟🚹⨀⑥(yad) ⏏️(khalu) ⏏️(punar) 🚻⨀⓪(kāśyapa) 🚺⨀①🔽(tā)(śunyatā) 🚺⨀①🆎(na+dṛṣṭi) *️⃣🤟🚹⨀②(tad) *️⃣👆⚧⨀①(asmad) 🚹⨀②🔽(ya)🆎(na+cikitsya) ⏏️(iti) 🟢⨀👆▶️(vadati)  
 thus | indeed | Kāśyapa | of all held views | emptiness | escape | of whom | indeed | however | Kāśyapa | emptiness | view | him | I | incurable | thus | declare  
-The Bhagavān said, 'In just the same way, Kāśyapa, emptiness is the escape from all settled dṛṣṭis; however, Kāśyapa, one who indeed holds the dṛṣṭi of emptiness—him I declare to be incurable.'
+The Bhagavān said, 'In just the same way, Kāśyapa, emptiness is the escape from all settled `dṛṣṭis` (views); however, Kāśyapa, one who indeed holds the dṛṣṭi of emptiness—him I declare to be incurable.'
 
 66.3 tatredam ucyate ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -2126,7 +2126,7 @@ Both the light of the oil lamp, Kāśyapa, and the dense darkness—both of thes
 67.4 agrāhyā śūnya niśceṣṭā |  
 🚺⨀①🔽(ya)🆎(na+grāhya) 🚹⨀①(śūnya) 🚺⨀①(niśceṣṭa)  
 ungraspable | empty | motionless  
-ungraspable, śūnya, and inactive.
+ungraspable, `śūnya` (empty), and inactive.
 
 67.5 evam eva kāśyapa yaṃ ca jñānaṃ cājñānaṃ ca ubhayam etacchunyatā-d-agrāhyā śūnyā niśceṣṭyā 7 ||  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) *️⃣🤟🚹⨀②(yad) ⏏️(ca) 🚻⨀①(jñāna) ⏏️(ca) 🚻⨀①🆎(na+jñāna) ⏏️(ca) *️⃣🤟🚻⨀①(ubhaya) ?(etacchunyatā) 🚺⨀①🔽(ya)🆎(na+grāhya) 🚺⨀①(śūnya) 🚺⨀①🔽(ya)(niśceṣṭya)  
@@ -2148,7 +2148,7 @@ He said, 'Indeed not so, Bhagavān. For that dense darkness has no power not to 
 68.3 tailapradyota iti kāśyapa āryasyaitat prajñendriyasyādhivacanaṃ |  
 🚹⨀①🆎(taila+pradyota) ⏏️(iti) 🚻⨀⓪(kāśyapa) 🚹⨀⑥(ārya) *️⃣🤟🚻⨀①(etad) 🚻⨀⑥🆎(prajñā+indriya) 🚻⨀①(adhivacana)  
 light of oil | thus | Kāśyapa | of the ārya | this | of the faculty of wisdom | designation  
-"The light of an oil lamp," Kāśyapa, is a designation for this prajñā `indriya` (faculty) of the ārya;
+"The light of an oil lamp," Kāśyapa, is a designation for this prajñā `indriya` (faculty) of the `ārya` (liberated);
 
 68.4 tamondhakāra iti kāśyapa karmakleśasyādhivacanam tatredam ucyate 8 ||  
 🚹⨀①(tamondhakāra) ⏏️(iti) 🚻⨀⓪(kāśyapa) 🚹⨀⑥🆎(karman+kleśa) 🚻⨀①(adhivacana) ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -2172,7 +2172,7 @@ One would draw out a hair; behold indeed a śrāvaka endowed with wholesomeness,
 70.1 tadyathāpi nāma kāśyapa ghuṇakhāditasya sarṣapa-m-abhyantare ākāśadhātu evam eva kāśyapa śrāvakasyābhisaṃskṛtaṃ jñānaṃ draṣṭavya |  
 ⏏️🆎(tad+yathā) ⏏️(api) ⏏️(nāma) 🚻⨀⓪(kāśyapa) 🚹⨀⑥🔽(ta)🆎(ghuṇa+khādita) 🚹⨀①(sarṣapa) 🚻⨀⑦(abhyantara) 🚻⨀①🆎(ākāśa+dhātu) ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀⑥(śrāvaka) 🚻⨀①(abhisaṃskṛta) 🚻⨀①(jñāna) 🚹⨀①🔽(tavya)(draṣṭavya)  
 namely | even | by name | Kāśyapa | of that eaten by a woodworm | mustard seed | in the interior | component of space | thus | indeed | Kāśyapa | of a śrāvaka | constructed | knowledge | to be seen  
-For example, Kāśyapa, just as the ākāśa dhātu is inside a worm-eaten mustard seed, in just the same way, Kāśyapa, is the constructed jñāna of a śrāvaka to be seen.
+For example, Kāśyapa, just as the `ākāśa` (space) `dhātu` (component) is inside a worm-eaten mustard seed, in just the same way, Kāśyapa, is the constructed `jñāna` (knowledge) of a śrāvaka to be seen.
 
 70.2 tatredam ucyate 14 ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -2194,7 +2194,7 @@ know thus that the constructed jñāna of a śrāvaka is slight and tiny.
 71.1 tadyathāpi nāma kāśyapa daśāsu dikṣv ākāśadhātur evaṃ bodhisatvasyābhisaṃskṛtaṃ jñānaṃ draṣṭavyaṃ |  
 ⏏️🆎(tad+yathā) ⏏️(api) ⏏️(nāma) 🚻⨀⓪(kāśyapa) 🚺⨂⑦(daśa) 🚺⨂⑦(diś) 🚹⨀①🆎(ākāśa+dhātu) ⏏️(evam) 🚹⨀⑥(bodhisattva) 🚻⨀①(abhisaṃskṛta) 🚻⨀①(jñāna) 🚻⨀①🔽(tavya)(draṣṭavya)  
 namely | even | by name | Kāśyapa | in the ten | in directions | component of space | thus | of a bodhisattva | constructed | knowledge | to be seen  
-For example, Kāśyapa, just as the ākāśa dhātu is in the ten directions, so is the constructed jñāna of a bodhisattva to be seen.
+For example, Kāśyapa, just as the `ākāśa` (space) `dhātu` (component) is in the ten directions, so is the constructed `jñāna` (knowledge) of a bodhisattva to be seen.
 
 71.2 tatredam ucyate 15 ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -2226,7 +2226,7 @@ What do you think, Kāśyapa? Should he even be called a king's son? He said, 'I
 72.3 evam eva kāśyapa kiṃ cāpi mama śrāvakār dharmadhātunirjātā na ca punas te tathāgatasyābhiṣekyaputrā iti vaktavyāḥ tatredam ucyate 16 ||  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) ⏏️(kim) ⏏️(ca) ⏏️(api) *️⃣👆⚧⨀⑥(asmad) 🚹⨂①(śrāvaka) 🚹⨂①🆎(dharma+dhātu+nirjāta) ⏏️(na) ⏏️(ca) 🚻⨀①(punas) *️⃣🤟🚹⨂①(tad) 🚹⨀⑥(tathāgata) 🚹⨂①🆎(abhiṣekya+putra) ⏏️(iti) 🚹⨂①🔽(tavya)(vaktavya) ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
 thus | indeed | Kāśyapa | what | and | even | of me | śrāvakas | born from the component of dharma | not | and | again | they | of the Tathāgata | sons worthy of consecration | thus | to be called | there | this | is said  
-The Bhagavān said, 'In just the same way, Kāśyapa, even though my śrāvakas are born from the dhātu of the Dharma, still they are not to be called sons of the Tathāgata eligible for consecration.' Regarding this, it is said: 16.
+The Bhagavān said, 'In just the same way, Kāśyapa, even though my śrāvakas are born from the `dhātu` (component) of the Dharma, still they are not to be called sons of the Tathāgata eligible for consecration.' Regarding this, it is said: 16.
 
 72.4 yathāpi rājño mahiṣī manāpī daridrasatvena sahā vaseta |  
 ⏏️(yathāpi) 🚹⨀⑥(rājan) 🚺⨀①(mahiṣī) 🚻⨁①🆎(mana+ap) 🚹⨀③🆎(daridra+sattva) 🚺⨀①(sahā) 🟢⨂🤘⏯(vasati)  
@@ -2268,12 +2268,12 @@ Just as a `cakravartin` (universal monarch), having cohabited with a servant wom
 73.5 kiṃ cāpi ceṭīya sakāśa jāto taṃ rājaputreti vadeti loke |  
 ⏏️(kim) ⏏️(ca) ⏏️(api) 🚺⨀⑥(ceṭī) 🚹⨀①🆎(sa+kāśa) 🚹⨀①🔽(ta)(jāta) *️⃣🤟🚹⨀②(tad) 🚹⨂①🆎(rāja+putra) ⏏️(iti) 🚹⨀①(vada) ⏏️(iti) 🚹⨀⑦(loka)  
 what | and | even | of a maidservant | from the presence | born | him | son of a king | thus | calls | thus | in the world  
-and even though he is born from a servant woman, in the loka they call him a king's son;
+and even though he is born from a servant woman, in the `loka` (world) they call him a king's son;
 
 73.6 citte tathā prathame bodhisatvo balena hīno tribhave bhramanto |  
 🚻⨀⑦(citta) ⏏️(tathā) 🚻⨀⑦(prathama) 🚹⨀①(bodhisattva) 🚻⨀③(bala) 🚹⨀①🔽(ta)(hīna) 🚹⨀⑦🆎(tri+bhava) 🚹⨂①🔽(at)(bhramat)  
 in mind | so | in the first | bodhisattva | in strength | lacking | in the threefold existence | wandering  
-so too a bodhisattva in the first citta, lacking in strength and wandering in the threefold bhava,
+so too a bodhisattva in the first `citta` (mind), lacking in strength and wandering in the threefold `bhava` (existence),
 
 73.7 dānena satvā vinayann upāyair jinātmajo vuccati śuddhasatvo |  
 🚻⨀③(dāna) 🚹⨀①(satvan) 🚹⨀①🔽(at)(vinayat) 🚹⨂③(upāya) 🚹⨀①🆎(jina+ātmaja) 🚻⨀①(vuccati) 🚹⨀①🆎(śuddha+sattva)  
@@ -2285,7 +2285,7 @@ guiding sattvas through giving and methods, that pure being is called a son of t
 74.1 tadyathāpi nāma kāśyapa rājñā cakravartinaḥ putrasahasraṃ bhavet na cātra kaści cakravartilakṣaṇasamanvāgato bhavet na tatra rājñaś cakravartinaḥ putrasaṃjña manyeta |  
 ⏏️🆎(tad+yathā) ⏏️(api) ⏏️(nāma) 🚻⨀⓪(kāśyapa) 🚹⨀③(rājan) 🚹⨀⑥🆎(cakra+vartin) 🚻⨀①🆎(putra+sa+hasra) 🟢⨀🤟⏯(bhavati) ⏏️(na) ⏏️(ca) ⏏️(atra) ?(kaści) 🚹⨀①🔽(ta)🆎(cakra+varti+lakṣaṇa+samanvāgata) 🟢⨀🤟⏯(bhavati) ⏏️(na) ⏏️(tatra) 🚹⨀⑥(rājan) 🚹⨀⑥🆎(cakra+vartin) 🚻⨀①🆎(putra+saṃjñā) 🔴⨀🤟⏯(manyate)  
 namely | even | by name | Kāśyapa | of a king | of a universal monarch | thousand of sons | would be | not | and | here | anyone | endowed with the characteristics of a universal monarch | would be | not | there | of the king | of the universal monarch | apperception of a son | would be conceived  
-For example, Kāśyapa, suppose a cakravartin king had a thousand sons, and none among them were endowed with the `lakṣaṇa` (characteristics) of a cakravartin; in that case the cakravartin king would not entertain the saṃjñā of a son there.
+For example, Kāśyapa, suppose a `cakravartin` (universal monarch) king had a thousand sons, and none among them were endowed with the `lakṣaṇa` (characteristics) of a cakravartin; in that case the cakravartin king would not entertain the `saṃjñā` (apperception) of a son there.
 
 74.2 evam eva kāśyapa kiṃ cāpi tathāgato koṭīśatasahasraparivāraḥ śrāvakair na cātra kaścid bodhisatvo bhavati na tatra tathāgatasya putrasaṃjñotpadyate |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) ⏏️(kim) ⏏️(ca) ⏏️(api) 🚹⨀①(tathāgata) 🚹⨀①🆎(koṭi+śata+sa+hasra+parivāra) 🚹⨂③(śrāvaka) ⏏️(na) ⏏️(ca) ⏏️(atra) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(bodhisattva) 🟢⨀🤟▶️(bhavati) ⏏️(na) ⏏️(tatra) 🚹⨀⑥(tathāgata) 🚻⨀①🆎(putra+saṃjñā) 🔵⨀🤟▶️(utpadyate)  
@@ -2379,7 +2379,7 @@ namely, by the cry and call of the application and accomplishment of dedicating 
 76.5 tadyathāpi nāma kāśyapa rājñaś cakravartina agramahiṣyā tatkṣaṇajātaṃ kumāraṃ sarvaśreṣṭhinaigamajānapatayaḥ koṭṭarājānaś ca namasyanty evam eva kāśyapa prathamacittotpādiko bodhisatvaḥ sadevako loko namaskaronti 21 ||  
 ⏏️🆎(tad+yathā) ⏏️(api) ⏏️(nāma) 🚻⨀⓪(kāśyapa) 🚹⨀⑥(rājan) 🚹⨀⑥🆎(cakra+vartin) 🚺⨀⑥🆎(agra+mahiṣī) 🚹⨀②🔽(ta)🆎(tat+kṣaṇa+jāta) 🚹⨀②(kumāra) ?(sarvaśreṣṭhinaigamajānapatayaḥ) 🚹⨂①🆎(koṭṭa+rājan) ⏏️(ca) 🚻⨂①🔽(at)🆎(namas+yat) ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀①🆎(prathama+cittotpādika) 🚹⨀①(bodhisattva) 🚹⨀①🆎(sa+devaka) 🚹⨀①(loka) 🚹⨀①🆎(namas+kara) ⏏️(anti)  
 just as | even | indeed | Kāśyapa | of a king | of a universal monarch | of the chief queen | born at that very moment | prince | all guild-masters, townsfolk, and countryfolk | minor kings | and | revere | thus | indeed | Kāśyapa | first generating the mind | bodhisattva | accompanied by gods | world | pay homage | (ending of namaskaronti)  
-Even as, for instance, Kāśyapa, all guild-masters, townspeople, country-folk, and vassal kings pay homage to the prince born that very instant to the chief queen of a cakravartin king, in just the same way, Kāśyapa, the `loka` (world) together with its devas pays homage to a bodhisattva who has first generated the mind.
+Even as, for instance, Kāśyapa, all guild-masters, townspeople, country-folk, and vassal kings pay homage to the prince born that very instant to the chief queen of a `cakravartin` (universal monarch) king, in just the same way, Kāśyapa, the `loka` (world) together with its devas pays homage to a bodhisattva who has first generated the mind.
 
 ## §85
 
@@ -2396,7 +2396,7 @@ Regarding this, it is said:
 77.3 yathāpi vaiḍūryamaṇi prabhāsvaraḥ kācāmaṇīn abhibhavate prabhūtān em eva citte prathame bodhisatvo abhībhavati pṛthakcchrāvakān gaṇān ||  
 ⏏️(yathāpi) 🚹⨀⓪🆎(vaiḍūrya+maṇi) 🚹⨀①(prabhāsvara) 🚺⨀②(kāca) 🚹⨂②(aṇi) 🟢⨁🤟▶️(abhibhavati) 🚹⨂②🔽(ta)(prabhūta) ?(em) ⏏️(eva) 🚻⨀⑦(citta) 🚻⨀⑦(prathama) 🚹⨀①(bodhisattva) 🚹⨁①🆎(na+bhi) 🚻⨀①🆎(ibha+vati) 🚹⨂②🆎(pṛthak+śrāvaka) 🚹⨂②(gaṇa)  
 just as | beryl gem | radiant | glass | gems | surpasses | numerous | thus | indeed | in the mind | in the first | bodhisattva | over | surpasses | various disciples | hosts  
-Just as a radiant beryl gem surpasses abundant glass beads, in just the same way, at the first citta, a bodhisattva surpasses hosts of separate śrāvakas.
+Just as a radiant beryl gem surpasses abundant glass beads, in just the same way, at the first `citta` (mind), a bodhisattva surpasses hosts of separate śrāvakas.
 
 ## §86
 
@@ -2408,7 +2408,7 @@ Even as, for instance, Kāśyapa, all guild-masters, townspeople, country-folk, 
 78.2 evam eva kāśyapa prathamacittotpādiko bodhisatvaḥ sadevako loko namasyanti |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀①🆎(prathama+cittotpādika) 🚹⨀①(bodhisattva) 🚹⨀①🆎(sa+devaka) 🚹⨀①(loka) 🚻⨂①🔽(at)🆎(namas+yat)  
 thus | indeed | Kāśyapa | first generating the mind | bodhisattva | accompanied by gods | world | revere  
-in just the same way, Kāśyapa, the loka together with its devas pays homage to a bodhisattva who has first generated the mind.
+in just the same way, Kāśyapa, the `loka` (world) together with its devas pays homage to a bodhisattva who has first generated the mind.
 
 78.3 tatredam ucyate 23 ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -2418,7 +2418,7 @@ Regarding this, it is said:
 78.4 yathāpi rājñaḥ pṛthivīśvarasya putro bhavel lakṣaṇacitritāṅgaṃ dṛṣtv' eva taṃ jātamātraṃ kumāraṃ sakoṭṭarājā praṇamanti paurāḥ utpannamātre tatha bodhisatve sallakṣaṇaṃ taṃ jinarājaputraṃ lokas sadevo pi namaskaronti prasannacittaṃ bahumānapūrvam ||  
 ⏏️(yathāpi) 🚹⨀⑥(rājan) 🚹⨀⑥(pṛthivīśvara) 🚹⨀①(putra) 🟢⨀🤟⏯(bhavati) 🚻⨀①🆎(lakṣaṇa+citrita+aṅga) ?(dṛṣtv) ⏏️(eva) *️⃣🤟🚹⨀②(tad) 🚹⨀②🆎(jāta+mātra) 🚹⨀②(kumāra) 🚹⨀①(saka) 🚹⨀①🆎(aṭṭa+rājan) 🟢⨂🤟▶️(praṇamati) 🚹⨂①(paura) 🚹⨀④🆎(utpanna+mātṛ) ?(tatha) 🚹⨀⑦(bodhisattva) 🚹⨀②🆎(sat+lakṣaṇa) *️⃣🤟🚹⨀②(tad) 🚹⨀②🆎(jina+rāja+putra) 🚹⨀①(loka) 🚹⨀①🆎(sa+deva) 🚹⨀⑦(p) 🚹⨀①🆎(namas+kara) ⏏️(anti) 🚻⨀②🆎(prasanna+citta) *️⃣🤟🚻⨀②🆎(bahu+māna+pūrva)  
 just as | of a king | of a lord of the earth | son | might be | having limbs adorned with characteristics | having seen | indeed | that | just born | prince | accompanied by | minor kings | bow down | citizens | when just arisen | so | in the bodhisattva | having fine characteristics | that | son of the conqueror king | world | attended by gods | even | pay homage | (ending of namaskaronti) | serene in mind | preceded by great respect  
-Just as a son may be born to a king, lord of the earth, his limbs adorned with lakṣaṇas, and on the very sight of that newborn prince the citizens together with the vassal kings bow down to him; so too, the moment a bodhisattva has arisen, the loka together with its devas pays homage with a clear citta and great respect to that royal son of the Jina who has fine lakṣaṇas.
+Just as a son may be born to a king, lord of the earth, his limbs adorned with `lakṣaṇas` (characteristics), and on the very sight of that newborn prince the citizens together with the vassal kings bow down to him; so too, the moment a bodhisattva has arisen, the loka together with its devas pays homage with a clear `citta` (mind) and great respect to that royal son of the Jina who has fine lakṣaṇas.
 
 ## §87
 
@@ -2455,7 +2455,7 @@ wherever they are applied they allay that illness, and some even remove ageing. 
 79.7 hitārtha sarvaṃ samudānayanti samacitta satveṣu cikitsa kurvan ||  
 🚹⨀①🆎(hita+artha) *️⃣🤟🚻⨀②(sarva) 🟢⨂🤟▶️(samudānayati) 🚹⨀①🆎(sama+citta) 🚹⨂⑦(sattva) 🚹⨀①(cikitsa) 🚹⨀①🔽(at)(kurvat)  
 for the sake of welfare | all | acquire | even in mind | towards beings | healing | performing  
-for the sake of welfare they acquire it all, carrying out treatment among sattvas with an impartial citta.
+for the sake of welfare they acquire it all, carrying out treatment among `sattvas` (beings) with an impartial `citta` (mind).
 
 ## §88
 
@@ -2489,7 +2489,7 @@ in just the same way, whichever son of the Jina has confidence, let him bow to t
 81.1 tadyathāpi nāma kāśyapa mātrikā sarvaśāstragrahaṇajñāne pūrvaṃgamā |  
 ⏏️🆎(tad+yathā) ⏏️(api) ⏏️(nāma) 🚻⨀⓪(kāśyapa) 🚺⨀①(mātrikā) 🚻⨀⑦🆎(sarva+śāstra+grahaṇa+jñāna) 🚺⨀①(pūrvaṃgama)  
 just as | even | indeed | Kāśyapa | alphabet | in the knowledge of grasping all treatises | forerunner  
-Even as, for instance, Kāśyapa, the alphabet is the forerunner in the jñāna and grasp of all treatises;
+Even as, for instance, Kāśyapa, the alphabet is the forerunner in the `jñāna` (knowledge) and grasp of all treatises;
 
 81.2 evam eva kāśyapa prathamacittotpādiko bodhisatvaḥ sarvabuddhavikurvitādhiṣṭhāne 'nuttare pūrvaṃgamaḥ ||  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀①🆎(prathama+cittotpādika) 🚹⨀①(bodhisattva) 🚻⨀⑦🆎(sarva+buddha+vikurvita+adhiṣṭhāna) 🚻⨀⑦🆎(na+uttara) 🚹⨀①(pūrvaṃgama)  
@@ -2523,12 +2523,12 @@ Never at any time have hosts of stars been paid homage to by anyone after settin
 83.1 tadyathāpi nāma kāśyapa sadevako loko kācamaṇikasya parikarma kuryāt na jātu sa kācamaṇiko vaiḍūryamaṇiratno bhaviṣyati |  
 ⏏️🆎(tad+yathā) ⏏️(api) ⏏️(nāma) 🚻⨀⓪(kāśyapa) 🚹⨀①🆎(sa+devaka) 🚹⨀①(loka) 🚹⨀⑥🆎(kāca+maṇika) 🚻⨀②(parikarman) 🟢⨀🤟⏯(karoti) ⏏️(na) ⏏️(jātu) *️⃣🤟🚹⨀①(tad) 🚹⨀①🆎(kāca+maṇika) 🚹⨀①🆎(vaiḍūrya+maṇi+ratna) 🟢⨀🤟⏭(bhavati)  
 just as | even | indeed | Kāśyapa | accompanied by gods | world | of a glass gem | preparation | might do | not | ever | that | glass gem | precious beryl gem | will become  
-Even as, for instance, Kāśyapa, even if the loka together with its devas were to refine a glass bead, never will that glass bead become a beryl jewel gem;
+Even as, for instance, Kāśyapa, even if the `loka` (world) together with its devas were to refine a glass bead, never will that glass bead become a beryl jewel gem;
 
 83.2 evam eva kāśyapa sarvaśīlaśikṣādhutaguṇasamādhisamanvāgato 'pi śrāvako na jātu sa bodhimaṇḍe niṣadyānuttarā samyaksaṃbodhim abhisaṃbhotsyate |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚻⨀⑤🆎(sarva+śīla+śikṣā+dhuta+guṇa+samādhi+sa+manu+āgā) ⏏️(api) 🚹⨀①(śrāvaka) ⏏️(na) ⏏️(jātu) *️⃣🤟🚹⨀①(tad) 🚻⨀⑦🆎(bodhi+maṇḍa) 🟢⨀🤟⏫(niṣīdati) *️⃣🤟🚺⨀①(uttara) 🚺⨀②🆎(samyak+saṃbodhi) 🔵⨀🤟⏭(abhisaṃbudhyate)  
 thus | indeed | Kāśyapa | endowed with all virtue, training, ascetic qualities, and focus | even | śrāvaka | not | ever | he | at the seat of awakening | having sat down | unsurpassed | perfect awakening | will fully realise  
-in just the same way, Kāśyapa, even though a śrāvaka is endowed with all `śīla` (virtue), discipline, austere qualities, and `samādhi` (focus), never will he sit at the seat of bodhi and fully realise unsurpassed `samyaksaṃbodhi` (perfect awakening).
+in just the same way, Kāśyapa, even though a śrāvaka is endowed with all `śīla` (virtue), discipline, austere qualities, and `samādhi` (focus), never will he sit at the seat of `bodhi` (awakening) and fully realise unsurpassed `samyaksaṃbodhi` (perfect awakening).
 
 83.3 tatredam ucyate 27 ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -2602,7 +2602,7 @@ that region is free from calamities, free from secondary defilements, and free f
 85.5 tasmāt tarhi kāśyapa satvārthodyuktena bodhisatvena bhavitavyaṃ tena sarvakuśalamūlāni sarvasatvānām utsraṣṭavyaṃ |  
 ⏏️(tasmāt) ⏏️(tarhi) 🚻⨀⓪(kāśyapa) 🚹⨀③🔽(ta)🆎(sa+tva+artha+udyukta) 🚹⨀③(bodhisattva) 🚻⨀①🔽(tavya)(bhavitavya) *️⃣🤟🚹⨀③(tad) 🚻⨂①🆎(sarva+kuśala+mūla) 🚹⨂⑥🆎(sarva+sattva) 🚻⨀①🔽(tavya)(utsraṣṭavya)  
 therefore | then | Kāśyapa | by one devoted to the welfare of beings | by a bodhisattva | should be | by him | all roots of wholesome merit | for all beings | to be relinquished  
-Therefore, then, Kāśyapa, a bodhisattva must be diligent for the welfare of sattvas; he must relinquish all roots of wholesome merit to all sattvas,
+Therefore, then, Kāśyapa, a bodhisattva must be diligent for the welfare of `sattvas` (beings); he must relinquish all roots of wholesome merit to all sattvas,
 
 85.6 sarvaṃ ca kuśalamūla samyak samudānayitavyaṃ |  
 *️⃣🤟🚻⨀①(sarva) ⏏️(ca) 🚻⨀⓪🆎(kuśala+mūla) ⏏️(samyak) 🚻⨀①(samudānayitavya)  
@@ -2654,7 +2654,7 @@ For all imaginings, conceptualisations, construals, mental objects, discursive t
 86.7 sarvakāmadhāturūpadhātvārūpyadhātuprahāṇāyā-m-apraṇihita cikitsā |  
 🚺⨀⑥🆎(sarva+kāma+dhātu+rūpa+dhātu+ārūpya+dhātu+prahāṇa) 🚹⨀①(apraṇihita) 🚺⨀①(cikitsā)  
 for the abandonment of all components of desire, components of form, and formless components | wishlessness | treatment  
-For the abandoning of all of the `dhātu` (component) of sensuality, the component of rūpa, and the formless component, aimlessness is the treatment.
+For the abandoning of all of the `dhātu` (component) of sensuality, the component of `rūpa` (form), and the formless component, aimlessness is the treatment.
 
 86.8 sarvaviparyāsānā catvāro 'viparyāsa cikitsā |  
 🚹⨂①🔽(ta)🆎(sarva+viparyāsa+āna+āna) 🚹⨂①(catur) 🚹⨀⓪🆎(na+viparyāsa) 🚺⨀①(cikitsā)  
@@ -2686,12 +2686,12 @@ For the saṃjñā of the attractive in what is unattractive, '`nirvāṇa` (ext
 87.1 catvāri smṛtyupasthānāni kāyavedanācittadharmasaṃniśritānāṃ cikitsā |  
 🚻⨂①(catur) 🚻⨂①(smṛtyupasthāna) 🚹⨂⑥🔽(ta)🆎(kāya+vedanā+citta+dharma+saṃniśrita) 🚺⨀①(cikitsā)  
 four | establishings of awareness | of those relying on body, feeling, mind, and phenomena | treatment  
-The four foundations of awareness are the treatment for those reliant on body, `vedanā` (feeling), citta, and phenomena.
+The four foundations of awareness are the treatment for those reliant on body, `vedanā` (feeling), `citta` (mind), and phenomena.
 
 87.2 kāye kāyānupasyī viharati na ca kāye kāyānupāśyanāyām ātmyadṛṣṭyāṃ patati |  
 🚹⨀⑦(kāya) ?(kāyānupasyī) 🟢⨀🤟▶️(viharati) ⏏️(na) ⏏️(ca) 🚹⨀⑦(kāya) 🚻⨀①🆎(kāya+anupāśin) 🚺⨀②🆎(na+āya) 🚺⨀⑦🆎(ātmya+dṛṣṭi) 🟢⨀🤟▶️(patati)  
 in the body | observing the body | dwells | not | and | in the body | observation of the body | in observation | into the view of selfhood | falls  
-One dwells observing the body in the body, and while observing the body in the body does not fall into the dṛṣṭi of what belongs to self.
+One dwells observing the body in the body, and while observing the body in the body does not fall into the `dṛṣṭi` (view) of what belongs to self.
 
 87.3 vedanāyāṃ vedanānupaśyī viharati na ca vedanānupaśyanāyā ātmadṛṣṭīgate patati |  
 🚺⨀⑦(vedanā) 🚹⨀①🆎(vedana+anupaśyin) 🟢⨀🤟▶️(viharati) ⏏️(na) ⏏️(ca) 🚺⨀⑥🆎(vedana+anupaśyana) 🚻⨀⑦🔽(ta)🆎(ātman+dṛṣṭi+gata) 🟢⨀🤟▶️(patati)  
@@ -2736,12 +2736,12 @@ The five faculties and the five powers are the treatment for lack of confidence,
 87.11 sapta bodhyaṃgāni dharmasamūhājñānasya cikitsā |  
 🚻⨂①(saptan) 🚻⨂①🆎(bodhi+aṅga) 🚻⨀⑥🆎(dharma+samūha+ājñāna) 🚺⨀①(cikitsā)  
 seven | factor of awakening | of ignorance of the collection of phenomena | treatment  
-The seven factors of bodhi are the treatment for lack of knowledge of the totality of phenomena.
+The seven factors of `bodhi` (awakening) are the treatment for lack of knowledge of the totality of phenomena.
 
 87.12 āryāṣṭāṃgo mārga dauṣprajñāsarvaparapravādināṃ kumārgapratipannānāṃ cikitsā |  
 🚹⨀①🆎(ārya+aṣṭāṅga) 🚹⨀①(mārga) 🚹⨂⑥🆎(dauṣ+prajña+na+sarva+para+pravādin) 🚹⨂⑥🔽(ta)🆎(kumārga+pratipanna) 🚺⨀①(cikitsā)  
 liberated eightfold | path | of all foolish rival theorists | of those entered upon a wrong path | treatment  
-The ārya eightfold `mārga` (path) is the treatment for all rival proponents of poor wisdom who have entered a wrong mārga.
+The `ārya` (liberated) eightfold `mārga` (path) is the treatment for all rival proponents of poor wisdom who have entered a wrong mārga.
 
 87.13 iyam ucyate kāśyapa bhūtacikitsā |  
 *️⃣🤟🚺⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚻⨀⓪(kāśyapa) 🚺⨀①🆎(bhūta+cikitsā)  
@@ -2763,12 +2763,12 @@ However many physicians or physicians' apprentices there are in Jambudvīpa, Kā
 88.2 yāvantaḥ kāśyapa trisāhasramahāsāhasrāyāṃ lokadhātau satvāḥ te sarve jīvakavaidyarājasadṛśā bhaveyuḥ te sarve paripṛccheran dṛṣṭikaukṛtyapratiṣṭhitasya prapatitasya kiṃ bhaiṣajyam iti |  
 🚹⨂①(yāvat) 🚻⨀⓪(kāśyapa) 🚺⨀⑦🆎(tri+sāhasra+mahā+sāhasra) 🚹⨀⑦🆎(loka+dhātu) 🚹⨂①(sattva) *️⃣🤟🚹⨂①(tad) *️⃣🤟🚹⨂①(sarva) 🚹⨀③🆎(jīvaka+vaidya+rāja+sa+dṛś) 🟢⨂🤟⏯(bhavati) *️⃣🤟🚹⨂①(tad) *️⃣🤟🚹⨂①(sarva) 🟢⨀🤘⏹(paripṛcchati) 🚹⨀①🔽(at)(īrat) 🚹⨀⑥🔽(ta)🆎(dṛṣṭi+kaukṛtya+pratiṣṭhita) 🚹⨀⑥🔽(ta)(prapatita) *️⃣🤟🚻⨀①(kim) 🚻⨀①(bhaiṣajya) ⏏️(iti)  
 however many | Kāśyapa | in the three-thousand-great-thousandfold | in the world system | beings | they | all | like Jīvaka, king of physicians | might be | they | all | ask | might | of one mired in views and remorse | of one fallen down | what | medicine | thus  
-Even if all the sattvas there are in a three-thousand-great-thousandfold `lokadhātu` (world system), Kāśyapa, were like Jīvaka, king of physicians, and they were all asked, 'What is the medicine for one who is established in and fallen into dṛṣṭis and remorse?',
+Even if all the `sattvas` (beings) there are in a three-thousand-great-thousandfold `lokadhātu` (world system), Kāśyapa, were like Jīvaka, king of physicians, and they were all asked, 'What is the medicine for one who is established in and fallen into `dṛṣṭis` (views) and remorse?',
 
 88.3 te na samarthā na ca śaknonti tam artha ākhyātuṃ vā nirdeṣṭuṃ vā jñānavijñātā vā |  
 *️⃣🤟🚹⨂①(tad) ⏏️(na) 🚹⨂①(samartha) ⏏️(na) ⏏️(ca) 🚻⨀⑤(śakṛt) ⏏️(anti) *️⃣🤟🚹⨀②(tad) 🚻⨀⓪(artha) 🔽(tum)(ākhyāti) ⏏️(vā) 🔽(tum)(nirdiśati) ⏏️(vā) 🚹⨂①🔽(ta)🆎(jñāna+vijñāta) ⏏️(vā)  
 they | not | capable | not | and | are able | they | that | matter | to declare | or | to point out | or | discerned by knowledge | or  
-they would be neither capable nor able to explain, point out, or comprehend with jñāna that matter.
+they would be neither capable nor able to explain, point out, or comprehend with `jñāna` (knowledge) that matter.
 
 88.4 tatra kāśyapa bodhisatvenaivam upaparīkṣitavya na mayā lokikabhaiṣajyasaṃtuṣṭir veditavyā |  
 ⏏️(tatra) 🚻⨀⓪(kāśyapa) 🚹⨂①🆎(bodhi+sat+vena) ⏏️(evam) 🚹⨀①🔽(tavya)(upaparīkṣitavya) ⏏️(na) *️⃣👆⚧⨀③(asmad) 🚺⨀①🆎(lokika+bhaiṣajya+saṃtuṣṭi) 🚺⨀①🔽(tavya)(veditavya)  
@@ -2778,14 +2778,14 @@ Therefore, Kāśyapa, a bodhisattva must examine thus: 'I must not know contentm
 88.5 lokottara mayā jñānabhaiṣajyaṃ paryeṣitavyaṃ sarvakuśalamūlaṃ ca samyak samudānayitavyam ity evaṃ copaparīkṣitavyaḥ yac ca jñānabhaiṣajyaṃ samudānayitvā tena caturdiśaṃ gatvā sarvasatvānāṃ bhūtacikitsā kartavyāḥ bhūtacikitsayā ca satvāni cikitsitavyāḥ  
 🚹⨀①(lokottara) *️⃣👆⚧⨀③(asmad) 🚻⨀①🆎(jñāna+bhaiṣajya) 🚻⨀①🔽(tavya)(paryeṣitavya) 🚻⨀①🆎(sarva+kuśala+mūla) ⏏️(ca) ⏏️(samyak) 🚻⨀①(samudānayitavya) ⏏️(iti) ⏏️(evam) ⏏️(ca) 🚹⨀①🔽(tavya)(upaparīkṣitavya) *️⃣🤟🚻⨀②(yad) ⏏️(ca) 🚻⨀②🆎(jñāna+bhaiṣajya) 🔽(tvā)(samudānayati) *️⃣🤟🚻⨀③(tad) ⏏️🆎(catur+diśam) 🔽(tvā)(gacchati) 🚹⨂⑥🆎(sarva+sattva) 🚺⨀①🆎(bhūta+cikitsā) 🚺⨂①🔽(tavya)(kartavya) 🚺⨀③🆎(bhūta+cikitsā) ⏏️(ca) 🚻⨂①(satvan) 🚹⨂①🔽(tavya)(cikitsitavya)  
 transcendent | by me | medicine of knowledge | to be sought | every root of wholesome merit | and | properly | to be gathered | thus | so | and | to be examined | which | and | medicine of knowledge | having gathered | with that | to the four directions | having gone | of all beings | true treatment | to be performed | by true treatment | and | beings | to be healed  
-I must seek out the world-transcending medicine of jñāna, and every kuśalamūla must be rightly acquired.' And thus also must he examine: having acquired whatever medicine of jñāna, having gone with it to the four directions, he must perform genuine treatment for all sattvas, and sattvas must be treated with genuine treatment.
+I must seek out the world-transcending medicine of jñāna, and every `kuśalamūla` (root of wholesome merit) must be rightly acquired.' And thus also must he examine: having acquired whatever medicine of jñāna, having gone with it to the four directions, he must perform genuine treatment for all sattvas, and sattvas must be treated with genuine treatment.
 
 ## §97
 
 89.1 tatra kataraṃ lokottaraṃ jñānabhaiṣajyaṃ |  
 ⏏️(tatra) *️⃣🤟🚹⨀②(katara) 🚻⨀①(lokottara) 🚻⨀①🆎(jñāna+bhaiṣajya)  
 therein | which | transcendent | medicine of knowledge  
-Therein, which is the world-transcending medicine of jñāna?
+Therein, which is the world-transcending medicine of `jñāna` (knowledge)?
 
 89.2 yad idaṃ hetupratyayajñānaḥ nairātmye niḥsatvanirjīvaniṣpoṣaniṣpudgaleṣu dharmeṣv adhimuktijñānaṃ |  
 *️⃣🤟🚻⨀①(yad) *️⃣🤟🚻⨀①(idam) 🚹⨀①🆎(hetu+pratyaya+jñāna) 🚻⨀⑦(nairātmya) 🚹⨀①🆎(niḥsattva+nirjīva+niṣpoṣa+niṣpudgala+iṣa) 🚹⨂⑦(dharma) 🚻⨀①🆎(adhimukti+jñāna)  
@@ -2795,7 +2795,7 @@ It is this: jñāna of `hetu` (primary causes) and `pratyaya` (causes); jñāna 
 89.3 śunyatānupalaṃbheṣu dharmeṣv anutrāsaḥ cittaparigaveṣatāye vīryaṃ |  
 🚺⨀①🔽(tā)(śunyatā) 🚹⨂⑦🆎(na+upalambha) 🚹⨂⑦(dharma) 🚹⨀①🆎(anu+trāsa) 🚺⨀①🔽(tā)🆎(citta+parigaveṣa) 🚹⨀⑦(āya) 🚻⨀①(vīrya)  
 emptiness | in non-apprehension | in phenomena | fearlessness | searching for the mind | in that | vigour  
-fearlessness regarding phenomena of emptiness and non-apprehension; and energy in searching for the citta.
+fearlessness regarding phenomena of emptiness and non-apprehension; and energy in searching for the `citta` (mind).
 
 89.4 sa evaṃ cittaṃ parigaveṣate |  
 *️⃣🤟🚹⨀①(tad) ⏏️(evam) 🚻⨀②(citta) 🚺⨀⓪(parigaveṣatā)  
@@ -2827,7 +2827,7 @@ What is the future citta, that has not arrived. And as for the present citta, th
 90.1 cittaṃ hi kāśyapa na bahirdhā nobhayayo-m-antarāle upalabhyate |  
 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) ⏏️(na) ⏏️(bahirdhā) ?(nobhayayo) 🚻⨀⑦🆎(antar+āla) 🔵⨀🤟▶️(upalambhyate)  
 mind | for | Kāśyapa | not | outside | nor of both | in the interval | is apprehended  
-For the citta, Kāśyapa, is not apprehended outside, nor in the interval between the two.
+For the `citta` (mind), Kāśyapa, is not apprehended outside, nor in the interval between the two.
 
 90.2 cittaṃ hi kāśyapa arūpy anidarśanam apratigham anābhāsam avijñāptikam apratiṣṭhitam aniketa |  
 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚻⨀①🆎(na+rūpin) 🚻⨀①🆎(na+nidarśana) 🚻⨀①🆎(na+pratigha) 🚹⨀②🆎(na+ābhāsa) 🚺⨀①🆎(na+vijña) 🚻⨀①🔽(ika)(āptika) 🚻⨀①🔽(ta)🆎(na+pratiṣṭhita) 🚹⨀①🆎(na+niketa)  
@@ -2837,7 +2837,7 @@ For the citta, Kāśyapa, is formless, invisible, non-resistant, without appeara
 90.3 cittaṃ hi kāśyapa sarvabuddhair na dṛṣṭaṃ na paśyanti na paśyiṣyanti na drakṣyanti yat sarvabuddhair na dṛṣtaṃ na paśyanti na drakṣyanti kīdṛśas tasya pracāro draṣṭavyaṃ nānyatra vitathaviparyāsapatitāyā saṃtatyā dharmāḥ pravartante 3 cittaṃ hi kāśyapa māyāsadṛśam abhūtaṃ vikalpya vividhopapattiṃ parigṛhṇāti 4 cittaṃ hi kāśyapa vāyusadṛśaṃ dūraṃgamam agrāhyam apracāra 5 cittaṃ hi kāśyapa nadīsrotasadṛśam anavasthitam utpannaṃ bhagnavilīna 6 cittaṃ hi kāśyapa pradīpārciḥsadṛśaṃ hetupratyayatayā pravartate |  
 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚹⨂③🆎(sarva+buddha) ⏏️(na) 🚻⨀①🔽(ta)(dṛṣṭa) ⏏️(na) 🟢⨂🤟▶️(paśyati) ⏏️(na) 🚺⨀⑦(paś) 🟢⨂🤟▶️(iṣyati) ⏏️(na) 🟢⨂🤟⏭(paśyati) *️⃣🤟🚻⨀①(yad) 🚹⨂③🆎(sarva+buddha) ⏏️(na) ?(dṛṣtaṃ) ⏏️(na) 🟢⨂🤟▶️(paśyati) ⏏️(na) 🟢⨂🤟⏭(paśyati) 🚹⨀①(kīdṛśa) *️⃣🤟🚻⨀⑥(tad) 🚹⨀①(pracāra) 🚻⨀①🔽(tavya)(draṣṭavya) ⏏️(nānyatra) 🚺⨀⑤🔽(ta)🆎(vitatha+viparyāsa+patita) 🚺⨀③(saṃtati) 🚹⨂①(dharma) 🔵⨂🤟▶️(pravartate) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚻⨀①🆎(māyā+na+sadṛśa) 🚻⨀②🔽(ta)🆎(na+bhūta) 🔽(ya)(vikalpayati) 🚺⨀②🆎(vividha+upapatti) 🟢⨀🤟▶️(parigṛhṇāti) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) ⏏️(vā) 🚹⨀②🆎(āyus+na+dṛś) 🚻⨀①(dūraṃgama) 🚻⨀①🔽(ya)🆎(na+grāhya) 🚹⨀⓪🆎(na+pracāra) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚹⨀②🆎(nadī+srotas+na+dṛś) 🚻⨀①🔽(ta)🆎(na+avasthita) 🚻⨀①🔽(ta)(utpanna) 🚹⨀①🔽(ta)🆎(bhagna+vilīna) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚹⨂①(pradīpa) 🚻⨀①(arcis) 🚻⨀①(sadṛśa) 🚺⨀③🔽(tā)(hetupratyayatā) 🔵⨀🤟▶️(pravartate)  
 mind | for | Kāśyapa | by all Buddhas | not | seen | not | they see | not | see | they will | not | they will see | what | by all Buddhas | not | seen | not | they see | not | they will see | of what kind | of it | activity | to be seen | except | by that fallen into false distortion | by a continuum | phenomena | proceed | mind | for | Kāśyapa | like an illusion | the unreal | having imagined | various rebirths | grasps | mind | for | Kāśyapa | wind | like | far-going | ungraspable | without activity | mind | for | Kāśyapa | like the current of a river | unstable | arisen | broken and dissolved | mind | for | Kāśyapa | lamp | flame | like | through primary causes and causes | proceeds  
-For the citta, Kāśyapa, has not been seen by all Buddhas, they do not see it, they will not see it, and they shall not see it; what has not been seen by all Buddhas, and what they do not see and will not see—what sort of course of it could be seen, except that phenomena proceed through a continuum fallen into false viparyāsa? For the citta, Kāśyapa, is like an illusion: having conceptualised what is unreal, it assumes varied births. For the citta, Kāśyapa, is like the wind: far-ranging, ungraspable, and without course. For the citta, Kāśyapa, is like a river current: unsettled, no sooner arisen than broken and dissolved. For the citta, Kāśyapa, is like the flame of a lamp: it proceeds
+For the citta, Kāśyapa, has not been seen by all Buddhas, they do not see it, they will not see it, and they shall not see it; what has not been seen by all Buddhas, and what they do not see and will not see—what sort of course of it could be seen, except that phenomena proceed through a continuum fallen into false `viparyāsa` (distortion)? For the citta, Kāśyapa, is like an illusion: having conceptualised what is unreal, it assumes varied births. For the citta, Kāśyapa, is like the wind: far-ranging, ungraspable, and without course. For the citta, Kāśyapa, is like a river current: unsettled, no sooner arisen than broken and dissolved. For the citta, Kāśyapa, is like the flame of a lamp: it proceeds
 
 90.4 jvalati ca 7  
 🟢⨀🤟▶️(jvalati) ⏏️(ca)  
@@ -2849,38 +2849,38 @@ and burns through primary causes and causes.
 91.1 cittaṃ hi kāśyapa vidyusadṛśa kṣaṇabhaṃgāvyavasthitaṃ 8 |  
 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚹⨀①🆎(vidyu+sad+riśa) 🚻⨀①🔽(ta)🆎(kṣaṇa+bhaṅga+na+vyavasthita)  
 mind | for | Kāśyapa | like lightning | unfixed through momentary dissolution  
-For the citta, Kāśyapa, is like lightning, unsettled by momentary `bhaṅga` (dissolution).
+For the `citta` (mind), Kāśyapa, is like lightning, unsettled by momentary `bhaṅga` (dissolution).
 
 91.2 cittaṃ hi kāśyapa ākāśasadṛśam āgantuker upakleśe saṃkliśyate 9 cittaṃ hi kāśyapa vānarasadṛśa viṣayābhilāṣi vicitrakarmasaṃsthānatayā 10 cittaṃ hi kāśyapa citrakarasadṛśa vicitrakarmābhisaṃskaraṇatayā |  
 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚹⨀②🆎(ākāśa+sa+dṛś) 🚹⨀①🆎(āgantu+ke) 🚹⨀⑦(upakleśa) 🔵⨀🤟▶️(saṃkliśyate) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) ⏏️(vā) 🚹⨀①🆎(anas+na+sadṛśa) 🚹⨂①(viṣaya) 🚻⨀①(abhilāṣin) 🚺⨀③🔽(tā)🆎(vicitra+karman+saṃsthāna) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚹⨀①🆎(citra+kara+sadṛśa) 🚺⨀③🔽(tā)🆎(vicitra+karma+na+bhi+saṃskaraṇa)  
 mind | for | Kāśyapa | like space | by adventitious | by secondary defilements | is defiled | mind | for | Kāśyapa | monkey | like | sense-objects | craving | through the configuration of varied actions | mind | for | Kāśyapa | like a painter | through the fashioning of varied actions  
-For the citta, Kāśyapa, is like `ākāśa` (space): it is defiled by adventitious secondary defilements. For the citta, Kāśyapa, is like a monkey, craving sense-objects through the configuration of varied karmans. For the citta, Kāśyapa, is like a painter, through the mental construction of varied karmans.
+For the citta, Kāśyapa, is like `ākāśa` (space): it is defiled by adventitious secondary defilements. For the citta, Kāśyapa, is like a monkey, craving sense-objects through the configuration of varied `karmans` (actions). For the citta, Kāśyapa, is like a painter, through the mental construction of varied karmans.
 
 91.3 11 cittaṃ hi kāśyapa anavasthitaṃ nānākleśapravartanatayā 12 cittaṃ hi kāśyapa ekacaram advitīyacittābhisandhānatayā 13 cittaṃ hi kāśyapa rājasadṛśaṃ sarvadharmādhipateyā 14 cittaṃ hi kāśyapa amitrasadṛśaṃ sarvaduḥkhasaṃjananatayā 15  
 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚻⨀①🔽(ta)🆎(na+avasthita) 🚺⨀③🔽(tā)🆎(nānā+kleśa+pravartana) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚻⨀①🆎(eka+cara) 🚺⨀③🔽(tā)🆎(na+dvitīya+citta+abhisandhāna) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚹⨀②🆎(rājan+sa+dṛś) 🚹⨀①🔽(ta)🆎(sarva+dharma+ādhi+pat+eta) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚹⨀②🆎(amitra+sa+dṛś) 🚺⨀③🔽(tā)🆎(sarva+duḥkha+saṃjanana)  
 mind | for | Kāśyapa | unstable | through setting in motion various defilements | mind | for | Kāśyapa | wandering alone | through the continuity of a mind without a second | mind | for | Kāśyapa | like a king | through sovereignty over all phenomena | mind | for | Kāśyapa | like a foe | through the generation of all dissatisfaction  
-For the citta, Kāśyapa, is unsettled, through the activity of various kleśas. For the citta, Kāśyapa, travels alone, through not being joined with a second citta. For the citta, Kāśyapa, is like a king, through sovereignty over all phenomena. For the citta, Kāśyapa, is like an enemy, through generating all duḥkha.
+For the citta, Kāśyapa, is unsettled, through the activity of various `kleśas` (defilements). For the citta, Kāśyapa, travels alone, through not being joined with a second citta. For the citta, Kāśyapa, is like a king, through sovereignty over all phenomena. For the citta, Kāśyapa, is like an enemy, through generating all `duḥkha` (dissatisfaction).
 
 ## §100
 
 92.1 cittaṃ hi kāśyapa pāṃsvāgārasadṛśam anitye nityasaṃjñayā 16 cittam hi kāśyapa nīlamakṣikāsadṛśam aśuco śucisaṃjñāyā 17 cittaṃ hi kāśyapa matsyabaḍīśasadṛśa duḥkhe sukhasaṃjñāyā 18 cittaṃ hi kāśyapa svapnasadṛśam anātmīye ātmīyasaṃjñāyā 19 cittaṃ hi kāśyapa pratyarthikasadṛśa vividhakāraṇākaraṇatayā 20 cittaṃ hi kāśyapa ojāhārayakṣasadṛśa sadāvatāragaveṣaṇatayā 21 cittaṃ hi kāśyapa arisadṛśaṃ sadācchidrārāmagaveṣaṇatayā 22  
 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚹⨀②🆎(pāṃsu+āgāra+sa+dṛś) 🚻⨀⑦(anitya) 🚺⨀③🆎(nitya+saṃjñā) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚺⨀①🆎(nīla+makṣikā) 🚻⨀①🆎(na+sadṛśa) 🟢⨀🤘⏮(śucyati) 🚺⨀③🆎(śuci+saṃjñā) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚹⨀①🆎(matsya+baḍi+īśa+sat+riśa) 🚻⨀⑦(duḥkha) 🚺⨀⑥🆎(sukha+saṃjñā) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚹⨀②🆎(svapna+sa+dṛś) 🚻⨀⑦🆎(na+ātmīya) 🚺⨀③🆎(ātmīya+saṃjñā) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚹⨀①🆎(pratyarthika+sadṛśa) 🚺⨀③🔽(tā)🆎(vividha+kāraṇā+karaṇa) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚻⨀①(ojas) 🚹⨀①🆎(āhāra+yakṣa+sadṛśa) ⏏️(sadā) 🚺⨀③🔽(tā)🆎(avatāra+gaveṣaṇa) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚹⨀②🆎(na+ri+sa+dṛś) ⏏️(sadā) 🚺⨀③🔽(tā)🆎(na+cchidra+ārāma+gaveṣaṇa)  
 mind | for | Kāśyapa | like a house of dust | in the impermanent | through the apperception of the permanent | mind | for | Kāśyapa | blue fly | like | in the impure | through the apperception of the pure | mind | for | Kāśyapa | like a fish-hook | in dissatisfaction | through the apperception of happiness | mind | for | Kāśyapa | like a dream | in what is not of the self | through the apperception of what is of the self | mind | for | Kāśyapa | like an adversary | through inflicting various torments | mind | for | Kāśyapa | vitality | like a devouring yakṣa | always | through seeking an opening | mind | for | Kāśyapa | like an enemy | always | through seeking delight in flaws  
-For the citta, Kāśyapa, is like a house of dust, through the saṃjñā of the nitya in what is anitya. For the citta, Kāśyapa, is like a bluebottle fly, through the saṃjñā of the clean in what is unclean. For the citta, Kāśyapa, is like a fishhook, through the saṃjñā of sukha in duḥkha. For the citta, Kāśyapa, is like a dream, through the saṃjñā of what belongs to self in what does not belong to self. For the citta, Kāśyapa, is like an adversary, through inflicting varied torments. For the citta, Kāśyapa, is like a vitality-stealing yakṣa, through always searching for an opening. For the citta, Kāśyapa, is like a foe, through always searching for and delighting in flaws.
+For the `citta` (mind), Kāśyapa, is like a house of dust, through the `saṃjñā` (apperception) of the `nitya` (permanent) in what is `anitya` (impermanent). For the citta, Kāśyapa, is like a bluebottle fly, through the saṃjñā of the clean in what is unclean. For the citta, Kāśyapa, is like a fishhook, through the saṃjñā of `sukha` (happiness) in `duḥkha` (dissatisfaction). For the citta, Kāśyapa, is like a dream, through the saṃjñā of what belongs to self in what does not belong to self. For the citta, Kāśyapa, is like an adversary, through inflicting varied torments. For the citta, Kāśyapa, is like a vitality-stealing yakṣa, through always searching for an opening. For the citta, Kāśyapa, is like a foe, through always searching for and delighting in flaws.
 
 ## §101
 
 93.1 cittaṃ hi kāśyapa sadā unnatāvanatam anunayapratighopahataṃ 23 cittaṃ hi kāśyapa corasadṛśa sarvakuśalamūlamuṣaṇatayā 24 cittaṃ hi kāśyapa rūpārāma pataṃganetrasadṛśaṃ 25 cittaṃ hi kāśyapa śabdārāma saṃgrāmabherīsadṛśaṃ 26 cittaṃ hi kāśyapa sadā gandhārāma varāha iva mīḍakuṇape 27 cittaṃ hi kāśyapa rasārāma rasabhojyaceṭīsadṛśaṃ 28 cittaṃ hi kāśyapa sparśārāma makṣikeva tailapātre 29  
 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) ⏏️(sadā) 🚹⨁①🔽(ta)(unnata) 🚻⨀①🔽(ta)🆎(na+nata) 🚻⨀①🔽(ta)🆎(anunaya+pratigha+upahata) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚹⨀①🆎(cora+sadṛśa) 🚻⨀①🆎(sarva+kuśala+mūla) 🚺⨀③🔽(tā)(uṣaṇatā) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚹⨀①(rūpa) 🚹⨀①(rāma) 🚹⨀②🆎(pataṃga+netra+sa+dṛś) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚹⨀①🆎(śabda+ārāma) 🚹⨀②🆎(saṃgrāma+bherī+sa+dṛś) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) ⏏️(sadā) 🚹⨂①(gandhāra) 🚹⨀①(āma) 🚹⨀①(varāha) ⏏️(iva) ?(mīḍakuṇape) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚹⨀①(rasa) 🚹⨀①(rāma) 🚹⨀②🆎(rasa+bhojya+ceṭī+sa+dṛś) 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚹⨀①(sparśa) 🚹⨀①(rāma) 🚺⨀①(makṣikā) ⏏️(iva) 🚻⨀⑦🆎(taila+pātra)  
 mind | for | Kāśyapa | always | elated | cast down | afflicted by attraction and aversion | mind | for | Kāśyapa | like a thief | every root of wholesome merit | through stealing | mind | for | Kāśyapa | form | delighting in | like the eye of a moth | mind | for | Kāśyapa | delighting in sound | like a war drum | mind | for | Kāśyapa | always | smell | delighting in | boar | like | in dung and carrion | mind | for | Kāśyapa | taste | delighting in | like a servant girl eating tasty food | mind | for | Kāśyapa | contact | delighting in | fly | like | in a vessel of oil  
-For the citta, Kāśyapa, is always rising and falling, struck by attraction and repulsion. For the citta, Kāśyapa, is like a thief, through stealing all roots of wholesome merit. For the citta, Kāśyapa, delights in rūpas, like the eyes of a moth. For the citta, Kāśyapa, delights in sounds, like a battle-drum. For the citta, Kāśyapa, always delights in odours, like a boar in a heap of excrement and carrion. For the citta, Kāśyapa, delights in tastes, like a maidservant of delicacies. For the citta, Kāśyapa, delights in `sparśa` (contact), like a fly in a bowl of oil.
+For the `citta` (mind), Kāśyapa, is always rising and falling, struck by attraction and repulsion. For the citta, Kāśyapa, is like a thief, through stealing all roots of wholesome merit. For the citta, Kāśyapa, delights in `rūpas` (form), like the eyes of a moth. For the citta, Kāśyapa, delights in sounds, like a battle-drum. For the citta, Kāśyapa, always delights in odours, like a boar in a heap of excrement and carrion. For the citta, Kāśyapa, delights in tastes, like a maidservant of delicacies. For the citta, Kāśyapa, delights in `sparśa` (contact), like a fly in a bowl of oil.
 
 ## §102
 
 94.1 cittaṃ hi kāśyapa parigaveṣamāṇaṃ na labhyate 30 yan na labhyate tan nopalabhyate tan nātītaṃ nānāgataṃ na pratyutpannaṃ |  
 🚻⨀①(citta) ⏏️(hi) 🚻⨀⓪(kāśyapa) 🚻⨀①🆎(parigaveṣa+māna) ⏏️(na) 🔵⨀🤟▶️(labhyate) 🚹⨀①🔽(at)(yat) ⏏️(na) 🔵⨀🤟▶️(labhyate) 🚹⨀①(tac) ⏏️(na) 🔵⨀🤟▶️(upalambhyate) 🚹⨀①(tac) ⏏️(na) 🚻⨀①🔽(ta)(atīta) ⏏️(na) 🚻⨀①🔽(ta)🆎(na+āgata) ⏏️(na) 🚻⨀①🔽(ta)(pratyutpanna)  
 mind | for | Kāśyapa | being searched for | not | is found | what | not | is found | that | not | is apprehended | that | not | past | not | future | not | present  
-For the citta, Kāśyapa, when searched for, is not found. What is not found is not apprehended; it is neither past, nor future, nor present.
+For the `citta` (mind), Kāśyapa, when searched for, is not found. What is not found is not apprehended; it is neither past, nor future, nor present.
 
 94.2 yan nātītaṃ nānāgataṃ na pratyutpannaṃ tat tryadhvasamatikrāntaṃ yat tryadhvasamatikrāntaṃ |  
 🚹⨀①🔽(at)(yat) ⏏️(na) 🚻⨀①🔽(ta)(atīta) ⏏️(na) 🚻⨀①🔽(ta)🆎(na+āgata) ⏏️(na) 🚻⨀①🔽(ta)(pratyutpanna) *️⃣🤟🚻⨀①(tad) 🚻⨀①🔽(ta)🆎(tri+adhvan+samatikrānta) *️⃣🤟🚻⨀①(yad) 🚻⨀①🔽(ta)🆎(tri+adhvan+samatikrānta)  
@@ -2917,7 +2917,7 @@ What has no utpāda has no `nirodha` (cessation). What has no cessation has no d
 95.1 tad āryāṇāṃ gotra yad āryāṇāṃ gotra |  
 *️⃣🤟🚻⨀①(tad) 🚹⨂⑥(ārya) 🚹⨀①(gotra) *️⃣🤟🚻⨀①(yad) 🚹⨂⑥(ārya) 🚹⨀①(gotra)  
 that | of the ārya | lineage | which | of the ārya | lineage  
-That is the lineage of the āryas. In what is the lineage of the āryas,
+That is the lineage of the `āryas` (liberated ones). In what is the lineage of the āryas,
 
 95.2 tatra na śikṣā na niśrayo nāniśrayaḥ yatra na śikṣā na niḥśrayo nāniśrayaḥ tatra na śikṣāvyatikramaḥ yatra na śikṣāvyatikramaḥ tatra na saṃvaro nāsaṃvaraḥ yatra na saṃvaro nāsaṃvara |  
 ⏏️(tatra) ⏏️(na) 🚺⨀①(śikṣā) ⏏️(na) 🚹⨀①(niśraya) ⏏️(na) 🚹⨀①🆎(na+niśraya) ⏏️(yatra) ⏏️(na) 🚺⨀①(śikṣā) ⏏️(na) ⏏️(nis) 🚹⨀①(śraya) ⏏️(na) 🚹⨀①🆎(na+niśraya) ⏏️(tatra) ⏏️(na) 🚹⨀①🆎(śikṣā+vyatikrama) ⏏️(yatra) ⏏️(na) 🚹⨀①🆎(śikṣā+vyatikrama) ⏏️(tatra) ⏏️(na) 🚹⨀①(saṃvara) ⏏️(na) 🚹⨀①🆎(na+saṃvara) ⏏️(yatra) ⏏️(na) 🚹⨀①(saṃvara) ⏏️(na) 🚹⨀①🆎(na+saṃvara)  
@@ -2927,22 +2927,22 @@ there is no discipline, no reliance, and no non-reliance. Where there is no disc
 95.3 tatra na cāro nācāraḥ na pracāraḥ yatra na cāro nācāra na pracāraḥ tatra na cittaṃ na cetasikā dharmāḥ yatra na cittaṃ na cetasikā dharmāḥ tatra na mano na vijñānaḥ yatra na mano na vijñāna |  
 ⏏️(tatra) ⏏️(na) 🚹⨀①(cāra) ⏏️(na) 🚹⨀①🆎(na+cāra) ⏏️(na) 🚹⨀①(pracāra) ⏏️(yatra) ⏏️(na) 🚹⨀①(cāra) ⏏️(na) 🚹⨀⓪🆎(na+cāra) ⏏️(na) 🚹⨀①(pracāra) ⏏️(tatra) ⏏️(na) 🚻⨀①(citta) ⏏️(na) 🚹⨂①(cetasika) 🚹⨂①(dharma) ⏏️(yatra) ⏏️(na) 🚻⨀①(citta) ⏏️(na) 🚹⨂①(cetasika) 🚹⨂①(dharma) ⏏️(tatra) ⏏️(na) 🚻⨀①(manas) ⏏️(na) 🚹⨀①🆎(vi+jñāna) ⏏️(yatra) ⏏️(na) 🚻⨀①(manas) ⏏️(na) 🚻⨀⓪(vijñāna)  
 there | not | conduct | not | non-conduct | not | activity | where | not | conduct | not | non-conduct | not | activity | there | not | mind | not | mental | phenomena | where | not | mind | not | mental | phenomena | there | not | intellect | not | consciousness | where | not | intellect | not | consciousness  
-there is no conduct, no non-conduct, and no activity. Where there is no conduct, no non-conduct, and no activity, there is no citta and no mental phenomena. Where there is no citta and no mental phenomena, there is no intellect and no `vijñāna` (consciousness). Where there is no intellect and no consciousness,
+there is no conduct, no non-conduct, and no activity. Where there is no conduct, no non-conduct, and no activity, there is no `citta` (mind) and no mental phenomena. Where there is no citta and no mental phenomena, there is no intellect and no `vijñāna` (consciousness). Where there is no intellect and no consciousness,
 
 95.4 tatra na karmo na vipākaḥ yatra na karmo na vipākaḥ tatra na sukhaṃ na duḥkhaṃ yatra na sukhaṃ na duḥkhaṃ tad āryāṇāṃ gotraṃ yad āryāṇāṃ gotraṃ |  
 ⏏️(tatra) ⏏️(na) 🚹⨀①(karma) ⏏️(na) 🚹⨀①(vipāka) ⏏️(yatra) ⏏️(na) 🚹⨀①(karma) ⏏️(na) 🚹⨀①(vipāka) ⏏️(tatra) ⏏️(na) 🚻⨀①(sukha) ⏏️(na) 🚻⨀①(duḥkha) ⏏️(yatra) ⏏️(na) 🚻⨀①(sukha) ⏏️(na) 🚻⨀①(duḥkha) *️⃣🤟🚻⨀①(tad) 🚹⨂⑥(ārya) 🚻⨀①(gotra) *️⃣🤟🚻⨀①(yad) 🚹⨂⑥(ārya) 🚻⨀①(gotra)  
 there | not | action | not | fruition | where | not | action | not | fruition | there | not | happiness | not | dissatisfaction | where | not | happiness | not | dissatisfaction | that | of the ārya | lineage | which | of the ārya | lineage  
-there is no action and no fruition. Where there is no action and no fruition, there is no sukha and no duḥkha. Where there is no happiness and no duḥkha, that is the lineage of the āryas. In what is the lineage of the āryas,
+there is no action and no fruition. Where there is no action and no fruition, there is no `sukha` (happiness) and no `duḥkha` (dissatisfaction). Where there is no happiness and no duḥkha, that is the lineage of the āryas. In what is the lineage of the āryas,
 
 95.5 tatra na karmo na karmābhisaṃskāro nāpi tatra gotre kāyena karma kṛyate na vācā na manasā |  
 ⏏️(tatra) ⏏️(na) 🚹⨀①(karma) ⏏️(na) 🚹⨀①🆎(karma+abhisaṃskāra) ⏏️(na) ⏏️(api) ⏏️(tatra) 🚻⨀⑦(gotra) 🚹⨀③(kāya) 🚻⨀①(karman) 🔵⨀🤟▶️(kriyate) ⏏️(na) 🚺⨀③(vāc) ⏏️(na) 🚻⨀③(manas)  
 there | not | action | not | mental construction of action | not | even | there | in the lineage | by body | action | is done | not | by speech | not | by intellect  
-there is no karman and no `abhisaṃskāra` (mental construction) of karman, nor too in that lineage is karman performed by body, nor by speech, nor by intellect.
+there is no `karman` (action) and no `abhisaṃskāra` (mental construction) of karman, nor too in that lineage is karman performed by body, nor by speech, nor by intellect.
 
 95.6 nāpi tatra gotre hīnotkṛṣṭamadhyamavyavasthānaṃ samaṃ tad gotram ākāśasamatayā |  
 ⏏️(na) ⏏️(api) ⏏️(tatra) 🚻⨀⑦(gotra) 🚻⨀①🆎(hīna+utkṛṣṭa+madhyama+vyavasthāna) ⏏️(samam) *️⃣🤟🚻⨀①(tad) 🚻⨀①(gotra) 🚺⨀③🔽(tā)🆎(ākāśa+sama)  
 not | even | there | in the lineage | distinction of inferior, superior, and middling | equal | that | lineage | by the equality of space  
-Nor too in that lineage is there any establishment of inferior, superior, and middling. That lineage is equal through sameness with ākāśa.
+Nor too in that lineage is there any establishment of inferior, superior, and middling. That lineage is equal through sameness with `ākāśa` (space).
 
 95.7 nirviśeṣaṃ tad gotraṃ sarvadharmaikarasatayā |  
 🚻⨀①(nirviśeṣa) *️⃣🤟🚻⨀①(tad) 🚻⨀①(gotra) 🚹⨀①🆎(sarva+dharman) 🚺⨀③🔽(tā)🆎(eka+rasa)  
@@ -2954,17 +2954,17 @@ That lineage is undifferentiated through the single taste of all phenomena.
 96.1 viviktaṃ tad gotraṃ kāyacittavivekatayā |  
 🚻⨀①🔽(ta)(vivikta) *️⃣🤟🚻⨀①(tad) 🚻⨀①(gotra) 🚺⨀③🔽(tā)🆎(kāya+citta+viveka)  
 secluded | that | lineage | by the seclusion of body and mind  
-That lineage is secluded through the seclusion of body and citta.
+That lineage is secluded through the seclusion of body and `citta` (mind).
 
 96.2 anulomaṃ tad gotraṃ nirvāṇasya |  
 🚻⨀①(anuloma) *️⃣🤟🚻⨀①(tad) 🚻⨀①(gotra) 🚻⨀⑥(nirvāṇa)  
 favourable | that | lineage | of extinguishment  
-That lineage is in accord with nirvāṇa.
+That lineage is in accord with `nirvāṇa` (extinguishment).
 
 96.3 vimalaṃ tad gotraṃ sarvakleśamalavigata amamaṃ tad gotram ahaṃkāramamakāravigataṃ |  
 🚻⨀①(vimala) *️⃣🤟🚻⨀①(tad) 🚻⨀①(gotra) 🚹⨀①🔽(ta)🆎(sarva+kleśa+mala+vigata) 🚻⨀①🆎(na+mama) *️⃣🤟🚻⨀①(tad) 🚻⨀①(gotra) 🚻⨀①🔽(ta)🆎(ahaṃkāra+mama+kāra+vigata)  
 pure | that | lineage | free from the stain of all defilements | unpossessive | that | lineage | free from notions of I and mine  
-That lineage is `vimala` (pure), free from the stain of all kleśas. That lineage is free of possessiveness, free from I-making and mine-making.
+That lineage is `vimala` (pure), free from the stain of all `kleśas` (defilements). That lineage is free of possessiveness, free from I-making and mine-making.
 
 96.4 aviṣamaṃ tad gotraṃ bhūtābhūtasamatayā niryātaṃ satyaṃ tad gotraṃ paramārthasatyayā |  
 🚻⨀①🆎(na+viṣama) *️⃣🤟🚻⨀①(tad) 🚻⨀①(gotra) 🚺⨀③🔽(tā)🆎(bhūta+na+bhūta+sama) 🚻⨀①🔽(ta)(niryāta) 🚻⨀①(satya) *️⃣🤟🚻⨀①(tad) 🚻⨀①(gotra) 🚺⨀③🆎(paramārtha+satya)  
@@ -2979,7 +2979,7 @@ That lineage is inexhaustible, being utterly unborn.
 96.6 nityaṃ tad gotraṃ sadādharmatathatayā |  
 🚻⨀①(nitya) *️⃣🤟🚻⨀①(tad) 🚻⨀①(gotra) ⏏️(sadā) 🚺⨀③🆎(na+dharma+tathatā)  
 permanent | that | lineage | always | by the suchness of phenomena  
-That lineage is nitya, through the perpetual suchness of phenomena.
+That lineage is `nitya` (permanent), through the perpetual suchness of phenomena.
 
 96.7 aśubhaṃ tad gotraṃ nirvāṇaparamatayā |  
 🚻⨀①🆎(na+śubha) *️⃣🤟🚻⨀①(tad) 🚻⨀①(gotra) 🚺⨀③🆎(nirvāṇa+para+mata)  
@@ -2994,7 +2994,7 @@ That lineage is attractive, being free from stains of every aspect.
 96.9 anātmā tad gotram ātmanaḥ parigaveṣyamāṇanupalaṃbhāt |  
 🚹⨀①(anātman) *️⃣🤟🚻⨀①(tad) 🚻⨀①(gotra) 🚹⨀⑥(ātman) 🚻⨀①🔽(ya)(parigaveṣya) 🟢⨀🤟↩️(aṇati) 🚹⨀⑤(upalambha)  
 not-self | that | lineage | of a self | being searched for | not | from apprehension  
-That lineage is anātman, because an ātman, when searched for, is not apprehended.
+That lineage is `anātman` (not-self), because an `ātman` (self), when searched for, is not apprehended.
 
 96.10 viśuddhaṃ tad gotram atyantaviśuddhatayā ||  
 🚻⨀①🔽(ta)(viśuddha) *️⃣🤟🚻⨀①(tad) 🚻⨀①(gotra) 🚺⨀③🔽(tā)🆎(atyanta+viśuddha)  
@@ -3031,7 +3031,7 @@ by whom that clod was thrown;
 97.6 evam eva kāśyapa santy eke śramaṇabrāhmaṇā ye rūpaśabdagandharasasparśair bhayabhītā araṇyāyataneṣu viharanti |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🟢⨂🤟▶️(asti) *️⃣🤟🚹⨀⑦(eka) 🚹⨂①🆎(śramaṇa+brāhmaṇa) *️⃣🤟🚹⨂①(yad) 🚹⨂③🆎(rūpa+śabda+gandha+rasa+sparśa) 🚹⨂①🔽(ta)🆎(bhaya+bhīta) 🚻⨂⑦🆎(araṇya+āyatana) 🟢⨂🤟▶️(viharati)  
 thus | indeed | Kāśyapa | there are | some | religious practitioners | who | by forms, sounds, odours, flavours, and contacts | terrified by fear | in forest abodes | dwell  
-in just the same way, Kāśyapa, there are certain `śramaṇabrāhmaṇa` (religious practitioners) who, terrified by rūpas, sounds, odours, tastes, and sparśas, dwell in forest retreats.
+in just the same way, Kāśyapa, there are certain `śramaṇabrāhmaṇa` (religious practitioners) who, terrified by `rūpas` (form), sounds, odours, tastes, and `sparśas` (contact), dwell in forest retreats.
 
 97.7 teṣā tatr' ekākinām advitīyānāṃ kāyapraviviktavihāriṇāṃ rajanīyās tajjakriyā rupaśabdagandharasasparśāvabhāsam āgacchanti |  
 🚹⨂①(teṣā) ?(tatr) 🚹⨂⑥(ekākin) 🚹⨂⑥🆎(na+dvitīya) 🚹⨂⑥🆎(kāya+pravivikta+vihārin) 🚺⨂①🔽(anīya)(rajanīya) 🚺⨂①🆎(tajja+kriyā) 🚹⨀②🆎(rupa+śabda+gandha+rasa+sparśa+avabhāsa) 🟢⨂🤟▶️(āgacchati)  
@@ -3048,7 +3048,7 @@ Looking towards them, they dwell devoted to the pursuit of sensual happiness.
 98.1 te na jānanti na buddhyanti kiṃ rūpaśabdagandharasasparśānāṃ niḥsaraṇam iti |  
 *️⃣🤟🚹⨂①(tad) ⏏️(na) 🟢⨂🤟▶️(jānāti) ⏏️(na) 🚻⨀①🆎(buddhi+anti) *️⃣🤟🚻⨀①(kim) 🚹⨂⑥🆎(rūpa+śabda+gandha+rasa+sparśa) 🚻⨀①(niḥsaraṇa) ⏏️(iti)  
 they | not | know | not | understand | what | of forms, sounds, odours, flavours, and contacts | escape | thus  
-They do not know and do not understand what the escape from rūpas, sounds, odours, tastes, and sparśas is.
+They do not know and do not understand what the escape from `rūpas` (form), sounds, odours, tastes, and `sparśas` (contact) is.
 
 98.2 te ajānantāḥ abuddhyantaḥ teṣāṃ rūpaśabdagandharasasparśānām āsvādaṃ cādīnavaṃ ca niḥsaraṇaṃ ca avatīrṇā grāmanagaranigamarāṣṭrarājadhānīṣu punar eva rūpaśabdagandharasasparśair hanyante |  
 *️⃣🤟🚹⨂①(tad) 🚹⨀①(aja) 🚹⨂①🆎(na+anta) 🚺⨁①🆎(na+buddhi) ⏏️(antar) *️⃣🤟🚹⨂⑥(tad) 🚹⨂⑥🆎(rūpa+śabda+gandha+rasa+sparśa) 🚹⨀②(āsvāda) ⏏️(ca) 🚹⨀②(ādīnava) ⏏️(ca) 🚻⨀②(niḥsaraṇa) ⏏️(ca) 🚹⨂①🔽(ta)(avatīrṇa) 🚹⨀①🆎(grāma+nagara+nigama+rāṣṭra+rāja+dhānī+ṣa) ⏏️(punar) ⏏️(eva) 🚹⨂③🆎(rūpa+śabda+gandha+rasa+sparśa) 🔵⨂🤟▶️(hanyate)  
@@ -3063,7 +3063,7 @@ If they die while gone to the forest,
 98.4 teṣāṃ lokikasaṃvarasthitānā svargaloka upapattir bhavati |  
 *️⃣🤟🚹⨂⑥(tad) 🚹⨂①🔽(ta)🆎(lokika+saṃvara+sthita) 🚹⨂①(āna) 🚹⨀①🆎(svarga+loka) 🚺⨀①(upapatti) 🟢⨀🤟▶️(bhavati)  
 of them | established in worldly restraint | of those | in the heavenly world | rebirth | occurs  
-standing in worldly restraint, their birth takes place in a heavenly loka.
+standing in worldly restraint, their birth takes place in a heavenly `loka` (world).
 
 98.5 te tatrāpi divyaiḥ paṃcabhiḥ kāmaguṇair hanyante |  
 *️⃣🤟🚹⨂①(tad) ⏏️(tatra) ⏏️(api) 🚹⨂③(divya) 🚹⨂③(paṃcan) 🚹⨂③🆎(kāma+guṇa) 🔵⨂🤟▶️(hanyate)  
@@ -3095,7 +3095,7 @@ and when provoked does not provoke in return,
 99.4 ādhyātmaṃ cittanidhyaptiṃ pratyavekṣate |  
 🚻⨀②🆎(na+adhyātma) 🚺⨀②🆎(citta+nidhyapti) 🔵⨀🤟▶️(pratyavekṣate)  
 inwardly | comprehension of mind | examines  
-and reflects inwardly on the comprehension of the citta:
+and reflects inwardly on the comprehension of the `citta` (mind):
 
 99.5 ko vākruṣṭo vā tāḍito vā |  
 *️⃣🤟🚹⨀①(kim) ⏏️(vā) 🚹⨀①🔽(ta)🆎(na+kruṣṭa) ⏏️(vā) 🚹⨀①🔽(ta)(tāḍita) ⏏️(vā)  
@@ -3120,7 +3120,7 @@ Regarding this, it is said:
 99.9 śvāno yathā leṣṭuna trāsyamāno anudhāvate leṣṭu na yena kṣiptaṃ em ev' ih' eke śramaṇā dvijā vā rūpādibhītā vanavāsam āśritā ||  
 🚹⨀①(śvāna) ⏏️(yathā) ?(leṣṭuna) 🚹⨀①🔽(māna)(trāsayamāna) 🔵⨀🤟▶️(anudhāvati) 🚹⨀⓪(leṣṭṛ) ⏏️(na) *️⃣🤟🚹⨀③(yad) 🚻⨀①🔽(ta)(kṣipta) ?(em) ?(ev) ?(ih) *️⃣🤟🚹⨀⑦(eka) 🚹⨂①(śramaṇa) 🚹⨂①(dvija) ⏏️(vā) 🚹⨂①🔽(ta)🆎(rūpa+ādi+bhīta) 🚹⨀②🆎(vana+vāsa) 🚹⨂①🔽(ta)(āśrita)  
 dog | just as | by a clod | being frightened | runs after | clod | not | by whom | thrown | thus | indeed | here | some | śramaṇas | twice-born ones | or | afraid of forms and the rest | dwelling in the forest | resorted to  
-Just as a dog, frightened by a clod, chases after the clod and not the one by whom it was thrown, in just the same way here, certain śramaṇas or twice-born ones, frightened by rūpas and the rest, take refuge in forest-dwelling.
+Just as a dog, frightened by a clod, chases after the clod and not the one by whom it was thrown, in just the same way here, certain `śramaṇas` (wanderers) or twice-born ones, frightened by `rūpas` (form) and the rest, take refuge in forest-dwelling.
 
 99.10 teṣāṃ ca tasmin vasatām araṇye rūpādayo darśanam eta iṣṭā |  
 *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) *️⃣🤟🚻⨀⑦(tad) 🚹⨂⑥🔽(at)(vasat) 🚻⨀⑦(araṇya) 🚹⨂①🆎(rūpa+ādi) 🚻⨀②(darśana) 🟢⨁🤟▶️(aiti) 🚹⨂①🔽(ta)(iṣṭa)  
@@ -3135,12 +3135,12 @@ neglectful of what is inward and lacking understanding of the dangers and what t
 99.12 pune pi rūpehi vihanyamānā cyutaś ca devai manujaiś ca kecit tatrāpi divyān upabhujya bhogā 3 apāyabhūmiḥ prapatanti kecit cyutā cyutā duḥkham upaiti mūḍhāḥ evaṃ hi te duḥkhaśatānubaddhā śvaleṣṭatulyā sugatena deśitā |  
 🚹⨀⑦(puna) 🚹⨀⑦(p) 🚻⨂③(rūpa) 🚹⨂①🔽(māna)(vihanyamān) 🚹⨀①🔽(ta)(cyuta) ⏏️(ca) 🚺⨀⓪(devā) 🚹⨂③(manuja) ⏏️(ca) *️⃣🤟🚹⨂①(kaścit) ⏏️(tatra) ⏏️(api) 🚹⨂②(divya) 🔽(ya)(upabhunakti) 🚹⨂①(bhoga) 🚺⨀①🆎(apāya+bhūmi) 🟢⨂🤟▶️(prapatati) *️⃣🤟🚹⨂①(kaścit) 🚹⨂①🔽(ta)(cyuta) 🚹⨂①🔽(ta)(cyuta) 🚻⨀②(duḥkha) 🟢⨀🤟▶️(upaiti) 🚹⨂①🔽(ta)(mūḍha) ⏏️(evam) ⏏️(hi) *️⃣🤟🚹⨂①(tad) 🚹⨂①🆎(duḥkha+śata+anubaddha) 🚹⨀①(śvala) 🚹⨂①🆎(iṣṭa+tulya) 🚹⨀③(sugata) 🚹⨂①🔽(ta)(deśita)  
 again | even | by forms | being battered | fallen | and | from gods | from humans | and | some | there | also | heavenly | having enjoyed | enjoyments | realm of woe | fall down | some | fallen | fallen | dissatisfaction | undergoes | deluded ones | thus | indeed | they | bound to a hundred dissatisfactions | dog | like a clod | by the Sugata | declared  
-and once again are struck down by rūpas. And some, having passed away from among devas and humans, even after enjoying heavenly enjoyments there, some fall into the states of deprivation; passing away again and again, the deluded ones meet with duḥkha. For in this way, bound to hundreds of duḥkhas, they have been taught by the Sugata to be like a dog and a clod.
+and once again are struck down by rūpas. And some, having passed away from among devas and humans, even after enjoying heavenly enjoyments there, some fall into the states of deprivation; passing away again and again, the deluded ones meet with `duḥkha` (dissatisfaction). For in this way, bound to hundreds of duḥkhas, they have been taught by the Sugata to be like a dog and a clod.
 
 99.13 4 ākruṣṭa nākrośati tāḍitas tathā na paṃsitaḥ paṃsayate ca kecit na bhaṇḍito bhaṇḍayate tathānyā na roṣito roṣayate ca sūrataḥ 5 ādhyātma cittaṃ pratipakṣataś ca gaveṣate śāntatavi smṛtīmān evaṃvidhaḥ śīlavratopapaṇno |  
 🚹⨀①🔽(ta)(ākruṣṭa) ⏏️(na) 🚺⨀⓪🔽(tā)(akrośatā) 🚹⨀①🔽(ta)(tāḍita) ⏏️(tathā) ⏏️(na) 🚹⨀①🔽(ta)(paṃsita) 🔵⨀🤟▶️(paṃsayati) ⏏️(ca) *️⃣🤟🚹⨂①(kaścit) ⏏️(na) 🚹⨀①🔽(ta)(bhaṇḍita) 🔵⨀🤟▶️(bhaṇḍati) ⏏️(tathā) *️⃣🤟🚺⨂②(anya) ⏏️(na) 🚹⨀①🔽(ta)(roṣita) 🔵⨀🤟▶️(roṣayati) ⏏️(ca) 🚹⨀①(sūrata) 🚹⨀①🆎(na+adhyātma) 🚻⨀②(citta) 🚹⨀⑤🔽(at)(pratipakṣat) ⏏️(ca) 🚺⨀⓪🔽(tā)(gaveṣatā) ?(śāntatavi) 🚺⨀⓪(smṛti) *️⃣🤟🚹⨂②(idam) 🚹⨀①(evaṃvidha) ?(śīlavratopapaṇno)  
 reviled | not | reviles | struck | likewise | not | disparaged | disparages | and | anyone | not | abused | abuses | likewise | others | not | angered | angers | and | gentle | inwardly | mind | by way of antidote | and | investigates | tranquil | awareness | possessing | of such a kind | endowed with discipline and vows  
-Reviled, he does not revile, and likewise when struck; disparaged, he does not disparage anyone; quarrelled with, likewise he does not quarrel with others; and provoked, being gentle, he does not provoke. And inwardly he investigates the citta by way of its antidote, calm and possessed of smṛti; one of such a kind, endowed with virtue and observances,
+Reviled, he does not revile, and likewise when struck; disparaged, he does not disparage anyone; quarrelled with, likewise he does not quarrel with others; and provoked, being gentle, he does not provoke. And inwardly he investigates the citta by way of its antidote, calm and possessed of `smṛti` (awareness); one of such a kind, endowed with virtue and observances,
 
 99.14 na śvānatulya kathito jinena |  
 ⏏️(na) 🚹⨀①🆎(śvāna+tulya) 🚹⨀①🔽(ta)(kathita) 🚹⨀③(jina)  
@@ -3172,7 +3172,7 @@ and restrains it in such a way that it does not become unruly again;
 100.5 evam eva kāśyapa yogācāro bhikṣur yatra yatraivaṃ cittasya vikāraṃ paśyati |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀①(yogācāra) 🚹⨀①(bhikṣu) ⏏️(yatra) ⏏️(yatra) ⏏️(evam) 🚻⨀⑥(citta) 🚹⨀②(vikāra) 🟢⨀🤟▶️(paśyati)  
 thus | indeed | Kāśyapa | practising spiritual discipline | bhikṣu | where | where | thus | of mind | disturbance | sees  
-in just the same way, Kāśyapa, wherever a diligent bhikṣu sees such a disturbance of the citta,
+in just the same way, Kāśyapa, wherever a diligent bhikṣu sees such a disturbance of the `citta` (mind),
 
 100.6 tatra tatraivāsya nigrahāya pratipadyate |  
 ⏏️(tatra) ⏏️(tatra) ⏏️(eva) *️⃣🤟🚻⨀⑥(idam) 🚹⨀④(nigraha) 🔵⨀🤟▶️(pratipadyate)  
@@ -3209,7 +3209,7 @@ Even as, for instance, Kāśyapa, a throat-seizure is a seizure of all the facul
 101.2 evam eva kāśyapa sarvadṛṣṭigatānām ātmagrāho dharmajīvitendriyasyoparodhena vartate |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚻⨂⑥🆎(sarva+dṛṣṭi+gata) 🚹⨀①🆎(ātman+grāha) 🚻⨀⑥🆎(dharma+jīvita+indriya) 🚹⨀③(uparodha) 🔵⨀🤟▶️(vartate)  
 thus | indeed | Kāśyapa | of all held views | grasping of self | of the faculty of life of Dharma | by obstruction | operates  
-in just the same way, Kāśyapa, among all dṛṣṭis held, holding on to ātman acts to obstruct the life indriya of the Dharma.
+in just the same way, Kāśyapa, among all `dṛṣṭis` (views) held, holding on to `ātman` (self) acts to obstruct the life indriya of the Dharma.
 
 101.3 tatredam ucyate ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -3219,7 +3219,7 @@ Regarding this, it is said:
 101.4 galagraho ve yatha jīvitendriyā nigṛhṇate nāsya sukhaṃ dadāti |  
 🚹⨀①🆎(gala+graha) 🚹⨀⑦(va) 🚹⨀⓪(yatha) 🚺⨂②🆎(jīvita+indriya) 🔵⨂🤟▶️(nigṛhṇāti) 🚻⨀⓪(nāsya) 🚻⨀②(sukha) 🟢⨀🤟▶️(dadāti)  
 seizing of the throat | indeed | just as | faculty of life | suppresses | not to him | happiness | gives  
-Just as indeed a throat-seizure checks the life indriya and gives one no sukha,
+Just as indeed a throat-seizure checks the life indriya and gives one no `sukha` (happiness),
 
 101.5 dṛṣṭīkṛtānām api ātmadṛṣṭi vināśayeta ima dharmajīvitaṃ ||  
 🚻⨂⑥🔽(ta)🆎(dṛṣṭi+kṛta) ⏏️(api) 🚻⨀①🆎(ātman+dṛṣṭi) 🟢⨂🤘⏯(vināśayati) 🟢⨂👆▶️(eti) 🚻⨀②🔽(ta)🆎(dharma+jīvita)  
@@ -3236,7 +3236,7 @@ Even as, for instance, Kāśyapa, wherever a man is bound, from that very place 
 102.2 evam eva kāśyapa yato yata eva cittaṃ sajyati |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) ⏏️(yatas) ⏏️(yatas) ⏏️(eva) 🚻⨀①(citta) 🔵⨀🤟▶️(sajyate)  
 thus | indeed | Kāśyapa | from where | from where | indeed | mind | clings  
-in just the same way, Kāśyapa, wherever indeed the citta sticks,
+in just the same way, Kāśyapa, wherever indeed the `citta` (mind) sticks,
 
 102.3 tatas tata eva mocayitavyaṃ bhavati |  
 ⏏️(tatas) ⏏️(tatas) ⏏️(eva) 🚻⨀①🔽(tavya)(mocayitavya) 🟢⨀🤟▶️(bhavati)  
@@ -3325,7 +3325,7 @@ Regarding this, it is said: 2.
 104.5 dve bandhane pravrajitasya gāḍhe dṛṣṭīkṛtaṃ bandhanam uktam āryaiḥ satkāralābhayaśabandhanaṃ ca te sarvadā pravrajitena tyajye ||  
 🚻⨁①(dvi) 🚻⨁①(bandhana) 🚹⨀⑥🔽(ta)(pravrajita) 🚻⨁①🔽(ta)(gāḍha) 🚻⨀①🔽(ta)🆎(dṛṣṭi+kṛta) 🚻⨀①(bandhana) 🚻⨀①🔽(ta)(ukta) 🚹⨂③(ārya) 🚻⨀①🆎(sat+kāra+lābha+yaśa+bandhana) ⏏️(ca) *️⃣🤟🚻⨁①(tad) ⏏️(sarvadā) 🚹⨀③🔽(ta)(pravrajita) 🔴⨀👆▶️(tyajyate)  
 two | bondages | of one gone forth | tight | made of view | bondage | spoken | by the ārya | bondage of honour, gain, and renown | and | those | always | by one gone forth | to be abandoned  
-Two tight bondages of one who has gone forth have been declared by the āryas: the bandhana formed by dṛṣṭis, and the bandhana of honour, gain, and fame; those two are always to be abandoned by one who has gone forth.
+Two tight bondages of one who has gone forth have been declared by the `āryas` (liberated ones): the bandhana formed by dṛṣṭis, and the bandhana of honour, gain, and fame; those two are always to be abandoned by one who has gone forth.
 
 ## §113
 
@@ -3342,7 +3342,7 @@ Which two?
 105.3 gṛhapatipakṣasevanā ca āryapakṣavidveṣaṇatā cetīme kāśyapa dvau pravrajitasyāntarāyakarau dharmau |  
 🚺⨀①🆎(gṛha+pati+pakṣa+sevana) ⏏️(ca) 🚺⨀①🔽(tā)🆎(ārya+pakṣa+vidveṣaṇa) ⏏️(cetī) *️⃣🤟🚹⨂①(idam) 🚻⨀⓪(kāśyapa) 🚹⨁①(dvi) 🚹⨀⑥🔽(ta)(pravrajita) 🚹⨁①🆎(antar+āya+kara) 🚹⨁①(dharma)  
 associating with the side of householders | and | hostility towards the side of the liberated | and thus | these | Kāśyapa | two | of one gone forth | causing obstruction | factors  
-Cultivating the side of householders, and hostility towards the side of the āryas: thus these, Kāśyapa, are the two things that create obstacles for one who has gone forth.
+Cultivating the side of householders, and hostility towards the side of the `āryas` (liberated ones): thus these, Kāśyapa, are the two things that create obstacles for one who has gone forth.
 
 105.4 tatredam ucyate 3 ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -3445,7 +3445,7 @@ Kāśyapa, these are the two burnings of one who has gone forth. Which two?
 109.2 yaduta sakaṣāyasya ca kāṣāyadhāraṇaṃ śīlavantā guṇavantā cāntikād upasthānaparicaryāsvīkaraṇaṃ cetīme kāśyapa dvau pravrajitasya paridāghau |  
 🚹⨀⓪(yaduta) 🚹⨀⑥🆎(sa+kaṣāya) ⏏️(ca) 🚻⨀①🆎(kāṣāya+dhāraṇa) 🚹⨀①🆎(śīla+vantṛ) 🚹⨀①🆎(guṇa+vantṛ) ⏏️(ca) ⏏️(antikāt) 🚻⨀①🆎(upasthāna+paricaryā+svī+karaṇa) ⏏️(cetī) *️⃣🤟🚹⨂①(idam) 🚻⨀⓪(kāśyapa) 🚹⨁①(dvi) 🚹⨀⑥🔽(ta)(pravrajita) 🚹⨁①(paridāgha)  
 namely | of one with impurity | and | wearing of ochre robes | possessed of virtue | possessed of good qualities | and | from the presence of | acceptance of attendance and service | and thus | these | Kāśyapa | two | of one gone forth | burnings  
-Namely, the wearing of the ochre robe by one who still has impurities, and accepting attendance and personal service from those endowed with śīla and good qualities: thus these, Kāśyapa, are the two burnings of one who has gone forth.
+Namely, the wearing of the ochre robe by one who still has impurities, and accepting attendance and personal service from those endowed with `śīla` (virtue) and good qualities: thus these, Kāśyapa, are the two burnings of one who has gone forth.
 
 109.3 tatredam ucyate 7 ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -3467,7 +3467,7 @@ Kāśyapa, these are the two chronic illnesses of one who has gone forth. Which 
 110.2 yaduta abhimānikasya ca cittanidhyaptir mahāyānasaṃprasthitānāṃ ca satvānā vichandanā imau kāśyapa dvau pravrajitasya dīrghagailānyau |  
 🚹⨀⓪(yaduta) 🚹⨀⑥🆎(abhimā+nika) ⏏️(ca) 🚺⨀①🆎(citta+nidhyapti) 🚹⨂⑥🔽(ta)🆎(mahā+yāna+saṃprasthita) ⏏️(ca) 🚹⨂①🔽(ta)🆎(sat+vāna) 🚺⨀①(vichandanā) *️⃣🤟🚹⨁①(idam) 🚻⨀⓪(kāśyapa) 🚹⨁①(dvi) 🚹⨀⑥🔽(ta)(pravrajita) 🚹⨁①🆎(dīrgha+gailānya)  
 namely | of a conceited person | and | gratification of the mind | of those set out in the Great Vehicle | and | of beings | dissuasion | these | Kāśyapa | two | of one gone forth | long illnesses  
-Namely, conciliating the citta of an arrogant person, and discouraging beings who have set out on the Great Vehicle: these, Kāśyapa, are the two chronic illnesses of one who has gone forth.
+Namely, conciliating the `citta` (mind) of an arrogant person, and discouraging beings who have set out on the Great Vehicle: these, Kāśyapa, are the two chronic illnesses of one who has gone forth.
 
 110.3 tatredam ucyate |  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -3523,7 +3523,7 @@ Namely, transgressing the rules of conduct, and reaching the end of one's `kāla
 113.1 śramaṇa śramaṇa iti kāśyapa ucyate |  
 🚹⨀①(śramaṇa) 🚹⨀①(śramaṇa) ⏏️(iti) 🚻⨀⓪(kāśyapa) 🔵⨀🤟▶️(ucyate)  
 śramaṇa | śramaṇa | thus | Kāśyapa | is said  
-It is said, Kāśyapa: śramaṇa, śramaṇa.
+It is said, Kāśyapa: `śramaṇa` (wanderer), śramaṇa.
 
 113.2 kiyan nu tāvat kāśyapa śramaṇaḥ śramaṇa ity ucyate |  
 ⏏️(kiyat) ⏏️(nu) ⏏️(tāvat) 🚻⨀⓪(kāśyapa) 🚹⨀①(śramaṇa) 🚹⨀①(śramaṇa) ⏏️(iti) 🔵⨀🤟▶️(ucyate)  
@@ -3545,7 +3545,7 @@ the hypocritical śramaṇāḥ of guarded conduct; the śramaṇāḥ of fame, 
 114.1 tatra kāśyapa katamo varṇarūpaliṅgasaṃsthānaśramaṇaḥ iha kāśyapa ih' ekatya śramaṇa varṇarūpaliṅgasaṃsthānasamanvāgato bhavati |  
 ⏏️(tatra) 🚻⨀⓪(kāśyapa) *️⃣🤟🚹⨀①(katama) 🚹⨀①🆎(varṇa+rūpa+liṅga+saṃsthāna+śramaṇa) ⏏️(iha) 🚻⨀⓪(kāśyapa) ?(ih) 🚹⨀⓪(ekatya) 🚹⨀①(śramaṇa) 🚹⨂②🆎(varṇa+rūpa+liṅga+saṃstha) 🚹⨀①🔽(ta)🆎(na+samanvāgata) 🟢⨀🤟▶️(bhavati)  
 therein | Kāśyapa | which | wanderer in appearance, form, mark, and bearing | here | Kāśyapa | here | a certain | śramaṇa | appearance, form, mark, and bearing | endowed with | is  
-Among these, Kāśyapa, who is the śramaṇa of colour, rūpa, emblem, and appearance? Here, Kāśyapa, a certain śramaṇa here is endowed with colour, rūpa, emblem, and appearance:
+Among these, Kāśyapa, who is the `śramaṇa` (wanderer) of colour, `rūpa` (form), emblem, and appearance? Here, Kāśyapa, a certain śramaṇa here is endowed with colour, rūpa, emblem, and appearance:
 
 114.2 saṃghāṭīpariveṣṭito muṇḍaśiraḥ supātrapāṇaiḥ parigṛhītaḥ sa ca bhavaty apariśuddhakāyakarmasamudācāra apariśuddhavākkarmasamudācāraḥ apariśuddhamanaskarmasamudācāraḥ bhavati |  
 🚹⨀①🆎(saṃghāṭi+pariveṣṭita) 🚻⨀①🆎(muṇḍa+śiras) 🚹⨂③🔽(māna)🆎(supātra+pāna) 🚹⨀①🔽(ta)(parigṛhīta) *️⃣🤟🚹⨀①(tad) ⏏️(ca) 🟢⨀🤟▶️(bhavati) 🚹⨀①🆎(na+pariśuddha+kāya+karman+samudācāra) ?(apariśuddhavākkarmasamudācāraḥ) 🚹⨀①🆎(na+pariśuddha+manas+karman+samudācāra) 🟢⨀🤟▶️(bhavati)  
@@ -3567,12 +3567,12 @@ devoid of virtue, and of bad behaviour. This one, Kāśyapa, is called the śram
 115.1 tatra kāśyapa katamaḥ ācāraguptikuhakaḥ śramaṇaḥ iha kāśyapa ihaikatya śramaṇaḥ ācāracāritrasaṃpanno bhavati saṃprajānacārī caturbhi īryāpathair lūhānnapānabhojī saṃtuṣṭaḥ caturbhir āryavaṃśer asaṃsṛṣṭo gṛhasthapravrajitair alpabhāṣyo 'lpamantraḥ te cāsyeryāpathāḥ kuhanalapanatayā kalpitā bhavanti |  
 ⏏️(tatra) 🚻⨀⓪(kāśyapa) *️⃣🤟🚹⨀①(katama) 🚹⨀①🆎(ācāra+gupti+kuhaka) 🚹⨀①(śramaṇa) ⏏️(iha) 🚻⨀⓪(kāśyapa) ⏏️(iha) 🚹⨀⓪(ekatya) 🚹⨀①(śramaṇa) 🚺⨀①🆎(ācāra+cāritra+sampad) 🚹⨀⓪(nu) 🟢⨀🤟▶️(bhavati) 🚹⨀①🆎(saṃpṛ+na+ja+āna+cārin) 🚹⨂③(catur) 🚹⨂③🆎(īryā+patha) 🚹⨀①🆎(lūha+anna+pāna+bhojin) 🚹⨀①🔽(ta)(saṃtuṣṭa) 🚹⨂③(catur) 🚻⨀⑤🆎(ārya+vaṃśī) 🚹⨀①🔽(ta)🆎(na+saṃsṛṣṭa) 🚹⨂③🔽(ta)🆎(gṛha+stha+pravrajita) 🚹⨀①🆎(alpa+bhāṣya) 🚹⨀①🆎(alpa+mantra) *️⃣🤟🚹⨂①(tad) ⏏️(ca) 🚹⨂①🆎(āsya+īryā+patha) 🚺⨀③🔽(tā)🆎(kuhana+lapana) 🚹⨂①🔽(ta)(kalpita) 🟢⨂🤟▶️(bhavati)  
 therein | Kāśyapa | which | deceitful in guarding conduct | śramaṇa | here | Kāśyapa | here | a certain | śramaṇa | accomplished in conduct and behaviour | indeed | is | acting with clear comprehension | in four | in postures | eater of coarse food and drink | contented | with four | with lineages of the liberated | unmixed | with householders and those gone forth | of little speech | of few incantations | those | and | his postures | through deceit and flattery | contrived | are  
-Among these, Kāśyapa, who is the hypocritical śramaṇa of guarded conduct? Here, Kāśyapa, a certain śramaṇa here is accomplished in conduct and behaviour, acting with clear comprehension in the four postures, consuming coarse food and drink, content with the four traditions of the āryas, unmixed with householders and those who have gone forth, speaking little and of few words. Yet those postures of his are contrived through hypocrisy and flattery,
+Among these, Kāśyapa, who is the hypocritical `śramaṇa` (wanderer) of guarded conduct? Here, Kāśyapa, a certain śramaṇa here is accomplished in conduct and behaviour, acting with clear comprehension in the four postures, consuming coarse food and drink, content with the four traditions of the `āryas` (liberated ones), unmixed with householders and those who have gone forth, speaking little and of few words. Yet those postures of his are contrived through hypocrisy and flattery,
 
 115.2 na cittapariśuddhaye |  
 ⏏️(na) 🚺⨀④🆎(citta+pariśuddhi)  
 not | for purification of mind  
-not for the complete purification of the citta,
+not for the complete purification of the `citta` (mind),
 
 115.3 na śamāya nopaśamāya |  
 ⏏️(na) 🚹⨀④(śama) ⏏️(na) 🚹⨀④(upaśama)  
@@ -3604,7 +3604,7 @@ and towards bhikṣus who teach emptiness he gives rise to an apperception of di
 116.1 tatra kāśyapa katamaḥ kīrtiśabdaślokaḥ śramaṇaḥ iha kāśyapa ihaikatya śramaṇaḥ pratisaṃkhyāya śīlaṃ rakṣati |  
 ⏏️(tatra) 🚻⨀⓪(kāśyapa) *️⃣🤟🚹⨀①(katama) 🚹⨀①🆎(kīrti+śabda+śloka) 🚹⨀①(śramaṇa) ⏏️(iha) 🚻⨀⓪(kāśyapa) ⏏️(iha) 🚹⨀⓪(ekatya) 🚹⨀①(śramaṇa) 🔽(ya)(pratisaṃkhyāti) 🚻⨀②(śīla) 🟢⨀🤟▶️(rakṣati)  
 therein | Kāśyapa | which | of fame, report, and praise | śramaṇa | here | Kāśyapa | here | a certain | śramaṇa | having reflected | virtue | guards  
-Among these, Kāśyapa, who is the śramaṇa of fame, renown, and praise? Here, Kāśyapa, a certain śramaṇa here deliberately guards `śīla` (virtue),
+Among these, Kāśyapa, who is the `śramaṇa` (wanderer) of fame, renown, and praise? Here, Kāśyapa, a certain śramaṇa here deliberately guards `śīla` (virtue),
 
 116.2 kathaṃ māṃ pare jānīyuḥ śīlavān iti |  
 ⏏️(katham) *️⃣👆⚧⨀②(asmad) *️⃣🤟🚹⨂①(para) 🟢⨂🤟⏯(jānāti) 🚹⨀①(śīlavat) ⏏️(iti)  
@@ -3671,7 +3671,7 @@ This one, Kāśyapa, is called the śramaṇa of fame, renown, and praise.
 117.1 tatra kāśyapa katamo bhūtapratipattiḥ śramaṇaḥ yaḥ kāśyapa bhikṣur anarthiko bhavati kāyena ca jīvitenāpi |  
 ⏏️(tatra) 🚻⨀⓪(kāśyapa) *️⃣🤟🚹⨀①(katama) 🚺⨀①🆎(bhūta+pratipatti) 🚹⨀①(śramaṇa) *️⃣🤟🚹⨀①(yad) 🚻⨀⓪(kāśyapa) 🚹⨀①(bhikṣu) 🚹⨀①🆎(na+arthika) 🟢⨀🤟▶️(bhavati) 🚹⨀③(kāya) ⏏️(ca) 🚻⨀③(jīvita) ⏏️(api)  
 therein | Kāśyapa | which | of genuine practice | śramaṇa | who | Kāśyapa | bhikṣu | not desirous | is | of the body | and | of life | even  
-Among these, Kāśyapa, who is the śramaṇa of genuine conduct? Kāśyapa, a bhikṣu who has no longing even for body and life
+Among these, Kāśyapa, who is the `śramaṇa` (wanderer) of genuine conduct? Kāśyapa, a bhikṣu who has no longing even for body and life
 
 117.2 kaḥ punar vādo lābhasatkāraśloke |  
 *️⃣🤟🚹⨀①(kim) ⏏️(punar) 🚹⨀①(vāda) 🚹⨀⑦🆎(lābha+sat+kāra+śloka)  
@@ -3691,7 +3691,7 @@ what need is there to speak of delighting in the three realms? He has no longing
 117.5 kaḥ punar vāda ātmasatvajīvapoṣapudgaladṛṣṭyā |  
 *️⃣🤟🚹⨀①(kim) ⏏️(punar) 🚹⨀①(vāda) 🚺⨀③🆎(ātman+sattva+jīva+poṣa+pudgala+dṛṣṭi)  
 what | again | talk | with the view of self, being, life-force, creature, and person  
-what need is there to speak of the dṛṣṭi of an ātman, a `sattva` (being), a `jīva` (life-force), a nourisher, or a `pudgala` (person)?
+what need is there to speak of the `dṛṣṭi` (view) of an `ātman` (self), a `sattva` (being), a `jīva` (life-force), a nourisher, or a `pudgala` (person)?
 
 117.6 dharmapratisaraṇaś ca bhavati |  
 🚹⨀①🆎(dharma+pratisaraṇa) ⏏️(ca) 🟢⨀🤟▶️(bhavati)  
@@ -3726,7 +3726,7 @@ He does not adhere to the Dharma even through dispassion—what need is there to
 117.12 asaṃskṛtam api cāryasaṃghaṃ na vikalpayati |  
 🚹⨀②🔽(ta)🆎(na+saṃskṛta) ⏏️(api) ⏏️(ca) 🚹⨀②🆎(ārya+saṃgha) ⏏️(na) 🟢⨀🤟▶️(vikalpayati)  
 unconstructed | even | and | assembly of the liberated | not | conceptualises  
-He does not discriminate even the `asaṃskṛta` (unconstructed) ārya community
+He does not discriminate even the `asaṃskṛta` (unconstructed) `ārya` (liberated) community
 
 117.13 kaḥ punar vādo gaṇasaṃnipātataḥ nāpi kasyacid dharmasya prahāṇāyābhiyukto bhavati na bhāvanāyai na sākṣīkriyāya |  
 *️⃣🤟🚹⨀①(kim) ⏏️(punar) 🚹⨀①(vāda) 🚹⨀①🆎(gaṇa+sa+nipāta) ⏏️(na) ⏏️(api) *️⃣🤟🚹⨀⑥(kaścit) 🚹⨀⑥(dharma) 🚻⨀④(prahāṇa) 🚹⨀①🔽(ta)(abhiyukta) 🟢⨀🤟▶️(bhavati) ⏏️(na) 🚺⨀④(bhāvanā) ⏏️(na) 🚺⨀⑤🆎(sākṣi+kriyā)  
@@ -3778,7 +3778,7 @@ Regarding this, it is said.
 118.1 yo kāyavākcittamaner aśuddho adānt' agupto avinīta lubdho muṇḍaśiraś cīvarapātrapāṇī saṃsthānaliṅgā śramaṇeṣu vukto 1 ācāracaryāpi samanvito pi rūkṣānnabhojī kuhanādisevī caturāryavaṃśehi samanvito pi saṃsarga dūrāt parivarjayanto 2 te cāsya sarve na damāya bhonti na śāntaye nāpi ca nirvidāya |  
 *️⃣🤟🚹⨀①(yad) 🚹⨀⑤🆎(kāya+vākcit) 🚹⨀①🔽(ta)🆎(na+śuddha) ?(adānt) 🚹⨀①🔽(ta)🆎(na+gupta) 🚹⨀①🔽(ta)🆎(na+vinīta) 🚹⨀①🔽(ta)(lubdha) 🚻⨀①🆎(muṇḍa+śiras) 🚹⨁①🆎(cīvara+pātrapāṇi) 🚺⨀①🆎(saṃsthāna+liṅga) 🚹⨂⑦(śramaṇa) 🚹⨀①(vukta) 🚻⨀①🆎(ācāra+caryā) ⏏️(api) 🚹⨀①🔽(ta)(samanvita) 🚹⨀⑦(p) 🚹⨀①🆎(rūkṣa+anna+bhojin) 🚹⨀①🆎(kuhana+ādi+sevin) 🚹⨂③🆎(catura+ārya+vaṃśa) 🚹⨀①🔽(ta)(samanvita) 🚹⨀⑦(p) 🚹⨀①(saṃsarga) ⏏️(dūrāt) 🚹⨂①🔽(at)(parivarjayat) *️⃣🤟🚹⨂①(tad) ⏏️(ca) *️⃣🤟🚹⨀⑥(idam) *️⃣🤟🚹⨂①(sarva) ⏏️(na) 🚹⨀④(dama) 🚹⨀①(bha) ⏏️(anti) ⏏️(na) 🚺⨀④(śānti) ⏏️(na) ⏏️(api) ⏏️(ca) 🚹⨀④(nirvida)  
 who | in body, speech, mind, and thought | impure | untamed | unguarded | undisciplined | greedy | shaved of head | Cīvarapātrapāṇi | having form and mark | śramaṇa | called | with conduct and practice | even | endowed | even | eater of coarse food | resorting to hypocrisy and the like | with the four lineages of the liberated | endowed | even | conjunction | from afar | avoiding | those | and | of him | all | not | for taming | become | they | not | for peace | not | even | and | for disenchantment  
-He who is impure in body, speech, mind, and intellect, untamed, unguarded, undisciplined, and greedy, shaved-headed and with robe and bowl in hand, is called among the śramaṇas one of appearance and emblem. 1. Even though endowed with deportment and observance, eating coarse food, yet engaging in hypocrisy and the like; even though endowed with the four traditions of the āryas, avoiding `saṃsarga` (conjunction) from afar— 2. All these of his are not for taming, not for peace, and not even for disenchantment;
+He who is impure in body, speech, mind, and intellect, untamed, unguarded, undisciplined, and greedy, shaved-headed and with robe and bowl in hand, is called among the `śramaṇas` (wanderers) one of appearance and emblem. 1. Even though endowed with deportment and observance, eating coarse food, yet engaging in hypocrisy and the like; even though endowed with the four traditions of the `āryas` (liberated ones), avoiding `saṃsarga` (conjunction) from afar— 2. All these of his are not for taming, not for peace, and not even for disenchantment;
 
 118.2 śunyānimitteṣu prapātasaṃjñī ācāraguptiḥ kuhako dvitīyo |  
 🚻⨂⑦🆎(śunya+animitta) 🚹⨀①🆎(prapāta+saṃjñin) 🚺⨀①🆎(ācāra+gupti) 🚹⨀①(kuhaka) 🚹⨀①(dvitīya)  
@@ -3788,7 +3788,7 @@ having the apperception of a precipice regarding emptiness and the signless, he 
 118.3 3 dhutāguṇā śīla śrutaṃ samādhiḥ parasya visvāpanahetu kurvati |  
 🚺⨀①🆎(dhuta+na+guṇa) 🚻⨀⓪(śīla) 🚻⨀②(śruta) 🚹⨀①(samādhi) *️⃣🤟🚹⨀⑥(para) 🚻⨀②🆎(visvāpana+hetu) 🔵⨂🤟▶️(karoti)  
 ascetic qualities | śīla | learning | focus | of another | primary cause of astonishing | practises  
-3. He cultivates austere qualities, śīla, learning, and `samādhi` (focus) with making others marvel as hetu,
+3. He cultivates austere qualities, `śīla` (virtue), learning, and `samādhi` (focus) for the sake of making others marvel,
 
 118.4 na śāntaye nāpi ca nirvidāya kīrtīyaślokaśramaṇo tṛtīya |  
 ⏏️(na) 🚺⨀④(śānti) ⏏️(na) ⏏️(api) ⏏️(ca) 🚹⨀④(nirvida) 🚹⨀①🆎(kīrti+iyas+loka+śramaṇa) 🚹⨀①(tṛtīya)  
@@ -3808,7 +3808,7 @@ and having examined dharmas as utterly empty, sees neither extinguishment nor no
 118.7 virāgato dharmam avekṣate sadā asaṃskṛtaṃ dharmam anitya nirvṛtaḥ 6 ||  
 ⏏️(virāgatas) 🚹⨀②(dharma) 🔵⨀🤟▶️(avekṣate) ⏏️(sadā) 🚹⨀②🔽(ta)🆎(na+saṃskṛta) 🚹⨀②(dharma) 🚹⨀①(anitya) 🚹⨀①🔽(ta)(nirvṛta)  
 in terms of dispassion | teaching | beholds | always | unconstructed | phenomenon | impermanent | pacified  
-through dispassion he always beholds the Dharma, the asaṃskṛta Dharma, and is `anitya` (impermanent) and extinguished. 6.
+through dispassion he always beholds the Dharma, the `asaṃskṛta` (unconstructed) Dharma, and is `anitya` (impermanent) and extinguished. 6.
 
 ## §127
 
@@ -3825,7 +3825,7 @@ thus | indeed | Kāśyapa | who | those | religious practitioners | thus | are c
 119.3 na ca śrāmaṇyabrāhmaṇyasamanvāgatā bhavanti |  
 ⏏️(na) ⏏️(ca) 🚹⨂①🔽(ta)🆎(śrāmaṇya+brāhmaṇya+samanvāgata) 🟢⨂🤟▶️(bhavati)  
 not | and | endowed with the states of wanderer and brahmin | become  
-yet are not endowed with the state of a śramaṇa and the state of a brāhmaṇa
+yet are not endowed with the state of a `śramaṇa` (wanderer) and the state of a brāhmaṇa
 
 119.4 tān ahaṃ daridrapuruṣān iti vadāmi |  
 *️⃣🤟🚹⨂②(tad) *️⃣👆⚧⨀①(asmad) 🚹⨂②🆎(daridra+puruṣa) ⏏️(iti) 🟢⨀👆▶️(vadati)  
@@ -3852,7 +3852,7 @@ so a śramaṇa devoid of the state of a śramaṇa does not look fitting, like 
 120.1 tadyathāpi nāma kāśyapa kaścid eva puruṣo mahatā udakārṇavenohyamānaḥ tṛṣayā kālaṃ kuryāt evam eva kāśyapa ih' ekatye śramaṇabrāhmaṇo bahūn dharmān paryāpnuvanti na rāgatṛṣṇān vinodayanti |  
 ⏏️🆎(tad+yathā) ⏏️(api) ⏏️(nāma) 🚻⨀⓪(kāśyapa) *️⃣🤟🚹⨀①(kaścit) ⏏️(eva) 🚹⨀①(puruṣa) 🚹⨀③🔽(at)(mahat) 🚹⨀③(udakārṇava) 🚹⨀①🔽(māna)(āvahamāna) 🚺⨀③(tṛṣā) 🚹⨀②(kāla) 🟢⨀🤟⏯(karoti) ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) ?(ih) 🚹⨀⑦(ekatya) 🚹⨀①🆎(śramaṇa+brāhmaṇa) 🚹⨂②(bahu) 🚹⨂②(dharma) 🟢⨂🤟▶️(paryāpnoti) ⏏️(na) 🚹⨂②🆎(rāga+tṛd+na) 🟢⨂🤟▶️(vinodayati)  
 just as | even | for instance | Kāśyapa | some | indeed | man | by a great | by an ocean of water | being carried along | by thirst | time | would make | thus | indeed | Kāśyapa | here | certain | religious practitioners | many | teachings | master | not | craving of passion | dispel  
-Just as, for instance, Kāśyapa, some man indeed, being carried along by a great flood of water, might reach the end of his kāla from thirst; in the very same way, Kāśyapa, certain śramaṇabrāhmaṇa here master many dharmas, yet do not dispel craving of `rāga` (passion),
+Just as, for instance, Kāśyapa, some man indeed, being carried along by a great flood of water, might reach the end of his `kāla` (time) from thirst; in the very same way, Kāśyapa, certain `śramaṇabrāhmaṇa` (religious practitioners) here master many dharmas, yet do not dispel craving of `rāga` (passion),
 
 120.2 na dveṣatṛṣṇā na mohatṛṣṇā śaknuvanti vinodayituṃ |  
 ⏏️(na) 🚺⨂②🆎(dveṣa+tṛṣṇā) ⏏️(na) 🚺⨂②🆎(moha+tṛṣṇā) 🟢⨂🤟▶️(śaknoti) 🔽(tum)(vinodayati)  
@@ -3862,7 +3862,7 @@ and are unable to dispel `tṛṣṇā` (craving) of `dveṣa` (hatred) or cravi
 120.3 te mahatā dharmārṇavenohyamānā kleśatṛṣṇayā kālagatā durgatigāmino bhavanti |  
 *️⃣🤟🚹⨂①(tad) 🚹⨀③🔽(at)(mahat) 🚹⨀③🆎(dharma+arṇava) 🚺⨀①🔽(māna)(āvahamāna) 🚺⨀③🆎(kleśa+tṛṣṇā) 🚹⨂①🆎(kāla+gata) 🚹⨂①🆎(durgati+gāmin) 🟢⨂🤟▶️(bhavati)  
 they | by a great | by the ocean of teachings | being carried along | by craving of defilement | gone to time | going to a bad destiny | become  
-Carried along by a great flood of Dharma, having reached the end of their kāla through the tṛṣṇā of kleśas, they go to a bad destination.
+Carried along by a great flood of Dharma, having reached the end of their kāla through the tṛṣṇā of `kleśas` (defilements), they go to a bad destination.
 
 120.4 tatredam ucyate 2 ||  
 ⏏️(tatra) *️⃣🤟🚻⨀①(idam) 🔵⨀🤟▶️(ucyate)  
@@ -3884,7 +3884,7 @@ Just as, for instance, Kāśyapa, a physician might wander about carrying a load
 121.2 evam eva kāśyapa bahuśrutasya kleśavyādhi draṣṭavyā yas tena śrutena na śaknoti ātmanaḥ kleṣavyādhi cikitsituṃ |  
 ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀⑥🆎(bahu+śruta) 🚻⨀①🆎(kleśa+vyādhi) 🚺⨀①🔽(tavya)(draṣṭavya) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚻⨀③(tad) 🚻⨀③(śruta) ⏏️(na) 🟢⨀🤟▶️(śaknoti) 🚹⨀⑥(ātman) ?(kleṣavyādhi) 🔽(tum)(cikitsati)  
 thus | indeed | Kāśyapa | of one of much learning | disease of defilement | to be seen | who | by that | by learning | not | can | of the self | disease of defilement | to cure  
-in the very same way, Kāśyapa, is the illness of kleśas of a learned person to be viewed, who by that learning is unable to cure his own illness of kleśas:
+in the very same way, Kāśyapa, is the illness of `kleśas` (defilements) of a learned person to be viewed, who by that learning is unable to cure his own illness of kleśas:
 
 121.3 nirarthakaṃ tasya tac chrutaṃ bhaviṣyati |  
 🚻⨀①(nirarthaka) *️⃣🤟🚹⨀⑥(tad) *️⃣🤟🚻⨀①(tad) 🚻⨀①(śruta) 🟢⨀🤟⏭(bhavati)  
@@ -3909,14 +3909,14 @@ and would not turn back an arisen illness, indeed that would be pointless for hi
 121.7 bhikṣus tathā śīlaguṇer upetaḥ śrutena yukto pi na caś cikitset ayoniśa kleśasamutthitā rujā vṛthāśramas tasya śrutābhiyogaḥ ||  
 🚹⨀①(bhikṣu) ⏏️(tathā) 🚹⨀⑤🆎(śīla+guṇi) 🚹⨀①🔽(ta)(upeta) 🚻⨀③(śruta) 🚹⨀①🔽(ta)(yukta) 🚹⨀⑦(p) ⏏️(na) 🚹⨀①(ca) 🟢⨀🤟⏯(cikitsati) 🚹⨀⓪(ayoniśa) 🚺⨂②🔽(ta)🆎(kleśa+samutthita) 🚺⨂②(rujā) 🚹⨀①🆎(vṛthā+śrama) *️⃣🤟🚹⨀⑥(tad) 🚹⨀①🆎(śruta+abhiyoga)  
 bhikṣu | so | with qualities of virtue | endowed | with learning | joined | even | not | and | would cure | unwisely | arisen from defilement | afflictions | vain labour | of him | application to learning  
-Likewise, a bhikṣu endowed with the qualities of śīla and even possessed of learning, who does not cure the malady unwisely arisen from kleśas—his devotion to learning is wasted effort.
+Likewise, a bhikṣu endowed with the qualities of `śīla` (virtue) and even possessed of learning, who does not cure the malady unwisely arisen from kleśas—his devotion to learning is wasted effort.
 
 ## §130
 
 122.1 tadyathāpi nāma kāśyapa glānaḥ puruṣo rājārhan bhaiṣajyam upayujyāsaṃvareṇa kālaṃ kuryāt evam eva kāśyapa bahuśrutasya kleśavyādhi draṣṭavyaḥ yas tenāsaṃvareṇa kālaṃ karoti |  
 ⏏️🆎(tad+yathā) ⏏️(api) ⏏️(nāma) 🚻⨀⓪(kāśyapa) 🚹⨀①🔽(ta)(glāna) 🚹⨀①(puruṣa) 🚻⨀②🆎(rāja+arhat) 🚻⨀②(bhaiṣajya) 🚹⨀③🆎(upayujya+na+saṃvara) 🚹⨀②(kāla) 🟢⨀🤟⏯(karoti) ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀⑥🆎(bahu+śruta) 🚻⨀①🆎(kleśa+vyādhi) 🚹⨀①🔽(tavya)(draṣṭavya) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀③(tad) 🚹⨀③🆎(na+saṃvara) 🚹⨀②(kāla) 🟢⨀🤟▶️(karoti)  
 just as | even | for instance | Kāśyapa | sick | man | worthy of a king | medicine | having taken by lack of restraint | time | would make | thus | indeed | Kāśyapa | of one of much learning | disease of defilement | to be seen | who | by that | by lack of restraint | time | makes  
-Just as, for instance, Kāśyapa, a sick man, having taken medicine worthy of a king, might through lack of restraint reach the end of his kāla; in the very same way, Kāśyapa, is the illness of kleśas of a learned person to be viewed, who through that lack of restraint reaches the end of his kāla,
+Just as, for instance, Kāśyapa, a sick man, having taken medicine worthy of a king, might through lack of restraint reach the end of his `kāla` (time); in the very same way, Kāśyapa, is the illness of `kleśas` (defilements) of a learned person to be viewed, who through that lack of restraint reaches the end of his kāla,
 
 122.2 yo rājārhāṃ bhaiṣajyāṃ paryāpunitvā asaṃvareṇa apāyagāmī bhavati |  
 *️⃣🤟🚹⨀①(yad) 🚺⨀②(rājārha) 🚺⨀②🔽(ya)(bhaiṣajya) 🔽(ya)(parati) 🔽(tvā)🆎(na+punāti+tvā) 🚹⨀③🆎(na+saṃvara) 🚹⨀①🆎(apāya+gāmin) 🟢⨀🤟▶️(bhavati)  
@@ -3978,7 +3978,7 @@ Just as, for instance, Kāśyapa, that very great beryl jewel might be lifted ou
 123.8 taṃ maṇiratnasvabhāvam eva na vijahaty evam eva kāśyapa bahuśruto 'lpaprayatnena sarvakleśān viśodhayati mahāprajñāratnasvabhāvam eva na vijahāti 6 ||  
 *️⃣🤟🚹⨀②(tad) 🚹⨀②🆎(maṇi+ratna+sva+bhāva) ⏏️(eva) ⏏️(na) 🟢⨂🤟▶️(vijahāti) ⏏️(evam) ⏏️(eva) 🚻⨀⓪(kāśyapa) 🚹⨀①🆎(bahu+śruta) 🚹⨀③🆎(alpa+prayatna) 🚹⨂②🆎(sarva+kleśa) 🟢⨀🤟▶️(viśodhayati) 🚹⨀②🆎(mahāprajñā+ratna+sva+bhāva) ⏏️(eva) ⏏️(na) 🟢⨀🤟▶️(vijahāti)  
 that | intrinsic nature of a gem and jewel | indeed | not | abandons | thus | indeed | Kāśyapa | one of much learning | with little effort | all defilements | purifies | intrinsic nature of the jewel of great wisdom | indeed | not | abandons  
-and does not abandon that very `svabhāva` (intrinsic nature) of a jewel; in the very same way, Kāśyapa, a learned person purifies all kleśas with little effort and does not abandon the very intrinsic nature of the jewel of great wisdom. 6.
+and does not abandon that very `svabhāva` (intrinsic nature) of a jewel; in the very same way, Kāśyapa, a learned person purifies all `kleśas` (defilements) with little effort and does not abandon the very intrinsic nature of the jewel of great wisdom. 6.
 
 ## §132
 
@@ -4022,14 +4022,14 @@ Regarding this, it is said: 8.
 125.3 susnātasyānuliptasya śreṣṭhiputrasya śobhanaṃ śīrṣe caṇpakamāleva śubhagandhā manoramā yathā tath' eva kāṣāyaṃ saṃvarasthe bahuśrute draṣṭavyaṃ śīlasaṃpannajinaputre guṇānvite 2 ||  
 🚹⨀⑥(susnāta) 🚹⨀⑥(anulipta) ?(śreṣṭhiputrasya) 🚻⨀①(śobhana) 🚻⨀⑦(śīrṣa) 🚻⨀①(caṇpaka) 🚻⨀⓪(āla) ⏏️(eva) 🚺⨀①🆎(śubha+gandha) 🚺⨀①🆎(manas+rama) ⏏️(yathā) ?(tath) ⏏️(eva) 🚻⨀①(kāṣāya) 🚹⨀①(saṃvara) 🚻⨀⑦(tha) 🚹⨀⑦🆎(bahu+śruta) 🚻⨀①🔽(tavya)(draṣṭavya) 🚹⨀⑦🆎(śīla+sampanna+jina+putra) 🚹⨀⑦(guṇānvita)  
 of one well bathed | of one anointed | of a merchant's son | splendid | on the head | campaka | garland | like | having sweet fragrance | delightful to the mind | just as | so | indeed | ochre robe | in restraint | in one abiding | in one of much learning | to be seen | in a son of the conqueror endowed with virtue | in one endowed with qualities  
-Just as a lovely, sweet-scented, delightful campaka garland indeed is upon in one abiding head of a well-bathed, anointed merchant's son, so indeed is the ochre robe to be viewed upon a learned son of the Jina who abides in restraint, is accomplished in śīla, and is endowed with good qualities. 2.
+Just as a lovely, sweet-scented, delightful campaka garland indeed is upon in one abiding head of a well-bathed, anointed merchant's son, so indeed is the ochre robe to be viewed upon a learned son of the Jina who abides in restraint, is accomplished in `śīla` (virtue), and is endowed with good qualities. 2.
 
 ## §134
 
 126.1 catvāra ime kāśyapa duḥśīlā śīlavantapratirūpakāḥ katame catvāraḥ iha kāśyapa ekatyo bhikṣuḥ prātimokṣasaṃvarasaṃvṛto viharati |  
 🚹⨂①(catur) *️⃣🤟🚹⨂①(idam) 🚻⨀⓪(kāśyapa) 🚹⨂①(duḥśīla) ?(śīlavantapratirūpakāḥ) *️⃣🤟🚹⨂①(katama) 🚹⨂①(catur) ⏏️(iha) 🚻⨀⓪(kāśyapa) 🚹⨀①(ekatya) 🚹⨀①(bhikṣu) 🚹⨀①🔽(ta)🆎(prāti+mokṣa+saṃvara+saṃvṛta) 🟢⨀🤟▶️(viharati)  
 four | these | Kāśyapa | corrupt in virtue | counterfeits of those with virtue | which | four | here | Kāśyapa | a certain | bhikṣu | guarded by the restraint of individual release | dwells  
-Kāśyapa, there are these four who lack virtue yet have the semblance of being virtuous. Which four? Here, Kāśyapa, a certain bhikṣu dwells restrained by the restraint of the code of mokṣa,
+Kāśyapa, there are these four who lack virtue yet have the semblance of being virtuous. Which four? Here, Kāśyapa, a certain bhikṣu dwells restrained by the restraint of the code of `mokṣa` (release),
 
 126.2 ācāragocarasaṃpanna aṇumātreṣv avadyeṣu bhayadarśī samādāya śikṣate śikṣāpadeṣu |  
 🚺⨀①🆎(ācāra+gocara+sampad) ⏏️(na) 🚻⨂⑦🆎(aṇu+mātra) 🚻⨂⑦🆎(na+vadya) 🚹⨀①🆎(bhaya+darśin) 🔽(ya)(samādadāti) 🔵⨀🤟▶️(śikṣate) 🚻⨂⑦🆎(śikṣā+pada)  
@@ -4039,12 +4039,12 @@ accomplished in conduct and resort; seeing danger in the slightest faults, he un
 126.3 pariśuddhakāyakarmavāṅmanaskarmaṇā samanvāgato viharati |  
 🚻⨀③🆎(pariśuddha+kāya+karman+vāṅmanas+karman) 🚹⨀①🔽(ta)(samanvāgata) 🟢⨀🤟▶️(viharati)  
 with purified action of body, speech, and mind | endowed | dwells  
-he dwells endowed with completely pure bodily karman, verbal karman, and mental karman,
+he dwells endowed with completely pure bodily `karman` (action), verbal karman, and mental karman,
 
 126.4 pariśuddhājīvaḥ sa ca bhavaty ātmavādī ayaṃ kāśyapa prathamo duḥśīlaḥ śīlavantapratirūpako draṣṭavyaḥ ||  
 🚹⨀①🆎(pariśuddha+ājīva) *️⃣🤟🚹⨀①(tad) ⏏️(ca) 🟢⨀🤟▶️(bhavati) 🚹⨀①🆎(ātman+vādin) *️⃣🤟🚹⨀①(idam) 🚻⨀⓪(kāśyapa) 🚹⨀①(prathama) 🚹⨀①(duḥśīla) ?(śīlavantapratirūpako) 🚹⨀①🔽(tavya)(draṣṭavya)  
 of purified livelihood | he | and | is | proponent of a self | this | Kāśyapa | first | corrupt in virtue | counterfeit of one with virtue | to be regarded  
-and of completely pure livelihood; yet he is a proponent of an ātman. This one, Kāśyapa, is to be viewed as the first who lacks virtue yet has the semblance of being virtuous.
+and of completely pure livelihood; yet he is a proponent of an `ātman` (self). This one, Kāśyapa, is to be viewed as the first who lacks virtue yet has the semblance of being virtuous.
 
 126.5 punar aparaṃ kāśyapa ih' ekatyo bhikṣur vinayadharo bhavati |  
 ⏏️(punar) ⏏️(aparam) 🚻⨀⓪(kāśyapa) ?(ih) 🚹⨀①(ekatya) 🚹⨀①(bhikṣu) 🚹⨀①🆎(vinaya+dhara) 🟢⨀🤟▶️(bhavati)  
@@ -4054,7 +4054,7 @@ Furthermore, Kāśyapa, a certain bhikṣu here is a bearer of the discipline,
 126.6 pravartitavinayo vinayaguptipratiṣṭhitaḥ satkāyadṛṣṭir asyānucalitā bhavati |  
 🚹⨀①🆎(pravartita+vinaya) 🚹⨀①🔽(ta)🆎(vinaya+gupti+pratiṣṭhita) 🚺⨀①🆎(satkāya+dṛṣṭi) *️⃣🤟🚹⨀⑥(idam) 🚺⨀①🔽(ta)(anucalita) 🟢⨀🤟▶️(bhavati)  
 having promoted the discipline | established in guarding the discipline | view of an existing body | of him | clinging | is  
-promotes the discipline, and is established in guarding the discipline, yet his dṛṣṭi of an existing body remains unshaken.
+promotes the discipline, and is established in guarding the discipline, yet his `dṛṣṭi` (view) of an existing body remains unshaken.
 
 126.7 ayaṃ kāśyapa dvitīyo duḥśīlaḥ śīlavantapratirūpakaḥ ||  
 *️⃣🤟🚹⨀①(idam) 🚻⨀⓪(kāśyapa) 🚹⨀①(dvitīya) 🚹⨀①(duḥśīla) ?(śīlavantapratirūpakaḥ)  
@@ -4091,12 +4091,12 @@ Furthermore, Kāśyapa, a certain bhikṣu here lives having undertaken the twel
 127.1 śīlaṃ śīlam iti kāśyapa ucyate |  
 🚻⨀①(śīla) 🚻⨀①(śīla) ⏏️(iti) 🚻⨀⓪(kāśyapa) 🔵⨀🤟▶️(ucyate)  
 virtue | virtue | thus | Kāśyapa | is called  
-"śīla, śīla," it is said, Kāśyapa.
+"`śīla` (virtue), śīla," it is said, Kāśyapa.
 
 127.2 yatra nātmā ....  
 ⏏️(yatra) ⏏️(na) 🚹⨀①(ātman)  
 where | not | self  
-Where there is no ātman...
+Where there is no `ātman` (self)...
 
 127.3 nair.  
 🚹⨂③(na)  
@@ -4106,7 +4106,7 @@ By them.
 127.4 nātmīyaṃ na satvo na satvaprajñaptiḥ na kriyā nākriyā |  
 ⏏️(na) 🚻⨀①(ātmīya) ⏏️(na) 🚹⨀①(sattva) ⏏️(na) 🚺⨀①🆎(sattva+prajñapti) ⏏️(na) 🚺⨀①(kriyā) ⏏️(na) 🚺⨀①🆎(na+kriyā)  
 not | belonging to self | not | being | not | designation of a being | not | activity | not | inactivity  
-no belonging to a self, no sattva and no `prajñapti` (designation) of a sattva, no acting and no non-acting,
+no belonging to a self, no `sattva` (being) and no `prajñapti` (designation) of a sattva, no acting and no non-acting,
 
 127.5 na karaṇaṃ nākaraṇaṃ |  
 ⏏️(na) 🚻⨀①(karaṇa) ⏏️(na) 🚻⨀①🆎(na+karaṇa)  
@@ -4131,7 +4131,7 @@ no calm and no complete calm, no taking up and no letting go, no graspable and n
 127.9 na satvo na satvaprajñaptiḥ na vāṅ na vākprajñapti na cittaṃ na cittaprajñaptiḥ na loko nālokaḥ na niśrayo nāniśrayaḥ nātmaśīlotkarṣaṇā |  
 ⏏️(na) 🚹⨀①(sattva) ⏏️(na) 🚺⨀①🆎(sattva+prajñapti) ⏏️(na) ?(vāṅ) ⏏️(na) ?(vākprajñapti) ⏏️(na) 🚻⨀①(citta) ⏏️(na) 🚺⨀①🆎(citta+prajñapti) ⏏️(na) 🚹⨀①(loka) ⏏️(na) 🚹⨀①🆎(na+loka) ⏏️(na) 🚹⨀①(niśraya) ⏏️(na) 🚹⨀①🆎(na+niśraya) ⏏️(na) 🚺⨀①🆎(ātman+śīla+utkarṣaṇa)  
 not | being | not | designation of a being | not | speech | not | designation of speech | not | mind | not | designation of mind | not | world | not | non-world | not | support | not | non-support | not | exalting of self's virtue  
-no sattva and no prajñapti of a sattva, no speech and no prajñapti of speech, no citta and no prajñapti of citta, no loka and no non-world, no reliance and no non-reliance, no exalting of one's own śīla,
+no sattva and no prajñapti of a sattva, no speech and no prajñapti of speech, no `citta` (mind) and no prajñapti of citta, no `loka` (world) and no non-world, no reliance and no non-reliance, no exalting of one's own śīla,
 
 127.10 na paraduḥśīlapaṃsanā |  
 ⏏️(na) 🚹⨂①🆎(para+duḥśīla+paṃsana)  
@@ -4166,7 +4166,7 @@ and no contriving:
 127.16 iyam ucyate kāśyapa āryāṇāṃ śīla |  
 *️⃣🤟🚺⨀①(idam) 🔵⨀🤟▶️(ucyate) 🚻⨀⓪(kāśyapa) 🚹⨂⑥(ārya) 🚹⨀①(śīla)  
 this | is called | Kāśyapa | of the ārya | virtue  
-this, Kāśyapa, is called the śīla of the āryas
+this, Kāśyapa, is called the śīla of the `āryas` (liberated ones)
 
 127.17 anāsravam aparyāpannaṃ traidhātukānugataṃ sarvaniśrayāpagaṃ |  
 🚻⨀①🆎(na+āsrava) 🚻⨀①🆎(na+pari+āpanna) 🚻⨀①🆎(traidhātuka+anugata) 🚹⨂①🆎(sarva+niśraya) 🚻⨀①(apaga)  
@@ -4183,7 +4183,7 @@ Then, at that time, Bhagavān spoke this `gāthā` (verse):
 128.2 na śīlavantasya malaṃ na kiṃcana na śīlavantasya mado na niśrayaḥ na śīlavantasya tamo na bandhanam na śīlavantasya rajo na doṣaḥ śāntapraśānta-upaśāntamānaso kalpavikalpāpagato niraṃgaṇaḥ sarveñjanāmanyanavipramuktaḥ sa śīlavān kāśyapa buddhaśāsane |  
 ⏏️(na) ?(śīlavantasya) 🚻⨀①(mala) ⏏️(na) *️⃣🤟🚻⨀①(kaścana) ⏏️(na) ?(śīlavantasya) 🚹⨀①(mada) ⏏️(na) 🚹⨀①(niśraya) ⏏️(na) ?(śīlavantasya) 🚻⨀①(tamas) ⏏️(na) 🚻⨀①(bandhana) ⏏️(na) ?(śīlavantasya) 🚻⨀①(rajas) ⏏️(na) 🚹⨀①(doṣa) 🚹⨀①🔽(ta)🆎(śānta+praśānta) 🚹⨀①🆎(upaśānta+mānasa) 🚹⨀①🆎(kalpa+vikalpa+apagata) 🚹⨀①(niraṃgaṇa) *️⃣🤟🚺⨂①(sarva) 🚺⨀②(iñjanā) *️⃣🤟🚻⨀②(anya) 🚹⨀①🔽(ta)🆎(na+vipramukta) *️⃣🤟🚹⨀①(tad) 🚹⨀①(śīlavat) 🚻⨀⓪(kāśyapa) 🚻⨀⑦🆎(buddha+śāsana)  
 not | of one with virtue | stain | not | anything | not | of one with virtue | intoxication | not | support | not | of one with virtue | darkness | not | bondage | not | of one with virtue | dust | not | hatred | peaceful and tranquil | with appeased mind | free from fabrication and discrimination | spotless | all | stirring | other | not freed | he | possessed of virtue | Kāśyapa | in the teaching of the Buddha  
-For the virtuous one there is no stain and nothing at all; for the virtuous one there is no intoxication and no reliance; for the virtuous one there is no darkness and no bandhana; for the virtuous one there is no dust and no fault. One whose mind is calm, completely calm, and appeased, free from fabrication and discrimination, without blemish, completely freed from all agitation and conceiving—he, Kāśyapa, is virtuous in the teaching of the Buddha.
+For the virtuous one there is no stain and nothing at all; for the virtuous one there is no intoxication and no reliance; for the virtuous one there is no darkness and no `bandhana` (bondage); for the virtuous one there is no dust and no fault. One whose mind is calm, completely calm, and appeased, free from fabrication and discrimination, without blemish, completely freed from all agitation and conceiving—he, Kāśyapa, is virtuous in the teaching of the Buddha.
 
 128.3 na kāyasāpekṣi na jīvitārthiko hy anarthikaḥ sarvabhavopapattibhiḥ samyaggataḥ sḥ ḥ ḥ ḥ pratiṣṭhitaḥ sa śīlavān kāśyapa buddhaśāsane |  
 ⏏️(na) *️⃣🤟🚺⨀①(kim) 🚻⨀①🆎(āyasa+apekṣin) ⏏️(na) 🚹⨀①🆎(jīvita+arthika) ⏏️(hi) 🚹⨀①🆎(na+arthika) 🚺⨂③🆎(sarva+bhava+upapatti) 🚹⨀①(samyaggata) ?(sḥ) 🚹⨀①(r) 🚹⨀①(r) 🚹⨀①(r) 🚹⨀①🔽(ta)(pratiṣṭhita) *️⃣🤟🚹⨀①(tad) 🚹⨀①(śīlavat) 🚻⨀⓪(kāśyapa) 🚻⨀⑦🆎(buddha+śāsana)  
@@ -4193,29 +4193,29 @@ Not looking with longing to the body, nor indeed longing for life, without longi
 128.4 3 na lokalipto na ca lokaniśrito |  
 ⏏️(na) 🚹⨀①🔽(ta)🆎(loka+lipta) ⏏️(na) ⏏️(ca) 🚹⨀①🔽(ta)🆎(loka+niśrita)  
 not | stained by the world | not | and | reliant on the world  
-3. Unsullied by the loka and not reliant on the loka,
+3. Unsullied by the `loka` (world) and not reliant on the loka,
 
 128.5 ālokaprāpto amamo akiñcanaḥ na cātmasaṃjñī na pareṣu saṃjñī saṃjñā parijñāya viśuddhaśīlaḥ 4 yasyā na 'pāraṃ na ca pāramadhyaṃ apārapāre ca na jātu saktaḥ avabaddh' asakto akuho anāsravaḥ sa śīlavān kāśyapa buddhaśāsane |  
 🚹⨀①🔽(ta)🆎(āloka+prāpta) 🚹⨀①🆎(na+mama) 🚹⨀①🆎(na+kiṃ+cana) ⏏️(na) ⏏️(ca) 🚹⨀①🆎(ātman+saṃjñin) ⏏️(na) *️⃣🤟🚹⨂⑦(para) 🚹⨀①(saṃjñin) 🚺⨂②(saṃjñā) 🔽(ya)(parijñāti) 🚹⨀①🆎(viśuddha+śīla) *️⃣🤟🚺⨀⑥(yad) ⏏️(na) 🚻⨀①🆎(na+pāra) ⏏️(na) ⏏️(ca) 🚻⨀①(pāra) 🚻⨀①🔽(ya)(adhya) 🚻⨀⑦🆎(na+pāra+pāra) ⏏️(ca) ⏏️(na) ⏏️(jātu) 🚹⨀①🔽(ta)(sakta) ?(avabaddh) 🚹⨀①🔽(ta)🆎(na+sakta) 🚹⨀①🆎(na+kuha) 🚹⨀①🆎(na+āsrava) *️⃣🤟🚹⨀①(tad) 🚹⨀①(śīlavat) 🚻⨀⓪(kāśyapa) 🚻⨀⑦🆎(buddha+śāsana)  
 having attained light | free from possessiveness | owning nothing | not | and | having apperception of self | not | in others | having apperception | apperceptions | having thoroughly known | of completely pure virtue | of whom | not | near shore | not | and | far shore | middle | in the near shore and far shore | and | not | ever | attached | bound | unattached | without deceit | free from defilement | he | possessed of virtue | Kāśyapa | in the teaching of the Buddha  
-having attained light, without "mine", owning nothing, having neither `saṃjñā` (apperception) of an ātman nor saṃjñā with regard to others, having thoroughly known saṃjñā, he is of completely pure śīla. 4. He for whom there is neither near shore nor far shore nor middle, and who is never attached to the near shore or the far shore, restrained, unattached, without hypocrisy, free from āsravas—he, Kāśyapa, is virtuous in the teaching of the Buddha.
+having attained light, without "mine", owning nothing, having neither `saṃjñā` (apperception) of an `ātman` (self) nor saṃjñā with regard to others, having thoroughly known saṃjñā, he is of completely pure `śīla` (virtue). 4. He for whom there is neither near shore nor far shore nor middle, and who is never attached to the near shore or the far shore, restrained, unattached, without hypocrisy, free from `āsravas` (defilements)—he, Kāśyapa, is virtuous in the teaching of the Buddha.
 
 ## §137
 
 129.1 nāme ca rūpe ca asaktamānasaḥ samāhitas so hi sudāntacittaḥ yasyeha ātmā na ca ātmanīyā-m-etāvatā śīlasthito nirucyate |  
 ⏏️(nāma) ⏏️(ca) 🚻⨀⑦(rūpa) ⏏️(ca) 🚹⨀①🆎(na+sakta+mānasa) 🚹⨀①🔽(ta)(samāhita) *️⃣🤟🚹⨀①(tad) ⏏️(hi) 🚹⨀①🆎(sudānta+citta) *️⃣🤟🚹⨀⑥(yad) ⏏️(iha) 🚹⨀①(ātman) ⏏️(na) ⏏️(ca) 🚺⨀①(ātmanīya) 🚻⨀③(etāvat) 🚹⨀①🔽(ta)🆎(śīla+sthita) 🔵⨀🤟▶️(nirucyate)  
 in name | and | in form | and | with unattached mind | focused | he | indeed | with well-tamed mind | of whom | here | self | not | and | what belongs to self | by this much | standing in virtue | is declared  
-With a citta unattached to name and to rūpa, he is indeed focused and well-tamed in citta; he for whom here there is neither ātman nor anything belonging to an ātman is to that extent declared to be established in śīla.
+With a `citta` (mind) unattached to name and to `rūpa` (form), he is indeed focused and well-tamed in citta; he for whom here there is neither `ātman` (self) nor anything belonging to an ātman is to that extent declared to be established in `śīla` (virtue).
 
 129.2 6 na śikṣayā manyati prātimokṣe na cāpi tena bhavateha tanmayo |  
 ⏏️(na) 🚺⨀③(śikṣā) 🔵⨀🤟▶️(manyate) 🚹⨀⑦🆎(prāti+mokṣa) ⏏️(na) ⏏️(ca) ⏏️(api) *️⃣🤟🚹⨀③(tad) 🟢⨁🤟▶️(bhavati) ⏏️(iha) *️⃣🤟🚻⨀①(tad) 🚹⨀①(maya)  
 not | by training | grows conceited | in individual release | not | and | also | by that | becomes | here | that | absorbed  
-6. He does not become conceited through discipline in the code of mokṣa, nor indeed does he become absorbed in it here;
+6. He does not become conceited through discipline in the code of `mokṣa` (release), nor indeed does he become absorbed in it here;
 
 129.3 athottaraṃ margati āryamārge viśuddhaśīlasya ime nimittā 7 na śīlaparamo na samādhitanmayo |  
 ⏏️(atha) *️⃣🤟🚻⨀②(uttara) 🚻⨀①(margati) 🚹⨀⑦🆎(ārya+mārga) 🚹⨀⑥🆎(viśuddha+śīla) *️⃣🤟🚹⨂①(idam) 🚹⨂①🆎(nimi+tta) ⏏️(na) 🚹⨀①🆎(śīla+parama) ⏏️(na) *️⃣🤟🚺⨀①(sama) 🚹⨀①🔽(maya)(adhitanmaya)  
 then | what is higher | seeks | on the liberated path | of one of completely pure virtue | these | signs | not | taking virtue as supreme | not | equal | absorbed in that  
-rather, he seeks something higher along the ārya `mārga` (path): these are the nimittas of completely pure śīla. 7. Not taking śīla as supreme, nor absorbed in focus,
+rather, he seeks something higher along the `ārya` (liberated) `mārga` (path): these are the `nimittas` (signs) of completely pure śīla. 7. Not taking śīla as supreme, nor absorbed in focus,
 
 129.4 paryeṣate-d-uttari prajñabhāvanā |  
 🔵⨀🤟▶️(paryeṣate) 🚻⨀②(uttari) 🚺⨂②🆎(prajña+bhāvanā)  
@@ -4225,7 +4225,7 @@ he seeks further the cultivation of wisdom;
 129.5 anopalaṃbham āryāṇa gotraṃ viśuddhaśīlaṃ sugatapraśastam satkāyadṛṣṭe hi vimuktamānaso ahaṃ mametīha na tasya bhoti |  
 🚹⨀②🆎(ana+upalaṃbha) 🚹⨀①🆎(ārya+āṇa) 🚻⨀①(gotra) 🚻⨀①🆎(viśuddha+śīla) 🚻⨀①🔽(ta)🆎(sugata+praśasta) 🚺⨀⓪🆎(satkāya+dṛṣṭi) ⏏️(hi) 🚹⨀①🆎(vimukta+mānasa) *️⃣👆⚧⨀①(asmad) *️⃣👆⚧⨀⑥(asmad) ⏏️(iti) ⏏️(iha) ⏏️(na) *️⃣🤟🚹⨀⑥(tad) 🚻⨀①(bhoti)  
 non-apprehension | of the liberated ones | lineage | completely pure virtue | praised by the well-gone one | from the view of an existing body | for | with freed mind | I | mine | thus | here | not | for him | occurs  
-non-apprehension is the lineage of the āryas, the completely pure śīla praised by the Sugata. Indeed, with a mind freed from the dṛṣṭi of an existing body, "I" and "mine" do not occur for him here;
+non-apprehension is the lineage of the āryas, the completely pure śīla praised by the Sugata. Indeed, with a mind freed from the `dṛṣṭi` (view) of an existing body, "I" and "mine" do not occur for him here;
 
 129.6 adhimucyate śunyata buddhagocaram imasya śīlasya samo na vidyate |  
 🔵⨀🤟▶️(adhimucyate) 🔵⨀🤟▶️(śunyate) 🚹⨀②🆎(buddha+gocara) 🚻⨀⑥(ima) 🚻⨀⑥(śīla) *️⃣🤟🚹⨀①(sama) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
@@ -4235,7 +4235,7 @@ he is resolute in emptiness, the domain of the Buddha: no equal to this śīla i
 129.7 9 śīle pratiṣṭhāya samādhi śuddhaḥ samādhiprāptasya ca prajñabhāvanā |  
 🚻⨀⑦(śīla) 🔽(ya)(pratitiṣṭhati) 🚹⨀⓪(samādhi) 🚹⨀①🔽(ta)(śuddha) 🚹⨀⑥🔽(ta)🆎(samādhi+prāpta) ⏏️(ca) 🚺⨀①🆎(prajña+bhāvanā)  
 in virtue | having become established | focus | pure | of one who has attained focus | and | cultivation of wisdom  
-9. Established in śīla, samādhi is pure; and for one who has attained samādhi, there is the cultivation of wisdom;
+9. Established in śīla, `samādhi` (focus) is pure; and for one who has attained samādhi, there is the cultivation of wisdom;
 
 129.8 prajñāya jñānaṃ bhavate viśuddhaṃ viśuddhajñānasya ca śīlasaṃpadā |  
 🔽(ya)(prajānāti) 🚻⨀①(jñāna) 🟢⨀🤟▶️(bhavati) 🚻⨀①🔽(ta)(viśuddha) 🚹⨀⑤🆎(viśuddha+jña) *️⃣🤟🚹⨀⑥(idam) ⏏️(ca) 🚺⨀③🆎(śīla+sampad)  
@@ -4264,7 +4264,7 @@ Five hundred bhikṣus who had attained `dhyāna` (mental dispositions) rose fro
 131.1 athāyuṣmān mahākāśyapo bhagavantam etad avocat imāni bhagavāṃ paṃca bhikṣuṣatāni dhyānalābhīny utthāyāsanebhyaḥ prakrāntāni |  
 ⏏️(atha) 🚹⨀①(āyuṣmat) 🚹⨀①(mahākāśyapa) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) 🚻⨂①(ima) *️⃣🤟🚹⨁①🆎(bhaga+yuṣmad) 🚹⨀⓪(pañca) 🚻⨂①🆎(bhikṣu+sata) 🚻⨂①🆎(dhyāna+lābhin) 🔽(ya)(uttiṣṭhati) 🚻⨂⑤(āsana) 🚻⨂①🔽(ta)(prakrānta)  
 then | āyuṣmān | Mahākāśyapa | Bhagavān | this | said | these | Bhagavān | five | hundreds of bhikṣus | attainers of mental disposition | having risen | from seats | departed  
-Then āyuṣmān Mahākāśyapa said this to Bhagavān: "Bhagavān, these five hundred bhikṣus who have attained dhyānas have risen from their seats and departed,
+Then āyuṣmān Mahākāśyapa said this to Bhagavān: "Bhagavān, these five hundred bhikṣus who have attained `dhyānas` (mental dispositions) have risen from their seats and departed,
 
 131.2 imāṃ gaṃbhīrāṃ dharmadeśanām nāvataranto nāvagāhanto-m-anadhimucyamānāḥ bhagavān āha |  
 *️⃣🤟🚺⨀②(idam) 🚺⨀②(gambhīra) 🚺⨀②🆎(dharma+deśanā) ⏏️(na) 🚹⨂①🔽(at)(avatarat) ?(nāvagāhanto) 🚹⨂①🔽(māna)🆎(na+adhimuñcamāna) 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha)  
@@ -4274,14 +4274,14 @@ not entering into, not fathoming, and not having conviction in this profound tea
 131.3 tathā hy ete kāśyapa bhikṣavaḥ adhimānikā te-m-anadhimucyamānā imāṃ gaṃbhīrāṃ gāthābhinirhārām anāsravaṃ śīlaviśuddhinirdeśaṃ śrutvā nāvataranti nādhimucyanti nāvagāhanti tat kasmād dheto gaṃbhīro 'yaṃ kāśyapa gāthābhinirhāraṃ gaṃbhīrā buddhānā bhagavantānāṃ bodhi sā na śakyam anavaropitakuśalamūle pāpamitraparigṛhīter anadhimuktibahule satvair adhimucyituṃ vā paryāpunituṃ vā avatarituṃ vā |  
 ⏏️(tathā) ⏏️(hi) *️⃣🤟🚹⨂①(etad) 🚻⨀⓪(kāśyapa) 🚹⨂①(bhikṣu) 🚹⨂①(adhimānika) *️⃣🤟🚹⨂①(tad) 🚹⨂①🔽(māna)🆎(na+adhimuñcamāna) *️⃣🤟🚺⨀②(idam) 🚺⨀②(gambhīra) 🚺⨀①(gāthā) 🚹⨂⑥(abhinirhār) 🚹⨀②🆎(na+āsrava) 🚹⨀②🆎(śīla+viśuddhi+nirdeśa) 🔽(tvā)(śṛṇoti) ⏏️(na) 🟢⨂🤟▶️(avatarati) ⏏️(na) 🔵⨂🤟▶️(adhimucyate) ⏏️(na) 🔵⨂🤟▶️(avagāhate) *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑤(kim) 🚹⨀⓪(hetu) 🚹⨀①(gambhīra) *️⃣🤟🚹⨀①(idam) 🚻⨀⓪(kāśyapa) 🚻⨀①🆎(gāthā+na+bhi+nirhāra) 🚺⨀①(gambhīra) 🚹⨂①🆎(buddha+āna) 🚹⨂⑥(bhagavanta) 🚺⨀⓪(bodhi) *️⃣🤟🚺⨀①(tad) ⏏️(na) 🚻⨀①🔽(ya)(śakya) 🚹⨀⑦🆎(na+avaropita+kuśala+mūla) 🚺⨀⑤🆎(pāpa+mitra+parigṛhīti) 🚹⨀⑦🆎(na+adhimukti+bahula) 🚹⨂③(sattva) ?(adhimucyituṃ) ⏏️(vā) ?(paryāpunituṃ) ⏏️(vā) 🔽(tum)(avatarati) ⏏️(vā)  
 so | for | these | Kāśyapa | bhikṣus | conceited | they | not accepting | this | profound | verse | exposition | free from defilements | exposition of purity of virtue | having heard | not | penetrate | not | accept | not | fathom | that | from what | from primary cause | profound | this | Kāśyapa | exposition of verses | profound | of Buddhas | of Bhagavanta | awakening | that | not | possible | by those with unplanted roots of wholesome merit | by those held by bad friends | by those full of non-conviction | by beings | to accept | or | to master | or | to penetrate | or  
-Bhagavān said, "Indeed, Kāśyapa, that is so, for these bhikṣus are full of overestimation. Lacking conviction, having heard this profound exposition of gāthās, this exposition of the purification of `śīla` (virtue) free from `āsrava` (defilement), they do not enter into it, do not have conviction in it, and do not fathom it. Why is that? Profound, Kāśyapa, is this exposition of gāthās; profound is the `bodhi` (awakening) of the Buddhas, the Bhagavāns. It cannot be accepted with conviction, or mastered, or entered into by `sattva` (beings) who have not planted roots of wholesome merit, who are held by bad friends, and who abound in lack of conviction.
+Bhagavān said, "Indeed, Kāśyapa, that is so, for these bhikṣus are full of overestimation. Lacking conviction, having heard this profound exposition of `gāthās` (verses), this exposition of the purification of `śīla` (virtue) free from `āsrava` (defilement), they do not enter into it, do not have conviction in it, and do not fathom it. Why is that? Profound, Kāśyapa, is this exposition of gāthās; profound is the `bodhi` (awakening) of the Buddhas, the Bhagavāns. It cannot be accepted with conviction, or mastered, or entered into by `sattva` (beings) who have not planted roots of wholesome merit, who are held by bad friends, and who abound in lack of conviction.
 
 ## §140
 
 132.1 api ca kāśyapa etāni paṃca bhikṣuśatāni kāśyapasya tathāgatasyārhata samyaksaṃbuddhasya pravacane anyatīrthikaśrāvakā abhūvan te kāśyapasya tathāgatasyāntikād upāraṃbhābhiprāyair ekā dharmadeśanā śrutā śrutvā c' eva cittaprasādo labdha āścāryaṃ yāvan madhurapriyabhāṇī khalv ayaṃ kāśyapas tathāgato 'rhāṃ saṃyaksambuddha iti |  
 ⏏️(api) ⏏️(ca) 🚻⨀⓪(kāśyapa) *️⃣🤟🚻⨂①(etad) 🚹⨀⓪(pañca) 🚻⨂①🆎(bhikṣu+śata) 🚻⨀⑥(kāśyapa) 🚹⨀⑥(tathāgata) 🚹⨀⑥(arhat) 🚹⨀⑥(samyaksaṃbuddha) 🚻⨀⑦(pravacana) 🚹⨂①🆎(anya+tīrthika+śrāvaka) 🟢⨂🤟⏮(bhavati) *️⃣🤟🚹⨂①(tad) 🚻⨀⑥(kāśyapa) 🚹⨀⑥(tathāgata) 🚻⨀⑤(antika) 🚹⨂③🆎(upaārambha+abhiprāya) *️⃣🤟🚺⨀①(eka) 🚺⨀①🆎(dharma+deśanā) 🚺⨀①🔽(ta)(śruta) 🔽(tvā)(śṛṇoti) 🚹⨀①(d) ⏏️(eva) 🚹⨀①🆎(citta+prasāda) 🚹⨀①🔽(ta)(labdha) ?(āścāryaṃ) ⏏️(yāvat) 🚺⨀①🆎(madhura+priya+bhāna) ⏏️(khalu) *️⃣🤟🚹⨀①(idam) 🚻⨀①🆎(kāśi+apas) 🚹⨀①(tathāgata) 🚺⨀②(arha) ?(saṃyaksambuddha) ⏏️(iti)  
 moreover | and | Kāśyapa | these | five | hundreds of bhikṣus | of Kāśyapa | of the Tathāgata | of the arhata | of the Samyaksaṃbuddha | in the teaching | disciples of other sectarians | were | they | of Kāśyapa | of the Tathāgata | from the presence | with intentions of fault-finding | one | teaching of the Dharma | heard | having heard | and | indeed | serenity of mind | obtained | wonderful | how | sweet and pleasant speaker | indeed | this | Kāśyapa | Tathāgata | liberated one | fully awakened Buddha | thus  
-"And moreover, Kāśyapa, these five hundred bhikṣus were śrāvakas of other sects during the dispensation of Kāśyapa, the Tathāgata, arhata, Samyaksaṃbuddha. With the intention of finding fault, they heard a single teaching of the Dharma from Kāśyapa, the Tathāgata, and indeed, having heard it, they gained clarity of citta, thinking, 'How marvellous! How sweet and pleasing in speech indeed is this Kāśyapa, the Tathāgata, arhata, Samyaksaṃbuddha!'
+"And moreover, Kāśyapa, these five hundred bhikṣus were śrāvakas of other sects during the dispensation of Kāśyapa, the Tathāgata, arhata, Samyaksaṃbuddha. With the intention of finding fault, they heard a single teaching of the Dharma from Kāśyapa, the Tathāgata, and indeed, having heard it, they gained clarity of `citta` (mind), thinking, 'How marvellous! How sweet and pleasing in speech indeed is this Kāśyapa, the Tathāgata, arhata, Samyaksaṃbuddha!'
 
 132.2 te tataś cyuta samānā ekacittaprasādena kālagatāḥ trāyastriṃśeṣu deveṣūpapannāḥ ten' eva hetunā iha mama śāsane pravrajitāḥ tāny etāni kāśyapa paṃca bhikṣuśatāni dṛṣṭigatapraskanditāni imāṃ gaṃbhīrā dharmadeśanā nāvataranti nāvagāhanti nādhimucyante na śraddadhanti |  
 *️⃣🤟🚹⨂①(tad) ⏏️(tatas) 🚹⨀①🔽(ta)(cyuta) 🚺⨀①🆎(sa+māna) 🚹⨀③🆎(eka+citta+prasāda) 🚹⨂①🆎(kāla+gata) 🚹⨂⑦(trāyastriṃśa) 🚹⨂①🔽(ta)🆎(deveṣu+upapanna) 🚹⨀①(tem) ⏏️(eva) 🚹⨀③(hetu) ⏏️(iha) *️⃣👆⚧⨀⑥(asmad) 🚻⨀⑦(śāsana) 🚹⨂①🔽(ta)(pravrajita) *️⃣🤟🚻⨂①(tad) *️⃣🤟🚻⨂①(etad) 🚻⨀⓪(kāśyapa) 🚹⨀⓪(pañca) 🚻⨂①🆎(bhikṣu+śata) 🚻⨂①🔽(ta)🆎(dṛṣṭi+gata+praskandin+ta) *️⃣🤟🚺⨀②(idam) 🚺⨀①(gambhīra) 🚺⨀①🆎(dharma+deśanā) ⏏️(na) 🟢⨂🤟▶️(avatarati) ⏏️(na) 🔵⨂🤟▶️(avagāhate) ⏏️(na) 🔵⨂🤟▶️(adhimucyate) ⏏️(na) 🟢⨀🤟▶️(śraddadhanti)  
@@ -4370,7 +4370,7 @@ We are terrified, frightened, and fall into terror.
 134.3 te vayam araṇyāyataneṣu dhyānasukhavihārair vihariṣyāmaḥ nirmitakāv avocatā saṃgāyiṣyāma vayam āyuṣmanto na vivadiṣyāmaḥ avivādaparamo hi śramaṇadharmaḥ yad iha-m-āyuṣmanta ity ucyate parinirvāṇam iti |  
 *️⃣🤟🚹⨂①(tad) *️⃣👆⚧⨂①(asmad) 🚻⨂⑦🆎(araṇya+āyatana) 🚹⨂③🆎(dhyāna+sukha+vihāra) 🟢⨂👆⏭(viharati) 🚹⨁①🔽(ka)🆎(nirmita+ka) 🚹⨀①(ava) 🚹⨀③🔽(at)🆎(na+cat) 🚹⨂①(saṅga) 🟢⨀👆⏮(ayate) 🚹⨀①(āma) *️⃣👆⚧⨂①(asmad) 🚹⨂⓪(āyuṣmat) ⏏️(na) 🟢⨂👆⏭(vivadati) 🚹⨀①🆎(na+vivāda+parama) ⏏️(hi) 🚹⨀①🆎(śramaṇa+dharma) *️⃣🤟🚻⨀①(yad) ⏏️(iha) 🚹⨂⓪(āyuṣmat) ⏏️(iti) 🔵⨀🤟▶️(ucyate) 🚻⨀①(parinirvāṇa) ⏏️(iti)  
 those | we | in forest abodes | with abidings in happiness of mental disposition | shall dwell | two conjured ones | said | — | shall recite in harmony | — | — | we | āyuṣmanto | not | shall dispute | having non-disputation as highest | for | way of a wanderer | which | here | āyuṣmanta | thus | is called | complete extinguishment | thus  
-Therefore we will dwell in forest abodes in dwellings of the sukha of dhyāna." The two created ones said, "Let us discuss in harmony, āyuṣmāns, and not dispute, for the śramaṇa dharma has non-disputation as its highest principle. As to what is called here, āyuṣmāns, 'final extinguishment',
+Therefore we will dwell in forest abodes in dwellings of the `sukha` (happiness) of `dhyāna` (mental disposition)." The two created ones said, "Let us discuss in harmony, āyuṣmāns, and not dispute, for the `śramaṇa` (wanderer) dharma has non-disputation as its highest principle. As to what is called here, āyuṣmāns, 'final extinguishment',
 
 134.4 katamaḥ sa dharmo yaḥ parinirvāsyati kaścit punar asmiṃ kaye ātmā vā satvo vā jīvo vā jantur vā poṣo vā pudgalo vā manujo vā mānavo vā kartā vā kārako vā vedako vā jānako vā saṃjānako vā utthāpako vā samutthāpako vā yaḥ parinirvāsyati |  
 *️⃣🤟🚹⨀①(katama) *️⃣🤟🚹⨀①(tad) 🚹⨀①(dharma) *️⃣🤟🚹⨀①(yad) 🟢⨀🤟⏭(parinirvāti) *️⃣🤟🚹⨀①(kaścit) ⏏️(punar) 🚹⨀②(asmi) 🚹⨀⑦(kaya) 🚹⨀①(ātman) ⏏️(vā) 🚹⨀①(sattva) ⏏️(vā) 🚹⨀①(jīva) ⏏️(vā) 🚹⨀①(jantu) ⏏️(vā) 🚹⨀①(poṣa) ⏏️(vā) 🚹⨀①(pudgala) ⏏️(vā) 🚹⨀①(manuja) ⏏️(vā) 🚹⨀①(mānava) ⏏️(vā) 🚹⨀①(kartṛ) ⏏️(vā) 🚹⨀①(kāraka) ⏏️(vā) 🚹⨀①(vedaka) ⏏️(vā) 🚹⨀①(jānaka) ⏏️(vā) 🚹⨀①(saṃjānaka) ⏏️(vā) 🚹⨀①(utthāpaka) ⏏️(vā) 🚹⨀①(samutthāpaka) ⏏️(vā) *️⃣🤟🚹⨀①(yad) 🟢⨀🤟⏭(parinirvāti)  
@@ -4392,7 +4392,7 @@ not | anywhere | exists
 135.3 asmiṃ kāye ātmā vā satvo vā jīvo vā jantur vā puruṣo vā pudgalo vā manujo vā mānavo vā kartā vā kārako vā vedako vā jānako vā saṃjānako vā utthāpako vā yaḥ parinirvāsyati |  
 🚹⨀②(asmi) 🚹⨀⑦(kāya) 🚹⨀①(ātman) ⏏️(vā) 🚹⨀①(sattva) ⏏️(vā) 🚹⨀①(jīva) ⏏️(vā) 🚹⨀①(jantu) ⏏️(vā) 🚹⨀①(puruṣa) ⏏️(vā) 🚹⨀①(pudgala) ⏏️(vā) 🚹⨀①(manuja) ⏏️(vā) 🚹⨀①(mānava) ⏏️(vā) 🚹⨀①(kartṛ) ⏏️(vā) 🚹⨀①(kāraka) ⏏️(vā) 🚹⨀①(vedaka) ⏏️(vā) 🚹⨀①(jānaka) ⏏️(vā) 🚹⨀①(saṃjānaka) ⏏️(vā) 🚹⨀①(utthāpaka) ⏏️(vā) *️⃣🤟🚹⨀①(yad) 🟢⨀🤟⏭(parinirvāti)  
 in this | in body | self | or | being | or | life-force | or | creature | or | man | or | person | or | human | or | descendant of Manu | or | agent | or | agent | or | experiencer | or | knower | or | perceiver | or | raiser | or | who | will enter complete extinguishment  
-in this body is there an ātman, or a sattva, or a jīva, or a mortal, or a man, or a pudgala, or a human, or a son of Manu, or an agent, or an instigator, or an experiencer, or a knower, or an apperceiver, or an arouser who will attain final extinguishment."
+in this body is there an `ātman` (self), or a `sattva` (being), or a `jīva` (life-force), or a mortal, or a man, or a `pudgala` (person), or a human, or a son of Manu, or an agent, or an instigator, or an experiencer, or a knower, or an apperceiver, or an arouser who will attain final extinguishment."
 
 135.4 nirmitakā prāhuḥ |  
 🚹⨂①🔽(ka)🆎(nirmita+ka) 🟢⨂🤟▶️(prabravīti)  
@@ -4464,7 +4464,7 @@ And, āyuṣmāns, whoever is neither impassioned nor dispassionate is called pe
 136.1 śīlam āyuṣmanto na saṃsarati na parinirvāti samādhiprajñāvimuktivimuktijñānadarśanam āyuṣmanto na saṃsarati na parinirvāti |  
 🚻⨀①(śīla) 🚹⨂⓪(āyuṣmat) ⏏️(na) 🟢⨀🤟▶️(saṃsarati) ⏏️(na) 🟢⨀🤟▶️(parinirvāti) *️⃣🤟🚺⨀①(sama) 🚻⨀①🆎(adhiprajñā+vimukti+vimukti+jñāna+darśana) 🚹⨂⓪(āyuṣmat) ⏏️(na) 🟢⨀🤟▶️(saṃsarati) ⏏️(na) 🟢⨀🤟▶️(parinirvāti)  
 virtue | āyuṣmanto | not | cycles in rebirth | not | enters complete extinguishment | focus | wisdom, liberation, and knowledge and vision of liberation | āyuṣmanto | not | cycles in rebirth | not | enters complete extinguishment  
-"śīla, āyuṣmāns, neither wanders in the cycle of rebirth nor attains final extinguishment. Focus, wisdom, release, and the `jñāna` (knowledge) and vision of release, āyuṣmāns, neither wander in the cycle of rebirth nor attain final extinguishment.
+"`śīla` (virtue), āyuṣmāns, neither wanders in the cycle of rebirth nor attains final extinguishment. Focus, wisdom, release, and the `jñāna` (knowledge) and vision of release, āyuṣmāns, neither wander in the cycle of rebirth nor attain final extinguishment.
 
 136.2 ebhiś c' evāyuṣmanto dharmai nirvāṇaṃ sūcyate |  
 *️⃣🤟🚹⨂③(idam) 🚹⨀①(d) ⏏️(eva) 🚹⨂⓪(āyuṣmat) 🚺⨀④🆎(dha+mā) 🚻⨀①(nirvāṇa) 🔵⨀🤟▶️(sūcyate)  
@@ -4501,7 +4501,7 @@ We say that for a bhikṣu who has entered the attainment of the nirodha of sa�
 137.1 asmiṃ khalu punar dharmaparyāye bhāṣyamāṇe teṣāṃ paṃcānāṃ bhikṣuśatānām anupādāyāsravebhyaḥ cittāni vimuktāni |  
 🚹⨀②(asmi) ⏏️(khalu) ⏏️(punar) 🚹⨀⑦🆎(dharma+paryāya) 🚹⨀⑦🔽(māna)(bhāṣamāṇa) *️⃣🤟🚻⨂⑥(tad) 🚹⨂⑥(pañca) 🚻⨂⑥🆎(bhikṣu+śata) 🔽(ya)🆎(na+upādadāti+tvā) 🚹⨂⑤🆎(na+srava) 🚻⨂①(citta) 🚻⨂①🔽(ta)(vimukta)  
 in this | indeed | now | in method of teaching | being spoken | of those | of five | of hundreds of bhikṣus | without clinging | from defilements | minds | liberated  
-Moreover, indeed, while this `dharmaparyāya` (method of teaching) was being spoken, the cittas of those five hundred bhikṣus were released from the defilements without fuel.
+Moreover, indeed, while this `dharmaparyāya` (method of teaching) was being spoken, the `cittas` (mind) of those five hundred bhikṣus were released from the defilements without fuel.
 
 137.2 te vimuktacittā yena bhagavāṃs tenopasaṃkramann upasaṃkramya bhagavataḥ pādau śirobhir vanditvā ekānte nyaṣīdan athāyuṣmān subhutis tān bhikṣūn etad avocat kva nu khalv āyuṣmanto gatā kuto vā āgatāḥ te avocaṃ na kvacid gamanāya |  
 *️⃣🤟🚹⨂①(tad) 🚹⨂①🆎(vimukta+citta) ⏏️(yena) 🚹⨀①(bhagavat) ⏏️(tena) 🚹⨀①🔽(at)(upasaṃkramat) 🔽(ya)(upasaṃkrāmati) 🚹⨀⑥(bhagavat) 🚹⨁②(pāda) 🚻⨂③(śiras) 🔽(tvā)(vandate) 🚹⨀⑦(ekānta) 🟢⨂🤟↩️(niṣīdati) ⏏️(atha) 🚹⨀①(āyuṣmat) ?(subhutis) *️⃣🤟🚹⨂②(tad) 🚹⨂②(bhikṣu) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) ⏏️(kva) ⏏️(nu) ⏏️(khalu) 🚹⨂⓪(āyuṣmat) 🚹⨂①🔽(ta)(gata) ⏏️(kutas) ⏏️(vā) 🚹⨂①🔽(ta)(āgata) *️⃣🤟🚹⨂①(tad) 🟢⨀👆⏮(vakti) ⏏️(na) ⏏️(kvacit) 🚻⨀④(gamana)  
@@ -4548,7 +4548,7 @@ Subhūti said, "In whose presence was the Dharma heard by you?"
 138.4 te āhur yasya na skandhā na dhātavo nāyatanāni 3 subhūtir āha |  
 *️⃣🤟🚹⨂①(tad) 🟢⨂🤟🔄(ahnoti) *️⃣🤟🚹⨀⑥(yad) ⏏️(na) 🚹⨂①(skandha) ⏏️(na) 🚹⨂①(dhātu) ⏏️(na) 🚻⨂①🆎(na+yatana) 🚹⨀①(subhūti) 🟢⨀🤟🔄(āha)  
 they | said | of whom | no | collections | no | components | no | sense spheres | Subhūti | said  
-They said, "Of him who has neither skandhas, nor `dhātu` (components), nor sense bases." 3.
+They said, "Of him who has neither `skandhas` (collections), nor `dhātu` (components), nor sense bases." 3.
 
 138.5 kathaṃ punar yuṣme dharmaṃ śrutaṃ |  
 ⏏️(katham) ⏏️(punar) 🚹⨀⑦(yuṣma) 🚹⨀②(dharma) 🚻⨀①🔽(ta)(śruta)  
@@ -4558,7 +4558,7 @@ Subhūti said, "And how was the Dharma heard by you?"
 138.6 te āhur na bandhanāya na mokṣāya |  
 *️⃣🤟🚹⨂①(tad) 🟢⨂🤟🔄(ahnoti) ⏏️(na) 🚻⨀④(bandhana) ⏏️(na) 🚹⨀④(mokṣa)  
 they | said | not | for bondage | not | for release  
-They said, "Neither for bandhana nor for `mokṣa` (release)."
+They said, "Neither for `bandhana` (bondage) nor for `mokṣa` (release)."
 
 138.7 4 subhūtir āha |  
 🚹⨀①(subhūti) 🟢⨀🤟🔄(āha)  
@@ -4583,7 +4583,7 @@ nor for abandonment."
 138.11 5 subhūtir āha kena yūyaṃ vinītāḥ te āhuḥ yasya na kāyapāriniṣpattir na cittapracāraṃ |  
 🚹⨀①(subhūti) 🟢⨀🤟🔄(āha) *️⃣🤟🚹⨀③(kim) *️⃣🤘⚧⨂①(yuṣmad) 🚹⨂①🔽(ta)(vinīta) *️⃣🤟🚹⨂①(tad) 🟢⨂🤟🔄(āha) *️⃣🤟🚹⨀⑥(yad) ⏏️(na) 🚺⨀①🆎(kāya+pāri+niṣpatti) ⏏️(na) 🚻⨀①🆎(citta+pracāra)  
 Subhūti | said | by whom | you | trained | they | said | of whom | no | accomplishment of body | no | movement of mind  
-5. Subhūti said, "By whom have you been disciplined?" They said, "By him who has no bodily accomplishment and no activity of citta."
+5. Subhūti said, "By whom have you been disciplined?" They said, "By him who has no bodily accomplishment and no activity of `citta` (mind)."
 
 138.12 6 subhūtir āha |  
 🚹⨀①(subhūti) 🟢⨀🤟🔄(āha)  
@@ -4605,7 +4605,7 @@ Subhūti said,
 139.2 kasya yūyaṃ śrāvakāḥ te āhuḥ yasya na prāpto nābhisaṃbuddhaḥ 8 subhūtir āha |  
 *️⃣🤟🚹⨀⑥(kim) *️⃣🤘⚧⨂①(yuṣmad) 🚹⨂①(śrāvaka) *️⃣🤟🚹⨂①(tad) 🟢⨂🤟🔄(āha) *️⃣🤟🚹⨀⑥(yad) ⏏️(na) 🚹⨀①🔽(ta)(prāpta) ⏏️(na) 🚹⨀①(abhisambuddha) 🚹⨀①(subhūti) 🟢⨀🤟🔄(āha)  
 of whom | you | śrāvakas | they | said | of whom | not | attained | not | fully awakened | Subhūti | said  
-"Whose śrāvakas are you?" They said, "Of him for whom nothing has been attained and nothing has been abhisaṃbuddha to." 8.
+"Whose śrāvakas are you?" They said, "Of him for whom nothing has been attained and nothing has been `abhisaṃbuddha` (fully awakened)." 8.
 
 139.3 kevacirena yūyaṃ parinirvāsyatha |  
 🚻⨀③🆎(keva+cira) *️⃣🤘⚧⨂①(yuṣmad) 🟢⨂🤘⏭(parinirvāti)  
@@ -4672,7 +4672,7 @@ exhausted | of you | defilements | they | said | from the utter exhaustion | of 
 140.3 dharṣitā yuṣmabhir māraḥ te āhuḥ skandhamārānupalabdhitvāt 14 subhūtir āha |  
 🚹⨂①🔽(ta)(dharṣita) 🚻⨂③(yuṣmā) 🚹⨀①(māra) *️⃣🤟🚹⨂①(tad) 🟢⨂🤟🔄(āha) 🚻⨀⑤🔽(tva)🆎(skandha+māra+na+upalabdhi) 🚹⨀①(subhūti) 🟢⨀🤟🔄(āha)  
 defeated | by you | Māra | they | said | from the non-apprehension of the Māra of the collections | Subhūti | said  
-Subhūti said, "Have you vanquished Māra?" They said, "Because Māra of the skandhas is not apprehended." 14.
+Subhūti said, "Have you vanquished Māra?" They said, "Because Māra of the `skandhas` (collections) is not apprehended." 14.
 
 140.4 paricīrṇo yuṣmābhis tathāgataḥ te āhur na kāyena na vācā na cittena 15 subhūtir āha |  
 🚹⨀①(paricīrṇa) *️⃣🤘⚧⨂③(yuṣmad) 🚹⨀①(tathāgata) *️⃣🤟🚹⨂①(tad) 🟢⨂🤟🔄(ahnoti) ⏏️(na) 🚹⨀③(kāya) ⏏️(na) 🚺⨀③(vāc) ⏏️(na) 🚻⨀③(citta) 🚹⨀①(subhūti) 🟢⨀🤟🔄(āha)  
@@ -4702,7 +4702,7 @@ They said, "Because there is neither `uccheda` (annihilation) nor permanence." 1
 140.9 pratipannā yūyaṃ śramaṇabhūmau |  
 🚹⨂①🔽(ta)(pratipanna) *️⃣🤘⚧⨂①(yuṣmad) 🚺⨀⑦🆎(śramaṇa+bhūmi)  
 entered upon | you | on the ground of a wanderer  
-Subhūti said, "Have you entered upon the śramaṇa stage?"
+Subhūti said, "Have you entered upon the `śramaṇa` (wanderer) stage?"
 
 140.10 te punar āhuḥ asaṃgāvimuktau |  
 *️⃣🤟🚹⨂①(tad) ⏏️(punar) 🟢⨂🤟🔄(āha) 🚹⨁①🔽(ta)🆎(na+saṅga; asaṅga+na+vimukta)  
@@ -4729,19 +4729,19 @@ Thus indeed, while āyuṣmān Subhūti was questioning and those bhikṣus were
 141.2 tasyā parṣadi aṣṭānāṃ bhikṣuśatānāṃ paṃcānāṃ ca bhikṣuṇīśatānām anupādāyasravebhyaś cittāni vimuktāni |  
 *️⃣🤟🚺⨀⑥(tad) 🚺⨀⑦(parṣad) 🚻⨂⑥(aṣṭan) 🚻⨂⑥🆎(bhikṣu+śata) 🚹⨂⑥(pañca) ⏏️(ca) 🚻⨂⑥🆎(bhikṣuṇī+śata) 🚹⨂⑤🆎(na+upādāya+srava) 🚻⨂①(citta) 🚻⨂①🔽(ta)(vimukta)  
 in that | in the assembly | of eight | of hundreds of bhikṣus | of five | and | of hundreds of bhikṣuṇīs | from the outflows without clinging | minds | liberated  
-in that assembly the cittas of eight hundred bhikṣus and five hundred bhikṣuṇīs were released from the defilements without fuel,
+in that assembly the `cittas` (mind) of eight hundred bhikṣus and five hundred bhikṣuṇīs were released from the defilements without fuel,
 
 141.3 dvātriṃśatīnāṃ ca prāṇasahasrāṇāṃ sadevamānuṣikāyāṃ prajāyāṃ virajo vigatamalaṃ dharmeṣu dharmacakṣur viśuddham ||  
 🚺⨂⑥(dvātriṃśati) ⏏️(ca) 🚻⨂⑥🆎(prāṇa+sa+hasra) ⏏️(sat) ⏏️(evam) 🚺⨀⑦🔽(ika)(ānuṣika) 🚺⨀⑦(prajā) 🚻⨀①(virajas) 🚻⨀①🆎(vigata+mala) 🚹⨂⑦(dharma) 🚻⨀①🆎(dharma+cakṣus) 🚻⨀①🔽(ta)(viśuddha)  
 of thirty-two | and | of thousands of living beings | with | gods | and humans | among the population | dustless | free from stain | in phenomena | Dhamma Eye | purified  
-and for thirty-two thousand beings among the populace including gods and humans, the dustless, stainless dharmacakṣus in regard to dharmas was purified.
+and for thirty-two thousand beings among the populace including gods and humans, the dustless, stainless `dharmacakṣus` (Dharma Eye) in regard to dharmas was purified.
 
 ## §150
 
 142.1 atha khalu samantāloko nāma bodhisatvo mahāsatvo bhagavantam etad avocat iha bhagavan mahāratnakūṭe dharmaparyāye śikṣitukāmena bodhisatvena kathaṃ sthātavyaṃ kathaṃ pratipattavyaṃ |  
 ⏏️(atha) ⏏️(khalu) 🚹⨀①(samantāloka) ⏏️(nāma) 🚹⨀①(bodhisattva) 🚹⨀①(mahāsattva) 🚹⨀②(bhagavat) *️⃣🤟🚻⨀②(etad) 🟢⨀🤟⏮(vakti) ⏏️(iha) 🚹⨀⓪(bhagavat) 🚹⨀⑦(mahāratnakūṭa) 🚹⨀⑦🆎(dharma+paryāya) 🚹⨀③(śikṣitukāma) 🚹⨀③(bodhisattva) ⏏️(katham) 🚻⨀①🔽(tavya)(sthātavya) ⏏️(katham) 🚻⨀①🔽(tavya)(pratipattavya)  
 then | indeed | Samantāloka | by name | bodhisattva | mahāsattva | Bhagavān | this | said | here | Bhagavan | in the Mahāratnakūṭa | in the method of teaching | by one desiring to train | by a bodhisattva | how | to be stood | how | to be practised  
-Then indeed a bodhisattva, a mahāsattva, Samantāloka by name, said this to Bhagavān: "Bhagavān, how should a bodhisattva who wishes to progress in this Mahāratnakūṭa dharmaparyāya stand, how should he act,
+Then indeed a bodhisattva, a mahāsattva, Samantāloka by name, said this to Bhagavān: "Bhagavān, how should a bodhisattva who wishes to progress in this Mahāratnakūṭa `dharmaparyāya` (method of teaching) stand, how should he act,
 
 142.2 kathaṃ śikṣitavyam bhagavān āha |  
 ⏏️(katham) 🚻⨀①🔽(tavya)(śikṣitavya) 🚹⨀①(bhagavat) 🟢⨀🤟🔄(āha)  
@@ -4778,7 +4778,7 @@ Bhagavān said,
 143.5 evam eva samantāloka ato bahutareṇa balavantatareṇa vīryeṇa bodhisatvena bodhiḥ samudānayitavyā |  
 ⏏️(evam) ⏏️(eva) 🚹⨀⓪(samantāloka) ⏏️(atas) 🚻⨀③(bahutara) 🚹⨀①🆎(balavant+atas+eṇa) 🚻⨀③(vīrya) 🚹⨀③(bodhisattva) 🚺⨀①(bodhi) 🚺⨀①(samudānayitavya)  
 thus | indeed | Samantāloka | than this | with much greater | with stronger | with energy | by a bodhisattva | awakening | to be acquired  
-"In just the same way, Samantāloka, with energy much greater and stronger than that, bodhi must be attained by a bodhisattva,
+"In just the same way, Samantāloka, with energy much greater and stronger than that, `bodhi` (awakening) must be attained by a bodhisattva,
 
 143.6 mahābalavīryeṇa ca buddhadharmā samudānayitavyā  
 🚻⨀③🆎(mahā+bala+vīrya) ⏏️(ca) 🚹⨂①🆎(buddha+dharma) 🚹⨂①(samudānayitavya)  
@@ -4800,12 +4800,12 @@ unstable, unreliable, subject to change, subject to rubbing, bathing, massaging,
 144.3 jarjaragṛhasadṛśo durbalaḥ mā haiva anādattasārasyāntareṇa kālakriyā bhaviṣyati |  
 🚹⨀①🆎(jarjara+gṛha+sadṛśa) 🚹⨀①(durbala) 🚺⨀①(mā) ?(haiva) 🚹⨀①(ana) 🚹⨀⑥🆎(na+datta+sāra) ⏏️(antareṇa) 🚺⨀①🆎(kāla+kriyā) 🟢⨀🤟⏭(bhavati)  
 like a dilapidated house | feeble | may not | indeed | not | of one having taken the essence | along the way | death | will occur  
-like a dilapidated house, weak. May my kāla not indeed come to an end midway before I have extracted its value!
+like a dilapidated house, weak. May my `kāla` (time) not indeed come to an end midway before I have extracted its value!
 
 144.4 mahoghārṇavaprāpto 'smi caturottararogaśataprāptānāṃ satvānām uhyamānānām uttāraṇatāyā bodhisatvena mahādharmanāvaṃ samudānayiṣyāmi |  
 🚹⨀①🔽(ta)🆎(mahas+gha+arṇava+prāpta) 🟢⨀👆▶️(asti) 🚹⨂⑥🔽(ta)🆎(catura+uttara+roga+śata+prāpta) 🚹⨂⑥(sattva) 🚹⨂⑥(uhyamāna) 🚺⨀⑥🔽(tā)(uttāraṇatā) 🚹⨀③(bodhisattva) 🚺⨀②🆎(mahādharma+nau) 🟢⨀👆⏭(samudānayati)  
 having entered the ocean of the great flood | am | of those afflicted with one hundred and four diseases | of beings | of those being swept away | for carrying across | by a bodhisattva | great boat of the Dharma | shall acquire  
-I have entered the ocean of the great flood. For the sake of ferrying across sattvas afflicted by the one hundred and four diseases who are being swept along, as a bodhisattva I will procure the great ship of the Dharma,
+I have entered the ocean of the great flood. For the sake of ferrying across `sattvas` (beings) afflicted by the one hundred and four diseases who are being swept along, as a bodhisattva I will procure the great ship of the Dharma,
 
 144.5 yayā dharmanāvā sarvasatvā saṃsārārṇavaprāptān uhyamānān uttārayiṣyāmi |  
 *️⃣🤟🚺⨀③(yad) 🚺⨀③🆎(dharma+nau) 🚹⨀①🆎(sarva+satvan) 🚹⨂②🔽(ta)🆎(saṃsārārṇava+prāpta) 🚹⨂②(uhyamāna) 🟢⨀👆⏭(uttārayati)  
@@ -4817,7 +4817,7 @@ by which ship of the Dharma I will ferry across all beings who have fallen into 
 145.1 tatra samantāloka kīdṛśe dharmanau bodhisatvasya samudānayitavyā iha samantāloka bodhisatvena dharmanāvā samudānayitavyā yaduta sarvasamacittasaṃbhārāḥ bhavanti anantapuṇyopacitā śīlaphalanirjātā dānaparivārālaṃkārālaṃkṛtā |  
 ⏏️(tatra) 🚹⨀⓪(samantāloka) 🚺⨀⓪(kīdṛśa) *️⃣🤟🚺⨁①🆎(dharma+asmad) 🚹⨀⑥(bodhisattva) 🚺⨀①(samudānayitavya) ⏏️(iha) 🚹⨀⓪(samantāloka) 🚹⨀③(bodhisattva) 🚺⨀③🆎(dharma+nau) 🚺⨀①(samudānayitavya) 🚻⨀⓪(yaduta) 🚹⨂①🆎(sarva+sama+citta+saṃbhāra) 🟢⨂🤟▶️(bhavati) 🚺⨀①🔽(ta)🆎(na+anta+puṇya+upacita) 🚺⨀①🆎(śīla+phala+nirjāta) 🚺⨀①🆎(dāna+parivāra+alaṃ+kāra+alaṃ+kṛta)  
 now | Samantāloka | what kind of | boat of the Dharma | of a bodhisattva | to be acquired | here | Samantāloka | by a bodhisattva | boat of the Dharma | to be acquired | namely | requisites of a mind equal toward all | come to be | accumulated with boundless merit | born from the fruit of virtue | adorned with the ornament of the retinue of generosity  
-"Now, Samantāloka, what sort of ship of the Dharma must be procured by a bodhisattva? Here, Samantāloka, a ship of the Dharma must be procured by a bodhisattva, namely: one whose provisions are an impartial citta towards all, built up with endless `puṇya` (merit), born from the `phala` (fruit) of śīla, adorned with the ornaments of the retinue of generosity,
+"Now, Samantāloka, what sort of ship of the Dharma must be procured by a bodhisattva? Here, Samantāloka, a ship of the Dharma must be procured by a bodhisattva, namely: one whose provisions are an impartial `citta` (mind) towards all, built up with endless `puṇya` (merit), born from the `phala` (fruit) of `śīla` (virtue), adorned with the ornaments of the retinue of generosity,
 
 145.2 āśayadṛḍhasārabandhanasubaddhā |  
 🚺⨀①🆎(āśaya+dṛḍha+sāra+bandhana+subaddha)  
@@ -4832,7 +4832,7 @@ pinned together with the dowels of patience, gentleness, and `smṛti` (awarenes
 145.4 dāntaśāntājāneyakuśalaśilpasuniṣṭhitā atyantākopyadharmamahākaruṇāsaṃgṛhītā catuḥsaṃgrahavastuśūraturagavāhinī pratyarthikaprajñājñānasupratirakṣitā |  
 🚺⨀①🆎(dānta+śānta+ājāneya+kuśala+śilpa+suniṣṭhita) 🚺⨀①🔽(ta)🆎(atyanta+na+kopya+dharma+mahā+karuṇā+saṃgṛhīta) 🚺⨀①🆎(catur+saṃgraha+vastu+śūra+turaga+vāhin) 🚺⨀①🔽(ta)🆎(pratyarthika+prajñā+jñāna+suprati+rakṣita)  
 well finished by the skilled craftsmanship of the tamed, calm and thoroughbred | held together by great compassion of utterly unshakeable nature | drawn by the heroic steeds of the four objects of attraction | well protected against adversaries by wisdom and knowledge  
-well finished with the skilful craftsmanship of the tamed, peaceful, and thoroughbred, held together by great `karuṇā` (compassion) that is utterly unshakeable in character, drawn by the valiant steeds of the four `vastu` (objects) of attraction, well protected against adversaries by `prajñā` (wisdom) and jñāna,
+well finished with the skilful craftsmanship of the tamed, peaceful, and thoroughbred, held together by great `karuṇā` (compassion) that is utterly unshakeable in character, drawn by the valiant steeds of the four `vastu` (objects) of attraction, well protected against adversaries by `prajñā` (wisdom) and `jñāna` (knowledge),
 
 145.5 upāyakauśalyasukṛtavic.  
 🚺⨀①🆎(upāya+kauśalya+sukṛta+viś)  
@@ -4889,7 +4889,7 @@ sailing unattached to either of the two `anta` (extremes),
 146.9 hetudharmayuktā vipulavistīrṇākṣayaprahāṇābandhā vighuṣṭaśabdā daśasu dikṣu śabdam ādāyaty āgacchatāgacchatābhiruhata mahādharmanāvaṃ nirvāṇapuragāminī |  
 🚺⨀①🆎(hetu+dharma+yukta) 🚺⨀①🆎(vipula+vistīrṇa+na+kṣaya+prahāṇa+ābandha) 🚺⨀①(vighuṣṭaśabda) 🚺⨂⑦(daśan) 🚺⨂⑦(diś) 🚻⨀②(śabda) 🟢⨀🤟▶️(ādāyati) ?(āgacchatāgacchatābhiruhata) 🚺⨀②🆎(mahādharma+nau) 🚺⨀①🆎(nirvāṇa+pura+gāmin)  
 endowed with the qualities of primary causes | bound with vast, expansive and inexhaustible exertion | Vighuṣṭaśabda | in the ten | in directions | call | sends forth | come, come, board | great boat of the Dharma | going to the city of extinguishment  
-endowed with the dharmas of hetu, fastened with vast, expansive, and inexhaustible exertion, resounding with a proclamation, sending forth a call in the ten directions, 'Come, come, board the great ship of the Dharma!', bound for the city of nirvāṇa,
+endowed with the dharmas of `hetu` (primary cause), fastened with vast, expansive, and inexhaustible exertion, resounding with a proclamation, sending forth a call in the ten directions, 'Come, come, board the great ship of the Dharma!', bound for the city of `nirvāṇa` (extinguishment),
 
 146.10 kṣemamārgagāminī |  
 🚺⨀①🆎(kṣema+mārga+gāmin)  
@@ -4899,7 +4899,7 @@ travelling along the safe `mārga` (path),
 146.11 mahāpārimatīra satkāyadṛṣṭiṃ jahanīṃ |  
 🚹⨀①🆎(mahā+pārima+tīra) 🚺⨀②🆎(satkāya+dṛṣṭi) ?(jahanīṃ)  
 great far shore | view of a real personality | abandoning  
-bound for the great far shore while abandoning the dṛṣṭi of a real body,
+bound for the great far shore while abandoning the `dṛṣṭi` (view) of a real body,
 
 146.12 pārimatīragāminī laghusarvadṛṣṭigatavigatā |  
 🚺⨀①🆎(pārima+tīra+gāmin) 🚺⨀①🔽(ta)🆎(laghu+sarva+dṛṣṭi+gata+vigata)  
@@ -4921,7 +4921,7 @@ with a mind unwearied through immeasurable hundreds of thousands of nayutas of k
 147.3 sarvasatvānām arthāya anayā saddharmanāvā sarvasatvā tārayitavyā |  
 🚹⨂⑥🆎(sarva+sattva) 🚻⨀④(artha) *️⃣🤟🚺⨀③(idam) 🚺⨀③🆎(sad+dharma+nau) 🚹⨀①🆎(sarva+satvan) 🚹⨂①🔽(tavya)(tārayitavya)  
 of all beings | for the sake | by this | by the boat of the True Dharma | all beings | to be carried across  
-For the benefit of all sattvas, by this ship of the `saddharma` (True Dharma) all sattvas
+For the benefit of all `sattvas` (beings), by this ship of the `saddharma` (True Dharma) all sattvas
 
 147.4 caturbhir oghe uhyamānā |  
 🚹⨂③(catur) 🚹⨀⑦(ogha) 🚹⨂①(uhyamāna)  
@@ -4956,7 +4956,7 @@ ardent energy for the gathering of all roots of wholesome merit...;
 147.10 ye kuśalacchandikatā yoniśamanasikāreṇa śrutātṛptatā prajñāpāripūryai |  
 *️⃣🤟🚹⨂①(yad) 🚺⨀①🔽(tā)🆎(kuśala+chandika) *️⃣🤟🚹⨀①(yad) 🚹⨀③🆎(niśa+manasi+kāra) 🚺⨀①🔽(tā)🆎(śrutā+tṛpta) 🚺⨀④🆎(prajñā+pāripūri)  
 for | aspiration for the wholesome | wise | through attention | insatiability for learning | for the fulfilment of wisdom  
-zeal for the wholesome through thorough attention; insatiability in learning for the completion of prajñā;
+zeal for the wholesome through thorough attention; insatiability in learning for the completion of `prajñā` (wisdom);
 
 147.11 nirmānatā prajñopacayāya |  
 🚺⨀①🔽(tā)(nirmānatā) 🚹⨀④🆎(prajñā+upacaya)  
@@ -4966,7 +4966,7 @@ absence of conceit for the accumulation of prajñā;
 147.12 pravrajyānimnatāi sarvaguṇaparipūryai araṇyavāsaḥ kāyacittavivekatayā |  
 ?(pravrajyānimnatāi) 🚺⨀④🆎(sarvaguṇa+par+pūryate) 🚹⨀①🆎(araṇya+vāsa) 🚺⨀③🔽(tā)🆎(kāya+citta+viveka)  
 inclination toward going forth | for the Sarvaguṇaparipūrī | dwelling in the forest | through seclusion of body and mind  
-inclination towards renunciation for the completion of Sarvaguṇaparipūrī good qualities; dwelling in the forest through solitude of body and citta.
+inclination towards renunciation for the completion of Sarvaguṇaparipūrī good qualities; dwelling in the forest through solitude of body and `citta` (mind).
 
 ## §156
 
@@ -4988,7 +4988,7 @@ seeking the Dharma through relying on the `paramārtha` (ultimate) meaning;
 148.4 jñānārtho 'tyantākopanārthatayā |  
 🚹⨀①🆎(jñāna+artha) 🚺⨀③🔽(tā)🆎(atyanta+na+kopana+ārtha)  
 aim of knowledge | through the aim of utter non-agitation  
-seeking jñāna for the sake of utter unshakeability;
+seeking `jñāna` (knowledge) for the sake of utter unshakeability;
 
 148.5 dharmārtho jñānārthatayā |  
 🚹⨀①(dharmārtha) 🚺⨀①(jñānā) 🚺⨀③🔽(tā)(arthatā)  
@@ -5035,12 +5035,12 @@ is to sons of good family and daughters of good family who have set out in the G
 149.4 kiyad bhagavan sa kulaputro vā kuladuhitā vā puṇyaṃ prasavati |  
 🚻⨀②(kiyat) 🚹⨀⓪(bhagavat) *️⃣🤟🚹⨀①(tad) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) 🚻⨀②(puṇya) 🟢⨀🤟▶️(prasavati)  
 how much | Bhagavan | that | kulaputra | or | daughter of good family | or | merit | generates  
-How much puṇya, Bhagavān, does that son of good family or daughter of good family produce
+How much `puṇya` (merit), Bhagavān, does that son of good family or daughter of good family produce
 
 149.5 ya ito ratnakūṭaṃ sūtrāntarājñā-d-ekagāthām apy upadiśet  
 *️⃣🤟🚹⨀①(yad) ⏏️(itas) 🚹⨀②(ratnakūṭa) 🚹⨀③🆎(sūtrānta+rājan) 🚺⨀②🆎(eka+gāthā) ⏏️(api) 🟢⨀🤟⏯(upadiśati)  
 who | from this | Ratnakūṭa | from the king of sūtras | one verse | even | would teach  
-who teaches even a single gāthā from Ratnakūṭa, king of sūtrāntas?"
+who teaches even a single `gāthā` (verse) from Ratnakūṭa, king of sūtrāntas?"
 
 ## §158
 
@@ -5064,12 +5064,12 @@ equal to the sand of the Gaṅgā river | and | of Buddhas | of Bhagavāns | eac
 151.2 teṣāṃ ca buddhānāṃ bhagavatāṃ yāvajjīva manāpena kāyakarmeṇa vākkarmeṇa manaskarmeṇa upasthānapāricaryāya tāttakā caiva gaṃgānadīvālukāsamāṃ lokadhātavaḥ paramāṇurajāṃsi tattakā bhidya bhitvā vā tāttakā caiva vārā vāpeya |  
 *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚻⨀⓪(yāvajjīva) 🚻⨀③(manāpa) ?(kāyakarmeṇa) ?(vākkarmeṇa) ?(manaskarmeṇa) 🚻⨀④🆎(upasthāna+pāri+carya) *️⃣🤟🚺⨂①(tad) 🚹⨂①(āttaka) ⏏️(ca) ⏏️(eva) 🚺⨀②🆎(gaṅgā+nadī+vāluka+na+sama) 🚹⨂①🆎(loka+dhātu) 🚻⨂②🆎(paramāṇu+rajas) 🚹⨂①(tattaka) 🚹⨀①(bhidya) 🔽(tvā)(bhinatti) ⏏️(vā) *️⃣🤟🚺⨂①(tad) 🚹⨂①(āttaka) ⏏️(ca) ⏏️(eva) 🚹⨂①(vāra) ⏏️(vā) 🟢⨂🤘🔄(apaiti)  
 of those | and | of Buddhas | of Bhagavāns | all life long | agreeable | by action of body | by action of speech | by action of mind | for attendance and service | so | many | and | indeed | equal to the sand of the Gaṅgā river | world systems | particles of atomic dust | so many | having broken | having split | or | so | many | and | indeed | times | or | would scatter  
-and for those Buddhas, Bhagavāns, throughout life, with pleasing bodily action, verbal action, and mental action in attendance and service; and indeed, splitting just as many lokadhātus as numerous as the grains of sand of the river Gaṅgā into just as many atomic motes of dust, or having split them, were indeed to scatter them just as many times;
+and for those Buddhas, Bhagavāns, throughout life, with pleasing bodily action, verbal action, and mental action in attendance and service; and indeed, splitting just as many `lokadhātus` (world systems) as numerous as the grains of sand of the river Gaṅgā into just as many atomic motes of dust, or having split them, were indeed to scatter them just as many times;
 
 151.3 tān sarvaṃ lokadhātuḥ saptaratnaparipūrṇaṃ kṛtvā dānaṃ dadyād buddhānāṃ bhagavatāṃ yāvajjīvaṃ ca manāpena kāyakarmaṇā vākkarmaṇā manaskarmaṇā upasthānapāricaryāya tāttakā caiva gaṃgānadīvālukāsamān api tāttakā caiva buddhānāṃ bhagavatāṃ satkuryād gurukuryān mānayet pūjayet teṣāṃ ca parinirvṛtānāṃ saptaratnamayā stupā kārāpayet yaś ca kulaputro vā kuladuhitā vā ito mahāratnakūṭāt sūtrāntarājñā sarvabuddhabhāṣitād ekām api gāthā udgṛhṇeya dhārayet asya puṇyaskandhasya sa pūrvakapuṇyaskandhaḥ śatimām api |  
 *️⃣🤟🚹⨂②(tad) *️⃣🤟🚹⨀②(sarva) 🚹⨀①🆎(loka+dhātu) 🚹⨀②🆎(saptaratna+paripūrṇa) 🔽(tvā)(karoti) 🚻⨀②(dāna) 🟢⨀🤟⏯(dadāti) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚻⨀②(yāvajjīva) ⏏️(ca) 🚻⨀③(manāpa) 🚻⨀③🆎(kāya+karman) ?(vākkarmaṇā) 🚻⨀③🆎(manas+karman) 🚻⨀④🆎(upasthāna+pāri+carya) *️⃣🤟🚺⨂①(tad) 🚹⨂①(āttaka) ⏏️(ca) ⏏️(eva) 🚹⨂②🆎(gaṅgā+nadī+vāluka+na+sama) ⏏️(api) *️⃣🤟🚺⨂①(tad) 🚹⨂①(āttaka) ⏏️(ca) ⏏️(eva) 🚹⨂⑥(buddha) 🚹⨂⑥(bhagavat) 🚹⨀⑥(satkṛ) 🚹⨀①(yāt) ?(gurukuryān) 🟢⨀🤟⏯(mānati) 🟢⨀🤟⏯(pūjayati) *️⃣🤟🚹⨂⑥(tad) ⏏️(ca) 🚹⨂⑥(parinirvṛta) 🚹⨂①(saptaratnamaya) 🚹⨂①(stupa) 🚹⨀①(kar) 🟢⨀🤟⏯(rāpayati) *️⃣🤟🚹⨀①(yad) ⏏️(ca) 🚹⨀①🆎(kula+putra) ⏏️(vā) 🚺⨀①🆎(kula+duhitṛ) ⏏️(vā) ⏏️(itas) 🚹⨀⑤(mahāratnakūṭa) 🚹⨀③🆎(sūtrānta+rājan) 🚹⨀⑤🔽(ta)🆎(sarva+buddha+bhāṣita) *️⃣🤟🚺⨀②(eka) ⏏️(api) 🚺⨀①(gāthā) ?(udgṛhṇeya) 🟢⨀🤟⏯(dhārayati) *️⃣🤟🚹⨀⑥(idam) 🚹⨀⑥🆎(puṇya+skandha) *️⃣🤟🚹⨀①(tad) 🚹⨀①🆎(pūrvaka+puṇya+skandha) 🚺⨀②(śatima) ⏏️(api)  
 those | entire | world system | complete with the seven jewels | having made | gift | would give | to Buddhas | to Bhagavāns | all life long | and | agreeable | by action of body | by action of speech | by action of mind | for attendance and service | so | many | and | indeed | equal to the sand of the Gaṅgā river | even | so | many | and | indeed | of Buddhas | of Bhagavāns | honouring | would do | would revere | would respect | would venerate | of those | and | completely extinguished | made of the seven jewels | stūpas | making | would cause | whoever | and | kulaputra | or | daughter of a noble family | or | from this | from the Mahāratnakūṭa | from the king of sūtras | spoken by all Buddhas | one | even | verse | would learn | would retain | of this | of the mass of merit | that | former mass of merit | hundredth | even  
-and having made all those lokadhātus paripūrṇa with the seven jewels, were to give them as a gift to the Buddhas, the Bhagavāns; and throughout life, with pleasing bodily `karman` (action), verbal action, and mental action in attendance and service, were to honour, respect, esteem, and venerate just as many, even as numerous as the grains of sand of the river Gaṅgā, indeed just as many Buddhas, Bhagavāns; and after they have attained final extinguishment, were to have stūpas made of the seven jewels built for them: yet if a son of good family or a daughter of good family were to take up and retain even a single gāthā from this Mahāratnakūṭa, king of sūtrāntas, spoken by all Buddhas, compared with this `puṇyaskandha` (mass of merit), that former puṇyaskandha
+and having made all those lokadhātus `paripūrṇa` (complete) with the seven jewels, were to give them as a gift to the Buddhas, the Bhagavāns; and throughout life, with pleasing bodily `karman` (action), verbal action, and mental action in attendance and service, were to honour, respect, esteem, and venerate just as many, even as numerous as the grains of sand of the river Gaṅgā, indeed just as many Buddhas, Bhagavāns; and after they have attained final extinguishment, were to have stūpas made of the seven jewels built for them: yet if a son of good family or a daughter of good family were to take up and retain even a single `gāthā` (verse) from this Mahāratnakūṭa, king of sūtrāntas, spoken by all Buddhas, compared with this `puṇyaskandha` (mass of merit), that former puṇyaskandha
 
 151.4 kalāṃ nopaiti |  
 🚺⨀②(kalā) ⏏️(na) 🟢⨀🤟▶️(upaiti)  
@@ -5136,7 +5136,7 @@ That very one will indeed be her final state.
 152.1 yatra ca pṛthivīpradeśe ayaṃ ratnakūṭo dharmaparyāyo bhāṣyate vā deśyate vā likhyate vā likhito vā pustagataṃ vā tiṣṭhet sa pṛthivīpradeśo caityabhūto sadevakasya lokasya yasya ca dharmabhāṇakasyāntikād imaṃ dharmaparyāyaṃ śṛṇuyād vā udgṛhṇīyād vā likhed vā paryāpnuyād vā |  
 ⏏️(yatra) ⏏️(ca) 🚹⨀⑦🆎(pṛthivī+pradeśa) *️⃣🤟🚹⨀①(idam) 🚹⨀①(ratnakūṭa) 🚹⨀①🆎(dharma+paryāya) 🔵⨀🤟▶️(bhāṣyate) ⏏️(vā) 🔵⨀🤟▶️(deśyate) ⏏️(vā) 🔵⨀🤟▶️(likhyate) ⏏️(vā) 🚹⨀①🔽(ta)(likhita) ⏏️(vā) 🚻⨀①🔽(ta)🆎(pusta+gata) ⏏️(vā) 🟢⨀🤟⏯(tiṣṭhati) *️⃣🤟🚹⨀①(tad) 🚹⨀①🆎(pṛthivī+pradeśa) 🚹⨀①🔽(ta)🆎(caitya+bhūta) 🚹⨀⑥🆎(sa+devaka) 🚹⨀⑥(loka) *️⃣🤟🚹⨀⑥(yad) ⏏️(ca) 🚹⨀⑥🆎(dharma+bhāṇaka) 🚻⨀⑤(antika) *️⃣🤟🚹⨀②(idam) 🚹⨀②🆎(dharma+paryāya) 🟢⨀🤟⏯(śṛṇoti) ⏏️(vā) 🟢⨀🤟⏯(udgṛhṇāti) ⏏️(vā) 🟢⨀🤟⏯(likhati) ⏏️(vā) 🟢⨀🤟⏯(paryāpnoti) ⏏️(vā)  
 wherever | and | in a spot of earth | this | Ratnakūṭa | method of teaching | is spoken | or | is taught | or | is written | or | written | or | put into a book | or | would remain | that | spot of earth | become a shrine | with its gods | for the world | of whichever | and | of a Dharma reciter | from the presence | this | method of teaching | would hear | or | would learn | or | would write | or | would master | or  
-"And in whatever spot of earth Ratnakūṭa dharmaparyāya is spoken, or taught, or written down, or, having been written down, rests in a book, that spot of earth becomes a shrine for the `loka` (world) with its gods. And from whichever `dharmabhāṇaka` (Dharma reciter) one hears, or takes up, or writes down, or masters this dharmaparyāya,
+"And in whatever spot of earth Ratnakūṭa `dharmaparyāya` (method of teaching) is spoken, or taught, or written down, or, having been written down, rests in a book, that spot of earth becomes a shrine for the `loka` (world) with its gods. And from whichever `dharmabhāṇaka` (Dharma reciter) one hears, or takes up, or writes down, or masters this dharmaparyāya,
 
 152.2 tasya dharmabhāṇakasyāntike evaṃrūpā gauravā-m-utpādayitavyaḥ tadyathāpi nāma kāśyapa tathāgatasya |  
 *️⃣🤟🚹⨀⑥(tad) 🚹⨀⑥🆎(dharma+bhāṇaka) ⏏️(antike) 🚺⨀①(evaṃrūpa) 🚺⨀①(gaurava) 🚹⨀①🔽(tavya)(utpādayitavya) ⏏️🆎(tad+yathā) ⏏️(api) ⏏️(nāma) 🚻⨀⓪(kāśyapa) 🚹⨀⑥(tathāgata)  
@@ -5181,14 +5181,14 @@ fragment
 152.10 maraṇakāle cāsya tathāgatadarśanaṃ bhaviṣyati |  
 🚹⨀⑦🆎(maraṇa+kāla) ⏏️(ca) *️⃣🤟🚹⨀⑥(idam) ⏏️(tathā) 🚻⨀①🆎(na+gata+darśana) 🟢⨀🤟⏭(bhavati)  
 at the time of death | and | of this one | thus | seeing of the gone one | will be  
-and at the kāla of death he will have a vision of the Tathāgata.
+and at the `kāla` (time) of death he will have a vision of the Tathāgata.
 
 ## §161
 
 153.1 tathāgatadarśanena ca daśa ca kāyakarmapāriśuddhi pratilapsyate |  
 ⏏️(tathā) 🚻⨀③🆎(na+gata+darśana) ⏏️(ca) 🚻⨂②(daśan) ⏏️(ca) 🚻⨀②🆎(kāya+karman+pāri+śuddhi) 🔵⨀🤟⏭(pratilabhate)  
 thus | by seeing of the gone one | and | ten | and | purities of action of body | will obtain  
-"And by seeing the Tathāgata, he will obtain ten purities of bodily karman.
+"And by seeing the Tathāgata, he will obtain ten purities of bodily `karman` (action).
 
 153.2 katame daśa |  
 *️⃣🤟🚹⨂①(katama) 🚹⨂①(daśan)  
@@ -5198,7 +5198,7 @@ Which ten?
 153.3 yaduta vedanāyā aparyādattacitta kālaṃ kariṣyati |  
 🚻⨀⓪(yaduta) 🚺⨀⑤(vedanā) 🚹⨀⑤🔽(ya)(aparya) 🚹⨀①🆎(na+tta+citta) 🚹⨀②(kāla) 🟢⨀🤟⏭(karoti)  
 namely | by feeling | not overwhelmed | with mind not taken | time | will make  
-Namely: he will die with a citta not overwhelmed by `vedanā` (feeling);
+Namely: he will die with a `citta` (mind) not overwhelmed by `vedanā` (feeling);
 
 153.4 cakṣuvibhramaś cāsya na bhaviṣyati 2 na hastavikṣepaṃ ca kariṣyati 3 na pādavikṣepaṃ ca kariṣyati |  
 🚹⨀①🆎(cakṣu+vibhrama) ⏏️(ca) *️⃣🤟🚹⨀⑥(idam) ⏏️(na) 🟢⨀🤟⏭(bhavati) ⏏️(na) 🚹⨀②🆎(hasta+vikṣepa) ⏏️(ca) 🟢⨀🤟⏭(karoti) ⏏️(na) 🚹⨀②🆎(pāda+vikṣepa) ⏏️(ca) 🟢⨀🤟⏭(karoti)  

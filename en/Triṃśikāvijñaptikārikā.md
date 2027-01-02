@@ -50,7 +50,7 @@ The GRETIL record credits data entry and the contribution to GRETIL to members o
 
 ### About this translation
 
-Translated into Australian English from [the GRETIL edition of the *Triṃśikāvijñaptikārikā*](https://meobtis.github.io/read/gretil/sa_vasubandhu-triMzikAvijJaptikArikA/). Minor orthographic slips in the GRETIL digital text (such as `ātmaduṣṭi` for `ātmadṛṣṭi` in v. 6, `vihiṃsā`/`anapatrapā` in v. 13, `pariṇāmaṃ` in v. 18, `hy upalambhataḥ` in v. 27, and `anāsravo` in v. 30) are translated according to the established Sanskrit readings confirmed by Sthiramati's commentary. A companion four-line interlinear grammatical analysis is available alongside this translation.
+Translated into Australian English from [the GRETIL edition of the *Triṃśikāvijñaptikārikā*](https://meobtis.github.io/read/gretil/sa_vasubandhu-triMzikAvijJaptikArikA/). Minor orthographic slips in the GRETIL digital text (such as `ātmaduṣṭi` for `ātmadṛṣṭi` in v. 6, `īrṣyārtha` for `īrṣyātha` in v. 12, `vihiṃsā`/`anapatrapā` in v. 13, `pariṇāmaṃ` in v. 18, `hy upalambhataḥ` in v. 27, and `anāsravo` in v. 30) are translated according to the established Sanskrit readings confirmed by Sthiramati's commentary. A companion four-line interlinear grammatical analysis is available alongside this translation.
 
 [^gold2021]: Gold, J. C. (2021). Vasubandhu. In E. N. Zalta (Ed.), *The Stanford encyclopedia of philosophy* (Substantive revision January 7, 2021). Stanford University. https://plato.stanford.edu/entries/vasubandhu/
 [^lusthaus2002]: Lusthaus, D. (2002). *Buddhist phenomenology: A philosophical investigation of Yogācāra Buddhism and the Ch'eng Wei-shih lun*. RoutledgeCurzon.
@@ -122,7 +122,7 @@ Now begins the *Triṃśikāvijñaptikārikā* (Thirty Verses on Representation-
 
 28. When consciousness no longer apprehends any objective support at all, then it stands established in consciousness-only, because in the absence of anything to be grasped there is no grasping of it.
 
-29. That is without discursive mind and without apprehension; it is supramundane gnosis. It is the revolving of the basis (`āśrayaparāvṛtti`), through abandoning the twofold coarseness (`dauṣṭhulya`).
+29. That is without discursive mind and without apprehension; it is supramundane knowledge. It is the revolving of the basis (`āśrayaparāvṛtti`), through abandoning the twofold coarseness (`dauṣṭhulya`).
 
 30. That very realm (`dhātu`) is uncorrupted, inconceivable, wholesome, permanent, and blissful; it is the body of release, and it is called the Dharma-body (`dharmakāya`) of the Mahāmuni.
 

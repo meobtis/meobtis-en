@@ -50,7 +50,7 @@ The GRETIL record credits data entry and the contribution to GRETIL to members o
 
 ### About this translation
 
-Translated into Australian English from [the GRETIL edition of the *Triṃśikāvijñaptikārikā*](https://meobtis.github.io/read/gretil/sa_vasubandhu-triMzikAvijJaptikArikA/). Minor orthographic slips in the GRETIL digital text (such as `ātmaduṣṭi` for `ātmadṛṣṭi` in v. 6, `vihiṃsā`/`anapatrapā` in v. 13, `pariṇāmaṃ` in v. 18, `hy upalambhataḥ` in v. 27, and `anāsravo` in v. 30) are translated according to the established Sanskrit readings confirmed by Sthiramati's commentary. A companion four-line interlinear grammatical analysis is available alongside this translation.
+Translated into Australian English from [the GRETIL edition of the *Triṃśikāvijñaptikārikā*](https://meobtis.github.io/read/gretil/sa_vasubandhu-triMzikAvijJaptikArikA/). Minor orthographic slips in the GRETIL digital text (such as `ātmaduṣṭi` for `ātmadṛṣṭi` in v. 6, `īrṣyārtha` for `īrṣyātha` in v. 12, `vihiṃsā`/`anapatrapā` in v. 13, `pariṇāmaṃ` in v. 18, `hy upalambhataḥ` in v. 27, and `anāsravo` in v. 30) are translated according to the established Sanskrit readings confirmed by Sthiramati's commentary. A companion four-line interlinear grammatical analysis is available alongside this translation.
 
 [^gold2021]: Gold, J. C. (2021). Vasubandhu. In E. N. Zalta (Ed.), *The Stanford encyclopedia of philosophy* (Substantive revision January 7, 2021). Stanford University. https://plato.stanford.edu/entries/vasubandhu/
 [^lusthaus2002]: Lusthaus, D. (2002). *Buddhist phenomenology: A philosophical investigation of Yogācāra Buddhism and the Ch'eng Wei-shih lun*. RoutledgeCurzon.
@@ -211,8 +211,8 @@ when | objective support | consciousness | not | at all | apprehends | then | es
 
 29.1 acitto 'nupalambho 'sau jñānaṃ lokottaraṃ ca tat / āśrayasya parāvṛttirdvidhā dauṣṭhulyahānitaḥ // 29 //  
 🚹⨀①🆎(na+citta) 🚹⨀①🆎(na+upalambha) 🚹⨀①*️⃣(adas) 🚻⨀①(jñāna) 🚻⨀①🆎(loka+uttara) ⏏️(ca) 🚻⨀①*️⃣(tad) 🚹⨀⑥(āśraya) 🚺⨀①(parāvṛtti) ⏏️(dvidhā) 🚺⨀⑤🆎(dauṣṭhulya+hāni)  
-without discursive mind | without apprehension | that | gnosis | supramundane | and | that | of the basis | revolving | twofold | through abandoning coarseness  
-29. That is without discursive mind and without apprehension; it is supramundane gnosis. It is the revolving of the basis (`āśrayaparāvṛtti`), through abandoning the twofold coarseness (`dauṣṭhulya`).
+without discursive mind | without apprehension | that | knowledge | supramundane | and | that | of the basis | revolving | twofold | through abandoning coarseness  
+29. That is without discursive mind and without apprehension; it is supramundane knowledge. It is the revolving of the basis (`āśrayaparāvṛtti`), through abandoning the twofold coarseness (`dauṣṭhulya`).
 
 30.1 sa evānasravo dhāturacintyaḥ kuśalo dhruvaḥ / sukho vimuktikāyo 'sau dharmākhyo 'yaṃ mahāmuneḥ // 30 //  
 🚹⨀①*️⃣(tad) ⏏️(eva) 🚹⨀①🆎(na+āsrava) 🚹⨀①(dhātu) 🚹⨀①🆎(na+cintya) 🚹⨀①(kuśala) 🚹⨀①(dhruva) 🚹⨀①(sukha) 🚹⨀①🆎(vimukti+kāya) 🚹⨀①*️⃣(adas) 🚹⨀①🆎(dharma+ākhya) 🚹⨀①*️⃣(idam) 🚹⨀⑥🆎(mahat+muni)  
